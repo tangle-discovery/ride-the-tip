@@ -1,0 +1,327 @@
+{
+ "claims": [
+  {
+   "id": "analysis.support.freq_published",
+   "label": "First tower fore-aft frequency (tower on a rigid base, HAWCStab2, 3 m/s)",
+   "value": 0.2,
+   "unit": "Hz",
+   "kind": "published",
+   "source": "https://zenodo.org/records/4056090 COREWIND D1.1 Table 7 (PDF page 26)",
+   "note": "aeroelastic, no pile, 2 decimals"
+  },
+  {
+   "id": "analysis.support.freq_tower_only",
+   "label": "First mode with the tower clamped at its foot, 15 m over water",
+   "value": 0.228342,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/support/frequencies.py",
+   "note": "closest like-for-like to the published 0.20 Hz, which is given with the rotor turning at 3 m/s and rounded to two figures"
+  },
+  {
+   "id": "analysis.support.freq_fixed",
+   "label": "First support mode, clamped at the mudline, as in the OpenFAST deck",
+   "value": 0.1746,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/support/frequencies.py",
+   "note": "hand 0.174; CalculiX shell 0.1756; rigid rotor"
+  },
+  {
+   "id": "analysis.support.freq_soil",
+   "label": "First support mode with the published soil springs",
+   "value": 0.1646,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/support/frequencies.py",
+   "note": "CalculiX shell 0.1696, which also feels vertical wall friction tilting the pile: beam with that added 0.1665; the reference has no geotechnical data, only G = 140 MPa"
+  },
+  {
+   "id": "analysis.support.freq_soil_soft",
+   "label": "First support mode with soil a quarter as stiff",
+   "value": 0.1625,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/support/frequencies.py",
+   "note": "sensitivity"
+  },
+  {
+   "id": "analysis.support.freq_soil_sand",
+   "label": "First support mode in dense sand, API initial stiffness 22 MN/m3",
+   "value": 0.1545,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/support/frequencies.py",
+   "note": "closest to a real North Sea or US East Coast site"
+  },
+  {
+   "id": "analysis.support.margin_1P",
+   "label": "First mode above 1P at 7.56 rpm (published soil)",
+   "value": 30.6349,
+   "unit": "%",
+   "kind": "computed",
+   "source": "analysis/support/frequencies.py",
+   "note": "1P band 0.083-0.126 Hz, 3P band 0.250-0.378 Hz: soft-stiff"
+  }
+ ],
+ "data": {
+  "tower_only": 0.228342,
+  "cases": {
+   "fixed": [
+    [
+     0.1746,
+     "side-side"
+    ],
+    [
+     0.1764,
+     "fore-aft"
+    ],
+    [
+     0.7973,
+     "side-side"
+    ],
+    [
+     0.8894,
+     "side-side"
+    ],
+    [
+     0.9588,
+     "fore-aft"
+    ],
+    [
+     1.9484,
+     "side-side"
+    ]
+   ],
+   "published_soil": [
+    [
+     0.1646,
+     "side-side"
+    ],
+    [
+     0.1662,
+     "fore-aft"
+    ],
+    [
+     0.7705,
+     "side-side"
+    ],
+    [
+     0.8209,
+     "side-side"
+    ],
+    [
+     0.8774,
+     "fore-aft"
+    ],
+    [
+     1.6579,
+     "side-side"
+    ]
+   ],
+   "soft_quarter_G": [
+    [
+     0.1625,
+     "side-side"
+    ],
+    [
+     0.164,
+     "fore-aft"
+    ],
+    [
+     0.7703,
+     "side-side"
+    ],
+    [
+     0.803,
+     "side-side"
+    ],
+    [
+     0.855,
+     "fore-aft"
+    ],
+    [
+     1.5805,
+     "side-side"
+    ]
+   ],
+   "stiff_double_G": [
+    [
+     0.1654,
+     "side-side"
+    ],
+    [
+     0.167,
+     "fore-aft"
+    ],
+    [
+     0.7705,
+     "side-side"
+    ],
+    [
+     0.8271,
+     "side-side"
+    ],
+    [
+     0.8851,
+     "fore-aft"
+    ],
+    [
+     1.6863,
+     "side-side"
+    ]
+   ],
+   "soil_wall_friction": [
+    [
+     0.1665,
+     "side-side"
+    ],
+    [
+     0.1681,
+     "fore-aft"
+    ],
+    [
+     0.7706,
+     "side-side"
+    ],
+    [
+     0.8346,
+     "side-side"
+    ],
+    [
+     0.8941,
+     "fore-aft"
+    ],
+    [
+     1.7129,
+     "side-side"
+    ]
+   ],
+   "api_sand": [
+    [
+     0.1545,
+     "side-side"
+    ],
+    [
+     0.1558,
+     "fore-aft"
+    ],
+    [
+     0.7241,
+     "side-side"
+    ],
+    [
+     0.7608,
+     "fore-aft"
+    ],
+    [
+     0.7714,
+     "side-side"
+    ],
+    [
+     1.3392,
+     "side-side"
+    ]
+   ],
+   "fixed_dry": [
+    [
+     0.1746,
+     "side-side"
+    ],
+    [
+     0.1764,
+     "fore-aft"
+    ],
+    [
+     0.7973,
+     "side-side"
+    ],
+    [
+     0.897,
+     "side-side"
+    ],
+    [
+     0.9695,
+     "fore-aft"
+    ],
+    [
+     2.0901,
+     "side-side"
+    ]
+   ],
+   "soil_with_weight": [
+    [
+     0.1594,
+     "side-side"
+    ],
+    [
+     0.1609,
+     "fore-aft"
+    ],
+    [
+     0.7699,
+     "side-side"
+    ],
+    [
+     0.8159,
+     "side-side"
+    ],
+    [
+     0.8714,
+     "fore-aft"
+    ],
+    [
+     1.6544,
+     "side-side"
+    ]
+   ]
+  },
+  "mesh": {
+   "8": [
+    0.164758,
+    0.166295,
+    0.770584,
+    0.822435
+   ],
+   "4": [
+    0.164662,
+    0.166195,
+    0.770513,
+    0.821261
+   ],
+   "2": [
+    0.164613,
+    0.166146,
+    0.770471,
+    0.820694
+   ]
+  },
+  "hand_fixed": 0.173687,
+  "shell": {
+   "{'base': 'fixed', 'nth': 24, 'dz': 4.0}": [
+    0.175631,
+    0.177547,
+    0.803264,
+    0.88395,
+    0.96039,
+    1.09068
+   ],
+   "{'base': 'soil', 'nth': 16, 'dz': 6.0}": [
+    0.169756,
+    0.17148,
+    0.795651,
+    0.848773,
+    0.911087,
+    0.997345
+   ],
+   "{'base': 'soil', 'nth': 24, 'dz': 4.0}": [
+    0.169602,
+    0.17132,
+    0.795516,
+    0.848677,
+    0.909981,
+    0.988613
+   ]
+  }
+ }
+}

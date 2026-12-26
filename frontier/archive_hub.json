@@ -1,0 +1,873 @@
+{
+ "units": "SI unless named",
+ "loadsFrom": "analysis/loads, core b33a40cd19fb",
+ "loads": [
+  {
+   "U": 4,
+   "rpm": 5,
+   "rpmMax": 5.13,
+   "flapMean_MNm": 13.2,
+   "flapSd_MNm": 4.18,
+   "edgeSd_MNm": 13.15,
+   "thrust_MN": 0.36
+  },
+  {
+   "U": 6,
+   "rpm": 5.01,
+   "rpmMax": 5.61,
+   "flapMean_MNm": 22.5,
+   "flapSd_MNm": 5.32,
+   "edgeSd_MNm": 13.26,
+   "thrust_MN": 0.74
+  },
+  {
+   "U": 8,
+   "rpm": 5.58,
+   "rpmMax": 6.89,
+   "flapMean_MNm": 35.6,
+   "flapSd_MNm": 6.1,
+   "edgeSd_MNm": 13.25,
+   "thrust_MN": 1.28
+  },
+  {
+   "U": 10,
+   "rpm": 6.94,
+   "rpmMax": 8.05,
+   "flapMean_MNm": 48.2,
+   "flapSd_MNm": 8.1,
+   "edgeSd_MNm": 13.61,
+   "thrust_MN": 1.8
+  },
+  {
+   "U": 12,
+   "rpm": 7.55,
+   "rpmMax": 8.03,
+   "flapMean_MNm": 41.8,
+   "flapSd_MNm": 8.99,
+   "edgeSd_MNm": 14.02,
+   "thrust_MN": 1.63
+  },
+  {
+   "U": 14,
+   "rpm": 7.56,
+   "rpmMax": 8.16,
+   "flapMean_MNm": 33,
+   "flapSd_MNm": 9.06,
+   "edgeSd_MNm": 14.1,
+   "thrust_MN": 1.34
+  },
+  {
+   "U": 16,
+   "rpm": 7.56,
+   "rpmMax": 8.3,
+   "flapMean_MNm": 27.1,
+   "flapSd_MNm": 9.7,
+   "edgeSd_MNm": 14.44,
+   "thrust_MN": 1.15
+  },
+  {
+   "U": 18,
+   "rpm": 7.55,
+   "rpmMax": 8.44,
+   "flapMean_MNm": 22.3,
+   "flapSd_MNm": 9.66,
+   "edgeSd_MNm": 14.67,
+   "thrust_MN": 1.01
+  },
+  {
+   "U": 20,
+   "rpm": 7.55,
+   "rpmMax": 8.25,
+   "flapMean_MNm": 18.4,
+   "flapSd_MNm": 10.2,
+   "edgeSd_MNm": 15.29,
+   "thrust_MN": 0.91
+  },
+  {
+   "U": 22,
+   "rpm": 7.53,
+   "rpmMax": 8.73,
+   "flapMean_MNm": 15.5,
+   "flapSd_MNm": 10.78,
+   "edgeSd_MNm": 14.68,
+   "thrust_MN": 0.83
+  },
+  {
+   "U": 24,
+   "rpm": 7.54,
+   "rpmMax": 8.81,
+   "flapMean_MNm": 13,
+   "flapSd_MNm": 11.13,
+   "edgeSd_MNm": 15.55,
+   "thrust_MN": 0.78
+  }
+ ],
+ "check_seat": {
+  "closed": -0.4185,
+  "summed": -0.4185
+ },
+ "bearing": {
+  "layout": "outer ring turns with the shaft, inner ring stands on the nose",
+  "weightOnly_MN": [
+   13.15,
+   9.06
+  ],
+  "shareLostOnFarSide": 0.418,
+  "fitPressure_MPa_per_mm": 2.37,
+  "drawnFit_mm": [
+   0.24,
+   0.45
+  ],
+  "seatOpensAbove_MN": {
+   "front": [
+    3.7,
+    7
+   ],
+   "rear": [
+    3.6,
+    6.7
+   ]
+  },
+  "fitForWeightOnly_mm": {
+   "front": 0.85,
+   "rear": 0.61
+  },
+  "bins": [
+   {
+    "U": 4,
+    "front": {
+     "mean_MN": 14.3,
+     "p99_MN": 22.9,
+     "max_MN": 27,
+     "fitForMean_mm": 0.93,
+     "fitForMax_mm": 1.74,
+     "timeLooseAtTightestDrawnFit_pct": 97
+    },
+    "rear": {
+     "mean_MN": 10.6,
+     "p99_MN": 19.2,
+     "max_MN": 22.9,
+     "fitForMean_mm": 0.71,
+     "fitForMax_mm": 1.53,
+     "timeLooseAtTightestDrawnFit_pct": 84
+    }
+   },
+   {
+    "U": 6,
+    "front": {
+     "mean_MN": 12.8,
+     "p99_MN": 22,
+     "max_MN": 27.4,
+     "fitForMean_mm": 0.83,
+     "fitForMax_mm": 1.77,
+     "timeLooseAtTightestDrawnFit_pct": 94
+    },
+    "rear": {
+     "mean_MN": 9.2,
+     "p99_MN": 18,
+     "max_MN": 23.4,
+     "fitForMean_mm": 0.61,
+     "fitForMax_mm": 1.57,
+     "timeLooseAtTightestDrawnFit_pct": 73
+    }
+   },
+   {
+    "U": 8,
+    "front": {
+     "mean_MN": 12.2,
+     "p99_MN": 22.5,
+     "max_MN": 27.9,
+     "fitForMean_mm": 0.79,
+     "fitForMax_mm": 1.8,
+     "timeLooseAtTightestDrawnFit_pct": 88
+    },
+    "rear": {
+     "mean_MN": 9.1,
+     "p99_MN": 18.9,
+     "max_MN": 23.9,
+     "fitForMean_mm": 0.61,
+     "fitForMax_mm": 1.6,
+     "timeLooseAtTightestDrawnFit_pct": 70
+    }
+   },
+   {
+    "U": 10,
+    "front": {
+     "mean_MN": 12.3,
+     "p99_MN": 25,
+     "max_MN": 33.4,
+     "fitForMean_mm": 0.79,
+     "fitForMax_mm": 2.16,
+     "timeLooseAtTightestDrawnFit_pct": 84
+    },
+    "rear": {
+     "mean_MN": 9.9,
+     "p99_MN": 22.2,
+     "max_MN": 30.2,
+     "fitForMean_mm": 0.66,
+     "fitForMax_mm": 2.02,
+     "timeLooseAtTightestDrawnFit_pct": 73
+    }
+   },
+   {
+    "U": 12,
+    "front": {
+     "mean_MN": 13.5,
+     "p99_MN": 28,
+     "max_MN": 34.9,
+     "fitForMean_mm": 0.87,
+     "fitForMax_mm": 2.26,
+     "timeLooseAtTightestDrawnFit_pct": 84
+    },
+    "rear": {
+     "mean_MN": 11.3,
+     "p99_MN": 25.1,
+     "max_MN": 33,
+     "fitForMean_mm": 0.76,
+     "fitForMax_mm": 2.21,
+     "timeLooseAtTightestDrawnFit_pct": 78
+    }
+   },
+   {
+    "U": 14,
+    "front": {
+     "mean_MN": 12.7,
+     "p99_MN": 27.7,
+     "max_MN": 41.5,
+     "fitForMean_mm": 0.82,
+     "fitForMax_mm": 2.68,
+     "timeLooseAtTightestDrawnFit_pct": 80
+    },
+    "rear": {
+     "mean_MN": 10.9,
+     "p99_MN": 25.1,
+     "max_MN": 37.7,
+     "fitForMean_mm": 0.73,
+     "fitForMax_mm": 2.52,
+     "timeLooseAtTightestDrawnFit_pct": 74
+    }
+   },
+   {
+    "U": 16,
+    "front": {
+     "mean_MN": 14.6,
+     "p99_MN": 34.9,
+     "max_MN": 45.9,
+     "fitForMean_mm": 0.94,
+     "fitForMax_mm": 2.97,
+     "timeLooseAtTightestDrawnFit_pct": 83
+    },
+    "rear": {
+     "mean_MN": 13.1,
+     "p99_MN": 33,
+     "max_MN": 43.8,
+     "fitForMean_mm": 0.88,
+     "fitForMax_mm": 2.93,
+     "timeLooseAtTightestDrawnFit_pct": 80
+    }
+   },
+   {
+    "U": 18,
+    "front": {
+     "mean_MN": 15.1,
+     "p99_MN": 35,
+     "max_MN": 50.7,
+     "fitForMean_mm": 0.98,
+     "fitForMax_mm": 3.28,
+     "timeLooseAtTightestDrawnFit_pct": 86
+    },
+    "rear": {
+     "mean_MN": 13.6,
+     "p99_MN": 32.6,
+     "max_MN": 47.7,
+     "fitForMean_mm": 0.91,
+     "fitForMax_mm": 3.19,
+     "timeLooseAtTightestDrawnFit_pct": 83
+    }
+   },
+   {
+    "U": 20,
+    "front": {
+     "mean_MN": 15.8,
+     "p99_MN": 37.5,
+     "max_MN": 50.5,
+     "fitForMean_mm": 1.02,
+     "fitForMax_mm": 3.27,
+     "timeLooseAtTightestDrawnFit_pct": 85
+    },
+    "rear": {
+     "mean_MN": 14.5,
+     "p99_MN": 35.3,
+     "max_MN": 47.7,
+     "fitForMean_mm": 0.97,
+     "fitForMax_mm": 3.19,
+     "timeLooseAtTightestDrawnFit_pct": 84
+    }
+   },
+   {
+    "U": 22,
+    "front": {
+     "mean_MN": 14.4,
+     "p99_MN": 38.5,
+     "max_MN": 55.5,
+     "fitForMean_mm": 0.93,
+     "fitForMax_mm": 3.59,
+     "timeLooseAtTightestDrawnFit_pct": 83
+    },
+    "rear": {
+     "mean_MN": 13.7,
+     "p99_MN": 37.6,
+     "max_MN": 53.6,
+     "fitForMean_mm": 0.91,
+     "fitForMax_mm": 3.58,
+     "timeLooseAtTightestDrawnFit_pct": 82
+    }
+   },
+   {
+    "U": 24,
+    "front": {
+     "mean_MN": 15.9,
+     "p99_MN": 38.6,
+     "max_MN": 55.7,
+     "fitForMean_mm": 1.02,
+     "fitForMax_mm": 3.6,
+     "timeLooseAtTightestDrawnFit_pct": 86
+    },
+    "rear": {
+     "mean_MN": 15,
+     "p99_MN": 36.8,
+     "max_MN": 53.4,
+     "fitForMean_mm": 1,
+     "fitForMax_mm": 3.57,
+     "timeLooseAtTightestDrawnFit_pct": 85
+    }
+   }
+  ],
+  "stressAtFitForMax": {
+   "fit_mm": 3.6,
+   "ringHoop_MPa": -141,
+   "shaftBoreHoop_MPa": 124
+  },
+  "lossPerDegree_mm": 0.0336,
+  "degreesThatUndoDrawnFit": [
+   7,
+   13
+  ],
+  "as1943": {
+   "note": "same loads, inner ring tight on a turning 2.2 m shaft",
+   "hoopAtMeanFit_MPa": 43,
+   "hoopAtMaxFit_MPa": 151,
+   "fitForMean_mm": 0.81,
+   "fitForMax_mm": 2.83,
+   "criticalFlaw_mm": {
+    "atMeanFit": 44,
+    "atMaxFit": 3.6
+   },
+   "fitThatCracksAt_mm": {
+    "1 mm flaw": 5.4,
+    "3 mm flaw": 3.1,
+    "10 mm flaw": 1.7
+   }
+  },
+  "redrawn": {
+   "fit_mm": [
+    1.3,
+    1.7
+   ],
+   "shareLostOnFarSide": 0.21,
+   "fitForWeightOnly_mm": 0.33,
+   "fitForMax_mm": 1.4,
+   "ringHoopAtTightest_MPa": -86,
+   "degreesThatUndoIt": [
+    39,
+    51
+   ],
+   "timeLoose_pct": [
+    {
+     "U": 4,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 6,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 8,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 10,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 12,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 14,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 16,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 18,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 20,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 22,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    },
+    {
+     "U": 24,
+     "front": [
+      0,
+      0
+     ],
+     "rear": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ "creak": {
+  "preload_kN": 670,
+  "n": 200,
+  "share": [
+   0.072,
+   0.041
+  ],
+  "friction_assumed": 0.15,
+  "bins": [
+   {
+    "U": 4,
+    "edgeSwingPerTurn_MNm": 37.9,
+    "pullPerStudWorst_kN": 168,
+    "preloadLossForOneSlip_pct": 75,
+    "pullPerStudMedianTurn_kN": 136,
+    "preloadLossForSlipEveryTurn_pct": 80,
+    "turns": 149,
+    "pullOnlyMedianTurn_kN": [
+     -15,
+     92
+    ],
+    "openAllTurnBelowPreload_pct": -2,
+    "worstPlace_deg": 45,
+    "looseInARowBeforeNeighbourOpens": 7
+   },
+   {
+    "U": 6,
+    "edgeSwingPerTurn_MNm": 38.9,
+    "pullPerStudWorst_kN": 219,
+    "preloadLossForOneSlip_pct": 67,
+    "pullPerStudMedianTurn_kN": 170,
+    "preloadLossForSlipEveryTurn_pct": 75,
+    "turns": 148,
+    "pullOnlyMedianTurn_kN": [
+     9,
+     124
+    ],
+    "openAllTurnBelowPreload_pct": 1,
+    "worstPlace_deg": 45,
+    "looseInARowBeforeNeighbourOpens": 5
+   },
+   {
+    "U": 8,
+    "edgeSwingPerTurn_MNm": 40.4,
+    "pullPerStudWorst_kN": 285,
+    "preloadLossForOneSlip_pct": 57,
+    "pullPerStudMedianTurn_kN": 222,
+    "preloadLossForSlipEveryTurn_pct": 67,
+    "turns": 164,
+    "pullOnlyMedianTurn_kN": [
+     75,
+     173
+    ],
+    "openAllTurnBelowPreload_pct": 11,
+    "worstPlace_deg": 30,
+    "looseInARowBeforeNeighbourOpens": 4
+   },
+   {
+    "U": 10,
+    "edgeSwingPerTurn_MNm": 43.1,
+    "pullPerStudWorst_kN": 355,
+    "preloadLossForOneSlip_pct": 47,
+    "pullPerStudMedianTurn_kN": 286,
+    "preloadLossForSlipEveryTurn_pct": 57,
+    "turns": 206,
+    "pullOnlyMedianTurn_kN": [
+     137,
+     232
+    ],
+    "openAllTurnBelowPreload_pct": 20,
+    "worstPlace_deg": 15,
+    "looseInARowBeforeNeighbourOpens": 2
+   },
+   {
+    "U": 12,
+    "edgeSwingPerTurn_MNm": 45.5,
+    "pullPerStudWorst_kN": 346,
+    "preloadLossForOneSlip_pct": 48,
+    "pullPerStudMedianTurn_kN": 265,
+    "preloadLossForSlipEveryTurn_pct": 60,
+    "turns": 224,
+    "pullOnlyMedianTurn_kN": [
+     85,
+     213
+    ],
+    "openAllTurnBelowPreload_pct": 13,
+    "worstPlace_deg": 30,
+    "looseInARowBeforeNeighbourOpens": 3
+   },
+   {
+    "U": 14,
+    "edgeSwingPerTurn_MNm": 45.8,
+    "pullPerStudWorst_kN": 331,
+    "preloadLossForOneSlip_pct": 51,
+    "pullPerStudMedianTurn_kN": 236,
+    "preloadLossForSlipEveryTurn_pct": 65,
+    "turns": 224,
+    "pullOnlyMedianTurn_kN": [
+     50,
+     189
+    ],
+    "openAllTurnBelowPreload_pct": 7,
+    "worstPlace_deg": 30,
+    "looseInARowBeforeNeighbourOpens": 3
+   },
+   {
+    "U": 16,
+    "edgeSwingPerTurn_MNm": 47.3,
+    "pullPerStudWorst_kN": 301,
+    "preloadLossForOneSlip_pct": 55,
+    "pullPerStudMedianTurn_kN": 221,
+    "preloadLossForSlipEveryTurn_pct": 67,
+    "turns": 225,
+    "pullOnlyMedianTurn_kN": [
+     30,
+     177
+    ],
+    "openAllTurnBelowPreload_pct": 5,
+    "worstPlace_deg": 30,
+    "looseInARowBeforeNeighbourOpens": 4
+   },
+   {
+    "U": 18,
+    "edgeSwingPerTurn_MNm": 49.8,
+    "pullPerStudWorst_kN": 309,
+    "preloadLossForOneSlip_pct": 54,
+    "pullPerStudMedianTurn_kN": 214,
+    "preloadLossForSlipEveryTurn_pct": 68,
+    "turns": 224,
+    "pullOnlyMedianTurn_kN": [
+     -9,
+     169
+    ],
+    "openAllTurnBelowPreload_pct": -1,
+    "worstPlace_deg": 45,
+    "looseInARowBeforeNeighbourOpens": 4
+   },
+   {
+    "U": 20,
+    "edgeSwingPerTurn_MNm": 52.5,
+    "pullPerStudWorst_kN": 280,
+    "preloadLossForOneSlip_pct": 58,
+    "pullPerStudMedianTurn_kN": 209,
+    "preloadLossForSlipEveryTurn_pct": 69,
+    "turns": 222,
+    "pullOnlyMedianTurn_kN": [
+     -23,
+     163
+    ],
+    "openAllTurnBelowPreload_pct": -3,
+    "worstPlace_deg": 45,
+    "looseInARowBeforeNeighbourOpens": 4
+   },
+   {
+    "U": 22,
+    "edgeSwingPerTurn_MNm": 52,
+    "pullPerStudWorst_kN": 294,
+    "preloadLossForOneSlip_pct": 56,
+    "pullPerStudMedianTurn_kN": 193,
+    "preloadLossForSlipEveryTurn_pct": 71,
+    "turns": 222,
+    "pullOnlyMedianTurn_kN": [
+     -29,
+     153
+    ],
+    "openAllTurnBelowPreload_pct": -4,
+    "worstPlace_deg": 45,
+    "looseInARowBeforeNeighbourOpens": 4
+   },
+   {
+    "U": 24,
+    "edgeSwingPerTurn_MNm": 55.9,
+    "pullPerStudWorst_kN": 306,
+    "preloadLossForOneSlip_pct": 54,
+    "pullPerStudMedianTurn_kN": 194,
+    "preloadLossForSlipEveryTurn_pct": 71,
+    "turns": 222,
+    "pullOnlyMedianTurn_kN": [
+     -45,
+     152
+    ],
+    "openAllTurnBelowPreload_pct": -7,
+    "worstPlace_deg": 45,
+    "looseInARowBeforeNeighbourOpens": 4
+   }
+  ],
+  "oneStudFullyLoose": {
+   "gapEachTurn_um": 22,
+   "extraPullOnEachNeighbour_kN": 116,
+   "extraStressInNeighbourStud_MPa": 8.2
+  }
+ },
+ "clip": {
+  "section": "3.0 m x 100 mm",
+  "cyclesPerYear": 3976258,
+  "weightAmplitude_MPa": 18.1,
+  "amps": [
+   {
+    "U": 4,
+    "meanAmplitude_MPa": 25.2,
+    "largestAmplitude_MPa": 37.8
+   },
+   {
+    "U": 6,
+    "meanAmplitude_MPa": 23.7,
+    "largestAmplitude_MPa": 39.2
+   },
+   {
+    "U": 8,
+    "meanAmplitude_MPa": 24.4,
+    "largestAmplitude_MPa": 39.1
+   },
+   {
+    "U": 10,
+    "meanAmplitude_MPa": 26.3,
+    "largestAmplitude_MPa": 48.5
+   },
+   {
+    "U": 12,
+    "meanAmplitude_MPa": 30.3,
+    "largestAmplitude_MPa": 51.9
+   },
+   {
+    "U": 14,
+    "meanAmplitude_MPa": 29.7,
+    "largestAmplitude_MPa": 54.9
+   },
+   {
+    "U": 16,
+    "meanAmplitude_MPa": 34.7,
+    "largestAmplitude_MPa": 74.8
+   },
+   {
+    "U": 18,
+    "meanAmplitude_MPa": 36.5,
+    "largestAmplitude_MPa": 71
+   },
+   {
+    "U": 20,
+    "meanAmplitude_MPa": 38.9,
+    "largestAmplitude_MPa": 80.3
+   },
+   {
+    "U": 22,
+    "meanAmplitude_MPa": 37.5,
+    "largestAmplitude_MPa": 85.9
+   },
+   {
+    "U": 24,
+    "meanAmplitude_MPa": 40.7,
+    "largestAmplitude_MPa": 85.2
+   }
+  ],
+  "enduranceAmplitude_assumed_MPa": 186,
+  "allowedNominalAmplitude_MPa": {
+   "plain": 186,
+   "hole": 62,
+   "holeWithWorkingScrew": 41
+  },
+  "marginOnLargest": {
+   "plain": 2.2,
+   "hole": 0.7,
+   "holeWithWorkingScrew": 0.5
+  },
+  "EN1993": {
+   "note": "share of 25-year life used, and how many times the stress could grow before 25 years are used up",
+   "plain160": [
+    4.0091,
+    0.75
+   ],
+   "hole90": [
+    33.2327,
+    0.42
+   ],
+   "hole90_noCutoff": 33.392,
+   "workingScrew36": [
+    548.762,
+    0.17
+   ]
+  },
+  "torsion_MPa": 15.5,
+  "wallAtWhichTheHoleLasts_mm": 290,
+  "weightAlone": {
+   "range_MPa": 36.3,
+   "hole90_years": 5.7,
+   "cutoffRange_MPa": 27
+  },
+  "wall160_drawnEarlier": {
+   "largestAmplitude_MPa": 57,
+   "hole90_years": 3.1,
+   "plain160_years": 50.4
+  },
+  "redrawn": {
+   "section": "3.2 m x 200 mm (cad/params.py)",
+   "weightAmplitude_MPa": 8.7,
+   "largestAmplitude_MPa": 41.2,
+   "hole90_years": 12.9,
+   "plain160_years": 446.1
+  },
+  "years_wall100": {
+   "plain160": 6.2,
+   "hole90": 0.75,
+   "hole90_compressionCountedAt60pct": 1.6,
+   "plain160_compressionCountedAt60pct": 17.9
+  },
+  "turnsAboveLimit_pct": [
+   {
+    "U": 4,
+    "hole": 0,
+    "workingScrew": 0
+   },
+   {
+    "U": 6,
+    "hole": 0,
+    "workingScrew": 0
+   },
+   {
+    "U": 8,
+    "hole": 0,
+    "workingScrew": 0
+   },
+   {
+    "U": 10,
+    "hole": 0,
+    "workingScrew": 2
+   },
+   {
+    "U": 12,
+    "hole": 0,
+    "workingScrew": 8
+   },
+   {
+    "U": 14,
+    "hole": 0,
+    "workingScrew": 8
+   },
+   {
+    "U": 16,
+    "hole": 2,
+    "workingScrew": 25
+   },
+   {
+    "U": 18,
+    "hole": 2,
+    "workingScrew": 30
+   },
+   {
+    "U": 20,
+    "hole": 4,
+    "workingScrew": 39
+   },
+   {
+    "U": 22,
+    "hole": 3,
+    "workingScrew": 31
+   },
+   {
+    "U": 24,
+    "hole": 6,
+    "workingScrew": 43
+   }
+  ]
+ }
+}

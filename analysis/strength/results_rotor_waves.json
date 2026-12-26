@@ -1,0 +1,52 @@
+{
+ "what": "rim of the generator rotor and frame of the stator going out of round together: pull of the magnets over stiffness, and how many times a small out-of-round grows, 1/(1 - share). Ring in the agreed shape by ring theory, the last solid run follows. The drum stands 18 mm further in there and 20 mm behind the iron: not in it. Straight lines, no load current, nothing built",
+ "shares": {
+  "as drawn, eight loose pieces of the rim end flange counted as nothing": {
+   "two_waves": 0.991,
+   "grows": 111.1,
+   "three_waves": 0.389
+  },
+  "as drawn, if that flange were one ring": {
+   "two_waves": 0.945,
+   "grows": 18.2,
+   "three_waves": 0.384
+  },
+  "tube 110, foot 110, flange one ring, no front ring": {
+   "two_waves": 0.924,
+   "grows": 13.2,
+   "three_waves": 0.38
+  },
+  "agreed: gap 10, ring 500 deep, joints bridged, iron at half the stiffness of steel": {
+   "two_waves": 0.622,
+   "grows": 2.6
+  },
+  "agreed: gap 10, ring 500 deep, joints open, iron at half the stiffness of steel": {
+   "two_waves": 0.683,
+   "grows": 3.2
+  },
+  "agreed: gap 10, ring 500 deep, joints bridged, no iron": {
+   "two_waves": 0.658,
+   "grows": 2.9
+  },
+  "agreed: gap 10, ring 500 deep, joints open, no iron": {
+   "two_waves": 0.717,
+   "grows": 3.5
+  },
+  "agreed: gap 12, ring 500 deep, joints bridged, iron at half the stiffness of steel": {
+   "two_waves": 0.566,
+   "grows": 2.3
+  },
+  "agreed: gap 12, ring 500 deep, joints open, iron at half the stiffness of steel": {
+   "two_waves": 0.621,
+   "grows": 2.6
+  },
+  "agreed: gap 12, ring 500 deep, joints bridged, no iron": {
+   "two_waves": 0.599,
+   "grows": 2.5
+  },
+  "agreed: gap 12, ring 500 deep, joints open, no iron": {
+   "two_waves": 0.653,
+   "grows": 2.9
+  }
+ }
+}

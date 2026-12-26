@@ -1,0 +1,23 @@
+{
+ "claims": [
+  {
+   "id": "analysis.strength.elbow_thick_flex",
+   "label": "Bend r 0.5 t 0.05 R 1.5 m: times softer than a beam",
+   "value": 4.75529,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/check_elbow.py",
+   "note": "von Karman 1.65/h = 5.5 at h = 0.300; 68868 nodes"
+  },
+  {
+   "id": "analysis.strength.elbow_thick_peak",
+   "label": "Same bend: largest stress over M/W",
+   "value": 4.3585,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/check_elbow.py",
+   "note": "Clark and Reissner 1.80/h^(2/3) = 4.0"
+  }
+ ],
+ "data": {}
+}

@@ -1,0 +1,41 @@
+// The walls of the hollow with a light shader: smooth light, resin lines in the foam, gloss on the carbon, sun falling in through the cut.
+// Fed with the same slices and the same light as the plain 2D walls in inside.js, which stand in for it where a shader cannot run.
+import { NA, NW } from './cell.js'
+const VS = `attribute vec3 aP; attribute vec3 aL; attribute vec4 aM; attribute vec4 aT; uniform vec4 uC; uniform vec2 uS; varying vec3 vL; varying vec4 vM, vT;
+void main(){ vL = aL; vM = aM; vT = aT; gl_Position = vec4((2.*uC.y/uS.x-1.)*aP.z + 2.*uC.x/uS.x*aP.x, (1.-2.*uC.z/uS.y)*aP.z + 2.*uC.x/uS.y*aP.y, aM.x > 4.5 ? aP.z*.998 : aP.z*1.002 - .2, aP.z); }`
+// aM: kind (0 foam panel, 1 carbon, 2 web, 3 solid glass), metres round the wall, radius, strain; aT: depth behind the cut, how deep the sun reaches here, its strength, metres from the root as they were at rest (a ring at each)
+const FS = `#extension GL_OES_standard_derivatives : enable
+precision highp float; varying vec3 vL; varying vec4 vM, vT; uniform float uPx;
+float sst(float a, float b, float x){ float t = clamp((x-a)/(b-a),0.,1.); return t*t*(3.-2.*t); } float h1(float n){ return fract(sin(n*91.7)*43758.5); } float h2(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); }
+float ns(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h2(i),h2(i+vec2(1,0)),f.x), mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x), f.y); }
+float ln(float x, float w, float p){ x = abs(fract(x-.5)-.5); return sst(w+p, w, x)*min(1., w/max(p,1e-4)*1.6+.15); }
+void main(){ float s = vM.y, r = vM.z, d = vT.x, px = uPx*(d+1.5); vec3 c = vL; float k = vM.x; if (k > 3.5) { gl_FragColor = vec4(k > 4.5 ? vec3(.43,.435,.32) : vec3(.043,.047,.043), 1.); return; }
+  if (k > .5 && k < 1.5) { // carbon under a skin of glass: strands that take the colour of the load
+    float w = .026, i = floor(s/w), u = fract(s/w), a = h1(i), fade = sst(.016,.004,px), body = mix(.62, sst(.10,.26,u)*sst(.96,.80,u), fade);
+    float e = vM.w/.003, m = min(abs(e),1.4); vec3 hot = vec3(1.,.40,.035), cold = vec3(.045,.36,1.);
+    float run = .62+.38*sin(r*1.7+a*40.)*sin(r*.7+a*17.); vec3 g = (e>0.?hot:cold)*m*body*mix(.62,(.35+.75*a)*run,fade)*.85;
+    float gl = ns(vec2(s*90., r*1.3))*.6+.4; c = c*(.5+.5*body) + g/(1.+d*.05) + c*2.*gl*(1.-body)*fade; }
+  else if (k < .5) { float a = ln(r/.6, .012, px/.6), b = ln(s/1.2+.27, .008, px/1.2); vec2 id = floor(vec2(r/.6+.5, s/1.2+.77)); c *= .90+.20*h2(id); // foam sheets, and the resin that ran between them lets more light through
+    float q = ln(r/.03, .045, px/.03)+ln(s/.03, .045, px/.03); c *= 1.+.22*q*sst(.0075,.003,px); c *= 1.+.55*max(a,b); c *= .93+.14*ns(vec2(r*9.,s*9.)); }
+  else if (k < 2.5) { float a = ln(r/.9, .006, px/.9); c *= 1.+.45*a; float t = ln((r+s)/.022, .16, px/.022)+ln((r-s)/.022, .16, px/.022); c *= 1.-.09*t*sst(.0042,.0022,px); c *= .94+.12*ns(vec2(r*5.,s*5.)); }
+  else { c *= .90+.18*ns(vec2(r*2.,s*70.)); }
+  float su = sst(vT.y+.05+.05*vT.x, vT.y-.03, d)*step(.001,vT.y); vec3 al = k > .5 && k < 1.5 ? vec3(.035,.036,.038) : vec3(.62,.62,.45); c += al*vec3(1.,.80,.52)*vT.z*su;
+  float z = abs(fract(vT.w+.5)-.5), zw = max(fwidth(vT.w),1e-4), za = sst(.013+zw, .013, z)*min(1., .03/zw); c = mix(c, vec3(1.15,1.15,1.08), za*.8/(1.+d*.10));
+  c += (h2(gl_FragCoord.xy)-.5)*.006; c = max(c,0.); c = c*(2.51*c+.03)/(c*(2.43*c+.59)+.14); gl_FragColor = vec4(pow(clamp(c,0.,1.), vec3(1./2.2)), 1.); }`
+// The sky behind: the ride's own panorama, a cylinder about the shaft, looked up for every pixel. Past its edge it is folded back, so there is never a seam or a flat patch.
+const VK = `attribute vec2 aQ; uniform vec4 uV; varying vec2 vQ; void main(){ vQ = vec2((aQ.x*.5+.5)*uV.z-uV.x, uV.y-(.5-aQ.y*.5)*uV.w); gl_Position = vec4(aQ, .9999, 1.); }`
+const FK = `precision highp float; varying vec2 vQ; uniform sampler2D uT; uniform vec3 uN, uA, uB; uniform float uZ, uD;
+void main(){ vec3 q = vec3(vQ, 1.); float n = dot(q,uN), a = dot(q,uA), b = dot(q,uB), v = .5 + n/(2.5*length(vec2(a,b))); v = 1.-abs(1.-abs(v)); vec3 c = texture2D(uT, vec2(fract((uZ+atan(b,-a))/6.2831853), clamp(v,.001,.999))).rgb; gl_FragColor = vec4(mix(c, vec3(.086,.125,.149), uD), 1.); }`
+export function makeWall() {
+  const cv = document.createElement('canvas'), g = cv.getContext('webgl', { alpha: false, antialias: false, depth: true, powerPreference: 'high-performance' }); if (!g || !g.getExtension('OES_standard_derivatives')) return null
+  const sh = (t, s) => { const o = g.createShader(t); g.shaderSource(o, s); g.compileShader(o); if (!g.getShaderParameter(o, g.COMPILE_STATUS)) throw Error(g.getShaderInfoLog(o)); return o }, prog = (v, f) => { const p = g.createProgram(); g.attachShader(p, sh(g.VERTEX_SHADER, v)); g.attachShader(p, sh(g.FRAGMENT_SHADER, f)); g.linkProgram(p); return p }, p = prog(VS, FS), pk = prog(VK, FK)
+  const vb = g.createBuffer(), ib = g.createBuffer(), U = (n, q = p) => g.getUniformLocation(q, n), uC = U('uC'), uS = U('uS'), uP = U('uPx'), ST = 14, kb = g.createBuffer(), K = ['uV', 'uN', 'uA', 'uB', 'uZ', 'uD'].map(n => U(n, pk)), at = [['aP', 3], ['aL', 3], ['aM', 4], ['aT', 4]].map(([n, k]) => [g.getAttribLocation(p, n), k]), aQ = g.getAttribLocation(pk, 'aQ'); g.bindBuffer(g.ARRAY_BUFFER, kb); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW)
+  let held = null; const tex = g.createTexture(), take = im => { if (held === im) return; held = im; const m = Math.min(g.getParameter(g.MAX_TEXTURE_SIZE), 4096), w = im.naturalWidth || im.width, h = im.naturalHeight || im.height; let s = im; if (w > m) { s = document.createElement('canvas'); s.width = m; s.height = Math.min(m, h); s.getContext('2d').drawImage(im, 0, 0, s.width, s.height) } g.bindTexture(g.TEXTURE_2D, tex); g.texImage2D(g.TEXTURE_2D, 0, g.RGB, g.RGB, g.UNSIGNED_BYTE, s); for (const [k, v] of [[g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE], [g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE], [g.TEXTURE_MIN_FILTER, g.LINEAR], [g.TEXTURE_MAG_FILTER, g.LINEAR]]) g.texParameteri(g.TEXTURE_2D, k, v) }
+  const ROW = NA * 2 + 4 * (NW + 1); let nS = 0, V = null, count = 0; g.enable(g.DEPTH_TEST); g.clearColor(0, 0, 0, 0); let lost = false; cv.addEventListener('webglcontextlost', () => { lost = true })
+  return { canvas: cv, get ok() { return !lost && !g.isContextLost() }, ROW, ST,
+    room(n) { if (n !== nS) { nS = n; V = new Float32Array((n * ROW + 2 * (NA + 1)) * ST); const I = []; for (let e = 0; e < 2; e++) { const o = n * ROW + e * (NA + 1); for (let i = 0; i < NA / 2; i++) I.push(o + i, o + i + 1, o + NA - i, o + i + 1, o + NA - i - 1, o + NA - i) } for (let j = 0; j < n - 1; j++) { const q = (a, b) => { const A = j * ROW + a, B = j * ROW + b, C = A + ROW, D = B + ROW; I.push(A, B, C, B, D, C) }; for (let i = 0; i < NA; i++) q(2 * i, 2 * i + 1); for (let w = 0; w < 4; w++) for (let i = 0; i < NW; i++) q(NA * 2 + w * (NW + 1) + i, NA * 2 + w * (NW + 1) + i + 1) } count = I.length; g.bindBuffer(g.ELEMENT_ARRAY_BUFFER, ib); g.bufferData(g.ELEMENT_ARRAY_BUFFER, new Uint16Array(I), g.STATIC_DRAW) } return V },
+    // walls, then sky where there is no wall. k: { im, cx, cy, n, a, b (each along the screen's right, up and forward x f), z, d }
+    draw(w, h, cam, W, H, k) { if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h } g.viewport(0, 0, w, h); g.clear(g.DEPTH_BUFFER_BIT); take(k.im)
+      g.enable(g.DEPTH_TEST); g.depthFunc(g.LEQUAL); g.useProgram(p); g.bindBuffer(g.ARRAY_BUFFER, vb); let o = 0; for (const [l, n] of at) { g.enableVertexAttribArray(l); g.vertexAttribPointer(l, n, g.FLOAT, false, ST * 4, o * 4); o += n } g.bufferData(g.ARRAY_BUFFER, V, g.DYNAMIC_DRAW); g.bindBuffer(g.ELEMENT_ARRAY_BUFFER, ib); g.uniform4f(uC, cam.f, cam.cx, cam.cy, 0); g.uniform2f(uS, W, H); g.uniform1f(uP, W / w / cam.f); g.drawElements(g.TRIANGLES, count, g.UNSIGNED_SHORT, 0)
+      g.useProgram(pk); g.bindBuffer(g.ARRAY_BUFFER, kb); for (const [l] of at) g.disableVertexAttribArray(l); g.enableVertexAttribArray(aQ); g.vertexAttribPointer(aQ, 2, g.FLOAT, false, 0, 0); g.uniform4f(K[0], k.cx, k.cy, W, H); g.uniform3f(K[1], ...k.n); g.uniform3f(K[2], ...k.a); g.uniform3f(K[3], ...k.b); g.uniform1f(K[4], k.z); g.uniform1f(K[5], k.d); g.drawArrays(g.TRIANGLES, 0, 3); g.disableVertexAttribArray(aQ) } }
+}

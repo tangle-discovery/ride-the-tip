@@ -1,0 +1,166 @@
+{
+ "source": "hand sums, analysis/strength/hub_open.py",
+ "mark": 200.0,
+ "pitching_moment": {
+  "without the vibration above 21 m/s": {
+   "run": "24 m/s, blade as drawn",
+   "blade": 1,
+   "time_s": 120.1,
+   "bending_MNm": 36.7,
+   "moment_kNm": 1029,
+   "friction_kNm": 252,
+   "pinion_kN": 403,
+   "tooth_share": 0.82,
+   "tooth_share_240_wide": 0.7,
+   "drive_torque_kNm": 65.5
+  },
+  "with the vibration": {
+   "run": "s_base",
+   "blade": 3,
+   "time_s": 121.05,
+   "bending_MNm": 83.4,
+   "moment_kNm": 4579,
+   "friction_kNm": 567,
+   "pinion_kN": 1619,
+   "tooth_share": 3.28,
+   "tooth_share_240_wide": 2.8,
+   "drive_torque_kNm": 263.1
+  },
+  "without the vibration, friction doubled": {
+   "moment_kNm": 1029,
+   "friction_kNm": 503,
+   "pinion_kN": 482,
+   "tooth_share": 0.98,
+   "tooth_share_240_wide": 0.84,
+   "drive_torque_kNm": 78.3
+  },
+  "open": "gust with the grid lost is running; turbulent stops, extreme turbulence and storm at standstill have no run with twisting blades"
+ },
+ "pitch_gearbox": {
+  "holds": null,
+  "needed_kNm": 65.5,
+  "shaft_torsion": 81,
+  "note": "size drawn as an assumption; no maker sheet, no torque, no sum of its gears; shaft end of 160 without the notch of the spline and without bending"
+ },
+ "pinion_shaft_and_flange": {
+  "without the vibration above 21 m/s": {
+   "shaft_bending": 219,
+   "shaft_torsion": 42,
+   "shaft_together": 231,
+   "screw_pull_share": 0.49,
+   "flange_slips_share": 1.07,
+   "flange_share_if_a_centring_takes_the_side_force": 0.39
+  },
+  "with the vibration": {
+   "shaft_bending": 880,
+   "shaft_torsion": 167,
+   "shaft_together": 927,
+   "screw_pull_share": 1.97,
+   "flange_slips_share": 4.29,
+   "flange_share_if_a_centring_takes_the_side_force": 1.56
+  },
+  "without the vibration, friction doubled": {
+   "shaft_bending": 262,
+   "shaft_torsion": 50,
+   "shaft_together": 276,
+   "screw_pull_share": 0.59,
+   "flange_slips_share": 1.28,
+   "flange_share_if_a_centring_takes_the_side_force": 0.46
+  }
+ },
+ "gearbox_flange_threads_at_82_kNm": {
+  "tightening_kN": 172,
+  "pull_on_the_worst_screw_kN": 95,
+  "shear_tightening_only": 99,
+  "shear_with_a_fifth_of_the_pull": 110,
+  "shear_as_if_all_of_it": 153,
+  "allowed": 186,
+  "screw_breaks_at_kN": 245,
+  "thread_shears_off_at_kN": 471,
+  "share": 0.59,
+  "share_as_if_all": 0.82,
+  "holds": true,
+  "note": "S355 and screw figures from memory"
+ },
+ "pitch_drive_plate": {
+  "parts": [
+   "hub.pitch_web_plate_1",
+   "hub.pitch_web_plate_2",
+   "hub.pitch_web_plate_3",
+   "hub.pitch_web_plate_4"
+  ],
+  "tilting_moment_kNm": 274,
+  "stress": 915,
+  "allowed": 200.0,
+  "share": 4.57,
+  "holds": false,
+  "assumed": "pitching moment 1.6 % of the root moment; strip of the plate 1 m wide",
+  "also": "plate, lugs and bolts run into the ring of the new hub casting"
+ },
+ "plate_lug": {
+  "even_share_kN": 19.3,
+  "note": "share beside a drive not known; not cleared"
+ },
+ "lifting_lug": [
+  {
+   "shape": "drawn",
+   "tonnes": 231,
+   "sling_kN": 2031,
+   "net": 244,
+   "eye": 605,
+   "foot": 441
+  },
+  {
+   "shape": "new",
+   "tonnes": 231,
+   "sling_kN": 2031,
+   "net": 51,
+   "eye": 112,
+   "foot": 77
+  },
+  {
+   "shape": "new",
+   "tonnes": 347,
+   "sling_kN": 3051,
+   "net": 77,
+   "eye": 168,
+   "foot": 115
+  }
+ ],
+ "floor_rib_under_jib": {
+  "30 thick": 166,
+  "20 thick": 190,
+  "15 thick": 204
+ },
+ "floor_two_ribs_15": 111,
+ "drive_seat": {
+  "note": "proposal: two cast seats a drive on the bore of the ring, six M36 10.9 each; carrier not calculated",
+  "kN": {
+   "round": 210,
+   "along": 278,
+   "pull": 287
+  },
+  "clamp_needed_kN": 2466,
+  "clamp_kN": 3088,
+  "share": 0.8,
+  "share_at_the_simulated_moment": {
+   "6 M36 a seat": {
+    "without the vibration above 21 m/s": 0.76,
+    "with the vibration": 3.07,
+    "without the vibration, friction doubled": 0.91
+   },
+   "8 M36 a seat": {
+    "without the vibration above 21 m/s": 0.57,
+    "with the vibration": 2.3,
+    "without the vibration, friction doubled": 0.69
+   }
+  }
+ },
+ "hub_casting": {
+  "holds": null,
+  "life_smooth_skin": 83,
+  "valid": false,
+  "why": "calculated with sharp inner corners whose stress was not judged, and with a plate of 46 mm welded into the ring, which cannot be built; to be run again without the plate and with the corners rounded",
+  "see": "results_sweep.txt"
+ }
+}

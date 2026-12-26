@@ -1,0 +1,128 @@
+{
+ "what": "weights as drawn beside the published ones, for run/published.mjs; written by run/mass.py",
+ "kg": 1372603.5866623062,
+ "rows": [
+  [
+   "hub",
+   238.6903466351751,
+   69.006,
+   "t",
+   "Like with like: the published row holds shell, pitch system and spinner too. See the next table."
+  ],
+  [
+   "shaft and main bearings with nose",
+   98.4544637241023,
+   88.181,
+   "t",
+   "Real and meant: the shaft is 3.2 m wide with a 200 mm wall, because the published one cracked early in our fatigue sum (analysis/shaft); 51 t against 15.7. Three quarters of the two published bearing rows is housing (the tool multiplies the bearing by 3.96); here the shaft itself is the housing"
+  ],
+  [
+   "generator rotor with brake disc",
+   190.72232717000287,
+   154.6396,
+   "t",
+   "Real and meant: the boxed drum of analysis/generator (the published drum is softer than the pull of its magnets) adds about 14 t, and the brake ring is thicker"
+  ],
+  [
+   "stator",
+   330.3136152378727,
+   238.49020000000002,
+   "t",
+   "Meant: the slots are full of copper, 59 t, because the coil of the published optimiser would run at 500 degrees (analysis/generator/thermal.py)."
+  ],
+  [
+   "bedplate, floors, crane, yaw system",
+   168.59932757371706,
+   119.13380000000001,
+   "t",
+   "The published figure holds 48.7 t for a platform: a square cast plate 13 m wide and 40 mm thick, a rule of thumb. It has no crane. Ours: frame and yaw system 144 t, floors, crane and stairs 25 t"
+  ],
+  [
+   "transformer, converters, cables",
+   45.86851775808089,
+   42.618900000000004,
+   "t",
+   "Drawn piece by piece"
+  ],
+  [
+   "cooling",
+   35.09566717120485,
+   9.3818,
+   "t",
+   "Extra: pipes, skids, coolers and fire bottles are drawn; the published figure is a rule of thumb."
+  ],
+  [
+   "cover",
+   43.292134096453054,
+   20.556,
+   "t",
+   "Extra: ribs, flanges, hatches, lift-off roof and its hoist are drawn; the published figure is a box of 20 mm glass laminate"
+  ],
+  [
+   "rotor and nacelle together",
+   1372.6037163411002,
+   947.7849809066091,
+   "t"
+  ],
+  [
+   "hub about the shaft",
+   3.479867548984932,
+   0.969952,
+   "million kg m2"
+  ],
+  [
+   "generator rotor and shaft about the shaft",
+   4.699850629561188,
+   1.836784,
+   "million kg m2"
+  ],
+  [
+   "everything that turns, about the shaft",
+   389.68613770849214,
+   352.24783690793384,
+   "million kg m2"
+  ],
+  [
+   "nacelle without rotor, about the yaw axis",
+   40.77741011512959,
+   32.929,
+   "million kg m2"
+  ],
+  [
+   "one blade",
+   73.85577232483402,
+   68.51599363553638,
+   "t"
+  ],
+  [
+   "one blade, weight x arm from the shaft",
+   2.2622451955992355,
+   2.158548818684318,
+   "million kg m"
+  ],
+  [
+   "one blade about the shaft",
+   124.3024035546907,
+   117.04992789535214,
+   "million kg m2"
+  ],
+  [
+   "tower with everything in it, from 15 m up",
+   1022.9813774389111,
+   853.4634404869139,
+   "t"
+  ],
+  [
+   "transition piece and pile, sea bed to 15 m",
+   694.8899503021562,
+   560.6099225502763,
+   "t"
+  ],
+  [
+   "pile in the sea bed",
+   610.3670155471525,
+   649.3481999999999,
+   "t"
+  ]
+ ]
+}

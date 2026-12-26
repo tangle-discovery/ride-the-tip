@@ -1,0 +1,368 @@
+{
+ "hub_newrtrue_w180_rtrue_170": {
+  "mass": 253285.0323333352,
+  "size": 170.0,
+  "stress_MPa": 130.67090640726434,
+  "share_ultimate": 0.6533545320363218,
+  "life": 6.850483395252278,
+  "stress_may_be": 0.881491265666988,
+  "at": [
+   2.049999952316284,
+   3.3399999141693115,
+   -0.18000000715255737
+  ],
+  "swing_max_MPa": 162.46001277799124,
+  "mean_of_large_MPa": 11.481730872424933,
+  "ways": {
+   "as we count": {
+    "stress": 1.0,
+    "life": 1.0
+   },
+   "survival: mean curve instead of 97.7 % (2/3)": {
+    "stress": 1.4999904772056865,
+    "life": 115.69078016212659
+   },
+   "partial factor 1.15 instead of 1.25": {
+    "stress": 1.086951853613434,
+    "life": 2.3338696050560883
+   },
+   "partial factor 1.0": {
+    "stress": 1.2499948752398784,
+    "life": 10.766981836041861
+   },
+   "casting quality best class instead of one below (0.85)": {
+    "stress": 1.1764524154974894,
+    "life": 5.395418524695497
+   },
+   "no thickness effect (150 mm)": {
+    "stress": 1.3083401540690955,
+    "life": 18.656093633401337
+   },
+   "turned skin, Rz 20 instead of 200": {
+    "stress": 1.1506575111660902,
+    "life": 4.288843888719315
+   },
+   "stronger iron, Rm 480 instead of 370": {
+    "stress": 1.0739626901522707,
+    "life": 2.086863372346609
+   },
+   "mean stress: a pressing mean helps": {
+    "stress": 1.0,
+    "life": 1.000085129858163
+   },
+   "mean stress left out": {
+    "stress": 1.0390491591030104,
+    "life": 1.4879335826155888
+   },
+   "mean stress: every cycle up from zero": {
+    "stress": 0.8590754954291621,
+    "life": 0.23729189108677162
+   }
+  }
+ },
+ "hub_newsmall_w120_rtrue_420": {
+  "mass": 229364.88432767428,
+  "size": 420.0,
+  "stress_MPa": 124.89840886956364,
+  "share_ultimate": 0.6244920443478182,
+  "life": 328.2945961265002,
+  "stress_may_be": 1.2458306927038922,
+  "at": [
+   3.1500000953674316,
+   -2.0899999141693115,
+   -2.009999990463257
+  ],
+  "swing_max_MPa": 120.5072897106916,
+  "mean_of_large_MPa": -12.648392009306837,
+  "ways": {
+   "as we count": {
+    "stress": 1.0,
+    "life": 1.0
+   },
+   "survival: mean curve instead of 97.7 % (2/3)": {
+    "stress": 1.5000247608149597,
+    "life": 618.5599381032715
+   },
+   "partial factor 1.15 instead of 1.25": {
+    "stress": 1.0869766968595842,
+    "life": 3.1806656393201984
+   },
+   "partial factor 1.0": {
+    "stress": 1.2500234449785184,
+    "life": 28.027742954361873
+   },
+   "casting quality best class instead of one below (0.85)": {
+    "stress": 1.176479304358155,
+    "life": 10.071931120814323
+   },
+   "no thickness effect (150 mm)": {
+    "stress": 1.3083700573406962,
+    "life": 60.78986958220614
+   },
+   "turned skin, Rz 20 instead of 200": {
+    "stress": 1.1487917967404562,
+    "life": 9.887549260858199
+   },
+   "stronger iron, Rm 480 instead of 370": {
+    "stress": 1.0823656084187152,
+    "life": 2.7327629410333514
+   },
+   "mean stress: a pressing mean helps": {
+    "stress": 1.0373407008385558,
+    "life": 1.4867760253452993
+   },
+   "mean stress left out": {
+    "stress": 1.000320029926603,
+    "life": 1.0068819085355392
+   },
+   "mean stress: every cycle up from zero": {
+    "stress": 0.8270546371826815,
+    "life": 0.1046052582535697
+   }
+  }
+ },
+ "hub_w140_130": {
+  "mass": 174173.74446860133,
+  "size": 130.0,
+  "stress_MPa": 322.79700612765714,
+  "share_ultimate": 1.613985030638286,
+  "life": 0.0010626595992913163,
+  "stress_may_be": 0.33810964135376337,
+  "at": [
+   2.0,
+   3.740000009536743,
+   -0.38999998569488525
+  ],
+  "swing_max_MPa": 409.57410791969227,
+  "mean_of_large_MPa": 17.88628890730253,
+  "ways": {
+   "as we count": {
+    "stress": 1.0,
+    "life": 1.0
+   },
+   "survival: mean curve instead of 97.7 % (2/3)": {
+    "stress": 1.4999904772056865,
+    "life": 38.30993749888036
+   },
+   "partial factor 1.15 instead of 1.25": {
+    "stress": 1.0869518536134337,
+    "life": 2.115510543928572
+   },
+   "partial factor 1.0": {
+    "stress": 1.2499948752398784,
+    "life": 7.429393583343881
+   },
+   "casting quality best class instead of one below (0.85)": {
+    "stress": 1.1764793043581547,
+    "life": 4.308172027005661
+   },
+   "no thickness effect (150 mm)": {
+    "stress": 1.3083401540690953,
+    "life": 11.196509531304697
+   },
+   "turned skin, Rz 20 instead of 200": {
+    "stress": 1.1510257560049342,
+    "life": 1.5126086199162394
+   },
+   "stronger iron, Rm 480 instead of 370": {
+    "stress": 1.0749695513932007,
+    "life": 2.601720712564194
+   },
+   "mean stress: a pressing mean helps": {
+    "stress": 1.0000457122916249,
+    "life": 1.00054782898843
+   },
+   "mean stress left out": {
+    "stress": 1.033341596717901,
+    "life": 1.3571610596730472
+   },
+   "mean stress: every cycle up from zero": {
+    "stress": 0.854356539698604,
+    "life": 0.24566581434157592
+   }
+  }
+ },
+ "hub_w100_130": {
+  "mass": 136744.74427023297,
+  "size": 130.0,
+  "stress_MPa": 449.422425657807,
+  "share_ultimate": 2.2471121282890354,
+  "life": 6.979010655740914e-05,
+  "stress_may_be": 0.2513085275973104,
+  "at": [
+   2.759999990463257,
+   -0.11999999731779099,
+   3.430000066757202
+  ],
+  "swing_max_MPa": 617.7825906542856,
+  "mean_of_large_MPa": -66.02773001930946,
+  "ways": {
+   "as we count": {
+    "stress": 1.0,
+    "life": 1.0
+   },
+   "survival: mean curve instead of 97.7 % (2/3)": {
+    "stress": 1.5000247608149597,
+    "life": 38.223449558672264
+   },
+   "partial factor 1.15 instead of 1.25": {
+    "stress": 1.0869518536134344,
+    "life": 2.1153768619112774
+   },
+   "partial factor 1.0": {
+    "stress": 1.2499948752398782,
+    "life": 7.426752141566527
+   },
+   "casting quality best class instead of one below (0.85)": {
+    "stress": 1.176479304358155,
+    "life": 4.307390511351527
+   },
+   "no thickness effect (150 mm)": {
+    "stress": 1.3083401540690955,
+    "life": 11.190046551210672
+   },
+   "turned skin, Rz 20 instead of 200": {
+    "stress": 1.1504734329283994,
+    "life": 1.1372117612230923
+   },
+   "stronger iron, Rm 480 instead of 370": {
+    "stress": 1.0815001197109437,
+    "life": 3.022893622944074
+   },
+   "mean stress: a pressing mean helps": {
+    "stress": 1.0350671254533754,
+    "life": 1.4749387016551363
+   },
+   "mean stress left out": {
+    "stress": 1.0007773932100374,
+    "life": 1.005962579992702
+   },
+   "mean stress: every cycle up from zero": {
+    "stress": 0.8274327805899163,
+    "life": 0.18210479223025197
+   }
+  }
+ },
+ "hub_130": {
+  "mass": 108115.0515534132,
+  "size": 130.0,
+  "stress_MPa": 661.6404083038709,
+  "share_ultimate": 3.308202041519355,
+  "life": 2.0222433419829583e-06,
+  "stress_may_be": 0.1694579339636338,
+  "at": [
+   2.759999990463257,
+   -0.2199999988079071,
+   3.430000066757202
+  ],
+  "swing_max_MPa": 902.6150984391687,
+  "mean_of_large_MPa": -99.59541581323028,
+  "ways": {
+   "as we count": {
+    "stress": 1.0,
+    "life": 1.0
+   },
+   "survival: mean curve instead of 97.7 % (2/3)": {
+    "stress": 1.4999904772056867,
+    "life": 38.21895727163097
+   },
+   "partial factor 1.15 instead of 1.25": {
+    "stress": 1.0869518536134344,
+    "life": 2.1153708564373814
+   },
+   "partial factor 1.0": {
+    "stress": 1.2499948752398784,
+    "life": 7.426607326829271
+   },
+   "casting quality best class instead of one below (0.85)": {
+    "stress": 1.1764524154974894,
+    "life": 4.30735082660515
+   },
+   "no thickness effect (150 mm)": {
+    "stress": 1.3083401540690958,
+    "life": 11.189699800617163
+   },
+   "turned skin, Rz 20 instead of 200": {
+    "stress": 1.1511309904601859,
+    "life": 0.7781537216608155
+   },
+   "stronger iron, Rm 480 instead of 370": {
+    "stress": 1.0813271050352757,
+    "life": 3.444102375544458
+   },
+   "mean stress: a pressing mean helps": {
+    "stress": 1.0369614250967032,
+    "life": 1.4993860644807762
+   },
+   "mean stress left out": {
+    "stress": 1.0005715538603208,
+    "life": 1.00444740030865
+   },
+   "mean stress: every cycle up from zero": {
+    "stress": 0.8272625946658073,
+    "life": 0.18183083885286988
+   }
+  }
+ },
+ "hub_w45_130": {
+  "mass": 83926.53367888252,
+  "size": 130.0,
+  "stress_MPa": 963.3112971340794,
+  "share_ultimate": 4.8165564856703975,
+  "life": 8.411749719988207e-08,
+  "stress_may_be": 0.118953314537542,
+  "at": [
+   2.7699999809265137,
+   0.0,
+   3.430000066757202
+  ],
+  "swing_max_MPa": 1326.123915188756,
+  "mean_of_large_MPa": -145.32640538344646,
+  "ways": {
+   "as we count": {
+    "stress": 1.0,
+    "life": 1.0
+   },
+   "survival: mean curve instead of 97.7 % (2/3)": {
+    "stress": 1.5000247608149595,
+    "life": 38.21886495531756
+   },
+   "partial factor 1.15 instead of 1.25": {
+    "stress": 1.0869766968595842,
+    "life": 2.1153706666203558
+   },
+   "partial factor 1.0": {
+    "stress": 1.2500234449785184,
+    "life": 7.426604237933363
+   },
+   "casting quality best class instead of one below (0.85)": {
+    "stress": 1.176479304358155,
+    "life": 4.307349816266417
+   },
+   "no thickness effect (150 mm)": {
+    "stress": 1.3083700573406964,
+    "life": 11.189692904588531
+   },
+   "turned skin, Rz 20 instead of 200": {
+    "stress": 1.1497636926782548,
+    "life": 0.5448692288625833
+   },
+   "stronger iron, Rm 480 instead of 370": {
+    "stress": 1.0816484400373927,
+    "life": 3.883997048561863
+   },
+   "mean stress: a pressing mean helps": {
+    "stress": 1.0345704454649667,
+    "life": 1.4753852419176046
+   },
+   "mean stress left out": {
+    "stress": 1.001006153263624,
+    "life": 1.0076603597304465
+   },
+   "mean stress: every cycle up from zero": {
+    "stress": 0.8276219171236862,
+    "life": 0.18241247911893047
+   }
+  }
+ }
+}

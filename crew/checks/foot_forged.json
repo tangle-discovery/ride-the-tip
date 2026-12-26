@@ -1,0 +1,1406 @@
+{
+ "40, forged, radius 60": {
+  "size": 40.0,
+  "thicker_behind": 0.0,
+  "corner_radius": 60.0,
+  "disc_radius": 0.0,
+  "nodes": 128642,
+  "pull_MN": 1.7,
+  "greatest_MN": 8.31,
+  "greatest_MNm_at_seat": 9.33,
+  "whole seat": {
+   "foot": {
+    "allowed": 295,
+    "highest": 178,
+    "at": [
+     7.086,
+     0.481,
+     1.603
+    ],
+    "cm3_10": 177,
+    "cm3_50": 172,
+    "cm3_200": 161,
+    "cm3_1000": 148,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 228,
+    "at": [
+     6.173,
+     0.556,
+     1.981
+    ],
+    "cm3_10": 206,
+    "cm3_50": 183,
+    "cm3_200": 160,
+    "cm3_1000": 139,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1485,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 298,
+    "cm3_50": 271,
+    "cm3_200": 225,
+    "cm3_1000": 151,
+    "over_cm3": 15
+   },
+   "weld_greatest": {
+    "tube at the stator disc": 146.31,
+    "stator disc at the tube": 100.46,
+    "tube at a rib": 248.79,
+    "rib at the tube": 179.32,
+    "rib at the stator disc": 58.92,
+    "corner, plain steel": 132.92,
+    "weld in the tube": 34.02,
+    "nodes there": [
+     3190,
+     1880
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "tube at the stator disc": 0.79,
+    "stator disc at the tube": 0.52,
+    "tube at a rib": 1.23,
+    "rib at the tube": 0.87,
+    "rib at the stator disc": 0.32,
+    "corner, plain steel": 0.64,
+    "weld in the tube": 0.14,
+    "nodes there": [
+     3190,
+     1880
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "tube at the stator disc": 1.32,
+    "stator disc at the tube": 0.86,
+    "tube at a rib": 1.99,
+    "rib at the tube": 1.39,
+    "rib at the stator disc": 0.53,
+    "corner, plain steel": 1.02,
+    "weld in the tube": 0.25,
+    "nodes there": [
+     3190,
+     1880
+    ]
+   },
+   "tilt_mrad": -1.3488,
+   "down_mm": -1.0,
+   "weight_alone_at_coils_mm": 1.169,
+   "gives": {
+    "mm_per_MN": 0.06176,
+    "mrad_per_MN": 0.03553,
+    "mm_per_MNm": 0.03553,
+    "mrad_per_MNm": 0.18641
+   }
+  },
+  "round the bolts": {
+   "foot": {
+    "allowed": 295,
+    "highest": 192,
+    "at": [
+     7.086,
+     0.162,
+     1.642
+    ],
+    "cm3_10": 191,
+    "cm3_50": 185,
+    "cm3_200": 173,
+    "cm3_1000": 157,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 228,
+    "at": [
+     6.173,
+     0.556,
+     1.981
+    ],
+    "cm3_10": 205,
+    "cm3_50": 183,
+    "cm3_200": 160,
+    "cm3_1000": 139,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1485,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 299,
+    "cm3_50": 271,
+    "cm3_200": 225,
+    "cm3_1000": 151,
+    "over_cm3": 15
+   },
+   "weld_greatest": {
+    "tube at the stator disc": 146.09,
+    "stator disc at the tube": 101.75,
+    "tube at a rib": 247.74,
+    "rib at the tube": 178.39,
+    "rib at the stator disc": 60.13,
+    "corner, plain steel": 146.85,
+    "weld in the tube": 42.62,
+    "nodes there": [
+     3190,
+     1880
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "tube at the stator disc": 0.79,
+    "stator disc at the tube": 0.53,
+    "tube at a rib": 1.23,
+    "rib at the tube": 0.86,
+    "rib at the stator disc": 0.33,
+    "corner, plain steel": 0.7,
+    "weld in the tube": 0.18,
+    "nodes there": [
+     3190,
+     1880
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "tube at the stator disc": 1.32,
+    "stator disc at the tube": 0.87,
+    "tube at a rib": 1.98,
+    "rib at the tube": 1.38,
+    "rib at the stator disc": 0.54,
+    "corner, plain steel": 1.12,
+    "weld in the tube": 0.26,
+    "nodes there": [
+     3190,
+     1880
+    ]
+   },
+   "tilt_mrad": -1.4621,
+   "down_mm": -1.07,
+   "weight_alone_at_coils_mm": 1.26,
+   "gives": {
+    "mm_per_MN": 0.06551,
+    "mrad_per_MN": 0.04136,
+    "mm_per_MNm": 0.04136,
+    "mrad_per_MNm": 0.19731
+   }
+  }
+ },
+ "40, 40 thicker, forged, radius 60": {
+  "size": 40.0,
+  "thicker_behind": 40.0,
+  "corner_radius": 60.0,
+  "nodes": 105112,
+  "pull_MN": 1.7,
+  "greatest_MN": 8.31,
+  "greatest_MNm_at_seat": 9.33,
+  "whole seat": {
+   "foot": {
+    "allowed": 295,
+    "highest": 170,
+    "at": [
+     7.089,
+     0.016,
+     -1.66
+    ],
+    "cm3_10": 161,
+    "cm3_50": 157,
+    "cm3_200": 152,
+    "cm3_1000": 139,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 165,
+    "at": [
+     6.186,
+     0.47,
+     -1.999
+    ],
+    "cm3_10": 165,
+    "cm3_50": 162,
+    "cm3_200": 149,
+    "cm3_1000": 136,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1474,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 297,
+    "cm3_50": 269,
+    "cm3_200": 224,
+    "cm3_1000": 150,
+    "over_cm3": 14
+   },
+   "weld_greatest": {
+    "corner, plain steel": 121.64,
+    "weld in the tube": 32.25,
+    "nodes there": [
+     3118,
+     1789
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner, plain steel": 0.59,
+    "weld in the tube": 0.19,
+    "nodes there": [
+     3118,
+     1789
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner, plain steel": 0.96,
+    "weld in the tube": 0.32,
+    "nodes there": [
+     3118,
+     1789
+    ]
+   },
+   "tilt_mrad": -1.2837,
+   "down_mm": -0.946,
+   "weight_alone_at_coils_mm": 1.111
+  },
+  "round the bolts": {
+   "foot": {
+    "allowed": 295,
+    "highest": 185,
+    "at": [
+     7.09,
+     0.013,
+     -1.63
+    ],
+    "cm3_10": 181,
+    "cm3_50": 174,
+    "cm3_200": 164,
+    "cm3_1000": 151,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 165,
+    "at": [
+     6.186,
+     0.47,
+     -1.999
+    ],
+    "cm3_10": 165,
+    "cm3_50": 162,
+    "cm3_200": 148,
+    "cm3_1000": 135,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1474,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 297,
+    "cm3_50": 269,
+    "cm3_200": 224,
+    "cm3_1000": 150,
+    "over_cm3": 14
+   },
+   "weld_greatest": {
+    "corner, plain steel": 135.37,
+    "weld in the tube": 31.17,
+    "nodes there": [
+     3118,
+     1789
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner, plain steel": 0.66,
+    "weld in the tube": 0.17,
+    "nodes there": [
+     3118,
+     1789
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner, plain steel": 1.05,
+    "weld in the tube": 0.29,
+    "nodes there": [
+     3118,
+     1789
+    ]
+   },
+   "tilt_mrad": -1.3524,
+   "down_mm": -0.991,
+   "weight_alone_at_coils_mm": 1.167
+  }
+ },
+ "40, forged, radius 100": {
+  "size": 40.0,
+  "thicker_behind": 0.0,
+  "corner_radius": 100.0,
+  "nodes": 95994,
+  "pull_MN": 1.7,
+  "greatest_MN": 8.31,
+  "greatest_MNm_at_seat": 9.33,
+  "whole seat": {
+   "foot": {
+    "allowed": 295,
+    "highest": 165,
+    "at": [
+     7.086,
+     0.483,
+     1.603
+    ],
+    "cm3_10": 164,
+    "cm3_50": 162,
+    "cm3_200": 156,
+    "cm3_1000": 142,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 165,
+    "at": [
+     6.186,
+     0.47,
+     -1.999
+    ],
+    "cm3_10": 165,
+    "cm3_50": 161,
+    "cm3_200": 149,
+    "cm3_1000": 135,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1479,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 297,
+    "cm3_50": 269,
+    "cm3_200": 219,
+    "cm3_1000": 151,
+    "over_cm3": 14
+   },
+   "weld_greatest": {
+    "corner, plain steel": 103.0,
+    "weld in the tube": 39.19,
+    "nodes there": [
+     4997,
+     1920
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner, plain steel": 0.49,
+    "weld in the tube": 0.16,
+    "nodes there": [
+     4997,
+     1920
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner, plain steel": 0.78,
+    "weld in the tube": 0.24,
+    "nodes there": [
+     4997,
+     1920
+    ]
+   },
+   "tilt_mrad": -1.2944,
+   "down_mm": -0.975,
+   "weight_alone_at_coils_mm": 1.127
+  },
+  "round the bolts": {
+   "foot": {
+    "allowed": 295,
+    "highest": 186,
+    "at": [
+     7.086,
+     0.239,
+     1.625
+    ],
+    "cm3_10": 185,
+    "cm3_50": 177,
+    "cm3_200": 166,
+    "cm3_1000": 151,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 165,
+    "at": [
+     6.186,
+     0.47,
+     -1.999
+    ],
+    "cm3_10": 165,
+    "cm3_50": 161,
+    "cm3_200": 148,
+    "cm3_1000": 134,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1479,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 297,
+    "cm3_50": 269,
+    "cm3_200": 219,
+    "cm3_1000": 151,
+    "over_cm3": 14
+   },
+   "weld_greatest": {
+    "corner, plain steel": 114.91,
+    "weld in the tube": 47.6,
+    "nodes there": [
+     4997,
+     1920
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner, plain steel": 0.54,
+    "weld in the tube": 0.2,
+    "nodes there": [
+     4997,
+     1920
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner, plain steel": 0.86,
+    "weld in the tube": 0.3,
+    "nodes there": [
+     4997,
+     1920
+    ]
+   },
+   "tilt_mrad": -1.3961,
+   "down_mm": -1.04,
+   "weight_alone_at_coils_mm": 1.21
+  }
+ },
+ "28, forged, radius 60": {
+  "size": 28.0,
+  "thicker_behind": 0.0,
+  "corner_radius": 60.0,
+  "disc_radius": 0.0,
+  "nodes": 300299,
+  "pull_MN": 1.7,
+  "greatest_MN": 8.31,
+  "greatest_MNm_at_seat": 9.33,
+  "whole seat": {
+   "foot": {
+    "allowed": 295,
+    "highest": 200,
+    "at": [
+     7.087,
+     0.229,
+     1.658
+    ],
+    "cm3_10": 195,
+    "cm3_50": 186,
+    "cm3_200": 176,
+    "cm3_1000": 153,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 268,
+    "at": [
+     6.182,
+     0.551,
+     1.98
+    ],
+    "cm3_10": 232,
+    "cm3_50": 201,
+    "cm3_200": 179,
+    "cm3_1000": 165,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1990,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 667,
+    "cm3_50": 622,
+    "cm3_200": 490,
+    "cm3_1000": 350,
+    "over_cm3": 1902
+   },
+   "weld_greatest": {
+    "tube at the stator disc": 127.17,
+    "stator disc at the tube": 105.54,
+    "tube at a rib": 260.72,
+    "rib at the tube": 131.64,
+    "rib at the stator disc": 74.57,
+    "corner, plain steel": 134.01,
+    "weld in the tube": 28.82,
+    "nodes there": [
+     6712,
+     3564
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "tube at the stator disc": 0.67,
+    "stator disc at the tube": 0.54,
+    "tube at a rib": 1.27,
+    "rib at the tube": 0.6,
+    "rib at the stator disc": 0.32,
+    "corner, plain steel": 0.64,
+    "weld in the tube": 0.15,
+    "nodes there": [
+     6712,
+     3564
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "tube at the stator disc": 1.12,
+    "stator disc at the tube": 0.88,
+    "tube at a rib": 2.05,
+    "rib at the tube": 0.93,
+    "rib at the stator disc": 0.48,
+    "corner, plain steel": 1.02,
+    "weld in the tube": 0.27,
+    "nodes there": [
+     6712,
+     3564
+    ]
+   },
+   "tilt_mrad": -1.3799,
+   "down_mm": -1.58,
+   "weight_alone_at_coils_mm": 1.372,
+   "gives": {
+    "mm_per_MN": 0.13383,
+    "mrad_per_MN": 0.04628,
+    "mm_per_MNm": 0.04628,
+    "mrad_per_MNm": 0.18325
+   }
+  },
+  "round the bolts": {
+   "foot": {
+    "allowed": 295,
+    "highest": 222,
+    "at": [
+     7.09,
+     0.282,
+     1.614
+    ],
+    "cm3_10": 213,
+    "cm3_50": 200,
+    "cm3_200": 187,
+    "cm3_1000": 163,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 267,
+    "at": [
+     6.182,
+     0.551,
+     1.98
+    ],
+    "cm3_10": 231,
+    "cm3_50": 200,
+    "cm3_200": 178,
+    "cm3_1000": 165,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1990,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 667,
+    "cm3_50": 622,
+    "cm3_200": 490,
+    "cm3_1000": 350,
+    "over_cm3": 1902
+   },
+   "weld_greatest": {
+    "tube at the stator disc": 126.8,
+    "stator disc at the tube": 106.49,
+    "tube at a rib": 259.5,
+    "rib at the tube": 131.48,
+    "rib at the stator disc": 74.7,
+    "corner, plain steel": 148.57,
+    "weld in the tube": 35.82,
+    "nodes there": [
+     6712,
+     3564
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "tube at the stator disc": 0.67,
+    "stator disc at the tube": 0.54,
+    "tube at a rib": 1.27,
+    "rib at the tube": 0.6,
+    "rib at the stator disc": 0.32,
+    "corner, plain steel": 0.71,
+    "weld in the tube": 0.15,
+    "nodes there": [
+     6712,
+     3564
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "tube at the stator disc": 1.12,
+    "stator disc at the tube": 0.89,
+    "tube at a rib": 2.04,
+    "rib at the tube": 0.93,
+    "rib at the stator disc": 0.49,
+    "corner, plain steel": 1.13,
+    "weld in the tube": 0.23,
+    "nodes there": [
+     6712,
+     3564
+    ]
+   },
+   "tilt_mrad": -1.4951,
+   "down_mm": -1.653,
+   "weight_alone_at_coils_mm": 1.463,
+   "gives": {
+    "mm_per_MN": 0.13808,
+    "mrad_per_MN": 0.05261,
+    "mm_per_MNm": 0.05261,
+    "mrad_per_MNm": 0.19443
+   }
+  }
+ },
+ "28, 40 thicker, forged, radius 60": {
+  "size": 28.0,
+  "thicker_behind": 40.0,
+  "corner_radius": 60.0,
+  "nodes": 246182,
+  "pull_MN": 1.7,
+  "greatest_MN": 8.31,
+  "greatest_MNm_at_seat": 9.33,
+  "whole seat": {
+   "foot": {
+    "allowed": 295,
+    "highest": 190,
+    "at": [
+     7.089,
+     0.356,
+     -1.616
+    ],
+    "cm3_10": 181,
+    "cm3_50": 168,
+    "cm3_200": 155,
+    "cm3_1000": 143,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 196,
+    "at": [
+     6.183,
+     0.584,
+     -1.969
+    ],
+    "cm3_10": 196,
+    "cm3_50": 191,
+    "cm3_200": 174,
+    "cm3_1000": 165,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1986,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 667,
+    "cm3_50": 623,
+    "cm3_200": 491,
+    "cm3_1000": 350,
+    "over_cm3": 1884
+   },
+   "weld_greatest": {
+    "corner, plain steel": 115.8,
+    "weld in the tube": 34.44,
+    "nodes there": [
+     6701,
+     3465
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner, plain steel": 0.57,
+    "weld in the tube": 0.19,
+    "nodes there": [
+     6701,
+     3465
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner, plain steel": 0.92,
+    "weld in the tube": 0.33,
+    "nodes there": [
+     6701,
+     3465
+    ]
+   },
+   "tilt_mrad": -1.2948,
+   "down_mm": -1.51,
+   "weight_alone_at_coils_mm": 1.299
+  },
+  "round the bolts": {
+   "foot": {
+    "allowed": 295,
+    "highest": 239,
+    "at": [
+     7.089,
+     0.364,
+     -1.599
+    ],
+    "cm3_10": 221,
+    "cm3_50": 211,
+    "cm3_200": 198,
+    "cm3_1000": 163,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 195,
+    "at": [
+     6.183,
+     0.584,
+     -1.969
+    ],
+    "cm3_10": 195,
+    "cm3_50": 190,
+    "cm3_200": 174,
+    "cm3_1000": 165,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1986,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 667,
+    "cm3_50": 623,
+    "cm3_200": 491,
+    "cm3_1000": 350,
+    "over_cm3": 1884
+   },
+   "weld_greatest": {
+    "corner, plain steel": 136.86,
+    "weld in the tube": 27.9,
+    "nodes there": [
+     6701,
+     3465
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner, plain steel": 0.66,
+    "weld in the tube": 0.16,
+    "nodes there": [
+     6701,
+     3465
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner, plain steel": 1.06,
+    "weld in the tube": 0.27,
+    "nodes there": [
+     6701,
+     3465
+    ]
+   },
+   "tilt_mrad": -1.4093,
+   "down_mm": -1.587,
+   "weight_alone_at_coils_mm": 1.391
+  }
+ },
+ "28, forged, radius 100": {
+  "size": 28.0,
+  "thicker_behind": 0.0,
+  "corner_radius": 100.0,
+  "nodes": 221147,
+  "pull_MN": 1.7,
+  "greatest_MN": 8.31,
+  "greatest_MNm_at_seat": 9.33,
+  "whole seat": {
+   "foot": {
+    "allowed": 295,
+    "highest": 195,
+    "at": [
+     7.09,
+     0.47,
+     -1.589
+    ],
+    "cm3_10": 190,
+    "cm3_50": 182,
+    "cm3_200": 167,
+    "cm3_1000": 147,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 193,
+    "at": [
+     6.183,
+     0.584,
+     -1.969
+    ],
+    "cm3_10": 193,
+    "cm3_50": 188,
+    "cm3_200": 174,
+    "cm3_1000": 164,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1986,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 667,
+    "cm3_50": 623,
+    "cm3_200": 491,
+    "cm3_1000": 347,
+    "over_cm3": 1901
+   },
+   "weld_greatest": {
+    "corner, plain steel": 100.83,
+    "weld in the tube": 33.92,
+    "nodes there": [
+     8775,
+     3581
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner, plain steel": 0.48,
+    "weld in the tube": 0.15,
+    "nodes there": [
+     8775,
+     3581
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner, plain steel": 0.76,
+    "weld in the tube": 0.26,
+    "nodes there": [
+     8775,
+     3581
+    ]
+   },
+   "tilt_mrad": -1.3286,
+   "down_mm": -1.556,
+   "weight_alone_at_coils_mm": 1.334
+  },
+  "round the bolts": {
+   "foot": {
+    "allowed": 295,
+    "highest": 214,
+    "at": [
+     7.089,
+     0.424,
+     -1.571
+    ],
+    "cm3_10": 206,
+    "cm3_50": 193,
+    "cm3_200": 180,
+    "cm3_1000": 157,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 192,
+    "at": [
+     6.183,
+     0.584,
+     -1.969
+    ],
+    "cm3_10": 192,
+    "cm3_50": 187,
+    "cm3_200": 174,
+    "cm3_1000": 164,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1986,
+    "at": [
+     6.682,
+     2.895,
+     -0.787
+    ],
+    "cm3_10": 667,
+    "cm3_50": 623,
+    "cm3_200": 491,
+    "cm3_1000": 347,
+    "over_cm3": 1901
+   },
+   "weld_greatest": {
+    "corner, plain steel": 112.84,
+    "weld in the tube": 41.94,
+    "nodes there": [
+     8775,
+     3581
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner, plain steel": 0.53,
+    "weld in the tube": 0.18,
+    "nodes there": [
+     8775,
+     3581
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner, plain steel": 0.84,
+    "weld in the tube": 0.26,
+    "nodes there": [
+     8775,
+     3581
+    ]
+   },
+   "tilt_mrad": -1.4341,
+   "down_mm": -1.626,
+   "weight_alone_at_coils_mm": 1.419
+  }
+ },
+ "40, forged, radius 60, with the disc joint, radius 40": {
+  "size": 40.0,
+  "thicker_behind": 0.0,
+  "corner_radius": 60.0,
+  "disc_radius": 40.0,
+  "nodes": 190012,
+  "pull_MN": 1.7,
+  "greatest_MN": 8.31,
+  "greatest_MNm_at_seat": 9.33,
+  "whole seat": {
+   "foot": {
+    "allowed": 295,
+    "highest": 178,
+    "at": [
+     7.086,
+     0.481,
+     1.603
+    ],
+    "cm3_10": 171,
+    "cm3_50": 167,
+    "cm3_200": 160,
+    "cm3_1000": 146,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 222,
+    "at": [
+     6.187,
+     0.554,
+     1.98
+    ],
+    "cm3_10": 201,
+    "cm3_50": 177,
+    "cm3_200": 156,
+    "cm3_1000": 142,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1657,
+    "at": [
+     6.682,
+     2.901,
+     0.766
+    ],
+    "cm3_10": 524,
+    "cm3_50": 455,
+    "cm3_200": 384,
+    "cm3_1000": 274,
+    "over_cm3": 761
+   },
+   "weld_greatest": {
+    "corner behind the disc, plain steel": 138.84,
+    "corner before the disc, plain steel": 98.45,
+    "weld in the stator disc": 65.01,
+    "front weld in the tube": 28.57,
+    "tube at a rib": 235.59,
+    "rib at the tube": 159.29,
+    "rib at the stator disc": 66.33,
+    "corner, plain steel": 128.49,
+    "weld in the tube": 36.84,
+    "nodes there": [
+     3190,
+     2040
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner behind the disc, plain steel": 0.71,
+    "corner before the disc, plain steel": 0.49,
+    "weld in the stator disc": 0.33,
+    "front weld in the tube": 0.13,
+    "tube at a rib": 1.17,
+    "rib at the tube": 0.77,
+    "rib at the stator disc": 0.36,
+    "corner, plain steel": 0.61,
+    "weld in the tube": 0.21,
+    "nodes there": [
+     3190,
+     2040
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner behind the disc, plain steel": 1.17,
+    "corner before the disc, plain steel": 0.79,
+    "weld in the stator disc": 0.54,
+    "front weld in the tube": 0.2,
+    "tube at a rib": 1.89,
+    "rib at the tube": 1.24,
+    "rib at the stator disc": 0.59,
+    "corner, plain steel": 0.98,
+    "weld in the tube": 0.35,
+    "nodes there": [
+     3190,
+     2040
+    ]
+   },
+   "tilt_mrad": -1.3622,
+   "down_mm": -1.264,
+   "weight_alone_at_coils_mm": 1.262,
+   "gives": {
+    "mm_per_MN": 0.08897,
+    "mrad_per_MN": 0.0394,
+    "mm_per_MNm": 0.0394,
+    "mrad_per_MNm": 0.18002
+   }
+  },
+  "round the bolts": {
+   "foot": {
+    "allowed": 295,
+    "highest": 188,
+    "at": [
+     7.085,
+     0.203,
+     1.639
+    ],
+    "cm3_10": 186,
+    "cm3_50": 180,
+    "cm3_200": 171,
+    "cm3_1000": 157,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 221,
+    "at": [
+     6.187,
+     0.554,
+     1.98
+    ],
+    "cm3_10": 200,
+    "cm3_50": 176,
+    "cm3_200": 156,
+    "cm3_1000": 142,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1657,
+    "at": [
+     6.682,
+     2.901,
+     0.766
+    ],
+    "cm3_10": 524,
+    "cm3_50": 455,
+    "cm3_200": 384,
+    "cm3_1000": 274,
+    "over_cm3": 761
+   },
+   "weld_greatest": {
+    "corner behind the disc, plain steel": 138.57,
+    "corner before the disc, plain steel": 98.17,
+    "weld in the stator disc": 65.15,
+    "front weld in the tube": 28.05,
+    "tube at a rib": 234.71,
+    "rib at the tube": 158.48,
+    "rib at the stator disc": 67.46,
+    "corner, plain steel": 142.42,
+    "weld in the tube": 41.23,
+    "nodes there": [
+     3190,
+     2040
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner behind the disc, plain steel": 0.71,
+    "corner before the disc, plain steel": 0.49,
+    "weld in the stator disc": 0.33,
+    "front weld in the tube": 0.13,
+    "tube at a rib": 1.16,
+    "rib at the tube": 0.77,
+    "rib at the stator disc": 0.36,
+    "corner, plain steel": 0.68,
+    "weld in the tube": 0.19,
+    "nodes there": [
+     3190,
+     2040
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner behind the disc, plain steel": 1.17,
+    "corner before the disc, plain steel": 0.79,
+    "weld in the stator disc": 0.55,
+    "front weld in the tube": 0.2,
+    "tube at a rib": 1.88,
+    "rib at the tube": 1.23,
+    "rib at the stator disc": 0.6,
+    "corner, plain steel": 1.08,
+    "weld in the tube": 0.33,
+    "nodes there": [
+     3190,
+     2040
+    ]
+   },
+   "tilt_mrad": -1.476,
+   "down_mm": -1.335,
+   "weight_alone_at_coils_mm": 1.353,
+   "gives": {
+    "mm_per_MN": 0.09284,
+    "mrad_per_MN": 0.04535,
+    "mm_per_MNm": 0.04535,
+    "mrad_per_MNm": 0.19091
+   }
+  }
+ },
+ "28, forged, radius 60, with the disc joint, radius 40": {
+  "size": 28.0,
+  "thicker_behind": 0.0,
+  "corner_radius": 60.0,
+  "disc_radius": 40.0,
+  "nodes": 437529,
+  "pull_MN": 1.7,
+  "greatest_MN": 8.31,
+  "greatest_MNm_at_seat": 9.33,
+  "whole seat": {
+   "foot": {
+    "allowed": 295,
+    "highest": 201,
+    "at": [
+     7.088,
+     0.292,
+     1.645
+    ],
+    "cm3_10": 194,
+    "cm3_50": 190,
+    "cm3_200": 178,
+    "cm3_1000": 153,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 263,
+    "at": [
+     6.182,
+     0.553,
+     1.98
+    ],
+    "cm3_10": 219,
+    "cm3_50": 191,
+    "cm3_200": 175,
+    "cm3_1000": 161,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1247,
+    "at": [
+     6.676,
+     2.9,
+     -0.769
+    ],
+    "cm3_10": 700,
+    "cm3_50": 623,
+    "cm3_200": 465,
+    "cm3_1000": 342,
+    "over_cm3": 1896
+   },
+   "weld_greatest": {
+    "corner behind the disc, plain steel": 150.62,
+    "corner before the disc, plain steel": 110.42,
+    "weld in the stator disc": 70.89,
+    "front weld in the tube": 25.48,
+    "tube at a rib": 244.94,
+    "rib at the tube": 96.49,
+    "rib at the stator disc": 67.2,
+    "corner, plain steel": 130.97,
+    "weld in the tube": 30.96,
+    "nodes there": [
+     6712,
+     3525
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner behind the disc, plain steel": 0.8,
+    "corner before the disc, plain steel": 0.55,
+    "weld in the stator disc": 0.36,
+    "front weld in the tube": 0.11,
+    "tube at a rib": 1.2,
+    "rib at the tube": 0.43,
+    "rib at the stator disc": 0.29,
+    "corner, plain steel": 0.63,
+    "weld in the tube": 0.19,
+    "nodes there": [
+     6712,
+     3525
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner behind the disc, plain steel": 1.33,
+    "corner before the disc, plain steel": 0.88,
+    "weld in the stator disc": 0.58,
+    "front weld in the tube": 0.18,
+    "tube at a rib": 1.93,
+    "rib at the tube": 0.67,
+    "rib at the stator disc": 0.44,
+    "corner, plain steel": 1.01,
+    "weld in the tube": 0.33,
+    "nodes there": [
+     6712,
+     3525
+    ]
+   },
+   "tilt_mrad": -1.3245,
+   "down_mm": -1.467,
+   "weight_alone_at_coils_mm": 1.298,
+   "gives": {
+    "mm_per_MN": 0.12886,
+    "mrad_per_MN": 0.0457,
+    "mm_per_MNm": 0.0457,
+    "mrad_per_MNm": 0.17619
+   }
+  },
+  "round the bolts": {
+   "foot": {
+    "allowed": 295,
+    "highest": 214,
+    "at": [
+     7.088,
+     0.052,
+     -1.635
+    ],
+    "cm3_10": 208,
+    "cm3_50": 201,
+    "cm3_200": 191,
+    "cm3_1000": 163,
+    "over_cm3": 0
+   },
+   "tube and disc to r 2600": {
+    "allowed": 295,
+    "highest": 261,
+    "at": [
+     6.182,
+     0.553,
+     1.98
+    ],
+    "cm3_10": 218,
+    "cm3_50": 190,
+    "cm3_200": 175,
+    "cm3_1000": 161,
+    "over_cm3": 0
+   },
+   "loaded edge, r 2600 to 3000": {
+    "allowed": 295,
+    "highest": 1247,
+    "at": [
+     6.676,
+     2.9,
+     -0.769
+    ],
+    "cm3_10": 700,
+    "cm3_50": 623,
+    "cm3_200": 465,
+    "cm3_1000": 342,
+    "over_cm3": 1896
+   },
+   "weld_greatest": {
+    "corner behind the disc, plain steel": 150.8,
+    "corner before the disc, plain steel": 110.22,
+    "weld in the stator disc": 70.88,
+    "front weld in the tube": 24.81,
+    "tube at a rib": 243.67,
+    "rib at the tube": 96.19,
+    "rib at the stator disc": 67.4,
+    "corner, plain steel": 145.64,
+    "weld in the tube": 32.72,
+    "nodes there": [
+     6712,
+     3525
+    ]
+   },
+   "weld_per_0.1_m_s2": {
+    "corner behind the disc, plain steel": 0.8,
+    "corner before the disc, plain steel": 0.55,
+    "weld in the stator disc": 0.36,
+    "front weld in the tube": 0.11,
+    "tube at a rib": 1.19,
+    "rib at the tube": 0.43,
+    "rib at the stator disc": 0.29,
+    "corner, plain steel": 0.7,
+    "weld in the tube": 0.16,
+    "nodes there": [
+     6712,
+     3525
+    ]
+   },
+   "weld_per_0.1_mm": {
+    "corner behind the disc, plain steel": 1.33,
+    "corner before the disc, plain steel": 0.88,
+    "weld in the stator disc": 0.58,
+    "front weld in the tube": 0.17,
+    "tube at a rib": 1.92,
+    "rib at the tube": 0.66,
+    "rib at the stator disc": 0.45,
+    "corner, plain steel": 1.11,
+    "weld in the tube": 0.28,
+    "nodes there": [
+     6712,
+     3525
+    ]
+   },
+   "tilt_mrad": -1.4436,
+   "down_mm": -1.542,
+   "weight_alone_at_coils_mm": 1.392,
+   "gives": {
+    "mm_per_MN": 0.1332,
+    "mrad_per_MN": 0.05223,
+    "mm_per_MNm": 0.05223,
+    "mrad_per_MNm": 0.18776
+   }
+  }
+ }
+}

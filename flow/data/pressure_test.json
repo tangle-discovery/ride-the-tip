@@ -1,0 +1,81 @@
+{
+ "what": "published rotor, 7 m/s, 0.33 million cells: pressure solved plainly, and five times more tightly with one correction for slanted cells",
+ "plain": {
+  "cells": 333884,
+  "iterations": 800,
+  "torque": 735.97,
+  "thrust": 1151.3,
+  "root_flap_moment": 1678.5,
+  "sections": {
+   "0.30": {
+    "cn": 0.7773,
+    "ct": 0.07835,
+    "stagnation_pressure": 114.5,
+    "wind_and_spin_pressure": 111.6
+   },
+   "0.47": {
+    "cn": 0.876,
+    "ct": 0.1057,
+    "stagnation_pressure": 234.0,
+    "wind_and_spin_pressure": 228.8
+   },
+   "0.63": {
+    "cn": 0.8176,
+    "ct": 0.09079,
+    "stagnation_pressure": 394.9,
+    "wind_and_spin_pressure": 386.4
+   },
+   "0.80": {
+    "cn": 0.7268,
+    "ct": 0.06739,
+    "stagnation_pressure": 615.8,
+    "wind_and_spin_pressure": 603.7
+   },
+   "0.95": {
+    "cn": 0.5318,
+    "ct": 0.03692,
+    "stagnation_pressure": 857.9,
+    "wind_and_spin_pressure": 838.9
+   }
+  }
+ },
+ "tight": {
+  "cells": 333884,
+  "iterations": 800,
+  "torque": 735.43,
+  "thrust": 1150.8,
+  "root_flap_moment": 1679.5,
+  "sections": {
+   "0.30": {
+    "cn": 0.7882,
+    "ct": 0.07899,
+    "stagnation_pressure": 114.5,
+    "wind_and_spin_pressure": 111.6
+   },
+   "0.47": {
+    "cn": 0.8767,
+    "ct": 0.1055,
+    "stagnation_pressure": 234.0,
+    "wind_and_spin_pressure": 228.8
+   },
+   "0.63": {
+    "cn": 0.8174,
+    "ct": 0.09068,
+    "stagnation_pressure": 395.0,
+    "wind_and_spin_pressure": 386.4
+   },
+   "0.80": {
+    "cn": 0.7267,
+    "ct": 0.06735,
+    "stagnation_pressure": 615.8,
+    "wind_and_spin_pressure": 603.7
+   },
+   "0.95": {
+    "cn": 0.5317,
+    "ct": 0.0369,
+    "stagnation_pressure": 858.0,
+    "wind_and_spin_pressure": 838.9
+   }
+  }
+ }
+}

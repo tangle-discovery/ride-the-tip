@@ -1,0 +1,4 @@
+"""The end of a rib on the inner tube, tube 110 and foot 110: plates with their flange as drawn, against roots turned from the forging; back: such a root that starts 125 mm behind the tube's front edge (only if 3 mm off centre comes out short). The sum is foot_hold.py.     python crew/checks/rib_root.py size=40 [flange|turned|back] [--one] [root=.4] [--shape]     one processor, asked for first; --shape only builds the solid
+root: size of the elements at the rib's root over size; the stress in the radius counts only when two meshes agree within 3 percent. Writes into foot_forged.json. Nothing here has been built."""
+import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); W = [w for w in ('flange', 'turned', 'back') if w in sys.argv] or ['flange', 'turned']; import foot_hold
+if __name__ == '__main__': [foot_hold.main(0., 60., 40., 2105., 30., w) for w in W]

@@ -1,0 +1,1012 @@
+{
+ "claims": [
+  {
+   "id": "analysis.strength.blade_laminate",
+   "label": "Blade shell and spar caps: share of what it may bear",
+   "value": 0.826,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; strain: 0.254 % at 31 m from the root in dlc13_U12; no buckling of the panels, no glue line, no fatigue of the laminate"
+  },
+  {
+   "id": "analysis.strength.blade_root_studs",
+   "label": "Blade root studs, 200 a blade, with nuts and sleeves: share of what it may bear",
+   "value": 0.762,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; fatigue, share of the stress for 25 years: life 97 years"
+  },
+  {
+   "id": "analysis.strength.blade_root_glue",
+   "label": "Glue of the root inserts: share of what it may bear",
+   "value": 0.869,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; glue shear: 17.4 MPa"
+  },
+  {
+   "id": "analysis.strength.pitch_balls",
+   "label": "Pitch bearing: balls and raceways: share of what it may bear",
+   "value": 0.784,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; load on the worst ball: 551 kN on one of 260 balls; rings taken as rigid; real rings overload a few balls"
+  },
+  {
+   "id": "analysis.strength.pitch_hub_bolts",
+   "label": "Studs of the pitch bearing into the hub: share of what it may bear",
+   "value": 0.909,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; tension: 120 M42 on r 2.87 m: 733 kN each, preload 784; life 105 years"
+  },
+  {
+   "id": "analysis.strength.pitch_gear",
+   "label": "Pitch gear: teeth of ring and pinion, pinion shaft: share of what it may bear",
+   "value": 1.565,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; tooth bending: 421 kN on a tooth of module 20, 2 drives"
+  },
+  {
+   "id": "analysis.strength.pitch_web",
+   "label": "Plate across the boss with ribs, lugs and bolts: carries the pitch drives: share of what it may bear",
+   "value": 0.071,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; shear of a lug bolt: 44 M30: 16 kN each"
+  },
+  {
+   "id": "analysis.strength.blade_lock",
+   "label": "Lock pin of a blade for work in the hub: share of what it may bear",
+   "value": 0.411,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; shear and bending of the pin: 135 kN on a 62 mm pin"
+  },
+  {
+   "id": "analysis.strength.hub_casting",
+   "label": "Hub casting: share of what it may bear",
+   "value": 6.841,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; fatigue, share of the stress for 25 years: 727 MPa in dlc13_U12; fatigue life 5.39e-07 years; 197483 nodes; fatigue of cast iron as cast after the GL guideline 2010, from memory"
+  },
+  {
+   "id": "analysis.strength.hub_studs",
+   "label": "Studs of the hub on the shaft flange: share of what it may bear",
+   "value": 1.142,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; fatigue, share of the stress for 25 years: 72 M64 on r 1.64 m: 1650 kN each, preload 1876; life 13.2 years"
+  },
+  {
+   "id": "analysis.strength.main_shaft",
+   "label": "Main shaft under the front bearing: share of what it may bear",
+   "value": 2.014,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; fatigue, share of the stress for 25 years: largest swing 223 MPa; life 1.7 years on the plate curve, 6.74e+03 on the forging curve"
+  },
+  {
+   "id": "analysis.strength.front_bearing",
+   "label": "Front main bearing: share of what it may bear",
+   "value": 2.74,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; rating needed over rating drawn: life 0.87 years of 25, rating 39 MN, needed 107"
+  },
+  {
+   "id": "analysis.strength.rear_bearing",
+   "label": "Rear main bearing, takes the thrust: share of what it may bear",
+   "value": 2.971,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; rating needed over rating drawn: life 0.66 years of 25, rating 34 MN, needed 102"
+  },
+  {
+   "id": "analysis.strength.bearing_clamp",
+   "label": "End cover, its bolts, sleeves and spacers that clamp the outer rings: share of what it may bear",
+   "value": 0.263,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; opening of the stack: 72 M24 hold 17.8 MN against 4.3 MN"
+  },
+  {
+   "id": "analysis.strength.inner_clamp",
+   "label": "Lock ring, spacers and backing ring that hold the inner rings on the nose: share of what it may bear",
+   "value": 0.077,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "holds; pressure in the groove: 1.7 MN backwards on a 20 mm deep groove (depth assumed)"
+  },
+  {
+   "id": "analysis.strength.nose",
+   "label": "Nose that carries both bearings: share of what it may bear",
+   "value": 2.026,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; fatigue, share of the stress for 25 years: 348 MPa at s = 6.72 m; fatigue of turned cast iron after the GL guideline 2010, from memory"
+  },
+  {
+   "id": "analysis.strength.nose_bolts",
+   "label": "Studs of the nose on the bedplate: share of what it may bear",
+   "value": 1.363,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; tension: 84 M56 on r 1.43 m: 1993 kN each, preload 1421; life 75.6 years"
+  },
+  {
+   "id": "analysis.strength.bedplate",
+   "label": "Bedplate casting with its doors and windows: share of what it may bear",
+   "value": 21.698,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/line.py",
+   "note": "fails; von Mises stress away from the held faces: 4340 MPa in dlc12_U22_s3; 52047 nodes; fatigue of cast iron as cast after the GL guideline 2010, from memory"
+  },
+  {
+   "id": "analysis.strength.yaw_foot_bolts",
+   "label": "Bolts of the bedplate foot into the yaw ring: share of what it may bear",
+   "value": 0.812,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; friction: 132 M48 on r 2.95 m: 840 kN each, preload 1029; life 3.59e+03 years"
+  },
+  {
+   "id": "analysis.strength.yaw_ring_bolts",
+   "label": "Bolts of the yaw ring into the tower top: share of what it may bear",
+   "value": 0.693,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; friction: 144 M48 on r 3.19 m: 706 kN each, preload 1029; life 7.7e+03 years"
+  },
+  {
+   "id": "analysis.strength.yaw_balls",
+   "label": "Yaw bearing: balls and raceways: share of what it may bear",
+   "value": 1.022,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "fails; pressure on the worst ball: 579 of 567 kN on one of 320 balls of 90 mm; both rows share evenly, rings rigid"
+  },
+  {
+   "id": "analysis.strength.yaw_brakes",
+   "label": "Yaw brakes: calipers, pistons, linings, disc: share of what it may bear",
+   "value": 2.167,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "fails; holding the nacelle: 84 MN m against 19 of 18 brakes, 0.5 bearing, 19 of the drives"
+  },
+  {
+   "id": "analysis.strength.yaw_gear",
+   "label": "Yaw gear: teeth of ring and pinions: share of what it may bear",
+   "value": 3.337,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "fails; bending of a tooth: 1937 of 581 kN on each of 10 pinions, module 28"
+  },
+  {
+   "id": "analysis.strength.yaw_drive_shaft",
+   "label": "Yaw drives: output shaft, flange bolts, drive ring: share of what it may bear",
+   "value": 0.455,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; shear of the flange bolts: 581 kN at the pinion; bearing seat taken as 0.8 of the largest diameter, arm 170 mm"
+  },
+  {
+   "id": "analysis.strength.yaw_brake_mount",
+   "label": "Carrier ring of the yaw brakes and its bolts: share of what it may bear",
+   "value": 0.598,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; pull on the bridge bolts: 54 M30 on r 2.85 m carry 123 kN each; bridge screws taken as M24"
+  },
+  {
+   "id": "analysis.strength.poles",
+   "label": "Magnet poles: base plates, keeper bars, pole bolts: share of what it may bear",
+   "value": 0.301,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; pull and shear of a pole bolt: 50 kN pull and 10 kN shear on each of 516 M20; bolts carry evenly; 400 plates"
+  },
+  {
+   "id": "analysis.strength.rim",
+   "label": "Rim of the generator rotor with rings, fins and end flange: share of what it may bear",
+   "value": 0.503,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; stiffness against the pull: the magnets take 37% of the stiffness"
+  },
+  {
+   "id": "analysis.strength.rim_bolts",
+   "label": "Bolts from rim to front disc: share of what it may bear",
+   "value": 0.243,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; friction: 26.7 of 110 MN m on 120 M24 and 144 M30"
+  },
+  {
+   "id": "analysis.strength.rim_joint",
+   "label": "Bolts of the joint between the rim segments: share of what it may bear",
+   "value": 0.876,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; friction: 83 kN on each of 14 M30 of a joint; the magnets press the joints shut, they pull inwards"
+  },
+  {
+   "id": "analysis.strength.gen_disc",
+   "label": "Front disc and box of the generator rotor: share of what it may bear",
+   "value": 0.243,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; fatigue of the disc welds, share of the stress: 19 MPa; weight swings +-4 MPa every turn; 1e8 turns under the weight: category 71 over 1.25, taken over 1.7 more for so many turns (assumed)"
+  },
+  {
+   "id": "analysis.strength.disc_studs",
+   "label": "Studs of the generator disc on the main shaft: share of what it may bear",
+   "value": 0.593,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; friction: 26.7 of 45 MN m on 96 M48"
+  },
+  {
+   "id": "analysis.strength.stator_core",
+   "label": "Stator segments on the drum: key bars, key bolts, tie rods, pressure plates: share of what it may bear",
+   "value": 0.532,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; shear and pull of the key bolts: 17 kN shear and 41 kN pull on each of 624 M16; the magnets outside pull the core outwards, off the drum, and only these bolts hold it; the hoop of the laminations is not counted"
+  },
+  {
+   "id": "analysis.strength.stator_frame",
+   "label": "Stator disc, drum, ribs and hub tube: share of what it may bear",
+   "value": 0.101,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; yielding at the hub tube: 33 MPa in the 80 mm disc"
+  },
+  {
+   "id": "analysis.strength.stator_bolts",
+   "label": "Bolts of the stator on the nose flange: share of what it may bear",
+   "value": 1.547,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "fails; friction: 27.0 of 17.5 MN m on 72 M42"
+  },
+  {
+   "id": "analysis.strength.rotor_brake",
+   "label": "Rotor brake: calipers, their feet and bolts, disc: share of what it may bear",
+   "value": 0.291,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "holds; shear of the foot bolts: 10 calipers of 228 kN hold 11.4 MN m, 58% of rated torque"
+  },
+  {
+   "id": "analysis.strength.rotor_lock",
+   "label": "Rotor lock pins, their housings and bushings: share of what it may bear",
+   "value": 1.691,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/turning_line.py",
+   "note": "fails; shear and bending of a pin: 2.69 MN on each of 2 pins of 120 mm"
+  },
+  {
+   "id": "analysis.strength.transformer",
+   "label": "Transformer: skid, rubber mounts: share of what it may bear",
+   "value": 0.778,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; tipping, no bolt is drawn: 26747 kg pushed with 68.4 kN; needs 4 M16 8.8"
+  },
+  {
+   "id": "analysis.strength.converters",
+   "label": "Converter cabinets on their bases: share of what it may bear",
+   "value": 1.448,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; sliding, no bolt is drawn: 632 kg pushed with 1.6 kN; needs 4 M16 8.8"
+  },
+  {
+   "id": "analysis.strength.switchgear",
+   "label": "Switchgear 66 kV on its base frames: share of what it may bear",
+   "value": 1.448,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; sliding, no bolt is drawn: 603 kg pushed with 1.5 kN; needs 4 M16 8.8"
+  },
+  {
+   "id": "analysis.strength.control_cabinets",
+   "label": "Control and distribution cabinets, battery racks: share of what it may bear",
+   "value": 1.448,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; sliding, no bolt is drawn: 432 kg pushed with 1.1 kN; needs 4 M16 8.8"
+  },
+  {
+   "id": "analysis.strength.aux_transformer",
+   "label": "Auxiliary transformer on its mounts: share of what it may bear",
+   "value": 0.724,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; sliding, no bolt is drawn: 793 kg pushed with 2.0 kN; needs 4 M16 8.8"
+  },
+  {
+   "id": "analysis.strength.pump_skid",
+   "label": "Cooling pump skids on their mounts: share of what it may bear",
+   "value": 0.007,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; bolts of the feet: 4103 kg, 10 kN sideways on 48 M12"
+  },
+  {
+   "id": "analysis.strength.fire_bottles",
+   "label": "Rack of the fire bottles: share of what it may bear",
+   "value": 1.448,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; sliding, no bolt is drawn: 975 kg pushed with 2.5 kN; needs 4 M16 8.8"
+  },
+  {
+   "id": "analysis.strength.dryer",
+   "label": "Air dryer on its plinth: share of what it may bear",
+   "value": 1.448,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; sliding, no bolt is drawn: 1110 kg pushed with 2.8 kN; needs 4 M16 8.8"
+  },
+  {
+   "id": "analysis.strength.yaw_hydraulics",
+   "label": "Hydraulic unit of the brakes on its tray: share of what it may bear",
+   "value": 1.448,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; sliding, no bolt is drawn: 802 kg pushed with 2.0 kN; needs 4 M16 8.8"
+  },
+  {
+   "id": "analysis.strength.main_girders",
+   "label": "Main girders of the nacelle floor, with splices and cross beams: share of what it may bear",
+   "value": 2.137,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; friction of the splice bolts: 121 MPa at the bracket; 159 t on the frame; lower flange of the splice alone, one friction face"
+  },
+  {
+   "id": "analysis.strength.frame_brackets",
+   "label": "Brackets that carry the girders on the foot of the bedplate: share of what it may bear",
+   "value": 1.512,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; bending of a bracket both ways: 1736 kN down and 102 kN fore and aft on the worst of 4 plates of 40 mm; each plate stands alone fore and aft: no plate ties a pair together"
+  },
+  {
+   "id": "analysis.strength.drive_ring_support",
+   "label": "Ring plate and gussets under the brackets of the main girders: share of what it may bear",
+   "value": 4.903,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; bending beside the bedplate foot: 1736 kN on an arm of 0.29 m: 1593 MPa"
+  },
+  {
+   "id": "analysis.strength.outriggers",
+   "label": "Outriggers and cantilevers that carry floor edge, cover and deck columns: share of what it may bear",
+   "value": 0.199,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; pull on the end bolts: 133 kN on each of 14"
+  },
+  {
+   "id": "analysis.strength.nacelle_floor",
+   "label": "Nacelle floor: joists, edge beam, rim, plates: share of what it may bear",
+   "value": 0.165,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; bending of a joist: joist of 2.19 m, 3.4 kN m; spacing 0.75 m"
+  },
+  {
+   "id": "analysis.strength.upper_deck",
+   "label": "Upper deck: beams, joists, gratings, seats: share of what it may bear",
+   "value": 0.223,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; bending of a joist: span 2.20 m between columns"
+  },
+  {
+   "id": "analysis.strength.deck_columns",
+   "label": "Columns of the upper deck and their feet: share of what it may bear",
+   "value": 0.881,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; buckling with sway: 61 kN down and 5.7 kN sideways on each of 10; no bracing is drawn; if the deck leans on casting or cover this is on the safe side"
+  },
+  {
+   "id": "analysis.strength.crane_beam",
+   "label": "Runway of the 5 t crane, hangers, splice, end stops: share of what it may bear",
+   "value": 0.626,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; lower flange under a wheel: 6084 kg on spans of 6.2 m and 1.4 m overhang"
+  },
+  {
+   "id": "analysis.strength.crane_portals",
+   "label": "Portals of the crane: beams, posts, ties, braces, feet and corbels: share of what it may bear",
+   "value": 0.242,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; buckling of a post: 98 kN on one portal, 5.2 kN sideways at a post"
+  },
+  {
+   "id": "analysis.strength.crane_hoist",
+   "label": "Hoist of the crane: rope, hook block, pins, trolley: share of what it may bear",
+   "value": 0.543,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; axle of a trolley wheel: rope 14 mm in 4 falls"
+  },
+  {
+   "id": "analysis.strength.winch",
+   "label": "Service winch 2 t: rope, sheave arm, bolts, hook: share of what it may bear",
+   "value": 1.384,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; bending of the arm: rope 13 mm, single fall over the sheave; rope pulls down and back on the sheave, 0.59 m from the bolts"
+  },
+  {
+   "id": "analysis.strength.chain_hoist",
+   "label": "Chain hoist 500 kg and its trolley: share of what it may bear",
+   "value": 0.645,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; the beam in the transition piece tilting sideways: span 6.64 m, 15.4 of 23.9 kN m"
+  },
+  {
+   "id": "analysis.strength.cover_mounts",
+   "label": "Mounts of the nacelle cover: share of what it may bear",
+   "value": 0.372,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; rubber in shear and pressure: 685 kN of wind on 34 mounts, 32 kN on the worst; the worst mount takes 1.6 of the mean"
+  },
+  {
+   "id": "analysis.strength.cover_panels",
+   "label": "Panels, ribs and joints of the nacelle cover: share of what it may bear",
+   "value": 0.223,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; foam in shear: ribs 1.15 m apart, skins 6.8 mm on 29 mm foam"
+  },
+  {
+   "id": "analysis.strength.rear_frame",
+   "label": "Steel frame behind the rear wall of the cover: share of what it may bear",
+   "value": 3.724,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; bending of a post: posts 80 x 80 over 7.8 m, 1.73 m apart: 43 kN m; floor and shell give no support in between"
+  },
+  {
+   "id": "analysis.strength.heli_platform",
+   "label": "Helicopter hoist platform: trusses, columns, beams, gratings: share of what it may bear",
+   "value": 2.125,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; buckling of a column: 453 kN on 48 m2 reaching 5.5 m past the columns; the brace under the truss is not counted"
+  },
+  {
+   "id": "analysis.strength.cooler_portal",
+   "label": "Portal of the roof coolers: legs, beam, posts, bolts: share of what it may bear",
+   "value": 5.335,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "fails; bending of a leg: 129 kN of wind, 646 kN m in each of 2 legs, 72 in each of 5 posts"
+  },
+  {
+   "id": "analysis.strength.roof_masts",
+   "label": "Masts for wind sensors, lights and lightning: share of what it may bear",
+   "value": 0.387,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; bending at the foot: tube 114 mm, 8.1 kN m, stays not counted"
+  },
+  {
+   "id": "analysis.strength.cover_lifting",
+   "label": "Lifting lugs of the cover halves: share of what it may bear",
+   "value": 0.958,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/nacelle_line.py",
+   "note": "holds; tear-out of the eye: 34.7 t, 330 kN on a lug of 24 mm; 35 mm of steel beyond the hole, assumed from the drawing"
+  },
+  {
+   "id": "analysis.strength.tower_wall",
+   "label": "Tower wall: share of what it may bear",
+   "value": 1.445,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; buckling of the shell: 280 of 193 MPa at 120 m in the gust with the grid lost (U24_loss_5.25s); 0.85 at 107 m in extreme turbulence"
+  },
+  {
+   "id": "analysis.strength.tp_wall",
+   "label": "Wall of the transition piece: share of what it may bear",
+   "value": 0.879,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "holds; buckling of the shell: 194 of 221 MPa at 12 m in the gust with the grid lost (U24_loss_5.25s); 0.70 at 6 m in extreme turbulence"
+  },
+  {
+   "id": "analysis.strength.tower_welds",
+   "label": "Ring welds of the tower: share of what it may bear",
+   "value": 1.131,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; fatigue, share of the stress for 25 years: life 15 years with factor 3, at 104 m"
+  },
+  {
+   "id": "analysis.strength.tower_door",
+   "label": "Door opening and its frame: share of what it may bear",
+   "value": 2.057,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; fatigue at the frame, share of the stress for 25 years: life 1.7 years with factor 3 if the door faces the wind; the frame replaces 38% of the steel cut out; factors 1.15 and 1.8 are assumed, no finite elements of the door"
+  },
+  {
+   "id": "analysis.strength.tower_flange_15",
+   "label": "Ring flange at 15 m and its studs: share of what it may bear",
+   "value": 1.095,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; tension of the stud: 200 M72: stud 2728 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 917 years"
+  },
+  {
+   "id": "analysis.strength.tower_flange_41",
+   "label": "Ring flange at 41 m and its studs: share of what it may bear",
+   "value": 1.045,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; tension of the stud: 180 M72: stud 2603 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 1.6e+03 years"
+  },
+  {
+   "id": "analysis.strength.tower_flange_67",
+   "label": "Ring flange at 67 m and its studs: share of what it may bear",
+   "value": 1.086,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; tension of the stud: 168 M64: stud 2096 of 1930 kN in the gust with the grid lost (U24_loss_5.25s); life 812 years"
+  },
+  {
+   "id": "analysis.strength.tower_flange_106",
+   "label": "Ring flange at 106 m and its studs: share of what it may bear",
+   "value": 1.214,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; tension of the stud: 144 M56: stud 1775 of 1462 kN in the gust with the grid lost (U24_loss_5.25s); life 295 years"
+  },
+  {
+   "id": "analysis.strength.tp_flange",
+   "label": "Studs between transition piece and pile: share of what it may bear",
+   "value": 1.096,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; tension of the stud: 208 M72: stud 2730 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 754 years"
+  },
+  {
+   "id": "analysis.strength.pile_weld",
+   "label": "Ring weld of the pile at the sea bed: share of what it may bear",
+   "value": 1.541,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/standing_line.py",
+   "note": "fails; fatigue, share of the stress for 25 years: life 3 years with factor 3; ground flush 13; plate for 25 years 97 mm as welded, 65 mm ground flush"
+  },
+  {
+   "id": "analysis.strength.boat_landing",
+   "label": "Boat landing: fender tubes, stubs, flanges and their bolts: share of what it may bear",
+   "value": 0.61,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "holds; pull on a flange bolt: 473 kN between stubs 4.0 m apart; waves on the landing are not counted; the wall of the pile under the pads is not counted"
+  },
+  {
+   "id": "analysis.strength.ext_platform",
+   "label": "Outside platform: beams, braces, rim, gratings: share of what it may bear",
+   "value": 0.139,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "holds; bending of a beam: 48 kN on a beam of 24; waves reaching the platform are not counted"
+  },
+  {
+   "id": "analysis.strength.davit",
+   "label": "Davit crane 1 t: column, slewing ring bolts, boom, ram pin, rope: share of what it may bear",
+   "value": 0.656,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "holds; rope, factor 5: 28 kN at 3 m; 16 slewing bolts M20 on r 0.31 m; ram arm 0.55 m, boom length beyond the ram 1.75 m, read off the drawing"
+  },
+  {
+   "id": "analysis.strength.tp_decks",
+   "label": "Decks inside the transition piece: beams, hangers, plates: share of what it may bear",
+   "value": 0.819,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "holds; bending of a deck2_beam of 9.6 m: 6 beams"
+  },
+  {
+   "id": "analysis.strength.tower_floors",
+   "label": "Floors inside the tower: beams, shoes, bolts, plates: share of what it may bear",
+   "value": 1.599,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "fails; bending of a floor beam: beam of 9.7 m at 21 m carries a strip of 1.15 m"
+  },
+  {
+   "id": "analysis.strength.jtubes",
+   "label": "Cable tubes outside with clamps, brackets and bolts: share of what it may bear",
+   "value": 0.151,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "holds; bending, free foot of 6.5 m: 50 kN on a clamp; no slamming, no shedding of whirls"
+  },
+  {
+   "id": "analysis.strength.damper",
+   "label": "Swinging damper: rods, bracket and bolts: share of what it may bear",
+   "value": 1.174,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "fails; bending of a rod at the bearing, 50 mm off: 32 t on 6 rods"
+  },
+  {
+   "id": "analysis.strength.service_lift",
+   "label": "Service lift: ropes, head beam, car frame: share of what it may bear",
+   "value": 0.96,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "holds; hoisting rope alone, factor 8: 730 kg on a rope of 10 mm"
+  },
+  {
+   "id": "analysis.strength.sea_cables",
+   "label": "Hang-offs of the sea cables: share of what it may bear",
+   "value": 0.126,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "holds; armour wires: 29 kN on 36 wires"
+  },
+  {
+   "id": "analysis.strength.hanging_cables",
+   "label": "Hanger of the three 66 kV cables under the bedplate and their clamps: share of what it may bear",
+   "value": 0.358,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "holds; bending of the plate: 1752 kg, 23 kN on 4 M16"
+  },
+  {
+   "id": "analysis.strength.cable_bends",
+   "label": "Bends of the power cables: share of what it may bear",
+   "value": 2.75,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "fails; export_cable 110 mm at 4.4 diameters: generator_cable 260 mm drawn, 540 wanted; lv_cable 280 mm drawn, 420 wanted; export_cable 480 mm drawn, 1320 wanted; sea_cable 3300 mm drawn, 2400 wanted"
+  },
+  {
+   "id": "analysis.strength.anodes",
+   "label": "Anodes against rust, cage and inside: share of what it may bear",
+   "value": 6.487,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/outside_line.py",
+   "note": "fails; metal used up: 2.4 t drawn, 15.8 t needed: 156 bars of 101 kg"
+  },
+  {
+   "id": "analysis.strength.rails",
+   "label": "Guard rails, posts and gates: share of what it may bear",
+   "value": 0.69,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/people_line.py",
+   "note": "holds; bending of deck.rail_post: five kinds of post measured, the others are the same tubes"
+  },
+  {
+   "id": "analysis.strength.ladders",
+   "label": "Ladders: stiles, rungs, brackets, struts: share of what it may bear",
+   "value": 0.554,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/people_line.py",
+   "note": "holds; bending of deck.ladder_rung: five kinds measured"
+  },
+  {
+   "id": "analysis.strength.anchors",
+   "label": "Anchor points and fall-arrest rails for people: share of what it may bear",
+   "value": 2.889,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/people_line.py",
+   "note": "fails; yaw.lifeline_post: pull with 1.5 for prying"
+  },
+  {
+   "id": "analysis.strength.stairs",
+   "label": "Stairs, walkways and small platforms: share of what it may bear",
+   "value": 2.155,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/people_line.py",
+   "note": "fails; bending of yaw.inner_deck_beam: 8 kinds measured"
+  },
+  {
+   "id": "analysis.strength.blade_glued",
+   "label": "Glued on the blade: serrations, fins, edge shells: share of what it may bear",
+   "value": 1.115,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "fails; serration, peeling: 609 N of air on a tooth plate of 498 x 388 mm"
+  },
+  {
+   "id": "analysis.strength.blade_closing",
+   "label": "Plate and hatch that close the blade root, a man standing on them: share of what it may bear",
+   "value": 0.087,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; latch of the hatch: 5.1 kN on a lid held by 4 latches"
+  },
+  {
+   "id": "analysis.strength.blade_lifting",
+   "label": "Bushes in the blade for the lifting yoke: share of what it may bear",
+   "value": 2.486,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "fails; laminate crushed by the bush: 609 kN on a bush of 72 x 26 mm: 332 MPa"
+  },
+  {
+   "id": "analysis.strength.hub_inside",
+   "label": "Cabinets, boxes and covers turning with the hub: share of what it may bear",
+   "value": 0.846,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; rubber of the mounts in pull: cabinet 278 kg on 4 rubber mounts"
+  },
+  {
+   "id": "analysis.strength.spinner_skin",
+   "label": "Panels of the spinner and their screws: share of what it may bear",
+   "value": 0.103,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; edge of the panel: 213 kN on a panel with 80 screws"
+  },
+  {
+   "id": "analysis.strength.overhead_pipes",
+   "label": "Pipes, fire main and cable ladders over people: hangers, rods, clamps: share of what it may bear",
+   "value": 0.39,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; arm of a tray hanger: pipes 0.6 t on 18 rods, trays 1.1 t on 14 hangers; arm of a tray hanger taken as a strut 41 x 41 x 2.5, W 8.4 cm3, 0.25 m out"
+  },
+  {
+   "id": "analysis.strength.bottles",
+   "label": "Fire bottles in their rack: straps and foot bolts: share of what it may bear",
+   "value": 0.249,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; post of the rack: 11 bottles, 383 N sideways each; floor carries the weight"
+  },
+  {
+   "id": "analysis.strength.air_coolers",
+   "label": "Air coolers hanging in the stator drum: share of what it may bear",
+   "value": 0.024,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; pull in a strap, two of four carrying: 181 kg on 4 straps of 300 mm2"
+  },
+  {
+   "id": "analysis.strength.brake_calipers",
+   "label": "Rotor brake: feet, cheeks and bridge bolts of the calipers: share of what it may bear",
+   "value": 0.742,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; foot bolts M20, slip: 241 kN clamping, 261 kN along the disc on each caliper"
+  },
+  {
+   "id": "analysis.strength.yaw_drive_mount",
+   "label": "Yaw drives: flange bolts and the joints of the housing: share of what it may bear",
+   "value": 1.658,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "fails; flange bolts M24, shear: 1937 kN on the pinion, 398 kN m"
+  },
+  {
+   "id": "analysis.strength.doors",
+   "label": "Doors and hatches in the wind: tower door, gallery door, roof and belly hatch: share of what it may bear",
+   "value": 2.363,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "fails; locks of the roof hatch: 11.0 kN on the tower door, 18.3 kN lifting one roof lid; hinge pins taken 12 mm; two locks a lid, load 50 mm out"
+  },
+  {
+   "id": "analysis.strength.deck_masts_sea",
+   "label": "Lantern, camera and radome posts, bollard: share of what it may bear",
+   "value": 0.537,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; bollard, weld at the wall: gust of 70 m/s"
+  },
+  {
+   "id": "analysis.strength.anode_cage",
+   "label": "Anode cage: ring tubes, stand-offs, pads on the pile: share of what it may bear",
+   "value": 0.217,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; weld at the pad: 4.9 t, 153 kN of wave on 48 stand-offs; fatigue in waves not counted"
+  },
+  {
+   "id": "analysis.strength.cables_short",
+   "label": "Cable clamps in a short circuit and under the weight of the cables: share of what it may bear",
+   "value": 0.164,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; export cleat in the nacelle, 2 M12: 6.1 kN per metre between 66 kV cables; clamps 1.50 m apart in the tower, 2.6 m in the nacelle"
+  },
+  {
+   "id": "analysis.strength.loose_stores",
+   "label": "Rack, crates, drums, pump units in the nacelle: share of what it may bear",
+   "value": 1.237,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "fails; rack tipping over: 0.26 g sideways; the rack has no bolts in the floor"
+  },
+  {
+   "id": "analysis.strength.pressure",
+   "label": "Pipes and vessels under pressure: glycol, fire gas, brake oil: share of what it may bear",
+   "value": 0.363,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/danger_line.py",
+   "note": "holds; fire main: walls 7.4, 4.7 and 10.1 mm, twice the volume over the skin"
+  },
+  {
+   "id": "analysis.strength.casting_lifting",
+   "label": "Lifting points of hub, bedplate, generator: share of what it may bear",
+   "value": 0.771,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/rest_line.py",
+   "note": "holds; lug of the hub, tear-out: hub 1118, bedplate 464, rotor 430, stator 553 kN on one point"
+  },
+  {
+   "id": "analysis.strength.spinner",
+   "label": "Spinner: posts, cross beams, stringers, skin: share of what it may bear",
+   "value": 0.364,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/rest_line.py",
+   "note": "holds; post: 36.6 kN on each of 9 posts; a third of the push sideways on the post, assumed"
+  },
+  {
+   "id": "analysis.strength.pitch_drives",
+   "label": "Pitch drives: pinion shaft, flange bolts: share of what it may bear",
+   "value": 0.285,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/rest_line.py",
+   "note": "holds; flange bolts M20: 397 kN on a tooth, 60 kN m on a shaft"
+  },
+  {
+   "id": "analysis.strength.inner_tubes",
+   "label": "Tubes for the sea cables inside the pile, with ties and flange: share of what it may bear",
+   "value": 0.049,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/rest_line.py",
+   "note": "holds; weld at the flange: 91 kN on one tube"
+  },
+  {
+   "id": "analysis.strength.hatches",
+   "label": "Hatch leaves people may stand on: share of what it may bear",
+   "value": 0.399,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/rest_line.py",
+   "note": "holds; hatch of the tower, man in the middle: plate 6 mm"
+  },
+  {
+   "id": "analysis.strength.slot_wedges",
+   "label": "Wedges and packing that hold the windings in the slots: share of what it may bear",
+   "value": 0.089,
+   "unit": "1",
+   "kind": "computed",
+   "source": "analysis/strength/rest_line.py",
+   "note": "holds; wedge pushed out of the slot: 7226 N per metre of slot at three times 8967 ampere turns; ampere turns of a slot taken from a loading of 65 kA/m and 230 slots, assumed"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "what": "highest buckling share at the foot of each can by program and case, farm jobs stop1308 and stop1550 (run/stop_check.mjs), walls of results_studs_list.json put in by calculation. Both counted the weight of a 1,308 t head in the share; the bending is right. Rows of this core for the gust are left out: withdrawn by the running owner",
+ "heights": [
+  15,
+  28,
+  41,
+  54,
+  67,
+  80,
+  93,
+  106,
+  119,
+  132
+ ],
+ "1308": {
+  "core turb": [
+   0.51,
+   0.51,
+   0.55,
+   0.61,
+   0.71,
+   0.77,
+   0.82,
+   0.84,
+   0.84,
+   0.85
+  ],
+  "core even": [
+   0.46,
+   0.47,
+   0.5,
+   0.56,
+   0.66,
+   0.71,
+   0.76,
+   0.77,
+   0.75,
+   0.73
+  ],
+  "openfast even": [
+   0.45,
+   0.45,
+   0.48,
+   0.54,
+   0.63,
+   0.69,
+   0.74,
+   0.76,
+   0.74,
+   0.73
+  ],
+  "openfast gust": [
+   0.79,
+   0.8,
+   0.83,
+   0.9,
+   1.0,
+   1.04,
+   1.04,
+   0.98,
+   0.87,
+   0.74
+  ],
+  "openfast turb": [
+   0.52,
+   0.51,
+   0.53,
+   0.6,
+   0.7,
+   0.77,
+   0.82,
+   0.83,
+   0.84,
+   0.86
+  ]
+ },
+ "1550": {
+  "core turb": [
+   0.55,
+   0.56,
+   0.59,
+   0.66,
+   0.76,
+   0.83,
+   0.89,
+   0.93,
+   0.94,
+   0.93
+  ],
+  "core even": [
+   0.5,
+   0.51,
+   0.55,
+   0.62,
+   0.72,
+   0.78,
+   0.83,
+   0.85,
+   0.83,
+   0.81
+  ],
+  "openfast even": [
+   0.46,
+   0.48,
+   0.51,
+   0.58,
+   0.68,
+   0.74,
+   0.8,
+   0.82,
+   0.81,
+   0.8
+  ],
+  "openfast gust": [
+   0.81,
+   0.82,
+   0.85,
+   0.93,
+   1.04,
+   1.08,
+   1.09,
+   1.03,
+   0.92,
+   0.8
+  ],
+  "openfast turb": [
+   0.54,
+   0.55,
+   0.58,
+   0.66,
+   0.77,
+   0.84,
+   0.89,
+   0.91,
+   0.92,
+   0.93
+  ]
+ }
+}

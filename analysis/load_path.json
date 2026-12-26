@@ -1,0 +1,4281 @@
+{
+ "what": "every kind of part that carries load, along the path of the force: load, calculation, utilisation (1 = at the limit) and verdict. Written by analysis/strength/run_all.py from the parts as drawn; nothing here has been built",
+ "part_kinds": 5746,
+ "carrying_nothing": 2381,
+ "unnamed": [],
+ "kinds": [
+  {
+   "id": "blade_laminate",
+   "title": "Blade shell and spar caps",
+   "where": "blade",
+   "parts": [
+    "blade.shell_*",
+    "blade.spar_cap*",
+    "blade.cap_*",
+    "blade.te_uni*",
+    "blade.le_uni*",
+    "blade.inner_skin*",
+    "blade.web*",
+    "blade.core_*",
+    "blade.*skin*",
+    "blade.*glue*",
+    "blade.bond*"
+   ],
+   "load": {
+    "case": "largest strain of the spar in extreme turbulence and storm x 1.35",
+    "source": "analysis/strength/top_motion.json (strain of the same core)",
+    "values": {}
+   },
+   "standard": "strain limit of the published laminate 0.914 %, material factor 2.2 after GL 2010 (from memory)",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 0.826,
+   "limit": "strain",
+   "result": "0.254 % at 31 m from the root in dlc13_U12",
+   "verdict": "holds",
+   "numbers": {
+    "strain": 0.002543
+   },
+   "simplified": "no buckling of the panels, no glue line, no fatigue of the laminate",
+   "part_kinds": 550,
+   "pieces": 1827
+  },
+  {
+   "id": "blade_root_studs",
+   "title": "Blade root studs, 200 a blade, with nuts and sleeves",
+   "where": "blade to pitch ring",
+   "parts": [
+    "blade.root_stud*",
+    "blade.root_nut*",
+    "blade.root_sleeve*",
+    "blade.root_washer*"
+   ],
+   "load": {
+    "case": "root moment x 1.35; 25 years of root moments",
+    "source": "analysis/loads",
+    "values": {}
+   },
+   "standard": "EN 1993-1-9 category 50 with the share of the load from finite elements (analysis/root_joint)",
+   "calculation": "analysis/strength/line.py, analysis/root_joint/fatigue.py",
+   "utilisation": 0.762,
+   "limit": "fatigue, share of the stress for 25 years",
+   "result": "life 97 years",
+   "verdict": "holds",
+   "numbers": {
+    "yielding": 0.7371
+   },
+   "part_kinds": 4,
+   "pieces": 2400
+  },
+  {
+   "id": "blade_root_glue",
+   "title": "Glue of the root inserts",
+   "where": "blade to pitch ring",
+   "parts": [
+    "blade.root_insert*",
+    "blade.insert_*"
+   ],
+   "load": {
+    "case": "pull on the worst stud x 1.35",
+    "source": "analysis/root_joint",
+    "values": {}
+   },
+   "standard": "shear at the deep end against 20 MPa, the lower end of what such glues bear (from memory)",
+   "calculation": "analysis/strength/line.py, analysis/root_joint/insert_tip.py",
+   "utilisation": 0.869,
+   "limit": "glue shear",
+   "result": "17.4 MPa",
+   "verdict": "holds",
+   "numbers": {
+    "tau": 17370000.0
+   },
+   "part_kinds": 2,
+   "pieces": 1200
+  },
+  {
+   "id": "pitch_balls",
+   "title": "Pitch bearing: balls and raceways",
+   "where": "pitch bearing",
+   "parts": [
+    "hub.pitch_ball*",
+    "hub.pitch_ring_moving",
+    "hub.pitch_ring_fixed"
+   ],
+   "load": {
+    "case": "root moment x 1.35",
+    "source": "analysis/loads",
+    "values": {}
+   },
+   "standard": "Hertz pressure against 4.2 GPa, ISO 76 (from memory)",
+   "calculation": "analysis/strength/line.py, analysis/bearings/pitch.py",
+   "utilisation": 0.784,
+   "limit": "load on the worst ball",
+   "result": "551 kN on one of 260 balls",
+   "verdict": "holds",
+   "numbers": {
+    "balls": 260.0
+   },
+   "simplified": "rings taken as rigid; real rings overload a few balls",
+   "part_kinds": 4,
+   "pieces": 1566
+  },
+  {
+   "id": "pitch_hub_bolts",
+   "title": "Studs of the pitch bearing into the hub",
+   "where": "pitch bearing to hub",
+   "parts": [
+    "hub.pitch_hub_bolt",
+    "hub.pitch_hub_nut",
+    "hub.pitch_hub_washer"
+   ],
+   "load": {
+    "case": "root moment x 1.35 less nothing; 25 years of root moments",
+    "source": "analysis/loads",
+    "values": {
+     "pull": 732900.0
+    }
+   },
+   "standard": "EN 1993-1-8 tension; EN 1993-1-9 category 50, share by VDI 2230 by hand",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 0.909,
+   "limit": "tension",
+   "result": "120 M42 on r 2.87 m: 733 kN each, preload 784; life 105 years",
+   "verdict": "holds",
+   "numbers": {
+    "pull": 732900.0,
+    "preload": 784000.0,
+    "tension_util": 0.9089,
+    "fatigue_util": 0.7491,
+    "life": 105.0,
+    "phi": 0.05388,
+    "bolts_needed": 109.1
+   },
+   "part_kinds": 3,
+   "pieces": 1080
+  },
+  {
+   "id": "pitch_gear",
+   "title": "Pitch gear: teeth of ring and pinion, pinion shaft",
+   "where": "pitch drive",
+   "parts": [
+    "hub.pitch_gear_tooth",
+    "hub.pitch_pinion",
+    "hub.pitch_pinion_shaft",
+    "hub.pitch_pinion_cap*"
+   ],
+   "load": {
+    "case": "pitching moment on one blade: friction of the bearing under the root moment, 0.006 M, and the twisting moment of the blade, 1 % of the root moment, x 1.35 (both assumed)",
+    "source": "analysis/loads",
+    "values": {
+     "torque": 2019000.0
+    }
+   },
+   "standard": "bending of a tooth, ISO 6336 simplified (YF 2.8, KA KH 1.6), 430 MPa; shaft in torsion",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 1.565,
+   "limit": "tooth bending",
+   "result": "421 kN on a tooth of module 20, 2 drives",
+   "verdict": "fails",
+   "numbers": {
+    "tooth": 673100000.0,
+    "shaft": 95400000.0,
+    "torque": 2019000.0
+   },
+   "part_kinds": 5,
+   "pieces": 774
+  },
+  {
+   "id": "pitch_web",
+   "title": "Plate across the boss with ribs, lugs and bolts: carries the pitch drives",
+   "where": "pitch drive to hub",
+   "parts": [
+    "hub.pitch_web_*",
+    "hub.hub_web_lug",
+    "hub.pitch_drive_flange_bolt",
+    "hub.pitch_gear_*",
+    "hub.pitch_lock_column",
+    "hub.pitch_lock_bolt"
+   ],
+   "load": {
+    "case": "reaction of both pitch drives",
+    "source": "as the pitch gear",
+    "values": {
+     "shear": 16010.0
+    }
+   },
+   "standard": "shear of the lug bolts, EN 1993-1-8; plate in shear",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 0.071,
+   "limit": "shear of a lug bolt",
+   "result": "44 M30: 16 kN each",
+   "verdict": "holds",
+   "numbers": {
+    "shear": 16010.0
+   },
+   "part_kinds": 27,
+   "pieces": 2292
+  },
+  {
+   "id": "blade_lock",
+   "title": "Lock pin of a blade for work in the hub",
+   "where": "pitch drive",
+   "parts": [
+    "hub.pitch_lock_pin",
+    "hub.pitch_lock_body"
+   ],
+   "load": {
+    "case": "edge moment of a blade held level by weight, no wind above 12 m/s: pitching moment 1.6 % of 30 MN m x 1.35 (assumed)",
+    "source": "weight of the drawn blade",
+    "values": {
+     "force": 135000.0
+    }
+   },
+   "standard": "pin in shear and bending, EN 1993-1-8 3.13",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 0.411,
+   "limit": "shear and bending of the pin",
+   "result": "135 kN on a 62 mm pin",
+   "verdict": "holds",
+   "numbers": {
+    "force": 135000.0
+   },
+   "part_kinds": 2,
+   "pieces": 12
+  },
+  {
+   "id": "hub_casting",
+   "title": "Hub casting",
+   "where": "hub",
+   "parts": [
+    "hub.hub_casting",
+    "hub.hub_cast_rib*",
+    "hub.hub_cast_pad*"
+   ],
+   "load": {
+    "case": "three blades in extreme turbulence x 1.35, one blade at its largest",
+    "source": "analysis/loads",
+    "values": {}
+   },
+   "standard": "finite elements (analysis/strength/fe_castings.py, CalculiX, solid from the drawing), EN-GJS-400-18-LT, IEC 61400-1 material factor 1.1",
+   "calculation": "analysis/strength/line.py, analysis/strength/castings.py",
+   "utilisation": 6.841,
+   "limit": "fatigue, share of the stress for 25 years",
+   "result": "727 MPa in dlc13_U12; fatigue life 5.39e-07 years",
+   "verdict": "fails",
+   "numbers": {
+    "stress": 727100000.0,
+    "yield_util": 3.636,
+    "fatigue_util": 6.841,
+    "life": 5.385e-07,
+    "at": [
+     2.69,
+     -2.63,
+     -2.28
+    ],
+    "fatigue_at": [
+     2.75,
+     3.1,
+     -1.48
+    ],
+    "loads": [
+     799000.0,
+     -150000.0,
+     2060000.0,
+     -6010000.0,
+     21100000.0,
+     0.0,
+     799000.0,
+     519000.0,
+     723000.0,
+     20800000.0,
+     112000000.0,
+     0.0,
+     799000.0,
+     805000.0,
+     1680000.0,
+     32200000.0,
+     50600000.0,
+     0.0
+    ]
+   },
+   "simplified": "197483 nodes; fatigue of cast iron as cast after the GL guideline 2010, from memory",
+   "part_kinds": 5,
+   "pieces": 16
+  },
+  {
+   "id": "hub_studs",
+   "title": "Studs of the hub on the shaft flange",
+   "where": "hub to shaft",
+   "parts": [
+    "hub.hub_stud",
+    "hub.hub_stud_nut",
+    "hub.hub_stud_washer",
+    "bearing.hub_dowel"
+   ],
+   "load": {
+    "case": "wind series of analysis/loads x 1.35, weights of the drawn parts x 1.1",
+    "source": "analysis/loads",
+    "values": {
+     "moment": 96440000.0,
+     "pull": 1650000.0
+    }
+   },
+   "standard": "EN 1993-1-8 tension and friction (0.3); category 50",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 1.142,
+   "limit": "fatigue, share of the stress for 25 years",
+   "result": "72 M64 on r 1.64 m: 1650 kN each, preload 1876; life 13.2 years",
+   "verdict": "fails",
+   "numbers": {
+    "moment": 96440000.0,
+    "pull": 1650000.0,
+    "life": 13.17,
+    "phi": 0.04789,
+    "tension_util": 0.8551,
+    "slip_util": 0.5296,
+    "fatigue_util": 1.142
+   },
+   "part_kinds": 4,
+   "pieces": 224
+  },
+  {
+   "id": "main_shaft",
+   "title": "Main shaft under the front bearing",
+   "where": "shaft",
+   "parts": [
+    "bearing.main_shaft"
+   ],
+   "load": {
+    "case": "wind series of analysis/loads x 1.35, weights of the drawn parts x 1.1; 25 years of turning under them",
+    "source": "analysis/loads",
+    "values": {
+     "moment": 101500000.0
+    }
+   },
+   "standard": "stress per newton of bearing force from finite elements (analysis/shaft); curve C1 in air of DNV-RP-C203 for a machined skin and, beside it, a forging curve from memory; design factor 1",
+   "calculation": "analysis/strength/line.py, analysis/shaft/fatigue.py",
+   "utilisation": 2.014,
+   "limit": "fatigue, share of the stress for 25 years",
+   "result": "largest swing 223 MPa; life 1.7 years on the plate curve, 6.74e+03 on the forging curve",
+   "verdict": "fails",
+   "numbers": {
+    "life": 1.674,
+    "life_forging": 6737.0,
+    "life_EN125": 0.958,
+    "static_util": 0.3313,
+    "bending": 76310000.0,
+    "moment": 101500000.0,
+    "weight_front": 28660000.0,
+    "weight_rear": -22320000.0
+   },
+   "part_kinds": 1,
+   "pieces": 1
+  },
+  {
+   "id": "front_bearing",
+   "title": "Front main bearing",
+   "where": "main bearings",
+   "parts": [
+    "bearing.carb_*"
+   ],
+   "load": {
+    "case": "25 years of turning under wind and the drawn weights",
+    "source": "analysis/loads",
+    "values": {
+     "pressure": 3074000000.0
+    }
+   },
+   "standard": "ISO 281 basic life of the rollers drawn; pressure 4 GPa, ISO 76 (constants from memory)",
+   "calculation": "analysis/strength/line.py, analysis/bearings/bearings.py",
+   "utilisation": 2.74,
+   "limit": "rating needed over rating drawn",
+   "result": "life 0.87 years of 25, rating 39 MN, needed 107",
+   "verdict": "fails",
+   "numbers": {
+    "life": 0.868,
+    "highest": 72980000.0,
+    "pressure": 3074000000.0,
+    "pressure_util": 0.5905
+   },
+   "part_kinds": 7,
+   "pieces": 268
+  },
+  {
+   "id": "rear_bearing",
+   "title": "Rear main bearing, takes the thrust",
+   "where": "main bearings",
+   "parts": [
+    "bearing.srb_*"
+   ],
+   "load": {
+    "case": "25 years of turning under wind and the drawn weights",
+    "source": "analysis/loads",
+    "values": {
+     "pressure": 3370000000.0
+    }
+   },
+   "standard": "ISO 281 basic life of the rollers drawn; pressure 4 GPa, ISO 76 (constants from memory)",
+   "calculation": "analysis/strength/line.py, analysis/bearings/bearings.py",
+   "utilisation": 2.971,
+   "limit": "rating needed over rating drawn",
+   "result": "life 0.66 years of 25, rating 34 MN, needed 102",
+   "verdict": "fails",
+   "numbers": {
+    "life": 0.6631,
+    "highest": 66250000.0,
+    "pressure": 3370000000.0,
+    "pressure_util": 0.7097
+   },
+   "part_kinds": 7,
+   "pieces": 325
+  },
+  {
+   "id": "bearing_clamp",
+   "title": "End cover, its bolts, sleeves and spacers that clamp the outer rings",
+   "where": "main bearings to shaft",
+   "parts": [
+    "bearing.shaft_end_cover*",
+    "bearing.end_cover_bolt",
+    "bearing.end_cover_key*",
+    "bearing.front_sleeve",
+    "bearing.outer_spacer"
+   ],
+   "load": {
+    "case": "thrust of the rotor x 1.35 and weight along the tilted shaft",
+    "source": "analysis/loads",
+    "values": {
+     "thrust": 4260000.0
+    }
+   },
+   "standard": "EN 1993-1-8: bolts keep the stack shut",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 0.263,
+   "limit": "opening of the stack",
+   "result": "72 M24 hold 17.8 MN against 4.3 MN",
+   "verdict": "holds",
+   "numbers": {
+    "thrust": 4260000.0
+   },
+   "part_kinds": 4,
+   "pieces": 75
+  },
+  {
+   "id": "inner_clamp",
+   "title": "Lock ring, spacers and backing ring that hold the inner rings on the nose",
+   "where": "main bearings to nose",
+   "parts": [
+    "bearing.inner_locknut*",
+    "bearing.locknut_screw",
+    "bearing.inner_spacer",
+    "bearing.inner_backing",
+    "bearing.spacer_joint*"
+   ],
+   "load": {
+    "case": "thrust against the wind in the hardest stop x 1.1 (the lock ring); thrust with the wind x 1.35 (the backing ring)",
+    "source": "analysis/strength/stops.json, analysis/loads",
+    "values": {}
+   },
+   "standard": "bearing of the lock ring in its groove, 80 % of the round, against 220/1.1 MPa",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 0.077,
+   "limit": "pressure in the groove",
+   "result": "1.7 MN backwards on a 20 mm deep groove (depth assumed)",
+   "verdict": "holds",
+   "numbers": {
+    "groove": 15440000.0,
+    "backing": 6706000.0
+   },
+   "part_kinds": 7,
+   "pieces": 70
+  },
+  {
+   "id": "nose",
+   "title": "Nose that carries both bearings",
+   "where": "nose",
+   "parts": [
+    "bearing.nose"
+   ],
+   "load": {
+    "case": "wind series of analysis/loads x 1.35, weights of the drawn parts x 1.1 on the section behind the rear bearing",
+    "source": "analysis/loads",
+    "values": {
+     "moment": 113900000.0
+    }
+   },
+   "standard": "bending and shear of the measured ring, EN-GJS-400-18-LT 220 MPa over 1.1 (from memory); fatigue: 25 years standing still under the wind",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 2.026,
+   "limit": "fatigue, share of the stress for 25 years",
+   "result": "348 MPa at s = 6.72 m",
+   "verdict": "fails",
+   "numbers": {
+    "stress": 348100000.0,
+    "moment": 113900000.0,
+    "W": 0.3311,
+    "yield_util": 1.741,
+    "fatigue_util": 2.026,
+    "wall_needed": 0.2026
+   },
+   "simplified": "fatigue of turned cast iron after the GL guideline 2010, from memory",
+   "part_kinds": 1,
+   "pieces": 1
+  },
+  {
+   "id": "nose_bolts",
+   "title": "Studs of the nose on the bedplate",
+   "where": "nose to bedplate",
+   "parts": [
+    "bearing.nose_bolt",
+    "bearing.nose_nut",
+    "bearing.nose_washer",
+    "yaw.nose_flange_gusset"
+   ],
+   "load": {
+    "case": "wind series of analysis/loads x 1.35, weights of the drawn parts x 1.1, with the stator",
+    "source": "analysis/loads",
+    "values": {
+     "moment": 118800000.0,
+     "pull": 1993000.0
+    }
+   },
+   "standard": "EN 1993-1-8 tension, friction 0.3; category 50",
+   "calculation": "analysis/strength/line.py",
+   "utilisation": 1.363,
+   "limit": "tension",
+   "result": "84 M56 on r 1.43 m: 1993 kN each, preload 1421; life 75.6 years",
+   "verdict": "fails",
+   "numbers": {
+    "moment": 118800000.0,
+    "pull": 1993000.0,
+    "life": 75.64,
+    "phi": 0.04474,
+    "tension_util": 1.363,
+    "slip_util": 0.7643,
+    "fatigue_util": 0.7892
+   },
+   "part_kinds": 4,
+   "pieces": 280
+  },
+  {
+   "id": "bedplate",
+   "title": "Bedplate casting with its doors and windows",
+   "where": "bedplate",
+   "parts": [
+    "yaw.bedplate",
+    "yaw.bedplate_rib*",
+    "yaw.bedplate_door_rim",
+    "yaw.window_rim",
+    "yaw.flank_rib*",
+    "yaw.belly_rib*",
+    "yaw.foot_gusset"
+   ],
+   "load": {
+    "case": "wind series of analysis/loads x 1.35, weights of the drawn parts x 1.1, with stator and torque",
+    "source": "analysis/loads",
+    "values": {}
+   },
+   "standard": "finite elements (analysis/strength/fe_castings.py, CalculiX, solid from the drawing), EN-GJS-400-18-LT, material factor 1.1",
+   "calculation": "analysis/strength/line.py, analysis/strength/castings.py",
+   "utilisation": 21.698,
+   "limit": "von Mises stress away from the held faces",
+   "result": "4340 MPa in dlc12_U22_s3",
+   "verdict": "fails",
+   "numbers": {
+    "stress": 4340000000.0,
+    "yield_util": 21.7,
+    "fatigue_util": 20.0,
+    "at": [
+     -0.84,
+     -2.64,
+     1.56
+    ],
+    "fatigue_at": [
+     -0.84,
+     2.64,
+     1.57
+    ],
+    "loads": [
+     -169000.0,
+     0.0,
+     -11000000.0,
+     26700000.0,
+     -71100000.0,
+     78200000.0
+    ]
+   },
+   "simplified": "52047 nodes; fatigue of cast iron as cast after the GL guideline 2010, from memory",
+   "part_kinds": 9,
+   "pieces": 56
+  },
+  {
+   "id": "yaw_foot_bolts",
+   "title": "Bolts of the bedplate foot into the yaw ring",
+   "where": "bedplate to yaw bearing",
+   "parts": [
+    "yaw.foot_bolt*",
+    "yaw.foot_washer*",
+    "yaw.foot_dowel*"
+   ],
+   "load": {
+    "case": "moments of the three blades and the thrust x 1.35, drawn weights x 1.1, sway of the head x 1.35, all at their largest together",
+    "source": "analysis/loads, analysis/strength/top_motion.json",
+    "values": {
+     "moment": 180900000.0,
+     "pull": 840100.0,
+     "yawing": 84300000.0
+    }
+   },
+   "standard": "EN 1993-1-8 tension and friction (0.3), fatigue category 50 with the share of VDI 2230 (from memory)",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.812,
+   "limit": "friction",
+   "result": "132 M48 on r 2.95 m: 840 kN each, preload 1029; life 3.59e+03 years",
+   "verdict": "holds",
+   "numbers": {
+    "moment": 180900000.0,
+    "yawing": 84300000.0,
+    "pull": 840100.0,
+    "tension_util": 0.7937,
+    "slip_util": 0.8115,
+    "fatigue_util": 0.3637,
+    "life": 3587.0,
+    "phi": 0.05001
+   },
+   "part_kinds": 7,
+   "pieces": 402
+  },
+  {
+   "id": "yaw_ring_bolts",
+   "title": "Bolts of the yaw ring into the tower top",
+   "where": "yaw bearing to tower",
+   "parts": [
+    "yaw.yaw_ring_bolt*",
+    "yaw.yaw_ring_washer*",
+    "tower.tower_top_flange"
+   ],
+   "load": {
+    "case": "moments of the three blades and the thrust x 1.35, drawn weights x 1.1, sway of the head x 1.35, all at their largest together",
+    "source": "analysis/loads, analysis/strength/top_motion.json",
+    "values": {
+     "moment": 180900000.0,
+     "pull": 706000.0,
+     "yawing": 84300000.0
+    }
+   },
+   "standard": "EN 1993-1-8 tension and friction (0.3), fatigue category 50 with the share of VDI 2230 (from memory)",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.693,
+   "limit": "friction",
+   "result": "144 M48 on r 3.19 m: 706 kN each, preload 1029; life 7.7e+03 years",
+   "verdict": "holds",
+   "numbers": {
+    "moment": 180900000.0,
+    "yawing": 84300000.0,
+    "pull": 706000.0,
+    "tension_util": 0.667,
+    "slip_util": 0.6932,
+    "fatigue_util": 0.3122,
+    "life": 7705.0,
+    "phi": 0.05063
+   },
+   "part_kinds": 5,
+   "pieces": 289
+  },
+  {
+   "id": "yaw_balls",
+   "title": "Yaw bearing: balls and raceways",
+   "where": "yaw bearing",
+   "parts": [
+    "yaw.yaw_ball_?*",
+    "yaw.yaw_ring_fixed",
+    "yaw.yaw_ring_moving",
+    "-yaw.yaw_ball_spacer*"
+   ],
+   "load": {
+    "case": "moments of the three blades and the thrust x 1.35, drawn weights x 1.1, sway of the head x 1.35, all at their largest together",
+    "source": "analysis/loads, analysis/strength/top_motion.json",
+    "values": {}
+   },
+   "standard": "Hertz pressure 4.2 GPa, ISO 76, scaled from the pitch ball with the same groove (from memory)",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 1.022,
+   "limit": "pressure on the worst ball",
+   "result": "579 of 567 kN on one of 320 balls of 90 mm",
+   "verdict": "fails",
+   "numbers": {
+    "ball": 579200.0,
+    "balls": 320.0,
+    "most": 566700.0
+   },
+   "simplified": "both rows share evenly, rings rigid",
+   "part_kinds": 6,
+   "pieces": 322
+  },
+  {
+   "id": "yaw_brakes",
+   "title": "Yaw brakes: calipers, pistons, linings, disc",
+   "where": "yaw brakes",
+   "parts": [
+    "yaw.caliper_upper*",
+    "yaw.caliper_lower*",
+    "yaw.caliper_bridge",
+    "yaw.caliper_bridge_lifted",
+    "yaw.caliper_piston",
+    "yaw.caliper_piston_lifted",
+    "yaw.caliper_pad*",
+    "yaw.caliper_lining*",
+    "yaw.yaw_brake_disc"
+   ],
+   "load": {
+    "case": "largest yawing moment of the rotor x 1.35 at 160 bar (assumed), friction 0.4, with the drives holding as much as their teeth bear",
+    "source": "analysis/loads",
+    "values": {
+     "moment": 84300000.0
+    }
+   },
+   "standard": "friction by hand",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 2.167,
+   "limit": "holding the nacelle",
+   "result": "84 MN m against 19 of 18 brakes, 0.5 bearing, 19 of the drives",
+   "verdict": "fails",
+   "numbers": {
+    "brakes": 18930000.0,
+    "drives": 19430000.0,
+    "moment": 84300000.0,
+    "each": 1052000.0,
+    "brakes_needed": 62.0
+   },
+   "part_kinds": 13,
+   "pieces": 307
+  },
+  {
+   "id": "yaw_gear",
+   "title": "Yaw gear: teeth of ring and pinions",
+   "where": "yaw drives",
+   "parts": [
+    "yaw.yaw_gear_tooth*",
+    "yaw.yaw_pinion*"
+   ],
+   "load": {
+    "case": "what the brakes and the bearing leave of the largest yawing moment, shared by the drives; 1.35",
+    "source": "analysis/loads",
+    "values": {
+     "force": 1937000.0
+    }
+   },
+   "standard": "bending of a tooth, ISO 6336 simplified: YF YS 2.9, uneven share 1.3, 430 MPa over 1.1 (from memory)",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 3.337,
+   "limit": "bending of a tooth",
+   "result": "1937 of 581 kN on each of 10 pinions, module 28",
+   "verdict": "fails",
+   "numbers": {
+    "force": 1937000.0,
+    "most": 580700.0,
+    "teeth": 239.0
+   },
+   "part_kinds": 4,
+   "pieces": 249
+  },
+  {
+   "id": "yaw_drive_shaft",
+   "title": "Yaw drives: output shaft, flange bolts, drive ring",
+   "where": "yaw drives",
+   "parts": [
+    "yaw.drive_output_shaft",
+    "yaw.drive_flange_bolt*",
+    "yaw.drive_nose",
+    "yaw.drive_pinion_nut",
+    "yaw.drive_eccentric_bush"
+   ],
+   "load": {
+    "case": "pinion force at the strength of its teeth",
+    "source": "analysis/strength (yaw gear)",
+    "values": {}
+   },
+   "standard": "shaft in bending and torsion, 42CrMo4 650 MPa over 1.1; EN 1993-1-8 for the bolts",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.455,
+   "limit": "shear of the flange bolts",
+   "result": "581 kN at the pinion",
+   "verdict": "holds",
+   "numbers": {
+    "shaft_util": 0.4332,
+    "bolt_util": 0.4546
+   },
+   "simplified": "bearing seat taken as 0.8 of the largest diameter, arm 170 mm",
+   "part_kinds": 6,
+   "pieces": 200
+  },
+  {
+   "id": "yaw_brake_mount",
+   "title": "Carrier ring of the yaw brakes and its bolts",
+   "where": "yaw brakes to bedplate",
+   "parts": [
+    "yaw.caliper_carrier",
+    "yaw.carrier_bolt*",
+    "yaw.carrier_gusset*",
+    "yaw.caliper_bolt*",
+    "yaw.caliper_bridge_bolt*"
+   ],
+   "load": {
+    "case": "all brakes at full pressure",
+    "source": "160 bar, assumed",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8 friction and shear",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.598,
+   "limit": "pull on the bridge bolts",
+   "result": "54 M30 on r 2.85 m carry 123 kN each",
+   "verdict": "holds",
+   "numbers": {
+    "carrier": 123100.0,
+    "caliper": 67550.0,
+    "bridge": 152000.0,
+    "carrier_util": 0.5487
+   },
+   "simplified": "bridge screws taken as M24",
+   "part_kinds": 11,
+   "pieces": 469
+  },
+  {
+   "id": "poles",
+   "title": "Magnet poles: base plates, keeper bars, pole bolts",
+   "where": "magnets to rim",
+   "parts": [
+    "genrotor.pole_bolt",
+    "genrotor.pole_bolt_x",
+    "genrotor.pole_bolt_washer*",
+    "genrotor.pole_base_plate*",
+    "genrotor.keeper_bar",
+    "genrotor.keeper_screw",
+    "genrotor.pole_cover*",
+    "genrotor.pole_end_stop*",
+    "genrotor.magnet_block*"
+   ],
+   "load": {
+    "case": "mean pull of the air gap on every pole x 1.35 and its share of the torque; the pull of magnet on rim is not counted",
+    "source": "analysis/generator (pull_mean, magnetics)",
+    "values": {
+     "pull": 49740.0,
+     "shear": 10210.0
+    }
+   },
+   "standard": "EN 1993-1-8",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.301,
+   "limit": "pull and shear of a pole bolt",
+   "result": "50 kN pull and 10 kN shear on each of 516 M20",
+   "verdict": "holds",
+   "numbers": {
+    "pull": 49740.0,
+    "shear": 10210.0
+   },
+   "simplified": "bolts carry evenly; 400 plates",
+   "part_kinds": 19,
+   "pieces": 10232,
+   "not_covered": "WITHDRAWN: the sum spread the load over 516 bolts, but 228 of 400 modules have none; new sum by hand in crew/checks/rotor_screws.py. Before:"
+  },
+  {
+   "id": "rim",
+   "title": "Rim of the generator rotor with rings, fins and end flange",
+   "where": "rim",
+   "parts": [
+    "genrotor.rim_segment",
+    "genrotor.rim_end_flange",
+    "genrotor.rim_ring*",
+    "genrotor.rim_fin*",
+    "genrotor.drum_rib*",
+    "genrotor.belt_front*",
+    "genrotor.rim_joint_flange",
+    "genrotor.rim_flange_gusset"
+   ],
+   "load": {
+    "case": "pull of the magnets against the stiffness of the drum",
+    "source": "analysis/generator/pull.py, stiff_drum.py",
+    "values": {}
+   },
+   "standard": "magnetic negative stiffness over stiffness of the steel by finite elements; must stay below 1",
+   "calculation": "analysis/strength/turning_line.py, analysis/generator/stiff_drum.py",
+   "utilisation": 0.503,
+   "limit": "stiffness against the pull",
+   "result": "the magnets take 37% of the stiffness",
+   "verdict": "holds",
+   "numbers": {
+    "ratio": 0.3725
+   },
+   "part_kinds": 24,
+   "pieces": 1173
+  },
+  {
+   "id": "rim_bolts",
+   "title": "Bolts from rim to front disc",
+   "where": "rim to disc",
+   "parts": [
+    "genrotor.disc_rim_screw",
+    "genrotor.front_flange_bolt",
+    "genrotor.front_flange_nut",
+    "genrotor.front_flange_washer",
+    "genrotor.front_flange_rim",
+    "genrotor.front_flange_box"
+   ],
+   "load": {
+    "case": "largest generator torque in the runs x 1.35",
+    "source": "analysis/loads",
+    "values": {
+     "torque": 26710000.0
+    }
+   },
+   "standard": "friction 0.3, EN 1993-1-8, both circles together",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.243,
+   "limit": "friction",
+   "result": "26.7 of 110 MN m on 120 M24 and 144 M30",
+   "verdict": "holds",
+   "numbers": {
+    "torque": 26710000.0,
+    "holds": 109800000.0
+   },
+   "part_kinds": 6,
+   "pieces": 698
+  },
+  {
+   "id": "rim_joint",
+   "title": "Bolts of the joint between the rim segments",
+   "where": "rim",
+   "parts": [
+    "genrotor.rim_joint_bolt",
+    "genrotor.rim_joint_nut",
+    "genrotor.rim_joint_washer"
+   ],
+   "load": {
+    "case": "hoop pull from the magnets if the ring were cut there, and half a segment of torque; x 1.35",
+    "source": "analysis/generator",
+    "values": {
+     "shear": 82600.0
+    }
+   },
+   "standard": "EN 1993-1-8 friction and tension",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.876,
+   "limit": "friction",
+   "result": "83 kN on each of 14 M30 of a joint",
+   "verdict": "holds",
+   "numbers": {
+    "shear": 82600.0,
+    "joints": 8.0
+   },
+   "simplified": "the magnets press the joints shut, they pull inwards",
+   "part_kinds": 3,
+   "pieces": 448
+  },
+  {
+   "id": "gen_disc",
+   "title": "Front disc and box of the generator rotor",
+   "where": "disc",
+   "parts": [
+    "genrotor.disc_plate",
+    "genrotor.disc_ring",
+    "genrotor.box_*",
+    "genrotor.disc_stiffener*",
+    "genrotor.skin_stiffener*",
+    "genrotor.manhole_tube*",
+    "genrotor.web_weld",
+    "genrotor.*_weld"
+   ],
+   "load": {
+    "case": "largest generator torque in the runs x 1.35; weight of the drum behind the disc turning",
+    "source": "analysis/loads",
+    "values": {
+     "shear": 10470000.0
+    }
+   },
+   "standard": "shear of the plate at the stud circle; plate bending by the overhang shared by two plates 0.5 m apart",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.243,
+   "limit": "fatigue of the disc welds, share of the stress",
+   "result": "19 MPa; weight swings +-4 MPa every turn",
+   "verdict": "holds",
+   "numbers": {
+    "shear": 10470000.0,
+    "bend": 4051000.0
+   },
+   "simplified": "1e8 turns under the weight: category 71 over 1.25, taken over 1.7 more for so many turns (assumed)",
+   "part_kinds": 28,
+   "pieces": 2475
+  },
+  {
+   "id": "disc_studs",
+   "title": "Studs of the generator disc on the main shaft",
+   "where": "disc to shaft",
+   "parts": [
+    "genrotor.disc_stud",
+    "genrotor.disc_stud_x",
+    "genrotor.disc_stud_nut*",
+    "genrotor.disc_stud_washer*",
+    "genrotor.disc_dowel"
+   ],
+   "load": {
+    "case": "largest generator torque in the runs x 1.35; weight of the generator rotor",
+    "source": "analysis/loads",
+    "values": {
+     "torque": 26710000.0,
+     "pull": 23110.0
+    }
+   },
+   "standard": "friction 0.3 and tension, EN 1993-1-8",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.593,
+   "limit": "friction",
+   "result": "26.7 of 45 MN m on 96 M48",
+   "verdict": "holds",
+   "numbers": {
+    "torque": 26710000.0,
+    "holds": 45050000.0,
+    "pull": 23110.0
+   },
+   "part_kinds": 7,
+   "pieces": 296
+  },
+  {
+   "id": "stator_core",
+   "title": "Stator segments on the drum: key bars, key bolts, tie rods, pressure plates",
+   "where": "stator core to frame",
+   "parts": [
+    "stator.lam_packet*",
+    "stator.key_bar*",
+    "stator.key_bolt*",
+    "stator.tie_rod*",
+    "stator.pressure_plate*",
+    "stator.pressure_finger*",
+    "stator.segment_shim*"
+   ],
+   "load": {
+    "case": "largest generator torque in the runs x 1.35",
+    "source": "analysis/loads",
+    "values": {
+     "pull": 41190.0,
+     "shear": 17070.0
+    }
+   },
+   "standard": "shear of the key bolts, EN 1993-1-8",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.532,
+   "limit": "shear and pull of the key bolts",
+   "result": "17 kN shear and 41 kN pull on each of 624 M16",
+   "verdict": "holds",
+   "numbers": {
+    "shear": 17070.0,
+    "pull": 41190.0,
+    "bolts_needed": 333.0
+   },
+   "simplified": "the magnets outside pull the core outwards, off the drum, and only these bolts hold it; the hoop of the laminations is not counted",
+   "part_kinds": 17,
+   "pieces": 2688
+  },
+  {
+   "id": "stator_frame",
+   "title": "Stator disc, drum, ribs and hub tube",
+   "where": "stator frame",
+   "parts": [
+    "stator.stator_disc",
+    "stator.stator_drum*",
+    "stator.stator_rib*",
+    "stator.stator_hub_tube",
+    "stator.drum_hoop",
+    "stator.frame_weld",
+    "stator.disc_weld",
+    "stator.rib_weld"
+   ],
+   "load": {
+    "case": "largest generator torque in the runs x 1.35; weight of the stator",
+    "source": "analysis/loads",
+    "values": {
+     "shear": 18610000.0
+    }
+   },
+   "standard": "shear at the bolt circle and bending by the overhang",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.101,
+   "limit": "yielding at the hub tube",
+   "result": "33 MPa in the 80 mm disc",
+   "verdict": "holds",
+   "numbers": {
+    "shear": 18610000.0,
+    "bend": 5821000.0
+   },
+   "part_kinds": 10,
+   "pieces": 152
+  },
+  {
+   "id": "stator_bolts",
+   "title": "Bolts of the stator on the nose flange",
+   "where": "stator to nose",
+   "parts": [
+    "stator.flange_bolt",
+    "stator.jacking_screw"
+   ],
+   "load": {
+    "case": "largest generator torque in the runs x 1.35 and weight of the stator",
+    "source": "analysis/loads",
+    "values": {
+     "torque": 26710000.0,
+     "pull": 72740.0
+    }
+   },
+   "standard": "friction 0.3 and tension, EN 1993-1-8; no dowels are drawn",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 1.547,
+   "limit": "friction",
+   "result": "27.0 of 17.5 MN m on 72 M42",
+   "verdict": "fails",
+   "numbers": {
+    "torque": 26710000.0,
+    "holds": 17480000.0,
+    "pull": 72740.0,
+    "bolts_needed": 112.0,
+    "size_needed": "M56"
+   },
+   "part_kinds": 2,
+   "pieces": 168
+  },
+  {
+   "id": "rotor_brake",
+   "title": "Rotor brake: calipers, their feet and bolts, disc",
+   "where": "brake",
+   "parts": [
+    "stator.caliper_body",
+    "stator.caliper_cheek",
+    "stator.caliper_foot_bolt",
+    "stator.caliper_piston",
+    "stator.caliper_bolt",
+    "stator.caliper_plate",
+    "stator.brake_pad*",
+    "stator.pad_keeper",
+    "genrotor.brake_disc_*",
+    "genrotor.brake_joint_*"
+   ],
+   "load": {
+    "case": "all calipers at 160 bar (assumed), friction 0.4",
+    "source": "own hydraulics",
+    "values": {
+     "torque": 11400000.0
+    }
+   },
+   "standard": "EN 1993-1-8; the brake holds the parked rotor, it does not stop it",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 0.291,
+   "limit": "shear of the foot bolts",
+   "result": "10 calipers of 228 kN hold 11.4 MN m, 58% of rated torque",
+   "verdict": "holds",
+   "numbers": {
+    "each": 228000.0,
+    "torque": 11400000.0,
+    "foot": 28510.0
+   },
+   "part_kinds": 17,
+   "pieces": 720
+  },
+  {
+   "id": "rotor_lock",
+   "title": "Rotor lock pins, their housings and bushings",
+   "where": "rotor lock",
+   "parts": [
+    "stator.lock_pin",
+    "stator.lock_bushing",
+    "stator.lock_housing",
+    "genrotor.lock_bushing"
+   ],
+   "load": {
+    "case": "one blade mounted level, two still missing, x 1.1, and 15 % for wind",
+    "source": "weight of the drawn blade",
+    "values": {
+     "force": 2689000.0
+    }
+   },
+   "standard": "pin in shear and bending, 42CrMo4 900 MPa, EN 1993-1-8 3.13",
+   "calculation": "analysis/strength/turning_line.py",
+   "utilisation": 1.691,
+   "limit": "shear and bending of a pin",
+   "result": "2.69 MN on each of 2 pins of 120 mm",
+   "verdict": "fails",
+   "numbers": {
+    "force": 2689000.0,
+    "shear_util": 0.5534,
+    "bend_util": 1.598,
+    "diameter_needed": 0.1516
+   },
+   "part_kinds": 4,
+   "pieces": 56
+  },
+  {
+   "id": "transformer",
+   "title": "Transformer: skid, rubber mounts",
+   "where": "machines on the deck",
+   "parts": [
+    "electrical.tank_skid",
+    "electrical.skid_mount",
+    "electrical.skid_mount_plate",
+    "electrical.tank",
+    "electrical.tank_stiffener",
+    "electrical.core_foot",
+    "electrical.core_frame",
+    "electrical.tie_rod",
+    "electrical.yoke_bolt",
+    "electrical.core_band"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 26750.0,
+     "side": 68380.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.778,
+   "limit": "tipping, no bolt is drawn",
+   "result": "26747 kg pushed with 68.4 kN; needs 4 M16 8.8",
+   "verdict": "holds",
+   "numbers": {
+    "mass": 26750.0,
+    "side": 68380.0,
+    "slide_util": 0.7239,
+    "tip_util": 0.7781,
+    "bolts_needed": 4.0
+   },
+   "part_kinds": 10,
+   "pieces": 80
+  },
+  {
+   "id": "converters",
+   "title": "Converter cabinets on their bases",
+   "where": "machines on the deck",
+   "parts": [
+    "electrical.conv_base",
+    "electrical.conv_frame",
+    "electrical.choke_shelf",
+    "electrical.choke_clamp",
+    "electrical.choke_bolt",
+    "electrical.capacitor_shelf"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 632.2,
+     "side": 1616.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 1.448,
+   "limit": "sliding, no bolt is drawn",
+   "result": "632 kg pushed with 1.6 kN; needs 4 M16 8.8",
+   "verdict": "fails",
+   "numbers": {
+    "mass": 632.2,
+    "side": 1616.0,
+    "slide_util": 1.448,
+    "tip_util": 0.7628,
+    "bolts_needed": 4.0
+   },
+   "part_kinds": 6,
+   "pieces": 144
+  },
+  {
+   "id": "switchgear",
+   "title": "Switchgear 66 kV on its base frames",
+   "where": "machines on the deck",
+   "parts": [
+    "electrical.gis_base_frame",
+    "electrical.gis_foot",
+    "electrical.gis_base",
+    "electrical.gis_frame",
+    "electrical.deck_rail_gis"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 602.8,
+     "side": 1541.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 1.448,
+   "limit": "sliding, no bolt is drawn",
+   "result": "603 kg pushed with 1.5 kN; needs 4 M16 8.8",
+   "verdict": "fails",
+   "numbers": {
+    "mass": 602.8,
+    "side": 1541.0,
+    "slide_util": 1.448,
+    "tip_util": 0.6073,
+    "bolts_needed": 4.0
+   },
+   "part_kinds": 5,
+   "pieces": 83
+  },
+  {
+   "id": "control_cabinets",
+   "title": "Control and distribution cabinets, battery racks",
+   "where": "machines on the deck",
+   "parts": [
+    "electrical.ctrl_base",
+    "electrical.ctrl_frame",
+    "electrical.dist_base",
+    "electrical.dist_frame",
+    "electrical.battery_rack",
+    "electrical.battery_shelf",
+    "electrical.deck_rail_ctrl"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 431.7,
+     "side": 1104.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 1.448,
+   "limit": "sliding, no bolt is drawn",
+   "result": "432 kg pushed with 1.1 kN; needs 4 M16 8.8",
+   "verdict": "fails",
+   "numbers": {
+    "mass": 431.7,
+    "side": 1104.0,
+    "slide_util": 1.448,
+    "tip_util": 0.9268,
+    "bolts_needed": 4.0
+   },
+   "part_kinds": 7,
+   "pieces": 82
+  },
+  {
+   "id": "aux_transformer",
+   "title": "Auxiliary transformer on its mounts",
+   "where": "machines on the deck",
+   "parts": [
+    "electrical.aux_mount",
+    "electrical.aux_clamp",
+    "electrical.aux_bolt",
+    "electrical.deck_rail_aux"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 793.4,
+     "side": 2028.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.724,
+   "limit": "sliding, no bolt is drawn",
+   "result": "793 kg pushed with 2.0 kN; needs 4 M16 8.8",
+   "verdict": "holds",
+   "numbers": {
+    "mass": 793.4,
+    "side": 2028.0,
+    "slide_util": 0.7239,
+    "tip_util": 0.5549,
+    "bolts_needed": 4.0
+   },
+   "part_kinds": 4,
+   "pieces": 32
+  },
+  {
+   "id": "pump_skid",
+   "title": "Cooling pump skids on their mounts",
+   "where": "machines on the deck",
+   "parts": [
+    "cooling.skid_side_channel",
+    "cooling.skid_cross_channel",
+    "cooling.skid_mount*",
+    "cooling.pump_base_plate",
+    "cooling.pump_base_bolt",
+    "cooling.pump_foot_bolt",
+    "cooling.pump_motor_bolt",
+    "cooling.skid_post",
+    "cooling.skid_beam_*",
+    "cooling.skid_tank_shelf",
+    "cooling.exchanger_foot",
+    "cooling.exchanger_column",
+    "cooling.exchanger_carry_bar",
+    "cooling.exchanger_tie_bolt",
+    "cooling.exchanger_frame_plate",
+    "cooling.exchanger_pressure_plate"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 4103.0,
+     "side": 10490.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.007,
+   "limit": "bolts of the feet",
+   "result": "4103 kg, 10 kN sideways on 48 M12",
+   "verdict": "holds",
+   "numbers": {
+    "mass": 4103.0,
+    "side": 10490.0,
+    "uplift": 0.0
+   },
+   "part_kinds": 22,
+   "pieces": 226
+  },
+  {
+   "id": "fire_bottles",
+   "title": "Rack of the fire bottles",
+   "where": "machines on the deck",
+   "parts": [
+    "cooling.fire_rack_*",
+    "cooling.fire_strap*"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 975.0,
+     "side": 2493.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 1.448,
+   "limit": "sliding, no bolt is drawn",
+   "result": "975 kg pushed with 2.5 kN; needs 4 M16 8.8",
+   "verdict": "fails",
+   "numbers": {
+    "mass": 975.0,
+    "side": 2493.0,
+    "slide_util": 1.448,
+    "tip_util": 0.6986,
+    "bolts_needed": 4.0
+   },
+   "part_kinds": 8,
+   "pieces": 70
+  },
+  {
+   "id": "dryer",
+   "title": "Air dryer on its plinth",
+   "where": "machines on the deck",
+   "parts": [
+    "cooling.dry_plinth",
+    "cooling.dry_post",
+    "cooling.dry_beam_*"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 1110.0,
+     "side": 2839.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 1.448,
+   "limit": "sliding, no bolt is drawn",
+   "result": "1110 kg pushed with 2.8 kN; needs 4 M16 8.8",
+   "verdict": "fails",
+   "numbers": {
+    "mass": 1110.0,
+    "side": 2839.0,
+    "slide_util": 1.448,
+    "tip_util": 0.5209,
+    "bolts_needed": 4.0
+   },
+   "part_kinds": 4,
+   "pieces": 18
+  },
+  {
+   "id": "yaw_hydraulics",
+   "title": "Hydraulic unit of the brakes on its tray",
+   "where": "machines on the deck",
+   "parts": [
+    "yaw.hpu_tray_foot",
+    "yaw.hpu_tank_leg",
+    "yaw.hpu_accumulator_rack",
+    "yaw.hpu_accumulator_base",
+    "yaw.hpu_accumulator_strap",
+    "yaw.hpu_bell_housing"
+   ],
+   "load": {
+    "case": "acceleration of the nacelle: the larger of extreme turbulence x 1.35 and the hardest stop x 1.1, with a tenth more for height",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 801.7,
+     "side": 2050.0
+    }
+   },
+   "standard": "sliding with friction 0.2 (rubber 0.4) and tipping, weight x 0.9; EN 1993-1-8 for bolts",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 1.448,
+   "limit": "sliding, no bolt is drawn",
+   "result": "802 kg pushed with 2.0 kN; needs 4 M16 8.8",
+   "verdict": "fails",
+   "numbers": {
+    "mass": 801.7,
+    "side": 2050.0,
+    "slide_util": 1.448,
+    "tip_util": 0.2964,
+    "bolts_needed": 4.0
+   },
+   "part_kinds": 6,
+   "pieces": 17
+  },
+  {
+   "id": "main_girders",
+   "title": "Main girders of the nacelle floor, with splices and cross beams",
+   "where": "main frame",
+   "parts": [
+    "yaw.girder_*",
+    "yaw.cross_beam*"
+   ],
+   "load": {
+    "case": "drawn weights of deck, machines, cooling and cover x 1.35, people and goods 2 kN/m2 x 1.5, sway",
+    "source": "weights of the parts, analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "moment": 4638000.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory); bending of both girders at the bracket, splice bolts by friction",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 2.137,
+   "limit": "friction of the splice bolts",
+   "result": "121 MPa at the bracket; 159 t on the frame",
+   "verdict": "fails",
+   "numbers": {
+    "stress": 120800000.0,
+    "moment": 4638000.0,
+    "splice_util": 2.137,
+    "splice_at": 1.9,
+    "splice_moment": 1622000.0,
+    "bolts_needed": 26.0
+   },
+   "simplified": "lower flange of the splice alone, one friction face",
+   "part_kinds": 16,
+   "pieces": 310
+  },
+  {
+   "id": "frame_brackets",
+   "title": "Brackets that carry the girders on the foot of the bedplate",
+   "where": "main frame to bedplate",
+   "parts": [
+    "yaw.frame_bracket"
+   ],
+   "load": {
+    "case": "drawn weights of deck, machines, cooling and cover x 1.35, people and goods 2 kN/m2 x 1.5, sway",
+    "source": "weights of the parts, analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "side": 101700.0,
+     "reaction": 1736000.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory); the pair of brackets of a girder as a couple, bending of the 40 mm plate and its weld",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 1.512,
+   "limit": "bending of a bracket both ways",
+   "result": "1736 kN down and 102 kN fore and aft on the worst of 4 plates of 40 mm",
+   "verdict": "fails",
+   "numbers": {
+    "reaction": 1736000.0,
+    "side": 101700.0,
+    "bend": 242200000.0,
+    "sideways": 279400000.0,
+    "thickness_needed": 0.055
+   },
+   "simplified": "each plate stands alone fore and aft: no plate ties a pair together",
+   "part_kinds": 1,
+   "pieces": 4
+  },
+  {
+   "id": "drive_ring_support",
+   "title": "Ring plate and gussets under the brackets of the main girders",
+   "where": "main frame to bedplate",
+   "parts": [
+    "yaw.yaw_drive_ring",
+    "yaw.drive_ring_gusset*"
+   ],
+   "load": {
+    "case": "drawn weights of deck, machines, cooling and cover x 1.35, people and goods 2 kN/m2 x 1.5, sway",
+    "source": "weights of the parts, analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "reaction": 1736000.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory); ring as a cantilever from the bedplate foot, 0.7 m wide, with the gussets in that width",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 4.903,
+   "limit": "bending beside the bedplate foot",
+   "result": "1736 kN on an arm of 0.29 m: 1593 MPa",
+   "verdict": "fails",
+   "numbers": {
+    "stress": 1593000000.0,
+    "gussets_in_width": 0.4333,
+    "reaction": 1736000.0
+   },
+   "part_kinds": 3,
+   "pieces": 15
+  },
+  {
+   "id": "outriggers",
+   "title": "Outriggers and cantilevers that carry floor edge, cover and deck columns",
+   "where": "main frame",
+   "parts": [
+    "yaw.outrigger_*",
+    "yaw.front_cantilever",
+    "yaw.front_beam",
+    "yaw.front_joist",
+    "yaw.cover_mount_seat_*"
+   ],
+   "load": {
+    "case": "cover, side machines and deck columns by weight x 1.35, wind on the cover x 1.35",
+    "source": "weights of the parts; 50-year gust",
+    "values": {
+     "load": 132800.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.199,
+   "limit": "pull on the end bolts",
+   "result": "133 kN on each of 14",
+   "verdict": "holds",
+   "numbers": {
+    "load": 132800.0,
+    "bend_util": 0.1142,
+    "bolt_util": 0.1992
+   },
+   "part_kinds": 38,
+   "pieces": 278
+  },
+  {
+   "id": "nacelle_floor",
+   "title": "Nacelle floor: joists, edge beam, rim, plates",
+   "where": "main frame",
+   "parts": [
+    "yaw.floor_joist*",
+    "yaw.floor_edge_beam",
+    "yaw.floor_rim",
+    "yaw.rim_post*",
+    "deck.floor_plate*",
+    "deck.floor_grating",
+    "deck.floor_grating_?",
+    "deck.floor_support*"
+   ],
+   "load": {
+    "case": "5 kN/m2 x 1.5 (assumed for a work floor)",
+    "source": "EN 1991-1-1, from memory",
+    "values": {}
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.165,
+   "limit": "bending of a joist",
+   "result": "joist of 2.19 m, 3.4 kN m",
+   "verdict": "holds",
+   "numbers": {
+    "joist_util": 0.1646,
+    "grating_util": 0.09314
+   },
+   "simplified": "spacing 0.75 m",
+   "part_kinds": 30,
+   "pieces": 412
+  },
+  {
+   "id": "upper_deck",
+   "title": "Upper deck: beams, joists, gratings, seats",
+   "where": "deck",
+   "parts": [
+    "deck.deck_edge_beam",
+    "deck.deck_outer_beam*",
+    "deck.deck_cross_beam*",
+    "deck.deck_joist*",
+    "deck.deck_splice*",
+    "deck.deck_bolt",
+    "deck.deck_nut",
+    "deck.deck_fin_plate*",
+    "deck.deck_stiffener",
+    "deck.floor_grating_upper*",
+    "deck.floor_plate_upper*",
+    "deck.deck_seat*"
+   ],
+   "load": {
+    "case": "5 kN/m2 x 1.5 (its own sign says 500 kg/m2) and the switchgear x 1.35",
+    "source": "sign on the drawing, weights of the parts",
+    "values": {}
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.223,
+   "limit": "bending of a joist",
+   "result": "span 2.20 m between columns",
+   "verdict": "holds",
+   "numbers": {
+    "beam_util": 0.06917,
+    "joist_util": 0.2234
+   },
+   "part_kinds": 24,
+   "pieces": 506
+  },
+  {
+   "id": "deck_columns",
+   "title": "Columns of the upper deck and their feet",
+   "where": "deck",
+   "parts": [
+    "deck.deck_column*",
+    "deck.column_foot"
+   ],
+   "load": {
+    "case": "drawn weights of deck, machines, cooling and cover x 1.35, people and goods 2 kN/m2 x 1.5, sway; sway sideways, columns stiff at both ends",
+    "source": "analysis/strength/top_motion.json, stops.json",
+    "values": {
+     "mass": 19380.0,
+     "side": 5671.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory), buckling curve c",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.881,
+   "limit": "buckling with sway",
+   "result": "61 kN down and 5.7 kN sideways on each of 10",
+   "verdict": "holds",
+   "numbers": {
+    "mass": 19380.0,
+    "down": 60670.0,
+    "side": 5671.0,
+    "bend_util": 0.5023
+   },
+   "simplified": "no bracing is drawn; if the deck leans on casting or cover this is on the safe side",
+   "part_kinds": 3,
+   "pieces": 40
+  },
+  {
+   "id": "crane_beam",
+   "title": "Runway of the 5 t crane, hangers, splice, end stops",
+   "where": "crane",
+   "parts": [
+    "deck.crane_beam",
+    "deck.crane_hanger*",
+    "deck.crane_splice*",
+    "deck.crane_stiffener",
+    "deck.crane_rail",
+    "deck.crane_end_stop",
+    "deck.crane_buffer*"
+   ],
+   "load": {
+    "case": "5000 kg and the hoist, x 1.35, dynamic 1.25",
+    "source": "sign on the drawing",
+    "values": {
+     "load": 100700.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory); EN 13001 left out",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.626,
+   "limit": "lower flange under a wheel",
+   "result": "6084 kg on spans of 6.2 m and 1.4 m overhang",
+   "verdict": "holds",
+   "numbers": {
+    "load": 100700.0,
+    "bend_util": 0.1608,
+    "bolt_util": 0.07629,
+    "flange_util": 0.6263
+   },
+   "part_kinds": 12,
+   "pieces": 137
+  },
+  {
+   "id": "crane_portals",
+   "title": "Portals of the crane: beams, posts, ties, braces, feet and corbels",
+   "where": "crane to main frame",
+   "parts": [
+    "deck.portal_*",
+    "yaw.portal_corbel*",
+    "deck.tie_plate",
+    "deck.brace_gusset"
+   ],
+   "load": {
+    "case": "5000 kg x 1.35 x 1.25 on one portal, a tenth of it sideways; or no load and the sway",
+    "source": "sign on the drawing, analysis/strength/top_motion.json, stops.json",
+    "values": {}
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.242,
+   "limit": "buckling of a post",
+   "result": "98 kN on one portal, 5.2 kN sideways at a post",
+   "verdict": "holds",
+   "numbers": {
+    "beam_util": 0.2296,
+    "post_util": 0.2416,
+    "foot_util": 0.179,
+    "sway": 5213.0
+   },
+   "part_kinds": 17,
+   "pieces": 240,
+   "not_covered": "covers buckling of a post only; portal bolts and foot bolts are not covered."
+  },
+  {
+   "id": "crane_hoist",
+   "title": "Hoist of the crane: rope, hook block, pins, trolley",
+   "where": "crane",
+   "parts": [
+    "deck.hoist_rope*",
+    "deck.hoist_drum",
+    "deck.hoist_end_plate",
+    "deck.hoist_cross_*",
+    "deck.hoist_bar_nut",
+    "deck.hoist_sheave_strap",
+    "deck.rope_sheave",
+    "deck.sheave_pin",
+    "deck.wedge_socket",
+    "deck.hook_*",
+    "deck.crane_hook_",
+    "deck.trolley_*",
+    "deck.hoist_flange"
+   ],
+   "load": {
+    "case": "5000 kg",
+    "source": "sign on the drawing",
+    "values": {}
+   },
+   "standard": "rope 1960 MPa with fill 0.6 and factor 4.5 after FEM 1.001 M5 (from memory); pins in shear and bending",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.543,
+   "limit": "axle of a trolley wheel",
+   "result": "rope 14 mm in 4 falls",
+   "verdict": "holds",
+   "numbers": {
+    "rope_util": 0.366,
+    "axle_util": 0.5435,
+    "pin_util": 0.1052
+   },
+   "part_kinds": 29,
+   "pieces": 84
+  },
+  {
+   "id": "winch",
+   "title": "Service winch 2 t: rope, sheave arm, bolts, hook",
+   "where": "crane",
+   "parts": [
+    "deck.winch_*",
+    "deck.rope_roller*"
+   ],
+   "load": {
+    "case": "2000 kg x 1.35 x 1.25",
+    "source": "sign on the drawing",
+    "values": {}
+   },
+   "standard": "rope factor 5; arm in bending; EN 1993-1-8",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 1.384,
+   "limit": "bending of the arm",
+   "result": "rope 13 mm, single fall over the sheave",
+   "verdict": "fails",
+   "numbers": {
+    "rope_util": 0.7551,
+    "arm_util": 1.384,
+    "bolt_util": 0.03501
+   },
+   "simplified": "rope pulls down and back on the sheave, 0.59 m from the bolts",
+   "part_kinds": 33,
+   "pieces": 182
+  },
+  {
+   "id": "chain_hoist",
+   "title": "Chain hoist 500 kg and its trolley",
+   "where": "crane; transition piece",
+   "parts": [
+    "deck.chain_*",
+    "deck.hoist_chain",
+    "transition.hoist_beam",
+    "transition.hoist_hanger",
+    "transition.hoist_trolley",
+    "transition.hoist_wheel",
+    "transition.hoist_body",
+    "transition.hoist_end_cap",
+    "transition.hoist_chain",
+    "transition.hoist_hook"
+   ],
+   "load": {
+    "case": "500 kg x 1.35 x 1.25",
+    "source": "drawing",
+    "values": {}
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.645,
+   "limit": "the beam in the transition piece tilting sideways",
+   "result": "span 6.64 m, 15.4 of 23.9 kN m",
+   "verdict": "holds",
+   "numbers": {
+    "bend_util": 0.1845
+   },
+   "part_kinds": 21,
+   "pieces": 247
+  },
+  {
+   "id": "cover_mounts",
+   "title": "Mounts of the nacelle cover",
+   "where": "cover to main frame",
+   "parts": [
+    "cover.mount_*",
+    "cover.lift_mount_*",
+    "cover.*front_ring*",
+    "cover.tower_opening_rim"
+   ],
+   "load": {
+    "case": "gust of 70 m/s on the side of the cover, pressure and suction 1.3, x 1.35",
+    "source": "IEC 61400-1 50-year gust, from memory",
+    "values": {
+     "wind": 685000.0
+    }
+   },
+   "standard": "EN 1993-1-8; rubber 1.5 MPa in shear",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.372,
+   "limit": "rubber in shear and pressure",
+   "result": "685 kN of wind on 34 mounts, 32 kN on the worst",
+   "verdict": "holds",
+   "numbers": {
+    "wind": 685000.0,
+    "each": 32240.0,
+    "rubber_util": 0.3718,
+    "bolt_util": 0.2228
+   },
+   "simplified": "the worst mount takes 1.6 of the mean",
+   "part_kinds": 27,
+   "pieces": 1014,
+   "not_covered": "covers the rubber only; fork bolts, foot bolts and foot studs are not covered."
+  },
+  {
+   "id": "cover_panels",
+   "title": "Panels, ribs and joints of the nacelle cover",
+   "where": "cover",
+   "parts": [
+    "cover.*panel_outer_skin*",
+    "cover.*panel_core*",
+    "cover.*panel_inner_skin*",
+    "cover.*rib_top_hat*",
+    "cover.*stringer*",
+    "cover.*rib_end_plate",
+    "cover.*rib_end_bolt",
+    "cover.*joint_flange*",
+    "cover.*panel_bolt",
+    "cover.*main_joint_bolt",
+    "cover.*rear_outer_skin*",
+    "cover.*rear_core*",
+    "cover.*rear_inner_skin*",
+    "cover.*rear_flange*",
+    "cover.*rear_bolt"
+   ],
+   "load": {
+    "case": "gust of 70 m/s, suction 1.8 at an edge, x 1.35; or two people, 1.5 kN",
+    "source": "IEC 61400-1, EN 1991-1-4, from memory",
+    "values": {
+     "pressure": 7442.0
+    }
+   },
+   "standard": "sandwich plate between ribs; glass laminate 200 MPa over 2.2, foam 0.8 MPa over 1.5 in shear (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.223,
+   "limit": "foam in shear",
+   "result": "ribs 1.15 m apart, skins 6.8 mm on 29 mm foam",
+   "verdict": "holds",
+   "numbers": {
+    "skin_util": 0.05509,
+    "foam_util": 0.2235,
+    "pressure": 7442.0
+   },
+   "part_kinds": 61,
+   "pieces": 5166
+  },
+  {
+   "id": "rear_frame",
+   "title": "Steel frame behind the rear wall of the cover",
+   "where": "cover to main frame",
+   "parts": [
+    "cover.*rear_frame_*"
+   ],
+   "load": {
+    "case": "gust of 70 m/s, suction 0.8 on the rear wall, x 1.35",
+    "source": "IEC 61400-1, EN 1991-1-4, from memory",
+    "values": {
+     "moment": 43160.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 3.724,
+   "limit": "bending of a post",
+   "result": "posts 80 x 80 over 7.8 m, 1.73 m apart: 43 kN m",
+   "verdict": "fails",
+   "numbers": {
+    "moment": 43160.0,
+    "W": 3.265e-05,
+    "W_needed": 0.0001216
+   },
+   "simplified": "floor and shell give no support in between",
+   "part_kinds": 10,
+   "pieces": 93
+  },
+  {
+   "id": "heli_platform",
+   "title": "Helicopter hoist platform: trusses, columns, beams, gratings",
+   "where": "roof",
+   "parts": [
+    "cover.lift_hoist_truss_*",
+    "cover.*hoist_gusset*",
+    "cover.lift_hoist_column*",
+    "cover.ustar_hoist_column*",
+    "cover.hoist_column_foot",
+    "cover.lift_hoist_beam_*",
+    "cover.lift_hoist_edge",
+    "cover.lift_hoist_grating",
+    "cover.lift_grating_clip"
+   ],
+   "load": {
+    "case": "5 kN/m2 on the platform x 1.5 and its weight x 1.35 (assumed; people and a dropped load)",
+    "source": "EN 1991-1-1 by hand",
+    "values": {
+     "load": 453200.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 2.125,
+   "limit": "buckling of a column",
+   "result": "453 kN on 48 m2 reaching 5.5 m past the columns",
+   "verdict": "fails",
+   "numbers": {
+    "load": 453200.0,
+    "chord_util": 0.706,
+    "column_util": 2.125,
+    "beam_util": 1.683,
+    "W_needed": 0.0001794
+   },
+   "simplified": "the brace under the truss is not counted",
+   "part_kinds": 17,
+   "pieces": 746
+  },
+  {
+   "id": "cooler_portal",
+   "title": "Portal of the roof coolers: legs, beam, posts, bolts",
+   "where": "roof to main frame",
+   "parts": [
+    "cooling.cooler_leg*",
+    "cooling.cooler_beam_*",
+    "cooling.cooler_post",
+    "cooling.cooler_post_foot*",
+    "cooling.cooler_post_cap",
+    "cooling.cooler_post_gusset",
+    "cooling.cooler_post_bolt",
+    "cooling.cooler_rail",
+    "cooling.cooler_cleat*",
+    "cooling.cooler_stay_*",
+    "cooling.cooler_turnbuckle",
+    "cooling.cooler_lug",
+    "cooling.cooler_pad",
+    "cooling.cooler_tie_rod",
+    "cooling.cooler_side_frame"
+   ],
+   "load": {
+    "case": "gust of 70 m/s square on the coolers, drag 1.2, x 1.35",
+    "source": "IEC 61400-1 50-year gust, from memory",
+    "values": {
+     "wind": 128700.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory); legs stand free, the roof gives no hold",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 5.335,
+   "limit": "bending of a leg",
+   "result": "129 kN of wind, 646 kN m in each of 2 legs, 72 in each of 5 posts",
+   "verdict": "fails",
+   "numbers": {
+    "wind": 128700.0,
+    "leg_moment": 645900.0,
+    "post_moment": 72060.0,
+    "leg_util": 5.335,
+    "post_util": 0.8298,
+    "bolt_util": 1.241,
+    "leg_W_needed": 0.00182,
+    "post_W_needed": 0.000203
+   },
+   "part_kinds": 30,
+   "pieces": 636
+  },
+  {
+   "id": "roof_masts",
+   "title": "Masts for wind sensors, lights and lightning",
+   "where": "roof",
+   "parts": [
+    "cover.*mast_tube",
+    "cover.*mast_foot*",
+    "cover.*mast_stay",
+    "cover.lift_lightning_mast*",
+    "cover.lift_radome_post",
+    "cover.lift_radome_bolt"
+   ],
+   "load": {
+    "case": "gust of 70 m/s, drag 1.2, x 1.35",
+    "source": "IEC 61400-1, from memory",
+    "values": {
+     "moment": 8129.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.387,
+   "limit": "bending at the foot",
+   "result": "tube 114 mm, 8.1 kN m, stays not counted",
+   "verdict": "holds",
+   "numbers": {
+    "moment": 8129.0
+   },
+   "part_kinds": 12,
+   "pieces": 58
+  },
+  {
+   "id": "cover_lifting",
+   "title": "Lifting lugs of the cover halves",
+   "where": "cover in assembly",
+   "parts": [
+    "cover.*lifting_lug",
+    "cover.*lifting_plate",
+    "cover.*lifting_bolt",
+    "cover.*lifting_backing",
+    "cover.*lifting_shackle",
+    "cover.*lifting_doubler"
+   ],
+   "load": {
+    "case": "roof half hung on four lugs, two of them carrying, x 1.35 x 1.25",
+    "source": "weights of the parts",
+    "values": {
+     "load": 330000.0
+    }
+   },
+   "standard": "tear-out and pressure of the lug, EN 1993-1-8 3.13",
+   "calculation": "analysis/strength/nacelle_line.py",
+   "utilisation": 0.958,
+   "limit": "tear-out of the eye",
+   "result": "34.7 t, 330 kN on a lug of 24 mm",
+   "verdict": "holds",
+   "numbers": {
+    "load": 330000.0,
+    "bolts": 0.2923
+   },
+   "simplified": "35 mm of steel beyond the hole, assumed from the drawing",
+   "part_kinds": 18,
+   "pieces": 150
+  },
+  {
+   "id": "tower_wall",
+   "title": "Tower wall",
+   "where": "tower",
+   "parts": [
+    "tower.tower_shell*",
+    "tower.tower_weld_long*"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {}
+   },
+   "standard": "EN 1993-1-6 meridional buckling, class B, S355, material factor 1.1 (formula from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 1.445,
+   "limit": "buckling of the shell",
+   "result": "280 of 193 MPa at 120 m in the gust with the grid lost (U24_loss_5.25s); 0.85 at 107 m in extreme turbulence",
+   "verdict": "fails",
+   "numbers": {
+    "stress": 279500000.0,
+    "z": 119.9,
+    "thickness": 0.02081,
+    "normal_util": 0.8521,
+    "normal_z": 107.2,
+    "thickness_needed": 0.02643
+   },
+   "part_kinds": 12,
+   "pieces": 150
+  },
+  {
+   "id": "tp_wall",
+   "title": "Wall of the transition piece",
+   "where": "transition piece",
+   "parts": [
+    "transition.transition_piece_can_*"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {}
+   },
+   "standard": "EN 1993-1-6 meridional buckling, class B, S355, material factor 1.1 (formula from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 0.879,
+   "limit": "buckling of the shell",
+   "result": "194 of 221 MPa at 12 m in the gust with the grid lost (U24_loss_5.25s); 0.70 at 6 m in extreme turbulence",
+   "verdict": "holds",
+   "numbers": {
+    "stress": 194200000.0,
+    "z": 11.5,
+    "thickness": 0.04106,
+    "normal_util": 0.7019,
+    "normal_z": 5.5,
+    "thickness_needed": 0.04106
+   },
+   "part_kinds": 4,
+   "pieces": 4
+  },
+  {
+   "id": "pile_wall",
+   "title": "Pile wall down to the sea bed",
+   "where": "pile",
+   "parts": [
+    "transition.pile_can_*",
+    "transition.seam_weld_*"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {}
+   },
+   "standard": "EN 1993-1-6 meridional buckling, class B, S355, material factor 1.1 (formula from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": null,
+   "limit": "",
+   "result": "could not be computed: FileNotFoundError: [Errno 2] No such file or directory: 'BUILD/mod/transition/closed/girth_weld_inner_1.npz'",
+   "verdict": "not computed",
+   "numbers": {},
+   "part_kinds": 36,
+   "pieces": 80
+  },
+  {
+   "id": "tower_welds",
+   "title": "Ring welds of the tower",
+   "where": "tower",
+   "parts": [
+    "tower.tower_weld_outside*",
+    "tower.tower_weld_inside*"
+   ],
+   "load": {
+    "case": "25 years of tower bending",
+    "source": "analysis/loads",
+    "values": {}
+   },
+   "standard": "curve D in air of DNV-RP-C203 as printed in open papers (strathprints 90630, 92837), design factor 3",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 1.131,
+   "limit": "fatigue, share of the stress for 25 years",
+   "result": "life 15 years with factor 3, at 104 m",
+   "verdict": "fails",
+   "numbers": {
+    "life": 15.03,
+    "z": 104.0,
+    "thickness": 0.02723,
+    "others": {
+     "15.6": 22.1,
+     "41.6": 32.3,
+     "67.6": 28.1,
+     "90.0": 20.2,
+     "104.0": 15.0
+    }
+   },
+   "part_kinds": 8,
+   "pieces": 108
+  },
+  {
+   "id": "tower_door",
+   "title": "Door opening and its frame",
+   "where": "tower",
+   "parts": [
+    "tower.door_frame",
+    "tower.door_weld"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1; 25 years of tower bending",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {}
+   },
+   "standard": "nominal stress of the wall x 1.15 for the lost buckling strength (as EN 1993-1-6 / DIBt give for framed doors, from memory); fatigue: hot spot 1.8 x nominal at the frame, curve D",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 2.057,
+   "limit": "fatigue at the frame, share of the stress for 25 years",
+   "result": "life 1.7 years with factor 3 if the door faces the wind; the frame replaces 38% of the steel cut out",
+   "verdict": "fails",
+   "numbers": {
+    "life": 1.714,
+    "static_util": 1.214,
+    "replaced": 0.3788
+   },
+   "simplified": "factors 1.15 and 1.8 are assumed, no finite elements of the door",
+   "part_kinds": 2,
+   "pieces": 2
+  },
+  {
+   "id": "tower_flange_15",
+   "title": "Ring flange at 15 m and its studs",
+   "where": "tower to transition piece",
+   "parts": [
+    "tower.tower_stud_0",
+    "tower.tower_stud_0_front",
+    "tower.tower_nut_0_*",
+    "tower.tower_washer_0_*",
+    "tower.tower_flange_0_*",
+    "tower.tower_flange_shim_0*",
+    "transition.tp_flange_head"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {
+     "pull": 994100.0
+    }
+   },
+   "standard": "Schmidt and Neuper for L-flanges, EN 1993-1-8 stud 10.9, prestress 0.7 fub; fatigue EN 1993-1-9 category 50 with size factor (formulas from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 1.095,
+   "limit": "tension of the stud",
+   "result": "200 M72: stud 2728 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 917 years",
+   "verdict": "fails",
+   "numbers": {
+    "pull": 994100.0,
+    "stud": 2728000.0,
+    "opens": 639200.0,
+    "a": 0.1801,
+    "b": 0.1736,
+    "life": 917.0,
+    "studs": 200.0,
+    "tension_util": 1.095,
+    "prying_util": 0.9483,
+    "fatigue_util": 0.4661
+   },
+   "part_kinds": 8,
+   "pieces": 1014
+  },
+  {
+   "id": "tower_flange_41",
+   "title": "Ring flange at 41 m and its studs",
+   "where": "tower",
+   "parts": [
+    "tower.tower_stud_1",
+    "tower.tower_stud_1_front",
+    "tower.tower_nut_1_*",
+    "tower.tower_washer_1_*",
+    "tower.tower_flange_1_*",
+    "tower.tower_flange_shim_1*"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {
+     "pull": 922600.0
+    }
+   },
+   "standard": "Schmidt and Neuper for L-flanges, EN 1993-1-8 stud 10.9, prestress 0.7 fub; fatigue EN 1993-1-9 category 50 with size factor (formulas from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 1.045,
+   "limit": "tension of the stud",
+   "result": "180 M72: stud 2603 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 1.6e+03 years",
+   "verdict": "fails",
+   "numbers": {
+    "pull": 922600.0,
+    "stud": 2603000.0,
+    "opens": 824200.0,
+    "a": 0.1858,
+    "b": 0.1459,
+    "life": 1602.0,
+    "studs": 180.0,
+    "tension_util": 1.045,
+    "prying_util": 0.7857,
+    "fatigue_util": 0.4162
+   },
+   "part_kinds": 8,
+   "pieces": 914
+  },
+  {
+   "id": "tower_flange_67",
+   "title": "Ring flange at 67 m and its studs",
+   "where": "tower",
+   "parts": [
+    "tower.tower_stud_2",
+    "tower.tower_stud_2_front",
+    "tower.tower_nut_2_*",
+    "tower.tower_washer_2_*",
+    "tower.tower_flange_2_*",
+    "tower.tower_flange_shim_2*"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {
+     "pull": 889100.0
+    }
+   },
+   "standard": "Schmidt and Neuper for L-flanges, EN 1993-1-8 stud 10.9, prestress 0.7 fub; fatigue EN 1993-1-9 category 50 with size factor (formulas from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 1.086,
+   "limit": "tension of the stud",
+   "result": "168 M64: stud 2096 of 1930 kN in the gust with the grid lost (U24_loss_5.25s); life 812 years",
+   "verdict": "fails",
+   "numbers": {
+    "pull": 889100.0,
+    "stud": 2096000.0,
+    "opens": 687400.0,
+    "a": 0.1645,
+    "b": 0.1203,
+    "life": 812.5,
+    "studs": 168.0,
+    "tension_util": 1.086,
+    "prying_util": 0.9421,
+    "fatigue_util": 0.4762
+   },
+   "part_kinds": 8,
+   "pieces": 854
+  },
+  {
+   "id": "tower_flange_106",
+   "title": "Ring flange at 106 m and its studs",
+   "where": "tower",
+   "parts": [
+    "tower.tower_stud_3",
+    "tower.tower_stud_3_front",
+    "tower.tower_nut_3_*",
+    "tower.tower_washer_3_*",
+    "tower.tower_flange_3_*",
+    "tower.tower_flange_shim_3*"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {
+     "pull": 816600.0
+    }
+   },
+   "standard": "Schmidt and Neuper for L-flanges, EN 1993-1-8 stud 10.9, prestress 0.7 fub; fatigue EN 1993-1-9 category 50 with size factor (formulas from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 1.214,
+   "limit": "tension of the stud",
+   "result": "144 M56: stud 1775 of 1462 kN in the gust with the grid lost (U24_loss_5.25s); life 295 years",
+   "verdict": "fails",
+   "numbers": {
+    "pull": 816600.0,
+    "stud": 1775000.0,
+    "opens": 459700.0,
+    "a": 0.1468,
+    "b": 0.1206,
+    "life": 294.9,
+    "studs": 144.0,
+    "tension_util": 1.214,
+    "prying_util": 1.214,
+    "fatigue_util": 0.5863
+   },
+   "part_kinds": 14,
+   "pieces": 734
+  },
+  {
+   "id": "tp_flange",
+   "title": "Studs between transition piece and pile",
+   "where": "transition piece to pile",
+   "parts": [
+    "transition.tp_stud*",
+    "transition.tp_nut_*",
+    "transition.tp_washer*",
+    "transition.tp_flange_foot",
+    "transition.pile_flange"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {
+     "pull": 1006000.0
+    }
+   },
+   "standard": "Schmidt and Neuper for L-flanges, EN 1993-1-8 stud 10.9, prestress 0.7 fub; fatigue EN 1993-1-9 category 50 with size factor (formulas from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 1.096,
+   "limit": "tension of the stud",
+   "result": "208 M72: stud 2730 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 754 years",
+   "verdict": "fails",
+   "numbers": {
+    "pull": 1006000.0,
+    "stud": 2730000.0,
+    "opens": 651100.0,
+    "a": 0.1774,
+    "b": 0.1687,
+    "life": 753.5,
+    "studs": 208.0,
+    "tension_util": 1.096,
+    "prying_util": 0.9521,
+    "fatigue_util": 0.4847
+   },
+   "part_kinds": 10,
+   "pieces": 1042
+  },
+  {
+   "id": "pile_weld",
+   "title": "Ring weld of the pile at the sea bed",
+   "where": "pile in the sea bed",
+   "parts": [
+    "transition.girth_weld_*"
+   ],
+   "load": {
+    "case": "25 years of bending at the sea bed, wind and waves",
+    "source": "analysis/loads",
+    "values": {}
+   },
+   "standard": "curve D in sea water with anodes, DNV-RP-C203 as printed in open papers (strathprints 90630 tables 2 to 7, 92837 table 1), design factor 3",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": 1.541,
+   "limit": "fatigue, share of the stress for 25 years",
+   "result": "life 3 years with factor 3; ground flush 13; plate for 25 years 97 mm as welded, 65 mm ground flush",
+   "verdict": "fails",
+   "numbers": {
+    "life": 2.974,
+    "thickness": 0.05534,
+    "life_effective_thickness": 3.681,
+    "life_ground": 12.77,
+    "life_bare": 0.9339,
+    "life_factor_1": 8.922,
+    "need_welded": 0.097,
+    "need_ground": 0.065,
+    "biggest_swing": 98700000.0
+   },
+   "part_kinds": 14,
+   "pieces": 26
+  },
+  {
+   "id": "pile_soil",
+   "title": "Pile held by the ground, sideways and down",
+   "where": "pile in the sea bed",
+   "parts": [
+    "transition.pile_can_*"
+   ],
+   "load": {
+    "case": "largest moment of extreme turbulence x 1.35 and of the gust with the grid lost x 1.1, weight of the drawn head x 1.1",
+    "source": "analysis/support (series, ring_moment.json), analysis/strength/stops.json",
+    "values": {}
+   },
+   "standard": "sideways: beam on springs of the published soil (analysis/support), tilt 0.5 degrees; down: shaft friction of dense sand after API, 0.37 of the overburden and 115 kPa at most (from memory)",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": null,
+   "limit": "",
+   "result": "could not be computed: FileNotFoundError: [Errno 2] No such file or directory: 'BUILD/mod/transition/closed/girth_weld_inner_1.npz'",
+   "verdict": "not computed",
+   "numbers": {},
+   "part_kinds": 29,
+   "pieces": 29
+  },
+  {
+   "id": "tower_top",
+   "title": "Top flange of the tower with the wall below it",
+   "where": "tower",
+   "parts": [
+    "tower.tower_top_flange"
+   ],
+   "load": {
+    "case": "wind series of analysis/loads x 1.35, weight of the drawn head x 1.1, sway of the head",
+    "source": "analysis/loads",
+    "values": {}
+   },
+   "standard": "finite elements of the last 10 m, loads on the flange face; S355; category 71 for the weld under the flange, assumed",
+   "calculation": "analysis/strength/standing_line.py",
+   "utilisation": null,
+   "limit": "",
+   "result": "could not be computed: FileNotFoundError: [Errno 2] No such file or directory: './analysis/strength/fe_towertop.json'",
+   "verdict": "not computed",
+   "numbers": {},
+   "part_kinds": 1,
+   "pieces": 1
+  },
+  {
+   "id": "boat_landing",
+   "title": "Boat landing: fender tubes, stubs, flanges and their bolts",
+   "where": "outside: vessel",
+   "parts": [
+    "transition.fender_tube_*",
+    "transition.fender_top_bend",
+    "transition.fender_foot_cone",
+    "transition.fender_girth_weld",
+    "transition.stub_wall_half",
+    "transition.stub_fender_half",
+    "transition.stub_sleeve",
+    "transition.stub_flange*",
+    "transition.stub_pad",
+    "transition.stub_rib",
+    "transition.stub_weld",
+    "transition.sleeve_weld",
+    "transition.fender_rub_*"
+   ],
+   "load": {
+    "case": "service vessel of about 100 t pushing 350 kN on one fender (assumed) x 1.35, friction 0.5 up or down",
+    "source": "assumed; practice of crew vessels, from memory",
+    "values": {
+     "force": 472500.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 0.61,
+   "limit": "pull on a flange bolt",
+   "result": "473 kN between stubs 4.0 m apart",
+   "verdict": "holds",
+   "numbers": {
+    "force": 472500.0,
+    "tube_util": 0.3602,
+    "stub_util": 0.3027,
+    "bolt_util": 0.6099
+   },
+   "simplified": "waves on the landing are not counted; the wall of the pile under the pads is not counted",
+   "part_kinds": 23,
+   "pieces": 244
+  },
+  {
+   "id": "ext_platform",
+   "title": "Outside platform: beams, braces, rim, gratings",
+   "where": "outside",
+   "parts": [
+    "transition.platform_*",
+    "transition.beam_*",
+    "transition.knee_brace",
+    "transition.brace_*",
+    "transition.chord_cleat*",
+    "transition.inner_ledge",
+    "transition.grating_*",
+    "transition.rim_splice*",
+    "transition.laydown_*"
+   ],
+   "load": {
+    "case": "5 kN/m2 x 1.5, and the 2 t load of its sign beside a beam end",
+    "source": "sign on the drawing",
+    "values": {
+     "load": 47600.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 0.139,
+   "limit": "bending of a beam",
+   "result": "48 kN on a beam of 24",
+   "verdict": "holds",
+   "numbers": {
+    "load": 47600.0,
+    "beam_util": 0.1393,
+    "brace_util": 0.06786
+   },
+   "simplified": "waves reaching the platform are not counted",
+   "part_kinds": 30,
+   "pieces": 1677
+  },
+  {
+   "id": "davit",
+   "title": "Davit crane 1 t: column, slewing ring bolts, boom, ram pin, rope",
+   "where": "outside",
+   "parts": [
+    "transition.davit_column*",
+    "transition.davit_bracket_*",
+    "transition.davit_flange_rib",
+    "transition.slew_ring_*",
+    "transition.slew_bolt",
+    "transition.davit_turntable*",
+    "transition.davit_cheek",
+    "transition.davit_post_web",
+    "transition.davit_boom*",
+    "transition.davit_sheave*",
+    "transition.davit_cylinder",
+    "transition.davit_piston_rod",
+    "transition.davit_rod_*",
+    "transition.davit_ram_pin",
+    "transition.davit_winch_*",
+    "transition.davit_rope*",
+    "transition.davit_hook*",
+    "transition.davit_tie_strap",
+    "transition.davit_column_ring",
+    "transition.davit_kick_ring",
+    "transition.davit_stop"
+   ],
+   "load": {
+    "case": "1000 kg at 3 m, offshore factor 2.0 (vessel moving), x 1.35",
+    "source": "sign on the drawing; factor from EN 13852-1, from memory",
+    "values": {
+     "moment": 87470.0,
+     "load": 27810.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory); rope factor 5",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 0.656,
+   "limit": "rope, factor 5",
+   "result": "28 kN at 3 m; 16 slewing bolts M20 on r 0.31 m",
+   "verdict": "holds",
+   "numbers": {
+    "load": 27810.0,
+    "moment": 87470.0,
+    "boom_util": 0.381,
+    "column_util": 0.08383,
+    "bolt_util": 0.1968,
+    "rope_util": 0.656,
+    "rod_util": 0.2636
+   },
+   "simplified": "ram arm 0.55 m, boom length beyond the ram 1.75 m, read off the drawing",
+   "part_kinds": 41,
+   "pieces": 218
+  },
+  {
+   "id": "tp_trunnions",
+   "title": "Trunnions on which the transition piece is lifted",
+   "where": "transition piece in assembly",
+   "parts": [
+    "transition.trunnion*"
+   ],
+   "load": {
+    "case": "transition piece with everything on it, three of four trunnions carrying, x 1.35 x 1.25",
+    "source": "weights of the parts",
+    "values": {}
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory); tube in bending and shear at the wall",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": null,
+   "limit": "",
+   "result": "could not be computed: FileNotFoundError: [Errno 2] No such file or directory: 'BUILD/mod/transition/closed/girth_weld_inner_1.npz'",
+   "verdict": "not computed",
+   "numbers": {},
+   "part_kinds": 3,
+   "pieces": 24
+  },
+  {
+   "id": "tp_decks",
+   "title": "Decks inside the transition piece: beams, hangers, plates",
+   "where": "transition piece",
+   "parts": [
+    "transition.deck_beam",
+    "transition.deck_ring",
+    "transition.deck_hanger*",
+    "transition.hanger_*",
+    "transition.airtight_deck_plate",
+    "transition.deck?_beam",
+    "transition.deck?_cross",
+    "transition.deck?_seat*",
+    "transition.deck?_plate",
+    "transition.deck?_edge*",
+    "transition.deck?_bracket",
+    "transition.deck?_grating*"
+   ],
+   "load": {
+    "case": "5 kN/m2 x 1.5 on work floors, switchgear by weight",
+    "source": "EN 1991-1-1, from memory",
+    "values": {}
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 0.819,
+   "limit": "bending of a deck2_beam of 9.6 m",
+   "result": "6 beams",
+   "verdict": "holds",
+   "numbers": {
+    "deck2_beam_of_9.6_m": 0.8194,
+    "deck2_beam_of_8.7_m": 0.6733,
+    "deck_beam_of_8.8_m": 0.575,
+    "deck_beam_of_7.9_m": 0.4536
+   },
+   "part_kinds": 20,
+   "pieces": 392
+  },
+  {
+   "id": "tower_floors",
+   "title": "Floors inside the tower: beams, shoes, bolts, plates",
+   "where": "tower",
+   "parts": [
+    "tower.tower_floor_beam*",
+    "tower.tower_beam_*",
+    "tower.tower_shoe_bolt*",
+    "tower.tower_tread_plate*",
+    "tower.tower_floor_tab*",
+    "tower.tower_tab_bolt*",
+    "tower.tower_opening_frame"
+   ],
+   "load": {
+    "case": "3 kN/m2 x 1.5 on the whole floor",
+    "source": "EN 50308 as read elsewhere, from memory",
+    "values": {}
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 1.599,
+   "limit": "bending of a floor beam",
+   "result": "beam of 9.7 m at 21 m carries a strip of 1.15 m",
+   "verdict": "fails",
+   "numbers": {
+    "span": 9.672,
+    "width": 1.15,
+    "W": 0.0001066,
+    "W_needed": 0.0001704,
+    "shoe": 25030.0,
+    "bolt_util": 0.2075
+   },
+   "part_kinds": 23,
+   "pieces": 2937
+  },
+  {
+   "id": "jtubes",
+   "title": "Cable tubes outside with clamps, brackets and bolts",
+   "where": "outside",
+   "parts": [
+    "transition.jtube_lower",
+    "transition.jtube_upper",
+    "transition.jtube_clamp_*",
+    "transition.jtube_bracket",
+    "transition.jtube_weld",
+    "transition.jtube_eye",
+    "transition.jtube_top_flange"
+   ],
+   "load": {
+    "case": "wave of the 50-year storm, water speed 6 m/s at the surface and 3 m/s near the bed (assumed), drag 1.1 with growth, x 1.35",
+    "source": "assumed; Morison by hand",
+    "values": {}
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 0.151,
+   "limit": "bending, free foot of 6.5 m",
+   "result": "50 kN on a clamp",
+   "verdict": "holds",
+   "numbers": {
+    "clamp": 50410.0,
+    "bolt_util": 0.09298
+   },
+   "simplified": "no slamming, no shedding of whirls",
+   "part_kinds": 9,
+   "pieces": 378
+  },
+  {
+   "id": "damper",
+   "title": "Swinging damper: rods, bracket and bolts",
+   "where": "tower",
+   "parts": [
+    "tower.damper_*"
+   ],
+   "load": {
+    "case": "weight of the plates x 1.35 and a swing against the buffers, twice its weight share (assumed)",
+    "source": "weights of the parts",
+    "values": {
+     "mass": 31570.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 1.174,
+   "limit": "bending of a rod at the bearing, 50 mm off",
+   "result": "32 t on 6 rods",
+   "verdict": "fails",
+   "numbers": {
+    "mass": 31570.0,
+    "rod_util": 0.2335,
+    "bolt_util": 0.2249,
+    "buffer": 161400.0,
+    "bend_util": 1.174
+   },
+   "part_kinds": 34,
+   "pieces": 320
+  },
+  {
+   "id": "service_lift",
+   "title": "Service lift: ropes, head beam, car frame",
+   "where": "tower: people",
+   "parts": [
+    "tower.lift_rope",
+    "tower.lift_rope_eye",
+    "tower.lift_head_*",
+    "tower.lift_post",
+    "tower.lift_frame_*",
+    "tower.lift_floor",
+    "tower.lift_catch",
+    "tower.lift_hoist_*",
+    "tower.lift_guide_*",
+    "tower.lift_shoe*",
+    "tower.lift_wire_*",
+    "tower.lift_anchor_bolt"
+   ],
+   "load": {
+    "case": "car and 240 kg, rope factor 8",
+    "source": "plate in the drawing; EN 1808, from memory",
+    "values": {
+     "mass": 730.1
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory); rope 1960 MPa, fill 0.5, loss 0.85",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 0.96,
+   "limit": "hoisting rope alone, factor 8",
+   "result": "730 kg on a rope of 10 mm",
+   "verdict": "holds",
+   "numbers": {
+    "mass": 730.1,
+    "rope_util": 0.96,
+    "beam_util": 0.2623
+   },
+   "part_kinds": 23,
+   "pieces": 388
+  },
+  {
+   "id": "sea_cables",
+   "title": "Hang-offs of the sea cables",
+   "where": "cables",
+   "parts": [
+    "transition.hangoff_*",
+    "transition.armour_wire",
+    "transition.armour_ring_*",
+    "transition.sea_cable"
+   ],
+   "load": {
+    "case": "cable hanging free from the hang-off to the sea bed, 45 kg/m in water and air, x 1.35 x 1.5 for waves (assumed)",
+    "source": "length from the parts",
+    "values": {
+     "force": 28980.0
+    }
+   },
+   "standard": "EN 1993-1-8; armour wires 340 MPa over 1.5",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 0.126,
+   "limit": "armour wires",
+   "result": "29 kN on 36 wires",
+   "verdict": "holds",
+   "numbers": {
+    "force": 28980.0,
+    "wire_util": 0.1261,
+    "bolt_util": 0.00891
+   },
+   "part_kinds": 13,
+   "pieces": 194
+  },
+  {
+   "id": "hanging_cables",
+   "title": "Hanger of the three 66 kV cables under the bedplate and their clamps",
+   "where": "cables",
+   "parts": [
+    "yaw.export_hanger*",
+    "yaw.export_collar",
+    "tower.export_stocking",
+    "tower.stocking_sling",
+    "tower.export_clamp*",
+    "tower.cable_rack_bracket",
+    "tower.cable_rack_bolt"
+   ],
+   "load": {
+    "case": "three cables of 16 kg/m hanging 26 m through the twist loop (assumed), x 1.35",
+    "source": "layout of the loop",
+    "values": {
+     "load": 23210.0,
+     "mass": 1752.0
+    }
+   },
+   "standard": "EN 1993-1-1 and -1-8, S355 (from memory)",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 0.358,
+   "limit": "bending of the plate",
+   "result": "1752 kg, 23 kN on 4 M16",
+   "verdict": "holds",
+   "numbers": {
+    "mass": 1752.0,
+    "load": 23210.0,
+    "bolt_util": 0.09624,
+    "plate_util": 0.3575
+   },
+   "part_kinds": 10,
+   "pieces": 745
+  },
+  {
+   "id": "cable_bends",
+   "title": "Bends of the power cables",
+   "where": "cables",
+   "parts": [
+    "electrical.generator_cable_*",
+    "electrical.lv_cable_*",
+    "electrical.export_cable_*"
+   ],
+   "load": {
+    "case": "smallest radius the maker allows, to the middle of the cable: 6 diameters for flexible low voltage, 12 for 66 kV fixed, 15 for sea cable",
+    "source": "usual figures, from memory",
+    "values": {}
+   },
+   "standard": "radius wanted over radius drawn",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 2.75,
+   "limit": "export_cable 110 mm at 4.4 diameters",
+   "result": "generator_cable 260 mm drawn, 540 wanted; lv_cable 280 mm drawn, 420 wanted; export_cable 480 mm drawn, 1320 wanted; sea_cable 3300 mm drawn, 2400 wanted",
+   "verdict": "fails",
+   "numbers": {
+    "generator_cable_util": 2.077,
+    "lv_cable_util": 1.5,
+    "export_cable_util": 2.75,
+    "sea_cable_util": 0.7273
+   },
+   "part_kinds": 18,
+   "pieces": 18
+  },
+  {
+   "id": "anodes",
+   "title": "Anodes against rust, cage and inside",
+   "where": "pile in the sea",
+   "parts": [
+    "transition.anode_*",
+    "transition.inner_anode*"
+   ],
+   "load": {
+    "case": "25 years of protective current for the bare steel in water and ground",
+    "source": "areas from the drawing",
+    "values": {}
+   },
+   "standard": "DNV-RP-B401: mean current 0.10 A/m2 in water (seen quoted for temperate seas), 0.02 in the ground, 2000 Ah/kg, use 0.8; constants from memory",
+   "calculation": "analysis/strength/outside_line.py",
+   "utilisation": 6.487,
+   "limit": "metal used up",
+   "result": "2.4 t drawn, 15.8 t needed: 156 bars of 101 kg",
+   "verdict": "fails",
+   "numbers": {
+    "current": 115.4,
+    "need": 15800.0,
+    "drawn": 2435.0,
+    "bars_needed": 156.0,
+    "life": 3.854,
+    "coated_need": 7095.0,
+    "inside": 1508.0,
+    "bare_from": -3.022
+   },
+   "part_kinds": 9,
+   "pieces": 214
+  },
+  {
+   "id": "rails",
+   "title": "Guard rails, posts and gates",
+   "where": "people",
+   "parts": [
+    "deck.rail_*",
+    "deck.stair_rail*",
+    "deck.gate_leaf*",
+    "transition.rail_post*",
+    "transition.rail_foot*",
+    "transition.rail_top",
+    "transition.rail_mid",
+    "transition.rest_rail_*",
+    "transition.well_post",
+    "transition.well_rail",
+    "transition.deck?_post",
+    "transition.deck?_rail",
+    "tower.tower_rail_*",
+    "tower.gallery_rail*",
+    "tower.stair_rail",
+    "bearing.nose_handrail_*",
+    "bearing.rail_standoff",
+    "stator.inner_rail",
+    "stator.inner_post",
+    "yaw.stair_rail",
+    "yaw.inner_handrail",
+    "yaw.top_platform_rail",
+    "yaw.nose_walkway_rail",
+    "yaw.nose_walkway_post",
+    "cover.*roof_rail*",
+    "cover.lift_hoist_rail_post",
+    "cover.lift_hoist_rail",
+    "cover.lift_hoist_rail_foot",
+    "cover.lift_hoist_rail_bolt",
+    "hub.hub_guard_post",
+    "hub.hub_guard_rail_*",
+    "cooling.cooler_step_stanchion*",
+    "cooling.cooler_step_rail*"
+   ],
+   "load": {
+    "case": "300 N on every metre of the top rail x 1.5",
+    "source": "ISO 14122-3, from memory",
+    "values": {}
+   },
+   "standard": "bending at the foot, S235",
+   "calculation": "analysis/strength/people_line.py",
+   "utilisation": 0.69,
+   "limit": "bending of deck.rail_post",
+   "result": "five kinds of post measured, the others are the same tubes",
+   "verdict": "holds",
+   "numbers": {
+    "transition_rail_post": 0.4155,
+    "deck_rail_post": 0.6896,
+    "tower_tower_rail_post": 0.4235,
+    "cover_lift_hoist_rail_post": 0.1479,
+    "cooling_cooler_step_stanchion": 0.3134
+   },
+   "part_kinds": 69,
+   "pieces": 2957
+  },
+  {
+   "id": "ladders",
+   "title": "Ladders: stiles, rungs, brackets, struts",
+   "where": "people",
+   "parts": [
+    "deck.ladder_*",
+    "transition.landing_ladder_*",
+    "transition.ladder_bracket*",
+    "transition.ladder_*_fouled",
+    "transition.upper_ladder_*",
+    "transition.inner_ladder_*",
+    "tower.tower_ladder_*",
+    "tower.yaw_ladder_*",
+    "yaw.nose_ladder*",
+    "transition.cage_hoop",
+    "transition.cage_flat",
+    "bearing.nose_step*",
+    "tower.tower_rest_step*",
+    "deck.cage_*",
+    "transition.cage_rivet",
+    "transition.rung_weld"
+   ],
+   "load": {
+    "case": "1.5 kN in the middle of a rung, 3 kN on a stile between brackets, x 1.5",
+    "source": "ISO 14122-4, from memory",
+    "values": {}
+   },
+   "standard": "bending, aluminium 160 MPa, steel 235 MPa",
+   "calculation": "analysis/strength/people_line.py",
+   "utilisation": 0.554,
+   "limit": "bending of deck.ladder_rung",
+   "result": "five kinds measured",
+   "verdict": "holds",
+   "numbers": {
+    "deck_ladder_rung": 0.5538,
+    "tower_tower_ladder_rung": 0.5038,
+    "transition_landing_ladder_rung": 0.2555,
+    "transition_upper_ladder_rung": 0.2337,
+    "transition_landing_ladder_stile": 0.3946
+   },
+   "part_kinds": 54,
+   "pieces": 2307
+  },
+  {
+   "id": "anchors",
+   "title": "Anchor points and fall-arrest rails for people",
+   "where": "people",
+   "parts": [
+    "cover.*anchor_plate",
+    "cover.*anchor_ring",
+    "cover.*anchor_bolt",
+    "cover.*rope_point_*",
+    "cover.lift_safety_wire*",
+    "deck.anchor_plate",
+    "deck.anchor_eye",
+    "deck.fall_*",
+    "hub.hub_wall_anchor",
+    "hub.hub_anchor*",
+    "tower.gallery_anchor*",
+    "tower.tower_fall_*",
+    "tower.fall_arrest_slider",
+    "transition.srl_*",
+    "transition.fall_wire*",
+    "transition.upper_fall_wire",
+    "transition.d_ring",
+    "transition.inner_ladder_wire",
+    "yaw.lifeline_*",
+    "stator.handhold",
+    "bearing.lift_plug",
+    "transition.grab_handle"
+   ],
+   "load": {
+    "case": "15 kN on one point (plate in the drawing says so; EN 795 asks 12), no factor more",
+    "source": "EN 795, EN 353-1, from memory",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8: pull and prying on the bolts; bending of the arm",
+   "calculation": "analysis/strength/people_line.py",
+   "utilisation": 2.889,
+   "limit": "yaw.lifeline_post",
+   "result": "pull with 1.5 for prying",
+   "verdict": "fails",
+   "numbers": {
+    "cover_lift_anchor_bolt": 0.1324,
+    "cover_lift_rope_point_bolt": 0.1924,
+    "transition_srl_arm": 0.2837,
+    "yaw_lifeline_post": 2.889
+   },
+   "part_kinds": 48,
+   "pieces": 1035
+  },
+  {
+   "id": "stairs",
+   "title": "Stairs, walkways and small platforms",
+   "where": "people",
+   "parts": [
+    "deck.stair_*",
+    "deck.landing_*",
+    "transition.rest_frame",
+    "transition.rest_brace",
+    "transition.rest_grating_*",
+    "transition.rest_*pad_*",
+    "tower.stair_*",
+    "yaw.stair_*",
+    "yaw.top_platform*",
+    "yaw.nose_walkway",
+    "yaw.nose_walkway_beam",
+    "yaw.inner_deck_*",
+    "bearing.walkway_*",
+    "stator.inner_beam*",
+    "stator.inner_grating",
+    "hub.hub_grating",
+    "hub.hub_step",
+    "hub.hub_wall_step",
+    "cooling.cooler_step_grating",
+    "cooling.cooler_arm*",
+    "electrical.bridge_*",
+    "tower.gallery_bracket*",
+    "tower.gallery_grating*",
+    "tower.gallery_collar*"
+   ],
+   "load": {
+    "case": "5 kN/m2 on stairs, 3 kN/m2 on walkways, x 1.5",
+    "source": "EN 1991-1-1, from memory",
+    "values": {}
+   },
+   "standard": "bending",
+   "calculation": "analysis/strength/people_line.py",
+   "utilisation": 2.155,
+   "limit": "bending of yaw.inner_deck_beam",
+   "result": "8 kinds measured",
+   "verdict": "fails",
+   "numbers": {
+    "deck_stair_stringer": 0.1282,
+    "stator_inner_beam": 0.3896,
+    "yaw_inner_deck_beam": 2.155,
+    "bearing_walkway_beam": 0.1799,
+    "yaw_nose_walkway_beam": 0.23,
+    "electrical_bridge_beam": 0.117,
+    "tower_gallery_bracket": 0.0085,
+    "tower_gallery_collar": 0.1155
+   },
+   "part_kinds": 78,
+   "pieces": 2107
+  },
+  {
+   "id": "blade_glued",
+   "title": "Glued on the blade: serrations, fins, edge shells",
+   "where": "blade",
+   "parts": [
+    "blade.serration*",
+    "blade.vortex_*",
+    "blade.edge_*",
+    "blade.te_*",
+    "blade.tip_*"
+   ],
+   "load": {
+    "case": "suction at 95 m/s, twice the dynamic pressure on edge shells and half of it on the teeth, with the centrifugal pull near the tip",
+    "source": "tip speed at 7.56 rpm",
+    "values": {}
+   },
+   "standard": "glue 0.3 MPa for years, assumed; teeth glued over 60 mm, assumed",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 1.115,
+   "limit": "serration, peeling",
+   "result": "609 N of air on a tooth plate of 498 x 388 mm",
+   "verdict": "fails",
+   "numbers": {
+    "serration_peeling": 1.115,
+    "fins": 0.0431,
+    "edge_shell": 0.05174
+   },
+   "part_kinds": 46,
+   "pieces": 1176
+  },
+  {
+   "id": "blade_closing",
+   "title": "Plate and hatch that close the blade root, a man standing on them",
+   "where": "blade",
+   "parts": [
+    "blade.closing_*",
+    "blade.hatch_*",
+    "blade.walkway_*"
+   ],
+   "load": {
+    "case": "two men and their tools, 3 kN x 1.5, on one hatch; its weight turning over",
+    "source": "EN 1991-1-1, from memory",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8, from memory",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.087,
+   "limit": "latch of the hatch",
+   "result": "5.1 kN on a lid held by 4 latches",
+   "verdict": "holds",
+   "numbers": {
+    "latch_of_the_hatch": 0.08695,
+    "bolts_of_the_plate": 0.0125
+   },
+   "part_kinds": 20,
+   "pieces": 1839
+  },
+  {
+   "id": "blade_lifting",
+   "title": "Bushes in the blade for the lifting yoke",
+   "where": "assembly",
+   "parts": [
+    "blade.lifting_*"
+   ],
+   "load": {
+    "case": "blade on four bushes, two of them carrying, weight x 1.35 x 1.25",
+    "source": "weights of the parts",
+    "values": {
+     "force": 608700.0
+    }
+   },
+   "standard": "bearing pressure of the laminate 200 MPa over 1.5, assumed",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 2.486,
+   "limit": "laminate crushed by the bush",
+   "result": "609 kN on a bush of 72 x 26 mm: 332 MPa",
+   "verdict": "fails",
+   "numbers": {
+    "force": 608700.0,
+    "length_needed": 0.0634
+   },
+   "part_kinds": 2,
+   "pieces": 24
+  },
+  {
+   "id": "hub_inside",
+   "title": "Cabinets, boxes and covers turning with the hub",
+   "where": "hub",
+   "parts": [
+    "hub.hub_cabinet_*",
+    "hub.hub_strut_*",
+    "hub.pitch_*_cabinet",
+    "hub.pitch_*_mount",
+    "hub.hub_main_box*",
+    "hub.hub_nose_*"
+   ],
+   "load": {
+    "case": "weight turning over once in eight seconds, x 1.35, with 0.3 g on top; cabinets with 200 kg inside, assumed",
+    "source": "weights of the parts",
+    "values": {
+     "mass": 277.7
+    }
+   },
+   "standard": "EN 1993-1-8, from memory; rubber mounts 0.5 MPa pull, assumed",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.846,
+   "limit": "rubber of the mounts in pull",
+   "result": "cabinet 278 kg on 4 rubber mounts",
+   "verdict": "holds",
+   "numbers": {
+    "bolts_M10_of_the_mounts": 0.05367,
+    "rubber_of_the_mounts_in_pull": 0.8455,
+    "bolts_of_the_nose_cover": 0.01123,
+    "strut_of_the_frame": 0.2045,
+    "mass": 277.7
+   },
+   "part_kinds": 38,
+   "pieces": 553
+  },
+  {
+   "id": "spinner_skin",
+   "title": "Panels of the spinner and their screws",
+   "where": "hub",
+   "parts": [
+    "hub.spinner_panel*",
+    "hub.spinner_rear_panel*",
+    "hub.spinner_nose_*",
+    "hub.spinner_screw*",
+    "hub.spinner_flange_*",
+    "hub.spinner_joint_*"
+   ],
+   "load": {
+    "case": "50-year gust lifting the panels",
+    "source": "analysis/loads: 50-year storm",
+    "values": {
+     "force": 212500.0
+    }
+   },
+   "standard": "EN 1993-1-8, from memory; panel edge torn by a screw: laminate 60 MPa in shear, assumed",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.103,
+   "limit": "edge of the panel",
+   "result": "213 kN on a panel with 80 screws",
+   "verdict": "holds",
+   "numbers": {
+    "screw_M12": 0.08173,
+    "edge_of_the_panel": 0.1032,
+    "force": 212500.0
+   },
+   "part_kinds": 30,
+   "pieces": 2950
+  },
+  {
+   "id": "overhead_pipes",
+   "title": "Pipes, fire main and cable ladders over people: hangers, rods, clamps",
+   "where": "machines",
+   "parts": [
+    "cooling.rack_*",
+    "cooling.cool_strut*",
+    "cooling.cool_clamp*",
+    "cooling.fire_main*",
+    "cooling.fire_hang_*",
+    "electrical.tray_hanger*",
+    "electrical.hanger_bolt",
+    "electrical.overhead_*",
+    "electrical.drop_*",
+    "electrical.main_tray*",
+    "deck.festoon_*"
+   ],
+   "load": {
+    "case": "filled weight, shake of the nacelle, a man of 1 kN hanging on, x 1.35",
+    "source": "weights of the parts",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8, from memory",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.39,
+   "limit": "arm of a tray hanger",
+   "result": "pipes 0.6 t on 18 rods, trays 1.1 t on 14 hangers",
+   "verdict": "holds",
+   "numbers": {
+    "hanger_rod_of_the_pipe_rack": 0.01116,
+    "hanger_rod_of_the_fire_main": 0.01791,
+    "arm_of_a_tray_hanger": 0.3897,
+    "bolts_of_a_tray_hanger": 0.02376,
+    "rail_of_the_festoon": 0.2454
+   },
+   "simplified": "arm of a tray hanger taken as a strut 41 x 41 x 2.5, W 8.4 cm3, 0.25 m out",
+   "part_kinds": 96,
+   "pieces": 1903
+  },
+  {
+   "id": "bottles",
+   "title": "Fire bottles in their rack: straps and foot bolts",
+   "where": "machines",
+   "parts": [
+    "cooling.fire_strap*",
+    "cooling.fire_rack_*"
+   ],
+   "load": {
+    "case": "shake of the nacelle on bottles of 150 kg filled",
+    "source": "top_motion.json, stops.json; weight assumed, drawn as full steel",
+    "values": {
+     "side": 383.5
+    }
+   },
+   "standard": "EN 1993-1-8, from memory",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.249,
+   "limit": "post of the rack",
+   "result": "11 bottles, 383 N sideways each",
+   "verdict": "holds",
+   "numbers": {
+    "strap_40_x_2": 0.0153,
+    "post_of_the_rack": 0.249,
+    "side": 383.5
+   },
+   "simplified": "floor carries the weight",
+   "part_kinds": 8,
+   "pieces": 70
+  },
+  {
+   "id": "air_coolers",
+   "title": "Air coolers hanging in the stator drum",
+   "where": "stator",
+   "parts": [
+    "stator.air_cooler_*"
+   ],
+   "load": {
+    "case": "weight of a cooler with water, shake, x 1.35",
+    "source": "weights of the parts",
+    "values": {
+     "mass": 180.9
+    }
+   },
+   "standard": "EN 1993-1-8, straps S235",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.024,
+   "limit": "pull in a strap, two of four carrying",
+   "result": "181 kg on 4 straps of 300 mm2",
+   "verdict": "holds",
+   "numbers": {
+    "mass": 180.9,
+    "strap": 0.0003
+   },
+   "part_kinds": 4,
+   "pieces": 1080
+  },
+  {
+   "id": "brake_calipers",
+   "title": "Rotor brake: feet, cheeks and bridge bolts of the calipers",
+   "where": "brake",
+   "parts": [
+    "stator.caliper_*",
+    "stator.brake_*"
+   ],
+   "load": {
+    "case": "friction of the pads at full pressure: 160 bar on three pistons of 87 mm a side, friction 0.4, x 1.35",
+    "source": "sizes of the parts, pressure assumed",
+    "values": {
+     "force": 260600.0
+    }
+   },
+   "standard": "EN 1993-1-8, from memory",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.742,
+   "limit": "foot bolts M20, slip",
+   "result": "241 kN clamping, 261 kN along the disc on each caliper",
+   "verdict": "holds",
+   "numbers": {
+    "foot_bolts_M20_slip": 0.7419,
+    "foot_bolts_tilting": 0.3419,
+    "bridge_bolts": 0.2016,
+    "clamping": 241300.0,
+    "force": 260600.0
+   },
+   "part_kinds": 14,
+   "pieces": 574
+  },
+  {
+   "id": "yaw_drive_mount",
+   "title": "Yaw drives: flange bolts and the joints of the housing",
+   "where": "yaw",
+   "parts": [
+    "yaw.drive_flange*",
+    "yaw.drive_housing*",
+    "yaw.drive_nose",
+    "yaw.drive_lantern",
+    "yaw.drive_eccentric*"
+   ],
+   "load": {
+    "case": "the tooth force of the yaw gear when wind drags the brakes",
+    "source": "as in the yaw gear",
+    "values": {
+     "torque": 397900.0,
+     "force": 1937000.0
+    }
+   },
+   "standard": "EN 1993-1-8, from memory",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 1.658,
+   "limit": "flange bolts M24, shear",
+   "result": "1937 kN on the pinion, 398 kN m",
+   "verdict": "fails",
+   "numbers": {
+    "flange_bolts_M24_shear": 1.658,
+    "flange_bolts_tilting": 1.24,
+    "force": 1937000.0,
+    "torque": 397900.0
+   },
+   "part_kinds": 17,
+   "pieces": 1030
+  },
+  {
+   "id": "doors",
+   "title": "Doors and hatches in the wind: tower door, gallery door, roof and belly hatch",
+   "where": "people",
+   "parts": [
+    "tower.door_leaf*",
+    "tower.door_dog*",
+    "tower.door_hinge*",
+    "tower.gallery_door*",
+    "cover.*hatch_*",
+    "tower.hatch_hinge*"
+   ],
+   "load": {
+    "case": "gust on the closed leaf; a man of 1.5 kN x 1.5 on the belly hatch and the roof hatch",
+    "source": "50-year storm; EN 1991-1-1, from memory",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8, from memory",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 2.363,
+   "limit": "locks of the roof hatch",
+   "result": "11.0 kN on the tower door, 18.3 kN lifting one roof lid",
+   "verdict": "fails",
+   "numbers": {
+    "dogs_and_hinges_of_the_tower_door": 0.08593,
+    "hinge_bolts_of_the_tower_door": 0.02534,
+    "pins_of_the_belly_hatch": 0.05419,
+    "locks_of_the_roof_hatch": 2.363,
+    "hinges_of_the_roof_hatch": 0.1487
+   },
+   "simplified": "hinge pins taken 12 mm; two locks a lid, load 50 mm out",
+   "part_kinds": 58,
+   "pieces": 422
+  },
+  {
+   "id": "deck_masts_sea",
+   "title": "Lantern, camera and radome posts, bollard",
+   "where": "outside",
+   "parts": [
+    "transition.lantern_*",
+    "transition.camera_*",
+    "transition.fog_*",
+    "transition.flood_*",
+    "cover.*radome*",
+    "transition.mooring_bollard"
+   ],
+   "load": {
+    "case": "50-year gust; a line of the vessel with 30 kN on the bollard, assumed",
+    "source": "50-year storm",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8, from memory",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.537,
+   "limit": "bollard, weld at the wall",
+   "result": "gust of 70 m/s",
+   "verdict": "holds",
+   "numbers": {
+    "bolts_of_a_lantern_post": 0.02736,
+    "camera_post": 0.1506,
+    "bolts_of_the_radome": 0.02028,
+    "bollard_weld_at_the_wall": 0.5369
+   },
+   "part_kinds": 24,
+   "pieces": 293,
+   "not_covered": "covers the bollard and the posts; the bolts of the lantern posts are not covered."
+  },
+  {
+   "id": "anode_cage",
+   "title": "Anode cage: ring tubes, stand-offs, pads on the pile",
+   "where": "outside",
+   "parts": [
+    "transition.anode_ring_*",
+    "transition.anode_standoff",
+    "transition.anode_core"
+   ],
+   "load": {
+    "case": "own weight and wave of the 50-year storm, 5 m/s of water, x 1.35",
+    "source": "assumed; Morison by hand",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8, weld 6 mm at the pad",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.217,
+   "limit": "weld at the pad",
+   "result": "4.9 t, 153 kN of wave on 48 stand-offs",
+   "verdict": "holds",
+   "numbers": {
+    "stand-off": 0.1516,
+    "weld_at_the_pad": 0.2171,
+    "wave": 152500.0
+   },
+   "simplified": "fatigue in waves not counted",
+   "part_kinds": 4,
+   "pieces": 156
+  },
+  {
+   "id": "cables_short",
+   "title": "Cable clamps in a short circuit and under the weight of the cables",
+   "where": "cables",
+   "parts": [
+    "electrical.export_cleat*",
+    "electrical.generator_cleat*",
+    "electrical.export_stirrup",
+    "tower.export_cable*",
+    "tower.export_clamp*",
+    "tower.cable_riser*",
+    "transition.riser_*",
+    "tower.cable_bridge*",
+    "tower.cable_rack*"
+   ],
+   "load": {
+    "case": "first peak 63 kA on the 66 kV side, 25 kA at the generator, assumed; cables of 14 kg/m each",
+    "source": "IEC 61914, trefoil force 0.17 i2 / D, from memory",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8, from memory",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.164,
+   "limit": "export cleat in the nacelle, 2 M12",
+   "result": "6.1 kN per metre between 66 kV cables; clamps 1.50 m apart in the tower, 2.6 m in the nacelle",
+   "verdict": "holds",
+   "numbers": {
+    "clamp_in_the_tower_short_circuit_2_M12": 0.09474,
+    "clamp_in_the_tower_cable_sliding_down": 0.08108,
+    "generator_cleat_2_M10": 0.01592,
+    "export_cleat_in_the_nacelle_2_M12": 0.1642,
+    "per_metre": 6134.0,
+    "spacing": 1.5
+   },
+   "part_kinds": 30,
+   "pieces": 1127
+  },
+  {
+   "id": "loose_stores",
+   "title": "Rack, crates, drums, pump units in the nacelle",
+   "where": "deck",
+   "parts": [
+    "deck.rack_*",
+    "deck.crate_*",
+    "deck.lashing_*",
+    "deck.oil_drum*",
+    "deck.tensioner_*",
+    "deck.bench_*"
+   ],
+   "load": {
+    "case": "shake of the nacelle; stores of 400 kg in the rack, crates of 150 kg, assumed",
+    "source": "top_motion.json, stops.json",
+    "values": {
+     "side": 0.2606
+    }
+   },
+   "standard": "tipping without bolts, sliding with friction 0.3",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 1.237,
+   "limit": "rack tipping over",
+   "result": "0.26 g sideways; the rack has no bolts in the floor",
+   "verdict": "fails",
+   "numbers": {
+    "rack_tipping_over": 1.237,
+    "strap_over_a_crate": 0.0,
+    "drum_tipping": 0.3561,
+    "side": 0.2606
+   },
+   "part_kinds": 42,
+   "pieces": 266
+  },
+  {
+   "id": "pressure",
+   "title": "Pipes and vessels under pressure: glycol, fire gas, brake oil",
+   "where": "machines",
+   "parts": [
+    "cooling.skid_*",
+    "cooling.stator_*",
+    "cooling.cool_header*",
+    "cooling.cool_riser_*",
+    "cooling.link_*",
+    "cooling.converter_*",
+    "cooling.transformer_*",
+    "cooling.trafo_*",
+    "cooling.expansion_*",
+    "cooling.cool_*",
+    "cooling.cooler_header",
+    "cooling.cooler_tube*",
+    "stator.water_*",
+    "stator.cooler_ring*",
+    "electrical.gis_vessel",
+    "electrical.gis_dome",
+    "electrical.vessel_branch"
+   ],
+   "load": {
+    "case": "glycol 6 bar, fire main 60 bar, switchgear gas 3 bar over air, each x 1.5",
+    "source": "assumed",
+    "values": {}
+   },
+   "standard": "hoop stress, S235 over 1.5",
+   "calculation": "analysis/strength/danger_line.py",
+   "utilisation": 0.363,
+   "limit": "fire main",
+   "result": "walls 7.4, 4.7 and 10.1 mm, twice the volume over the skin",
+   "verdict": "holds",
+   "numbers": {
+    "glycol_header": 0.04417,
+    "fire_main": 0.3628,
+    "breaker_vessel": 0.08011
+   },
+   "part_kinds": 235,
+   "pieces": 6073
+  },
+  {
+   "id": "casting_lifting",
+   "title": "Lifting points of hub, bedplate, generator",
+   "where": "assembly",
+   "parts": [
+    "hub.hub_lifting_lug",
+    "hub.hub_shackle",
+    "yaw.lifting_trunnion",
+    "genrotor.rim_lifting_*",
+    "genrotor.lifting_eye",
+    "stator.lifting_lug",
+    "stator.lifting_*",
+    "bearing.nose_lift_plug"
+   ],
+   "load": {
+    "case": "piece hanging on half of its lifting points, weight x 1.35 x 1.25",
+    "source": "weights of the parts",
+    "values": {}
+   },
+   "standard": "EN 1993-1-8, plate in shear and bending at the foot, S355",
+   "calculation": "analysis/strength/rest_line.py",
+   "utilisation": 0.771,
+   "limit": "lug of the hub, tear-out",
+   "result": "hub 1118, bedplate 464, rotor 430, stator 553 kN on one point",
+   "verdict": "holds",
+   "numbers": {
+    "lug_of_the_hub_tear-out": 0.7715,
+    "trunnion_of_the_bedplate": 0.1313,
+    "lug_of_the_generator_rotor": 0.4373,
+    "lug_of_the_stator": 0.6741
+   },
+   "part_kinds": 7,
+   "pieces": 78
+  },
+  {
+   "id": "spinner",
+   "title": "Spinner: posts, cross beams, stringers, skin",
+   "where": "hub",
+   "parts": [
+    "hub.spinner_*"
+   ],
+   "load": {
+    "case": "wind pressure of the 50-year gust 1.5 x 1.35, pressure factor 1.0",
+    "source": "analysis/loads: 50-year storm",
+    "values": {
+     "force": 36650.0
+    }
+   },
+   "standard": "bending, S355 and laminate",
+   "calculation": "analysis/strength/rest_line.py",
+   "utilisation": 0.364,
+   "limit": "post",
+   "result": "36.6 kN on each of 9 posts",
+   "verdict": "holds",
+   "numbers": {
+    "force": 36650.0,
+    "beam_util": 0.2655,
+    "post_util": 0.3644
+   },
+   "simplified": "a third of the push sideways on the post, assumed",
+   "part_kinds": 75,
+   "pieces": 4695
+  },
+  {
+   "id": "pitch_drives",
+   "title": "Pitch drives: pinion shaft, flange bolts",
+   "where": "pitch",
+   "parts": [
+    "hub.pitch_pinion",
+    "hub.pitch_pinion_shaft",
+    "hub.pitch_pinion_cap*",
+    "hub.pitch_drive_*",
+    "hub.pitch_gear_stage_*",
+    "hub.pitch_gear_joint_*",
+    "hub.pitch_gear_motor_flange",
+    "hub.pitch_gear_shaft",
+    "hub.pitch_gear_rib",
+    "hub.pitch_gear_plate"
+   ],
+   "load": {
+    "case": "pitching moment of the blade root on two drives",
+    "source": "as in the pitch gear: 1.6 % of the root moment, assumed",
+    "values": {
+     "torque": 59500.0,
+     "force": 396700.0
+    }
+   },
+   "standard": "DIN 743 by hand, 42CrMo4; bolts EN 1993-1-8",
+   "calculation": "analysis/strength/rest_line.py",
+   "utilisation": 0.285,
+   "limit": "flange bolts M20",
+   "result": "397 kN on a tooth, 60 kN m on a shaft",
+   "verdict": "holds",
+   "numbers": {
+    "force": 396700.0,
+    "torque": 59500.0,
+    "shaft_util": 0.1927,
+    "bolt_util": 0.2855
+   },
+   "part_kinds": 25,
+   "pieces": 1536
+  },
+  {
+   "id": "inner_tubes",
+   "title": "Tubes for the sea cables inside the pile, with ties and flange",
+   "where": "cables",
+   "parts": [
+    "transition.inner_tube*"
+   ],
+   "load": {
+    "case": "own weight and that of the cable x 1.35, hanging at the flange",
+    "source": "weights of the parts",
+    "values": {
+     "force": 90820.0
+    }
+   },
+   "standard": "EN 1993-1-1, S355",
+   "calculation": "analysis/strength/rest_line.py",
+   "utilisation": 0.049,
+   "limit": "weld at the flange",
+   "result": "91 kN on one tube",
+   "verdict": "holds",
+   "numbers": {
+    "force": 90820.0,
+    "tube_util": 0.01305,
+    "weld_util": 0.0492
+   },
+   "part_kinds": 4,
+   "pieces": 21
+  },
+  {
+   "id": "hatches",
+   "title": "Hatch leaves people may stand on",
+   "where": "people",
+   "parts": [
+    "deck.hatch_leaf*",
+    "deck.hatch_rib",
+    "deck.yaw_hatch",
+    "tower.hatch_lid",
+    "transition.hatch_lid",
+    "transition.manhole_lid"
+   ],
+   "load": {
+    "case": "3 kN/m2 x 1.5 or one man of 1.5 kN in the middle",
+    "source": "EN 1991-1-1, from memory",
+    "values": {}
+   },
+   "standard": "plate strip between ribs, S235",
+   "calculation": "analysis/strength/rest_line.py",
+   "utilisation": 0.399,
+   "limit": "hatch of the tower, man in the middle",
+   "result": "plate 6 mm",
+   "verdict": "holds",
+   "numbers": {
+    "deck_util": 0.07549,
+    "tower_util": 0.3989
+   },
+   "part_kinds": 7,
+   "pieces": 121
+  },
+  {
+   "id": "slot_wedges",
+   "title": "Wedges and packing that hold the windings in the slots",
+   "where": "stator",
+   "parts": [
+    "stator.slot_*",
+    "stator.coil_copper*",
+    "stator.coil_tape*",
+    "stator.coil_lead",
+    "stator.end_spreader",
+    "stator.end_block",
+    "stator.end_lashing"
+   ],
+   "load": {
+    "case": "radial force of two currents in one slot, three times the rated current squared (short circuit)",
+    "source": "analysis/generator/results_machine.json",
+    "values": {
+     "force": 7226.0
+    }
+   },
+   "standard": "shear of the wedge flanks, glass laminate 60 MPa over 2",
+   "calculation": "analysis/strength/rest_line.py",
+   "utilisation": 0.089,
+   "limit": "wedge pushed out of the slot",
+   "result": "7226 N per metre of slot at three times 8967 ampere turns",
+   "verdict": "holds",
+   "numbers": {
+    "force": 7226.0
+   },
+   "simplified": "ampere turns of a slot taken from a loading of 65 kA/m and 230 slots, assumed",
+   "part_kinds": 13,
+   "pieces": 20240
+  },
+  {
+   "id": "yaw_lock",
+   "title": "Yaw lock pins",
+   "where": "yaw brakes",
+   "parts": [
+    "yaw.yaw_lock_pin",
+    "yaw.yaw_lock_housing",
+    "yaw.yaw_lock_lever"
+   ],
+   "load": {
+    "case": "wind on the parked rotor while people work"
+   },
+   "verdict": "by eye",
+   "reason": "two pins of 80 mm bear about 14 MN m by shear; the wind allowed for that work is not settled",
+   "part_kinds": 3,
+   "pieces": 6
+  },
+  {
+   "id": "lightning_path",
+   "title": "Lightning path: receptors, cables, brushes",
+   "where": "blade",
+   "parts": [
+    "blade.lightning_*",
+    "blade.receptor_*",
+    "blade.strike_card",
+    "hub.lightning_*",
+    "yaw.lightning_*",
+    "cover.*lightning_*"
+   ],
+   "load": {
+    "case": "200 kA for a moment"
+   },
+   "verdict": "by eye",
+   "reason": "cable 50 mm2 and more as IEC 61400-24 asks, from memory; the pull between bends is not computed",
+   "part_kinds": 72,
+   "pieces": 1001
+  },
+  {
+   "id": "covers",
+   "title": "Hatches, doors, collars, filters, guards, drip trays",
+   "where": "cover",
+   "parts": [
+    "cover.*hatch_*",
+    "cover.*intake_*",
+    "cover.*salt_*",
+    "cover.*collar_*",
+    "cover.service_*",
+    "bearing.end_cover*",
+    "bearing.*seal*",
+    "bearing.*_cover",
+    "stator.seal_*",
+    "stator.manhole_*",
+    "genrotor.manhole_*",
+    "genrotor.filter_*",
+    "tower.door_*",
+    "tower.gallery_door_*",
+    "electrical.*door*",
+    "tower.weather_hood",
+    "cover.*lip*",
+    "hub.hub_nose_cover"
+   ],
+   "load": {
+    "case": "wind and weather, a man leaning"
+   },
+   "verdict": "by eye",
+   "reason": "small, held by many screws; hinges and dogs are not computed",
+   "part_kinds": 191,
+   "pieces": 5288
+  },
+  {
+   "id": "sea_growth",
+   "title": "Bell mouth, feet and seals of the cable tubes",
+   "where": "cables",
+   "parts": [
+    "transition.jtube_bellmouth",
+    "transition.jtube_seafastening",
+    "transition.bend_limiter",
+    "transition.jtube_*"
+   ],
+   "load": {
+    "case": "wave and cable"
+   },
+   "verdict": "by eye",
+   "reason": "scour and the hanging cable at the sea bed are not known",
+   "part_kinds": 15,
+   "pieces": 426
+  },
+  {
+   "id": "shaft_furniture",
+   "title": "Slip ring, cage pieces, clamp band and brushes",
+   "where": "shaft",
+   "parts": [
+    "bearing.slip_*",
+    "bearing.shaft_*",
+    "bearing.brush_*",
+    "bearing.cage_*",
+    "bearing.distributor*",
+    "bearing.encoder*",
+    "bearing.speed_*",
+    "bearing.creep_window"
+   ],
+   "load": {
+    "case": "turning at 7.56 rpm"
+   },
+   "verdict": "by eye",
+   "reason": "light; nothing passes through them",
+   "part_kinds": 48,
+   "pieces": 635
+  },
+  {
+   "id": "small_rails",
+   "title": "Guards and rails round the switchgear, hoops over the yaw drives, rest of the davit, tie-downs",
+   "where": "people",
+   "parts": [
+    "electrical.cage_*",
+    "electrical.rear_*",
+    "electrical.walkway_*",
+    "deck.drive_hoop*",
+    "tower.gate_post*",
+    "stator.rung",
+    "transition.boom_rest_*",
+    "transition.tie_down_*",
+    "genrotor.drum_*",
+    "cover.*joint_nut",
+    "cover.*joint_washer",
+    "cover.*panel_nut",
+    "cover.*panel_washer"
+   ],
+   "load": {
+    "case": "a man leaning, 300 N/m"
+   },
+   "verdict": "by eye",
+   "reason": "same tubes and screws as the kinds that are computed, over shorter spans",
+   "part_kinds": 49,
+   "pieces": 8219
+  },
+  {
+   "id": "gas_vessels",
+   "title": "Accumulators, breaker tubes",
+   "where": "machines",
+   "parts": [
+    "electrical.interrupter_*",
+    "yaw.hpu_accumulator*"
+   ],
+   "load": {
+    "case": "oil at 160 bar, gas"
+   },
+   "verdict": "by eye",
+   "reason": "bought with their own certificate; the accumulators are drawn full of steel, so no wall can be read",
+   "part_kinds": 15,
+   "pieces": 119
+  },
+  {
+   "id": "yaw_drive_gears",
+   "title": "Gears and bearings inside the yaw drives",
+   "where": "yaw",
+   "parts": [
+    "yaw.drive_*"
+   ],
+   "load": {
+    "case": "torque of a yaw drive"
+   },
+   "verdict": "by eye",
+   "reason": "bought unit: its maker computes it; output shaft, pinion and flange are computed here",
+   "part_kinds": 52,
+   "pieces": 2154
+  },
+  {
+   "id": "yaw_brake_parts",
+   "title": "Pads, pistons and lines of the yaw brakes",
+   "where": "yaw",
+   "parts": [
+    "yaw.caliper_*",
+    "yaw.brake_*",
+    "yaw.hpu_*",
+    "stator.hydraulic_*",
+    "stator.lock_*"
+   ],
+   "load": {
+    "case": "oil at 160 bar"
+   },
+   "verdict": "by eye",
+   "reason": "bought units; the friction they give, and the bolts that hold them, are computed",
+   "part_kinds": 97,
+   "pieces": 1990
+  },
+  {
+   "id": "live_parts",
+   "title": "Bus bars and windings in a short circuit",
+   "where": "cables",
+   "parts": [
+    "electrical.bus_*",
+    "electrical.laminated_*",
+    "electrical.lv_winding",
+    "electrical.hv_*",
+    "electrical.core_*",
+    "electrical.phase_*",
+    "stator.ring_bus*",
+    "stator.bus_*"
+   ],
+   "load": {
+    "case": "thrust between conductors in a short circuit"
+   },
+   "verdict": "by eye",
+   "reason": "the short-circuit current of the generator is not known here; the cable clamps are computed with an assumed one",
+   "part_kinds": 61,
+   "pieces": 1709
+  },
+  {
+   "id": "small_brackets",
+   "title": "Small brackets, ladders and trays of cables",
+   "where": "cables",
+   "parts": [
+    "cooling.front_*",
+    "cooling.axial_*",
+    "electrical.tray_*",
+    "electrical.mesh_*",
+    "electrical.aux_ladder",
+    "electrical.hub_ladder",
+    "deck.tray_*",
+    "yaw.back_*",
+    "yaw.under_*",
+    "yaw.cable_*",
+    "yaw.casting_box*",
+    "bearing.cleat_*",
+    "hub.hub_link_*",
+    "transition.ring_tray",
+    "transition.tray_*",
+    "transition.conduit_rail",
+    "tower.aux_tray*",
+    "tower.loop_*"
+   ],
+   "load": {
+    "case": "weight of cables, a man leaning on them"
+   },
+   "verdict": "by eye",
+   "reason": "light, on many bolts; the hangers over people are computed",
+   "part_kinds": 140,
+   "pieces": 2711
+  },
+  {
+   "id": "floor_boxes",
+   "title": "Cabinets standing on the floors of tower and transition piece",
+   "where": "machines",
+   "parts": [
+    "transition.power_box*",
+    "transition.dehumidifier*",
+    "transition.tool_chest",
+    "transition.coupling_*",
+    "transition.wall_cabinet*",
+    "transition.tensioner_*",
+    "transition.splice_*",
+    "transition.load_*",
+    "transition.rescue_box",
+    "tower.ups_*",
+    "tower.dehumidifier*",
+    "tower.cabinet_*",
+    "tower.tensioner_*",
+    "deck.spare_*",
+    "deck.reel_*",
+    "cooling.glycol_*",
+    "cover.lift_stowage_box",
+    "electrical.marshalling_box",
+    "electrical.conservator*",
+    "electrical.dist_*"
+   ],
+   "load": {
+    "case": "sway of the floors, below 0.1 g low down"
+   },
+   "verdict": "by eye",
+   "reason": "feet and lashings are drawn, their sums are not made; several are drawn as full blocks and weigh too much (crew/fits/WEIGHT.md)",
+   "part_kinds": 129,
+   "pieces": 2061
+  },
+  {
+   "id": "outside_boards",
+   "title": "Boards, horn and loudspeakers outside",
+   "where": "outside",
+   "parts": [
+    "transition.board_*",
+    "transition.name_*",
+    "transition.loudspeaker_*",
+    "cover.*aviation_*",
+    "cover.*radio_*",
+    "cover.*antenna*",
+    "tower.camera_*",
+    "tower.aviation_*",
+    "tower.weather_hood"
+   ],
+   "load": {
+    "case": "wind"
+   },
+   "verdict": "by eye",
+   "reason": "light, flat on the wall or on posts that are computed",
+   "part_kinds": 23,
+   "pieces": 110
+  }
+ ]
+}

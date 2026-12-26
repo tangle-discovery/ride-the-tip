@@ -1,0 +1,92 @@
+{
+ "load_MN": 12.3,
+ "films": [
+  {
+   "oil_mm2_s": 120,
+   "rpm": 5,
+   "film_um": 0.37,
+   "filmOverRoughness": 1.1,
+   "ringToRingHolds_V": 11
+  },
+  {
+   "oil_mm2_s": 120,
+   "rpm": 7.56,
+   "film_um": 0.5,
+   "filmOverRoughness": 1.4,
+   "ringToRingHolds_V": 15
+  },
+  {
+   "oil_mm2_s": 200,
+   "rpm": 5,
+   "film_um": 0.54,
+   "filmOverRoughness": 1.5,
+   "ringToRingHolds_V": 16
+  },
+  {
+   "oil_mm2_s": 200,
+   "rpm": 7.56,
+   "film_um": 0.72,
+   "filmOverRoughness": 2,
+   "ringToRingHolds_V": 21
+  },
+  {
+   "oil_mm2_s": 300,
+   "rpm": 5,
+   "film_um": 0.71,
+   "filmOverRoughness": 2,
+   "ringToRingHolds_V": 21
+  },
+  {
+   "oil_mm2_s": 300,
+   "rpm": 7.56,
+   "film_um": 0.95,
+   "filmOverRoughness": 2.7,
+   "ringToRingHolds_V": 29
+  },
+  {
+   "oil_mm2_s": 460,
+   "rpm": 5,
+   "film_um": 0.96,
+   "filmOverRoughness": 2.7,
+   "ringToRingHolds_V": 29
+  },
+  {
+   "oil_mm2_s": 460,
+   "rpm": 7.56,
+   "film_um": 1.28,
+   "filmOverRoughness": 3.7,
+   "ringToRingHolds_V": 38
+  }
+ ],
+ "used": {
+  "oil_mm2_s": 200,
+  "film_um": 0.72,
+  "holds_V": 21,
+  "rpmWhereFilmEqualsRoughness": 2.7
+ },
+ "static": {
+  "capacitance_nF": 401,
+  "sparkEnergy_uJ": 92,
+  "largestPit_um": 34,
+  "brushDropAt1mA_V": 0.000001
+ },
+ "converter": {
+  "shaftVoltage_V": [
+   1,
+   30
+  ],
+  "filmHolds_V": 21
+ },
+ "lightning": {
+  "current_kA": 100,
+  "brush_mOhm": 1,
+  "lead_uH": 0.5,
+  "brushDropResistive_V": 100,
+  "brushDropWhileRising_V": 5000,
+  "currentBrushCanTakeBeforeFilmBreaks_kA": 21,
+  "riseBrushCanTake_A_per_us": 43,
+  "riseOfStroke_A_per_us": 10000,
+  "pitIfAll10CAt15V_mm": 4
+ },
+ "assumed": "15 V/um, roughness 0.35 um, pressure coefficient 2e-8 /Pa, brush 1 mOhm and 0.5 uH, stroke 100 kA in 10 us and 10 C, 1-30 V converter shaft voltage. Oil thinner or grease starved lowers the film."
+}

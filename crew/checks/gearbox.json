@@ -1,0 +1,572 @@
+{
+ "about": "crew/checks/gearbox.py: a pitch gearbox moved from its seat out of the bore onto yaw.nose_walkway past all closed solids; free_mm is the least room on each leg, cut off at 60 Both drives of blade 1 hanging straight down, both drives of blades 2 and 3 leaning 3 degrees either way, steps of 20 mm. Assumed, not drawn: sledge 900 mm long and 35 mm high, wedge 54 mm high and 500 mm long before the end of the bore. Not in the test: slings, people, the sledge itself, the way on to the nacelle crane.",
+ "hoist": {
+  "rated_t": 1.5,
+  "drawn_together_mm": 460,
+  "longest_chain_mm": 2709,
+  "lift_needed_mm": 2249
+ },
+ "struck": 0,
+ "drives": [
+  {
+   "boss": 1,
+   "lean_deg": 0.0,
+   "side": 1,
+   "lift_mm": 1097,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 28,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_3",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1135,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2709,
+   "jib_chain_longest_mm": 1557
+  },
+  {
+   "boss": 1,
+   "lean_deg": 0.0,
+   "side": -1,
+   "lift_mm": 1097,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 28,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_3",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1135,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2709,
+   "jib_chain_longest_mm": 1557
+  },
+  {
+   "boss": 2,
+   "lean_deg": 3.0,
+   "side": 1,
+   "lift_mm": 1098,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 32,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_2",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1134,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2708,
+   "jib_chain_longest_mm": 1558
+  },
+  {
+   "boss": 2,
+   "lean_deg": 3.0,
+   "side": -1,
+   "lift_mm": 1098,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 48,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 32,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_2",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1134,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2708,
+   "jib_chain_longest_mm": 1558
+  },
+  {
+   "boss": 2,
+   "lean_deg": -3.0,
+   "side": 1,
+   "lift_mm": 1098,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 48,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 32,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_2",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1134,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2708,
+   "jib_chain_longest_mm": 1558
+  },
+  {
+   "boss": 2,
+   "lean_deg": -3.0,
+   "side": -1,
+   "lift_mm": 1098,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 32,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_2",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1134,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2708,
+   "jib_chain_longest_mm": 1558
+  },
+  {
+   "boss": 3,
+   "lean_deg": 3.0,
+   "side": 1,
+   "lift_mm": 1098,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 32,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_4",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1134,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2708,
+   "jib_chain_longest_mm": 1558
+  },
+  {
+   "boss": 3,
+   "lean_deg": 3.0,
+   "side": -1,
+   "lift_mm": 1098,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 48,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 32,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_4",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1134,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2708,
+   "jib_chain_longest_mm": 1558
+  },
+  {
+   "boss": 3,
+   "lean_deg": -3.0,
+   "side": 1,
+   "lift_mm": 1098,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 48,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 32,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_4",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1134,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2708,
+   "jib_chain_longest_mm": 1558
+  },
+  {
+   "boss": 3,
+   "lean_deg": -3.0,
+   "side": -1,
+   "lift_mm": 1098,
+   "legs": {
+    "1 lift": {
+     "free_mm": 8,
+     "nearest": "hub.pitch_ring_moving",
+     "strikes": []
+    },
+    "2 hang": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "3 swing": {
+     "free_mm": 32,
+     "nearest": "hub.hub_grating",
+     "strikes": []
+    },
+    "4 hand": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "5 level": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "6 lower": {
+     "free_mm": 60,
+     "nearest": "more than 60 mm",
+     "strikes": []
+    },
+    "7 bore": {
+     "free_mm": 11,
+     "nearest": "chain at hub.hub_trunk_cable_4",
+     "strikes": []
+    },
+    "8 out": {
+     "free_mm": 40,
+     "nearest": "bearing.walkway_grating",
+     "strikes": []
+    }
+   },
+   "jib_arm_strikes": [],
+   "hook_above_axis_mm": {
+    "taken over from the jib": -1134,
+    "laid level": -700,
+    "in the bore": -542
+   },
+   "rail_chain_longest_mm": 2708,
+   "jib_chain_longest_mm": 1558
+  }
+ ]
+}

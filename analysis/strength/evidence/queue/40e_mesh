@@ -1,0 +1,2 @@
+farm run strength-mesh-1 --cpus 4 --hours 0.5 --send crew/*.py cad/*.py cad/data data/reference.json renders/cut.py renders/common.py analysis/common analysis/env.sh analysis/strength/*.py analysis/strength/fe_meta.json analysis/work/meshtry.py -- 'mkdir -p analysis/work/fe; . analysis/env.sh; export CREW_DIR=$PWD/build-fe SLOT_HELD=1; mkdir -p $CREW_DIR; python analysis/work/meshtry.py 2>&1 | grep -v "holes:"'
+farm wait strength-mesh-1 | tail -12 | cut -c1-300

@@ -1,0 +1,29 @@
+{
+ "claims": [
+  {
+   "id": "analysis.bearings.hertz_front_fe",
+   "label": "Contact pressure, front bearing, CalculiX contact model",
+   "value": 1258160000.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/bearings/contact_fe.py",
+   "note": "Hertz 1.252 GPa; coarser mesh 1.257 GPa"
+  }
+ ],
+ "data": {
+  "mesh": [
+   [
+    10,
+    1856,
+    1257310000.0,
+    1252390000.0
+   ],
+   [
+    20,
+    4200,
+    1258160000.0,
+    1252390000.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+== analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+  File "/work/wind-turbine/analysis/common/loads.py", line 16, in __init__
+    f = s.dir / r['file']; c = np.genfromtxt(f, delimiter=',', names=True); s.runs.append(dict(r, **{'d': {n: np.nan_to_num(c[n]) for n in c.dtype.names}}))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 1982, in genfromtxt
+    fid = np.lib._datasource.open(fname, 'rt', encoding=encoding)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_datasource.py", line 192, in open
+    return ds.open(path, mode, encoding=encoding, newline=newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_datasource.py", line 529, in open
+    raise FileNotFoundError(f"{path} not found.")
+FileNotFoundError: /work/wind-turbine/analysis/loads/dlc12_U4_s1.csv.gz not found.
+== analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_t_100_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+  File "/work/wind-turbine/analysis/common/loads.py", line 16, in __init__
+    f = s.dir / r['file']; c = np.genfromtxt(f, delimiter=',', names=True); s.runs.append(dict(r, **{'d': {n: np.nan_to_num(c[n]) for n in c.dtype.names}}))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 1982, in genfromtxt
+    fid = np.lib._datasource.open(fname, 'rt', encoding=encoding)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_datasource.py", line 192, in open
+    return ds.open(path, mode, encoding=encoding, newline=newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_datasource.py", line 529, in open
+    raise FileNotFoundError(f"{path} not found.")
+FileNotFoundError: /work/wind-turbine/analysis/loads/dlc12_U4_s1.csv.gz not found.
+== analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_webs_.25,.5,.75_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+  File "/work/wind-turbine/analysis/common/loads.py", line 16, in __init__
+    f = s.dir / r['file']; c = np.genfromtxt(f, delimiter=',', names=True); s.runs.append(dict(r, **{'d': {n: np.nan_to_num(c[n]) for n in c.dtype.names}}))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 1982, in genfromtxt
+    fid = np.lib._datasource.open(fname, 'rt', encoding=encoding)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_datasource.py", line 192, in open
+    return ds.open(path, mode, encoding=encoding, newline=newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/lib/_datasource.py", line 529, in open
+    raise FileNotFoundError(f"{path} not found.")
+FileNotFoundError: /work/wind-turbine/analysis/loads/dlc12_U4_s1.csv.gz not found.
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_144.log
+bedref_t50_n144 246240 nodes 146880 tets 52.6 t
+727488 unknowns, 55 million entries, 20 s
+factored, 197 s
+reactions against loads: 1.6e-12 of the forces, 1.7e-12 of the moments missing at worst
+done 226 s
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_64.log
+bedref_t50_n64 29568 nodes 14592 tets 52.5 t
+86016 unknowns, 6 million entries, 2 s
+factored, 6 s
+reactions against loads: 8.9e-11 of the forces, 4.7e-11 of the moments missing at worst
+done 9 s
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_96.log
+bedref_t50_n96 66240 nodes 32832 tets 52.5 t
+193536 unknowns, 13 million entries, 5 s
+factored, 21 s
+reactions against loads: 1.1e-10 of the forces, 6.4e-11 of the moments missing at worst
+done 27 s
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_96_ccx_1.log
+bedref_t50_n96_ccx 66240 nodes 32832 tets 52.5 t
+done 110 s
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_96_ring_0.log
+bedref_t50_noring_n96 59328 nodes 29376 tets 40.9 t
+176256 unknowns, 12 million entries, 4 s
+factored, 21 s
+reactions against loads: 1.4e-10 of the forces, 6.7e-11 of the moments missing at worst
+done 26 s
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_96_t_100.log
+bedref_t100_n96 66240 nodes 32832 tets 92.2 t
+193536 unknowns, 13 million entries, 5 s
+factored, 22 s
+reactions against loads: 3.8e-11 of the forces, 2.2e-11 of the moments missing at worst
+done 27 s
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_96_t_150.log
+bedref_t150_n96 66240 nodes 32832 tets 131.0 t
+193536 unknowns, 13 million entries, 4 s
+factored, 18 s
+reactions against loads: 1.9e-11 of the forces, 1.3e-11 of the moments missing at worst
+done 23 s
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_96_t_200.log
+bedref_t200_n96 66240 nodes 32832 tets 168.9 t
+193536 unknowns, 13 million entries, 4 s
+factored, 22 s
+reactions against loads: 1.6e-11 of the forces, 9.8e-12 of the moments missing at worst
+done 27 s
+== analysis/work/fe/analysis_strength_bedplate_ref.py_run_n_96_webs_.25,.5,.75.log
+bedref_t50_webs3_n96 76608 nodes 38016 tets 89.7 t
+224640 unknowns, 15 million entries, 5 s
+factored, 23 s
+reactions against loads: 8.9e-11 of the forces, 7.1e-11 of the moments missing at worst
+done 29 s
+total 53240
+drwxr-xr-x 2 root   root       4096 Dec 24 14:38 .
+drwxr-xr-x 4 ubuntu ubuntu     4096 Dec 24 14:34 ..
+-rw-r--r-- 1 root   root       1934 Dec 24 14:34 analysis_strength_bedplate_ref.py_limit_n_64_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r-- 1 root   root       1934 Dec 24 14:34 analysis_strength_bedplate_ref.py_limit_n_64_t_100_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r-- 1 root   root       1934 Dec 24 14:34 analysis_strength_bedplate_ref.py_limit_n_64_webs_.25,.5,.75_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r-- 1 root   root        205 Dec 24 14:38 analysis_strength_bedplate_ref.py_run_n_144.log
+-rw-r--r-- 1 root   root        195 Dec 24 14:34 analysis_strength_bedplate_ref.py_run_n_64.log
+-rw-r--r-- 1 root   root        199 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96.log
+-rw-r--r-- 1 root   root         60 Dec 24 14:36 analysis_strength_bedplate_ref.py_run_n_96_ccx_1.log
+-rw-r--r-- 1 root   root        206 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_ring_0.log
+-rw-r--r-- 1 root   root        200 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_t_100.log
+-rw-r--r-- 1 root   root        201 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_t_150.log
+-rw-r--r-- 1 root   root        201 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_t_200.log
+-rw-r--r-- 1 root   root        205 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_webs_.25,.5,.75.log
+-rw-r--r-- 1 root   root    5614540 Dec 24 14:35 bedref_t100_n96.npz
+-rw-r--r-- 1 root   root    5613074 Dec 24 14:35 bedref_t150_n96.npz
+-rw-r--r-- 1 root   root    5611452 Dec 24 14:35 bedref_t200_n96.npz
+-rw-r--r-- 1 root   root   12666968 Dec 24 14:38 bedref_t50_n144.npz
+-rw-r--r-- 1 root   root    2505015 Dec 24 14:34 bedref_t50_n64.npz
+-rw-r--r-- 1 root   root    5610250 Dec 24 14:35 bedref_t50_n96.npz
+-rw-r--r-- 1 root   root    5609543 Dec 24 14:36 bedref_t50_n96_ccx.npz
+-rw-r--r-- 1 root   root    5610874 Dec 24 14:35 bedref_t50_noring_n96.npz
+-rw-r--r-- 1 root   root    5606330 Dec 24 14:35 bedref_t50_webs3_n96.npz
+analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_t_100_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_webs_.25,.5,.75_load_1188000,0,-8363000,30020000,-90740000,30070000.log

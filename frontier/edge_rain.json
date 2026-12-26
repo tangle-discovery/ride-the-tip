@@ -1,0 +1,84 @@
+{
+ "healing": [
+  {
+   "pauseAfterShareOfLife": 0.2,
+   "pauses": 1,
+   "longestLifePossibleIfAllHealed": 1.2,
+   "measuredMeanOverOtherSettings": 4.8
+  },
+  {
+   "pauseAfterShareOfLife": 0.5,
+   "pauses": 1,
+   "longestLifePossibleIfAllHealed": 1.5,
+   "measuredMeanOverOtherSettings": 3.8
+  },
+  {
+   "pauseAfterShareOfLife": 0.2,
+   "pauses": 5,
+   "longestLifePossibleIfAllHealed": 2,
+   "measuredMeanOverOtherSettings": 4.8
+  },
+  {
+   "pauseAfterShareOfLife": 0.5,
+   "pauses": 5,
+   "longestLifePossibleIfAllHealed": 3.5,
+   "measuredMeanOverOtherSettings": 3.8
+  }
+ ],
+ "hardening": [
+  {
+   "pauseAfterShareOfLife": 0.2,
+   "measured": 4.8,
+   "slowdownAfterFirstPause": 5.75
+  },
+  {
+   "pauseAfterShareOfLife": 0.5,
+   "measured": 3.8,
+   "slowdownAfterFirstPause": 6.6
+  }
+ ],
+ "secondsBetweenHitsOnOnePoint": {
+  "byHarm": {
+   "p5": 10.8,
+   "median": 20.6,
+   "p95": 38.1
+  },
+  "byWetTime": {
+   "p5": 14.1,
+   "median": 27.7
+  },
+  "shortestAnywhere": 3.9,
+  "rig": {
+   "at2p5Hz": 0.4,
+   "at27p7Hz": 0.036
+  },
+  "relaxation_s": "at most 1.18 (Table 4)"
+ },
+ "ifADropMarksTwiceItsWidth_s": {
+  "byHarmMedian": 5.2,
+  "byHarmP5": 2.7
+ },
+ "harmByRain": {
+  "light, under 2.5 mm/h": 0.69,
+  "moderate, 2.5 to 10": 0.29,
+  "heavy, over 10": 0.01
+ },
+ "harmAboveRatedWind": 0.64,
+ "factorAsTipSpeed": [
+  {
+   "lifeFactor": 3.6,
+   "sameAsTipSpeedChange": 1.211,
+   "sameAsLoweringRatedTipSpeedFrom95To": 78
+  },
+  {
+   "lifeFactor": 4.2,
+   "sameAsTipSpeedChange": 1.239,
+   "sameAsLoweringRatedTipSpeedFrom95To": 77
+  },
+  {
+   "lifeFactor": 5,
+   "sameAsTipSpeedChange": 1.272,
+   "sameAsLoweringRatedTipSpeedFrom95To": 75
+  }
+ ]
+}

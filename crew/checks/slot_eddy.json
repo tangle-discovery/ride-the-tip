@@ -1,0 +1,22 @@
+{
+ "check": {
+  "formula": 3.316,
+  "layers": 3.293,
+  "finer": 3.31
+ },
+ "as drawn: two strips a turn, one above the other, joined at the ends of the coil": {
+  "one_phase": 12.32,
+  "two_phases": 9.49,
+  "whole_coil": 10.17
+ },
+ "all forty strips one after another, forty turns": {
+  "one_phase": 3.29,
+  "two_phases": 2.72,
+  "whole_coil": 2.86
+ },
+ "eighty turns of one strip 16.5 x 4.8, 0.6 between them": {
+  "one_phase": 1.61,
+  "two_phases": 1.46,
+  "whole_coil": 1.5
+ }
+}

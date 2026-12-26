@@ -1,0 +1,11 @@
+19:39:15 testing the solver
+{"flat": -0.2256, "standing": -0.2256, "sound": true, "mending_library": "foam-transpose.so"}
+19:39:17 phase6_7_extra: was divided for another number of processes: starts afresh on 48
+19:39:18 phase6_7_extra: meshing
+19:45:17 phase6_7_extra: carrying phase6_7_fine.state.npz over
+19:47:13 phase6_7_extra: solving, run settings, to iteration 800
+20:46:19 phase6_7_extra: solver ended
+20:46:19 phase6_7_extra: iteration 800, change of torque +0.20%, of thrust +0.31%
+20:46:19 phase6_7_extra: solving, run settings, to iteration 1050
+21:07:02 phase6_7_extra: solver ended
+21:07:02 phase6_7_extra: iteration 1050, change of torque +0.22%, of thrust +0.18%

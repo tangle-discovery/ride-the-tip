@@ -1,0 +1,28 @@
+// The few things a visitor can do to the machine besides pulling the blade. Each is a real act at the place where it is done.
+const RAD = Math.PI / 180, RUN = { fixed: false, mode: 'auto', gridLost: false, protect: true, yawError: 0, pitch0: null, omega0: null, pitchCmd: null }
+export function makeActs(app, h) {
+  const a = { locked: false, yawed: false, quiet: false, loose: false, light: false, holed: false, gale: '', RUN }, sim = app.sim, notes = () => h.notes
+  const cut = f => { const b = document.body; b.classList.add('blink'); setTimeout(() => { f(); h.replace(); setTimeout(() => b.classList.remove('blink'), 250) }, app.byHand ? 0 : 450) }
+  a.lock = () => cut(() => { a.locked = true; a.yawed = false; a.gale = ''; app.hand.free(); sim.fresh({ U: 15, TI: .14, Hs: sim.land ? 0 : 2.2, Tp: 8, gust: null, ...RUN, fixed: true, mode: 'manual', azimuth0: 0, omega0: 0, pitch0: Math.PI / 2, pitchCmd: Math.PI / 2, protect: false, gridLost: true }); app.wx.U = 15; if (app.trail) app.trail.clear(); notes().event('locked', 6) })
+  // the storm of 50 m/s on a stopped rotor: flat and locked, edge on and locked, or edge on and let go. It rises from 30 to 50 m/s in twenty seconds, the same wind from its first second each time, so that they can be compared
+  const worst = { flat: [], edge: [], drift: [] }, held = []
+  a.storm = how => cut(() => { if (!a.locked) app.hand.free(); a.locked = true; a.yawed = false; sim.yaw = 0; a.gale = how; worst[how].length = 0; if (how === 'edge') held.length = 0; const p = how === 'flat' ? 0 : Math.PI / 2; sim.fresh({ U: 30, TI: .11, shear: .11, Hs: sim.land ? 0 : 8, Tp: 13, gust: null, ...RUN, fixed: how !== 'drift', mode: 'manual', azimuth0: 0, omega0: how === 'drift' ? .001 : 0, pitch0: p, pitchCmd: p, protect: false, gridLost: true }); sim.tell({ weather: { U: 50, rate: 1 } }); app.wx.U = 50; if (app.trail) app.trail.clear(); h.go(1); if (!a.told) a.told = notes().event('gale', 14) })
+  // the worst so far, second by second; the first six seconds are the blade finding its bend, and do not count
+  const put = (L, s, x) => { while (L.length <= s) L.push(L.length ? L[L.length - 1] : 0); L[s] = Math.max(L[s], x) }
+  a.watch = () => { const S = sim.state, s = Math.floor(S.time) - 6; if (!a.gale || s < 0 || s > 600) return; for (let i = 0; i < sim.B; i++) put(worst[a.gale], s, Math.hypot(S.rootFlap[i], S.rootEdge[i])); if (a.gale === 'edge') put(held, s, Math.abs(S.lock)) }
+  const at = (L, s) => L.length ? L[Math.max(0, Math.min(L.length - 1, s))] : 0, now = () => Math.floor(sim.state.time) - 6
+  a.worst = how => at(worst[how || a.gale] || [], now()); a.held = () => at(held, now()); a.known = how => worst[how].length > 8
+  a.free = () => cut(() => { h.rebuild(h.placeIndex()) })
+  a.turn = () => { a.yawed = !a.yawed; sim.tell({ set: { yawError: a.yawed ? 28 * RAD : 0 } }); sim.yaw = a.yawed ? 28 * RAD : 0; h.replace(); if (a.yawed) notes().event('yawed', 3) }
+  a.wind = () => { a.light = !a.light; app.wx.U = a.light ? 4.5 : 11; sim.tell({ weather: { U: app.wx.U } }); h.replace(); if (a.light) notes().event('lightwind', 14) }
+  a.clip = () => { a.holed = true; h.replace(); notes().event('clip', 1.2) }
+  a.bolts = () => { a.loose = !a.loose; h.replace(); notes().event(a.loose ? 'pulled' : 'tight', 2) }
+  a.hush = () => { a.quiet = !a.quiet; sim.tell({ quiet: a.quiet ? .79 : 1 }); h.replace(); if (a.quiet) notes().event('quiet', 5) }
+  a.reset = () => { if (a.quiet) sim.tell({ quiet: 1 }); if (a.locked) notes().event('turning', 5); a.locked = a.yawed = a.quiet = a.light = false; a.gale = ''; sim.yaw = 0 }
+  // the buttons at each stop, and what the plate says while an act stands
+  const go = [['Start it again', a.free]], blow = ['Bring the storm', () => a.storm('edge')], ways = () => a.gale === 'flat' ? [['Turn the blades edge on', () => a.storm('edge')], ...go] : a.gale === 'edge' ? [['Let it drift', () => a.storm('drift')], ['Turn the blades flat', () => a.storm('flat')], ...go] : a.gale === 'drift' ? [['Lock it again', () => a.storm('edge')], ...go] : [blow, ...go]
+  a.at = id => a.gale && (id === 'pitch' || id === 'yaw' || id === 'tip') ? ways() : id === 'tip' ? (a.locked && !a.yawed ? [blow, ...go] : []) : ({ studs: [[a.loose ? 'Tighten the bolts' : 'Loosen two bolts', a.bolts]], pitch: a.locked ? [blow, ...go] : [['Stop the rotor', a.lock]], yaw: a.locked ? [[a.yawed ? 'Turn it back into the wind' : 'Turn it out of the wind', a.turn], ['Start it again', a.free]] : [['Stop the rotor', a.lock]],
+    main: [[a.light ? 'Let the wind come back' : 'Let the wind drop', a.wind], ...(a.holed ? [] : [['Drill a hole for a cable clip', a.clip]])], hub: [], wind: sim.land && sim.scale > .3 ? [[a.quiet ? 'Let it run at full speed' : 'Slow it for the neighbours', a.hush]] : [] })[id] || []
+  a.text = id => a.gale && (id === 'pitch' || id === 'yaw') ? 'The storm blows on a rotor that stands still. Go back to the tip to feel it.' : id === 'studs' && a.loose ? 'Two bolts side by side have lost their pull. Nothing here moves enough to see. Go on into the hub, and listen.' : id === 'hub' && a.loose ? (app.sound.on ? 'Once a turn, a creak.' : 'Once a turn there is a creak. Turn the sound on to hear it.') : id === 'pitch' && a.locked ? 'The blades have turned edge on and the rotor is locked, one blade straight up. Go back to the tip and feel it stand there.' : id === 'yaw' && a.locked ? (a.yawed ? 'The nose points 28° away from the wind. Go back to the tip.' : 'The rotor is locked, one blade straight up, its blades edge on.') : id === 'main' && a.light ? 'In a light wind the rollers carry little more than the weight, and turn slowly on a very thin film of oil.' : ''
+  return a
+}

@@ -1,0 +1,5 @@
+- bearing
+- generator
+- yaw
+- flange
+- landing

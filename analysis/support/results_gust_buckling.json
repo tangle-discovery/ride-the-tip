@@ -1,0 +1,76 @@
+{
+ "claims": [
+  {
+   "id": "analysis.support.buckling_moment",
+   "label": "Tower base moment at which the wall buckles in an operating gust, no safety factors",
+   "value": 653635000.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/support/gust_buckling.py",
+   "note": "at z = 93 m; 620 and 602 for gusts of 9 and 11 instead of 6.5 m/s, 562 for a steady push at the hub. Strength is the code's lower bound for a class B shell, so a real wall probably holds more"
+  },
+  {
+   "id": "analysis.support.buckling_moment_can",
+   "label": "Bending moment that buckles the weakest can",
+   "value": 183016000.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/support/gust_buckling.py",
+   "note": "at z = 106 m under the real weight above it; does not depend on the wind. The core's own moment at that ring in the three gusts: 121, 150, 174; statics here: 132, 166, 190 MN m. Moments add up to the core's base moment within 20 MN m"
+  }
+ ],
+ "data": {
+  "out": [
+   {
+    "U": 11,
+    "A": 6.5,
+    "peak": 474579000.0,
+    "thrust": 2198420.0,
+    "acc": -1.29758,
+    "left": -20348400.0,
+    "share106": 0.27917,
+    "limit": 653635000.0,
+    "z": 93,
+    "M_can": 247253000.0,
+    "ring": 132488000.0,
+    "core_ring": 121026000.0,
+    "core_ring_then": 113935000.0
+   },
+   {
+    "U": 11,
+    "A": 9,
+    "peak": 562943000.0,
+    "thrust": 2328000.0,
+    "acc": -1.69032,
+    "left": -9449100.0,
+    "share106": 0.295004,
+    "limit": 620385000.0,
+    "z": 106,
+    "M_can": 183016000.0,
+    "ring": 166071000.0,
+    "core_ring": 149726000.0,
+    "core_ring_then": 145384000.0
+   },
+   {
+    "U": 11,
+    "A": 11,
+    "peak": 625974000.0,
+    "thrust": 2464450.0,
+    "acc": -1.93101,
+    "left": -1591730.0,
+    "share106": 0.304068,
+    "limit": 601892000.0,
+    "z": 106,
+    "M_can": 183016000.0,
+    "ring": 190339000.0,
+    "core_ring": 173881000.0,
+    "core_ring_then": 168325000.0
+   }
+  ],
+  "steady": [
+   561527000.0,
+   106,
+   183016000.0
+  ]
+ }
+}

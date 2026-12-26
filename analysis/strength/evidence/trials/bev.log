@@ -1,0 +1,29 @@
+ours_t100_r1900_along600x70_n48 22566 nodes 11232 tets 126.4 t
+65682 unknowns, 4 million entries, 4 s
+factored, 10 s
+reactions against loads: 5.9e-11 of the forces, 3.8e-11 of the moments missing at worst
+done 15 s
+ours_t100_r1900_along1200x70_n48 22566 nodes 11232 tets 122.8 t
+65682 unknowns, 4 million entries, 3 s
+factored, 8 s
+reactions against loads: 4.8e-11 of the forces, 3.2e-11 of the moments missing at worst
+done 13 s
+ours_t70_r1900_along900x100_n48 22566 nodes 11232 tets 115.0 t
+65682 unknowns, 4 million entries, 4 s
+factored, 10 s
+reactions against loads: 9.2e-11 of the forces, 6.8e-11 of the moments missing at worst
+done 14 s
+ours_t80_r1900_along1200x100_n48 22566 nodes 11232 tets 119.7 t
+65682 unknowns, 4 million entries, 13 s
+factored, 20 s
+reactions against loads: 5.4e-11 of the forces, 3.5e-11 of the moments missing at worst
+done 25 s
+(6, 754)
+t110to200_r1900_from0.15_webs2x100h900_n24 149 t max 180 MPa, 99% 139, 95% 90 at s/T 0.22 th 188 X [-2.95 -0.37  0.98]
+t100_r1900_along900x70_n48 125 t max 239 MPa, 99% 178, 95% 128 at s/T 0.91 th 187 X [-4.92 -0.22  3.04]
+t100_r1900_n48 94 t max 301 MPa, 99% 225, 95% 194 at s/T 0.91 th 191 X [-4.91 -0.36  3.06]
+t100_r1900_along600x70_n48 126 t max 244 MPa, 99% 183, 95% 130 at s/T 0.20 th 167 X [-2.91  0.62  0.93]
+t100_r1900_along1200x70_n48 123 t max 259 MPa, 99% 179, 95% 142 at s/T 0.91 th 194 X [-4.91 -0.47  3.09]
+t70_r1900_along900x100_n48 115 t max 326 MPa, 99% 234, 95% 171 at s/T 0.13 th 199 X [-2.87 -0.97  0.74]
+t80_r1900_along1200x100_n48 120 t max 292 MPa, 99% 206, 95% 160 at s/T 0.91 th 186 X [-4.92 -0.21  3.02]
+ALLDONE

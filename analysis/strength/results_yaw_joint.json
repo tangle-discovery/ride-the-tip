@@ -1,0 +1,98 @@
+{
+ "moment": 172594156.00294444,
+ "weight": 14112011.303396497,
+ "side": 3053354.6170541323,
+ "yawing": 84669380.65586774,
+ "load_case": "dlc13_U24.csv.gz",
+ "balls": {
+  "press": 565842.5202945643,
+  "lift": 441108.7841844034,
+  "limit": 705256.5553989523,
+  "share": 0.8023215324449927,
+  "with_175": 0.733551115378279
+ },
+ "tower bolts from below": {
+  "by torque, preload as aimed": {
+   "friction": 0.7057054342035799
+  },
+  "by torque and angle, a tenth lower": {
+   "friction": 0.7778691990981109
+  },
+  "by torque alone, a quarter lower": {
+   "friction": 0.9188007845457169
+  },
+  "pull": 680815.2781011479,
+  "tension": 0.6432495068982879,
+  "fatigue": 0.2684134267496002,
+  "life": 15619.899160121782
+ },
+ "foot studs": {
+  "by torque, preload as aimed": {
+   "friction": 0.7710581706123463
+  },
+  "by torque and angle, a tenth lower": {
+   "friction": 0.8499047514196367
+  },
+  "by torque alone, a quarter lower": {
+   "friction": 1.0038874830098554
+  },
+  "pull": 752158.7618986613,
+  "tension": 0.7106564265860367,
+  "fatigue": 0.2893287082918146,
+  "life": 10733.628926361587
+ },
+ "thread of 90 mm in the ring": 0.2814074570382064,
+ "pressure under the washer on the flange": 0.4839551904301428,
+ "net steel between the holes of the flange": 0.621665963850123,
+ "outer ring as a solid, lifted side": {
+  "mises": 249426819.5379612,
+  "at": [
+   3.082,
+   0.01,
+   0.109
+  ],
+  "lip": 225112570.51106468,
+  "lip_at": [
+   3.095,
+   0.004,
+   0.281
+  ],
+  "lip_moves_mm": 0.26241134590552884,
+  "share": 0.5487390029835146,
+  "elements": 4278
+ },
+ "inner ring as a solid, lifted side": {
+  "mises": 410686318.43114024,
+  "at": [
+   2.978,
+   0.035,
+   0.25
+  ],
+  "lip": 199598403.4658907,
+  "lip_at": [
+   2.975,
+   0.01,
+   0.062
+  ],
+  "lip_moves_mm": 0.5673926345729133,
+  "share": 0.9035099005485087,
+  "elements": 3861
+ },
+ "outer ring as a solid, load of the pressed side turned upwards (safe side)": {
+  "mises": 305664232.7667194,
+  "at": [
+   3.081,
+   0.017,
+   0.104
+  ],
+  "lip": 279863104.2460258,
+  "lip_at": [
+   3.095,
+   0.004,
+   0.281
+  ],
+  "lip_moves_mm": 0.3365488722824108,
+  "share": 0.6724613120867827,
+  "elements": 4278
+ }
+}

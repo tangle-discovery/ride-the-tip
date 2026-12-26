@@ -1,0 +1,377 @@
+{
+ "claims": [
+  {
+   "id": "analysis.blade.freq_flap_published",
+   "label": "Blade first flap frequency, reference FAQ",
+   "value": 0.508286,
+   "unit": "Hz",
+   "kind": "published",
+   "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/wiki/Frequently-Asked-Questions-(FAQ) \"What are the values of structural damping?\"",
+   "note": ""
+  },
+  {
+   "id": "analysis.blade.freq_flap_own",
+   "label": "Blade first flap frequency, own layup integration + own beam FE",
+   "value": 0.512,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/blade/beam_modes.py",
+   "note": "published 0.508 Hz; gap +0.7 %"
+  },
+  {
+   "id": "analysis.blade.freq_edge_published",
+   "label": "Blade first edge frequency, reference FAQ",
+   "value": 0.694685,
+   "unit": "Hz",
+   "kind": "published",
+   "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/wiki/Frequently-Asked-Questions-(FAQ) \"What are the values of structural damping?\"",
+   "note": ""
+  },
+  {
+   "id": "analysis.blade.freq_edge_own",
+   "label": "Blade first edge frequency, own layup integration + own beam FE",
+   "value": 0.6989,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/blade/beam_modes.py",
+   "note": "published 0.695 Hz; gap +0.6 %"
+  },
+  {
+   "id": "analysis.blade.freq_torsion_published",
+   "label": "Blade first torsion frequency, reference FAQ",
+   "value": 4.08471,
+   "unit": "Hz",
+   "kind": "published",
+   "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/wiki/Frequently-Asked-Questions-(FAQ) \"What are the values of structural damping?\"",
+   "note": ""
+  },
+  {
+   "id": "analysis.blade.freq_torsion_own",
+   "label": "Blade first torsion frequency, own layup integration + own beam FE",
+   "value": 3.9405,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/blade/beam_modes.py",
+   "note": "published 4.085 Hz; gap -3.5 %"
+  },
+  {
+   "id": "analysis.blade.freq_flap_rated",
+   "label": "Blade first flap frequency at 7.56 rpm",
+   "value": 0.5366,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/blade/beam_modes.py",
+   "note": "centrifugal stiffening from 0.512 Hz at standstill; no gyroscopic coupling"
+  },
+  {
+   "id": "analysis.blade.freq_edge_rated",
+   "label": "Blade first edge frequency at 7.56 rpm",
+   "value": 0.7049,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/blade/beam_modes.py",
+   "note": "centrifugal stiffening from 0.699 Hz at standstill; no gyroscopic coupling"
+  },
+  {
+   "id": "analysis.blade.mass_published",
+   "label": "Blade mass, ElastoDyn deck / tabular file",
+   "value": 67921,
+   "unit": "kg",
+   "kind": "published",
+   "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT (commit 28ae083f) Documentation/IEA-15-240-RWT_tabular.xlsx Overview",
+   "note": ""
+  },
+  {
+   "id": "analysis.blade.mass_own",
+   "label": "Blade mass integrated from the published layup",
+   "value": 66722.0,
+   "unit": "kg",
+   "kind": "computed",
+   "source": "analysis/blade/section.py + WT_Ontology/IEA-15-240-RWT.yaml",
+   "note": "no adhesive, root studs, paint beyond gelcoat, or lightning system: a real blade is heavier"
+  }
+ ],
+ "data": {
+  "sets": {
+   "own": [
+    [
+     0.512,
+     "flap"
+    ],
+    [
+     0.6989,
+     "edge"
+    ],
+    [
+     1.4794,
+     "flap"
+    ],
+    [
+     2.1177,
+     "edge"
+    ],
+    [
+     2.8823,
+     "flap"
+    ],
+    [
+     3.9405,
+     "torsion"
+    ],
+    [
+     4.3002,
+     "edge"
+    ],
+    [
+     4.7852,
+     "flap"
+    ],
+    [
+     6.8307,
+     "flap"
+    ],
+    [
+     7.2616,
+     "edge"
+    ]
+   ],
+   "own_7.56rpm": [
+    [
+     0.5366,
+     "flap"
+    ],
+    [
+     0.7049,
+     "edge"
+    ],
+    [
+     1.5061,
+     "flap"
+    ],
+    [
+     2.1325,
+     "edge"
+    ],
+    [
+     2.9092,
+     "flap"
+    ],
+    [
+     3.9436,
+     "torsion"
+    ],
+    [
+     4.3151,
+     "edge"
+    ],
+    [
+     4.813,
+     "flap"
+    ],
+    [
+     6.8528,
+     "flap"
+    ],
+    [
+     7.2745,
+     "edge"
+    ]
+   ],
+   "elastodyn": [
+    [
+     0.5259,
+     "flap"
+    ],
+    [
+     0.7138,
+     "edge"
+    ],
+    [
+     1.5221,
+     "flap"
+    ],
+    [
+     2.162,
+     "edge"
+    ],
+    [
+     3.0011,
+     "flap"
+    ],
+    [
+     3.9227,
+     "torsion"
+    ],
+    [
+     4.4117,
+     "edge"
+    ],
+    [
+     4.959,
+     "flap"
+    ],
+    [
+     7.1764,
+     "flap"
+    ],
+    [
+     7.3156,
+     "torsion"
+    ]
+   ],
+   "elastodyn_7.56rpm": [
+    [
+     0.5503,
+     "flap"
+    ],
+    [
+     0.7196,
+     "edge"
+    ],
+    [
+     1.5491,
+     "flap"
+    ],
+    [
+     2.1765,
+     "edge"
+    ],
+    [
+     3.029,
+     "flap"
+    ],
+    [
+     3.9239,
+     "torsion"
+    ],
+    [
+     4.4267,
+     "edge"
+    ],
+    [
+     4.9878,
+     "flap"
+    ],
+    [
+     7.2048,
+     "flap"
+    ],
+    [
+     7.3172,
+     "torsion"
+    ]
+   ],
+   "sonata": [
+    [
+     0.5029,
+     "flap"
+    ],
+    [
+     0.7012,
+     "edge"
+    ],
+    [
+     1.4657,
+     "flap"
+    ],
+    [
+     2.1479,
+     "edge"
+    ],
+    [
+     2.8846,
+     "flap"
+    ],
+    [
+     3.7013,
+     "torsion"
+    ],
+    [
+     4.3936,
+     "edge"
+    ],
+    [
+     4.7502,
+     "flap"
+    ],
+    [
+     6.6591,
+     "torsion"
+    ],
+    [
+     7.0422,
+     "flap"
+    ]
+   ],
+   "sonata_7.56rpm": [
+    [
+     0.528,
+     "flap"
+    ],
+    [
+     0.707,
+     "edge"
+    ],
+    [
+     1.4928,
+     "flap"
+    ],
+    [
+     2.1625,
+     "edge"
+    ],
+    [
+     2.9117,
+     "flap"
+    ],
+    [
+     3.7032,
+     "torsion"
+    ],
+    [
+     4.4098,
+     "edge"
+    ],
+    [
+     4.7784,
+     "flap"
+    ],
+    [
+     6.6715,
+     "torsion"
+    ],
+    [
+     7.0611,
+     "flap"
+    ]
+   ]
+  },
+  "mesh": {
+   "12": [
+    0.506171,
+    0.693121
+   ],
+   "24": [
+    0.51072,
+    0.698289
+   ],
+   "48": [
+    0.511994,
+    0.698909
+   ],
+   "96": [
+    0.512591,
+    0.699699
+   ]
+  },
+  "hand": {
+   "flap": 0.552084,
+   "edge": 0.742142
+  },
+  "published": {
+   "flap": 0.508286,
+   "edge": 0.694685,
+   "torsion": 4.08471
+  }
+ }
+}

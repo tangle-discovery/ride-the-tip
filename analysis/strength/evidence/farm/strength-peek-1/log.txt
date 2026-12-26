@@ -1,0 +1,37 @@
+analysis/work/bedlim_t50_n72/:
+total 11136
+-rw-r--r--  1 root   root     36159 Dec 24 15:18 log.txt
+-rw-r--r--  1 root   root        42 Dec 24 15:18 bedlim_t50_n72.dat
+-rw-r--r--  1 root   root   8109730 Dec 24 15:18 bedlim_t50_n72.frd
+-rw-r--r--  1 root   root      5358 Dec 24 15:18 bedlim_t50_n72.cvg
+-rw-r--r--  1 root   root      1106 Dec 24 15:18 bedlim_t50_n72.sta
+-rw-r--r--  1 root   root      1178 Dec 24 15:18 spooles.out
+drwxr-xr-x 10 ubuntu ubuntu    4096 Dec 24 15:13 ..
+drwxr-xr-x  2 root   root      4096 Dec 24 15:12 .
+-rw-r--r--  1 root   root         0 Dec 24 15:12 bedlim_t50_n72.12d
+-rw-r--r--  1 root   root   2948480 Dec 24 15:12 bedlim_t50_n72.inp
+
+analysis/work/bedlim_t50_webs3x100h900_n48/:
+total 6580
+-rw-r--r--  1 root   root     33555 Dec 24 15:15 log.txt
+-rw-r--r--  1 root   root        42 Dec 24 15:15 bedlim_t50_webs3x100h900_n48.dat
+-rw-r--r--  1 root   root   4908178 Dec 24 15:15 bedlim_t50_webs3x100h900_n48.frd
+-rw-r--r--  1 root   root      4948 Dec 24 15:15 bedlim_t50_webs3x100h900_n48.cvg
+-rw-r--r--  1 root   root      1106 Dec 24 15:15 bedlim_t50_webs3x100h900_n48.sta
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_limit_n_48_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+t50_n48 18144 nodes 8928 tets 52.4 t
+ended: nto account |  |  Divergence; the increment size is decreased to 4.394531e-04 |  the increment is reattempted |  |  |  *ERROR: increment size smaller than minimum |  best solution and residuals are in the frd file | 
+bedlim_t50_n48 lasting strain at the end of each step: largest, 1 in 100, share of the nodes []
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_limit_n_48_rings_none_foot_clamped_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+t50_ringnone_n48 15840 nodes 7776 tets 40.8 t
+ended: nto account |  |  Divergence; the increment size is decreased to 5.859375e-04 |  the increment is reattempted |  |  |  *ERROR: increment size smaller than minimum |  best solution and residuals are in the frd file | 
+bedlim_t50_ringnone_n48 lasting strain at the end of each step: largest, 1 in 100, share of the nodes []
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_limit_n_48_webs_.25,.5,.75_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+t50_webs3x100h900_n48 22752 nodes 11232 tets 89.5 t
+ended: nto account |  |  Divergence; the increment size is decreased to 2.929688e-04 |  the increment is reattempted |  |  |  *ERROR: increment size smaller than minimum |  best solution and residuals are in the frd file | 
+bedlim_t50_webs3x100h900_n48 lasting strain at the end of each step: largest, 1 in 100, share of the nodes []
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_limit_n_72_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+t50_n72 37584 nodes 18576 tets 52.5 t
+ended: nto account |  |  Divergence; the increment size is decreased to 4.394531e-04 |  the increment is reattempted |  |  |  *ERROR: increment size smaller than minimum |  best solution and residuals are in the frd file | 
+bedlim_t50_n72 lasting strain at the end of each step: largest, 1 in 100, share of the nodes []
+tail: option used in invalid context -- 4

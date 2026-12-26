@@ -1,0 +1,20 @@
+{
+ "outboard_mass_kg": 1583.7,
+ "mass_slope": 0.894,
+ "edge_cyclic_weight_quick": 97.98,
+ "edge_cyclic_weight": 98.07,
+ "flat_spin": -82.52,
+ "flat_spin_single_cone_3p8": -75.07,
+ "flat_weight_swing": 7.73,
+ "flat_swing_shear_8ms": 11.5,
+ "flat_thrust_mean_8ms": 216.93,
+ "flat_wake_dip_8ms": 42.3,
+ "flat_cyclic_no_wake": 19.2,
+ "flat_cyclic_with_wake": 40.3,
+ "share_without_wake": 0.48,
+ "share_without_wake_from_nasa_stairs": 0.4,
+ "flat_steady_8ms": 134.4,
+ "edge_steady_at_100kW": 15.98,
+ "rotor_kW_for_100kW": 112.8,
+ "kNm_to_1000lbft": 0.7376
+}

@@ -1,0 +1,2 @@
+B="analysis/reference_bedplate/bedplate.py"; L="load=1188000,0,-8363000,30020000,-90740000,30070000 limit=3300"
+CP=32 fe strength-ref-5 "$B limit n=48 $L" "$B limit n=72 $L" "$B limit n=48 hard=2050 $L" "$B limit n=48 rings=none foot=clamped $L" "$B limit n=48 webs=.25,.5,.75 $L" "$B limit n=48 t=100 $L"

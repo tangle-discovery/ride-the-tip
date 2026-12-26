@@ -1,0 +1,44 @@
+{"p": "pressure_plate_front", "in": "stator", "does": "{what}. It presses the stack of thin iron sheets together from this side."}
+{"p": "slot_liner", "in": "stator", "does": "{what}. It keeps the voltage of the coil out of the iron, and the copper off its edges."}
+{"p": "ring_bus_tape", "in": "stator", "does": "{what}. It is the insulation round the bar."}
+{"p": "bus_comb_keeper", "in": "stator", "does": "{what}. It holds the bar in the comb when a short circuit pushes it out."}
+{"p": "water_hose|water_hose_side", "in": "stator", "does": "{what}. They bring water to the segment and take its heat away."}
+{"p": "water_hose_end", "in": "stator", "does": "{what}. They hold the hose on its pipe under pressure."}
+{"p": "segment_valve_warm", "in": "stator", "does": "{what}. One segment can be shut off while the others stay full."}
+{"p": "flange_bolt", "in": "stator", "does": "{what}. They press the disc on the nose so hard that the torque of the generator passes by friction."}
+{"p": "manhole_ring", "in": "stator", "does": "{what}. It gives back the stiffness that the hole took away."}
+{"p": "brake_pad", "in": "stator", "does": "{what}. It rubs on the disc and holds the rotor still."}
+{"p": "wear_sensor", "in": "stator", "does": "{what}. It tells when the lining has become thin."}
+{"p": "brake_hose_end", "in": "stator", "does": "{what}. They hold the hose on its fitting under full pressure."}
+{"p": "bleed_screw", "in": "stator", "does": "{what}. Air in the oil is let out through them."}
+{"p": "terminal_box_cover", "in": "stator", "does": "{what}. It closes the box, and the cables go out through its holes."}
+{"p": "air_cooler_fin", "in": "stator", "does": "{what}. They give the water much surface to take heat from the air."}
+{"p": "air_fan", "in": "stator", "does": "{what}. They drive the warm air of the coil ends through the cooler."}
+{"p": "cooler_hose", "in": "stator", "does": "{what}. They join the cooler to the ring mains."}
+{"p": "cooler_hose_end", "in": "stator", "does": "{what}. They hold the hoses on their pipes."}
+{"p": "sensor_box", "in": "stator", "does": "{what}. It gathers the thin wires of many thermometers into one cable."}
+{"p": "sensor_box_conduit", "in": "stator", "does": "{what}. They keep the thin wires from being torn off."}
+{"p": "hydraulic_block", "in": "stator", "does": "{what}. It shares the oil out between brakes and lock."}
+{"p": "hydraulic_valve", "in": "stator", "does": "{what}. They open and close the way of the oil when the control orders it."}
+{"p": "hydraulic_gauge", "in": "stator", "does": "{what}. It shows whether the brake can hold."}
+{"p": "hand_pump_bracket", "in": "stator", "does": "{what}. It holds the pump at the height of a hand."}
+{"p": "hand_pump_lever", "in": "stator", "does": "{what}. With it a person makes the pressure when there is no current."}
+{"p": "lock_handle", "in": "stator", "does": "{what}. It shows and feels whether the pin is really home."}
+{"p": "lock_hose_end", "in": "stator", "does": "{what}. They hold the hoses on the lock cylinders."}
+{"p": "speed_sensor_cable|disc_sensor_cable", "in": "stator", "does": "{what}. It brings the signal to the control."}
+{"p": "caliper_plate", "in": "stator", "does": "{what}. It gives type, pressure and lining of the brake."}
+{"p": "rung", "in": "stator", "does": "{what}. One climbs on them to the upper segments."}
+{"p": "segment_number", "in": "stator", "does": "{what}. It tells which of the segments a reading or a fault belongs to."}
+{"p": "earth_strap", "in": "stator", "does": "{what}. They lead a fault current round joints and paint."}
+{"p": "main_gauge", "in": "stator", "does": "{what}. They show whether water goes in cooler than it comes out, and at what pressure."}
+{"p": "inner_grating", "in": "stator", "does": "{what}. One stands on them to reach fans, valves and brakes."}
+{"p": "inner_beam", "in": "stator", "does": "{what}. They carry the gratings."}
+{"p": "inner_beam_short", "in": "stator", "does": "{what}. It carries the rear end of the gratings."}
+{"p": "inner_rail", "in": "stator", "does": "{what}. It keeps people from leaning on what turns."}
+{"p": "inner_post", "in": "stator", "does": "{what}. They carry the rail."}
+{"p": "fan_cable", "in": "stator", "does": "{what}. They bring current to the fans."}
+{"p": "space_heater", "in": "stator", "does": "{what}. They keep the coils a little warmer than the air, so that no dew falls on them."}
+{"p": "space_heater_foot", "in": "stator", "does": "{what}. They hold the hot heaters off the steel."}
+{"p": "valve_tag", "in": "stator", "does": "{what}. It tells which segment the valve shuts off."}
+{"p": "gap_sensor_face", "in": "stator", "does": "{what}. It feels how near the passing magnets come, without touching them."}
+{"p": "surge_arrester", "in": "stator", "does": "{what}. They lead a voltage peak to earth before it reaches the coils."}

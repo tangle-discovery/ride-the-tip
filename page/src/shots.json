@@ -1,0 +1,68 @@
+{
+ "line": "Computer rendering of the design. Never built.",
+ "hero": {
+  "alt": "A computer rendering of the whole wind turbine, seen from a boat near its foot in low sun: a white tower on a yellow steel foundation, one blade with a red-banded tip coming down on the left, a calm dark blue sea and a few low clouds.",
+  "tall": {
+   "from": "renders/hero.png",
+   "box": [
+    0,
+    0,
+    1,
+    0.972
+   ],
+   "at": [
+    0.35,
+    0.5
+   ],
+   "hub": [
+    0.516,
+    0.158
+   ],
+   "tip": [
+    0.1875,
+    0.608
+   ],
+   "w": 1290,
+   "h": 1881,
+   "hub_in": [
+    0.516,
+    0.1626
+   ],
+   "tip_in": [
+    0.1875,
+    0.6255
+   ]
+  },
+  "wide": {
+   "from": "renders/wide.png",
+   "box": [
+    0,
+    0,
+    1,
+    0.962
+   ],
+   "at": [
+    0.7,
+    0.3
+   ],
+   "hub": [
+    0.598,
+    0.11
+   ],
+   "tip": [
+    0.505,
+    0.654
+   ],
+   "w": 2400,
+   "h": 1299,
+   "hub_in": [
+    0.598,
+    0.1143
+   ],
+   "tip_in": [
+    0.505,
+    0.6798
+   ]
+  }
+ }
+}

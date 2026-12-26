@@ -1,0 +1,236 @@
+{
+ "claims": [
+  {
+   "id": "analysis.support.base_moment",
+   "label": "Highest tower base moment in the runs, before load factor",
+   "value": 295182000.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "Earlier loads: 3.25e+08 (first controller), 3.36e+08 (published controller, narrow repeating wind, no blade twist). in dlc13_U12.csv.gz"
+  },
+  {
+   "id": "analysis.support.buckling_util",
+   "label": "Highest buckling utilisation, EN 1993-1-6 class B",
+   "value": 0.836156,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "Earlier loads: 0.778 (first controller), 0.975 (published controller, narrow repeating wind, no blade twist). With load factor 1.35 and material factor 1.1; strength formula from memory. The ring at 106 m has 0.84, with its moment straight from the core; the others from thrust times arm. Can at z = 106 m, D/t = 288"
+  },
+  {
+   "id": "analysis.support.ring_moment",
+   "label": "Highest bending moment at the 106 m ring in the runs, before load factor",
+   "value": 94966400.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "straight from the core, in dlc13_U24; the ring folds at 183 MN m with no safety factors (gust_buckling.py). In the parked 50 m/s storm it carries 94"
+  },
+  {
+   "id": "analysis.support.seabed_moment",
+   "label": "Highest bending moment at the sea bed in the runs, before load factor",
+   "value": 466389000.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "both directions together, in dlc13_U12"
+  },
+  {
+   "id": "analysis.support.sigma_cr",
+   "label": "Elastic critical stress of the lowest can, CalculiX",
+   "value": 908918000.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "hand 0.605 E t/r = 960 MPa; coarser meshes 947, 913; both assume a perfect shell, a real one keeps about a quarter"
+  },
+  {
+   "id": "analysis.support.weld_base",
+   "label": "Tower base weld life, DNV curve D in air, design factor 3",
+   "value": 23.3399,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "Earlier loads: 30.4 (first controller), 24.9 (published controller, narrow repeating wind, no blade twist). One wind seed at a time: 21.5 to 26.6. Curve constants from memory"
+  },
+  {
+   "id": "analysis.support.weld_mud",
+   "label": "Pile weld life at the mudline, curve D in sea water with cathodic protection, design factor 3",
+   "value": 2.98277,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "Earlier loads: 6.76 (first controller), 5.91 (published controller, narrow repeating wind, no blade twist). One wind seed at a time: 2.85 to 3.2. Curve constants from memory; the reference says it was designed without fatigue"
+  },
+  {
+   "id": "analysis.support.bolt_base",
+   "label": "Tower base bolt life, category 50",
+   "value": 871.831,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "Earlier loads: 1.07e+03 (first controller), 872 (published controller, narrow repeating wind, no blade twist). One wind seed at a time: 784 to 941. Flat, perfectly mated flanges; curve constants from memory"
+  },
+  {
+   "id": "analysis.support.pile_rot",
+   "label": "Pile rotation at the sea bed at the factored extreme, published soil",
+   "value": 0.0940758,
+   "unit": "deg",
+   "kind": "computed",
+   "source": "analysis/support/strength.py",
+   "note": "Earlier loads: 0.108 (first controller), 0.109 (published controller, narrow repeating wind, no blade twist). 0.20 deg in API dense sand; common installation-plus-permanent limit is 0.5 deg"
+  }
+ ],
+ "data": {
+  "rows": [
+   {
+    "z": 15,
+    "D": 10.0,
+    "t": 0.039496,
+    "sigma": 149264000.0,
+    "scr": 959593000.0,
+    "resist": 217628000.0,
+    "util": 0.685868,
+    "yield_util": 0.475914
+   },
+   {
+    "z": 28,
+    "D": 9.99994,
+    "t": 0.036456,
+    "sigma": 144701000.0,
+    "scr": 885468000.0,
+    "resist": 210289000.0,
+    "util": 0.688105,
+    "yield_util": 0.461365
+   },
+   {
+    "z": 41,
+    "D": 9.92563,
+    "t": 0.033779,
+    "sigma": 139913000.0,
+    "scr": 826389000.0,
+    "resist": 203590000.0,
+    "util": 0.687229,
+    "yield_util": 0.4461
+   },
+   {
+    "z": 54,
+    "D": 9.44253,
+    "t": 0.032192,
+    "sigma": 140107000.0,
+    "scr": 827862000.0,
+    "resist": 203768000.0,
+    "util": 0.687581,
+    "yield_util": 0.446718
+   },
+   {
+    "z": 67,
+    "D": 8.83248,
+    "t": 0.030708,
+    "sigma": 141470000.0,
+    "scr": 844300000.0,
+    "resist": 205711000.0,
+    "util": 0.687713,
+    "yield_util": 0.451064
+   },
+   {
+    "z": 80,
+    "D": 8.15041,
+    "t": 0.029101,
+    "sigma": 142882000.0,
+    "scr": 867156000.0,
+    "resist": 208301000.0,
+    "util": 0.685939,
+    "yield_util": 0.455566
+   },
+   {
+    "z": 93,
+    "D": 7.38963,
+    "t": 0.027213,
+    "sigma": 143996000.0,
+    "scr": 894482000.0,
+    "resist": 211240000.0,
+    "util": 0.681669,
+    "yield_util": 0.459117
+   },
+   {
+    "z": 106,
+    "D": 6.90888,
+    "t": 0.024009,
+    "sigma": 171968000.0,
+    "scr": 843906000.0,
+    "resist": 205665000.0,
+    "util": 0.836156,
+    "yield_util": 0.548304
+   },
+   {
+    "z": 119,
+    "D": 6.74786,
+    "t": 0.020826,
+    "sigma": 100583000.0,
+    "scr": 749199000.0,
+    "resist": 193398000.0,
+    "util": 0.52008,
+    "yield_util": 0.320698
+   },
+   {
+    "z": 132,
+    "D": 6.57194,
+    "t": 0.023998,
+    "sigma": 86123600.0,
+    "scr": 886922000.0,
+    "resist": 210444000.0,
+    "util": 0.409248,
+    "yield_util": 0.274597
+   }
+  ],
+  "fe": {
+   "base_36": 946652000.0,
+   "base_56": 912796000.0,
+   "base_80": 908918000.0,
+   "worst_36": 770762000.0,
+   "worst_56": 749460000.0,
+   "worst_80": 747257000.0
+  },
+  "weld": {
+   "base": [
+    1.07113,
+    0.938297,
+    1.16217,
+    1.11292
+   ],
+   "mud": [
+    8.38146,
+    7.82441,
+    8.78288,
+    8.53709
+   ]
+  },
+  "bolt": [
+   0.0286753,
+   0.0265777,
+   0.0275684,
+   0.0318797
+  ],
+  "pile": {
+   "published": {
+    "head": 0.00494737,
+    "rot_deg": 0.0940758,
+    "toe": -1.43876e-05,
+    "max_pressure_ratio": 5.52902
+   },
+   "sand": {
+    "head": 0.0375367,
+    "rot_deg": 0.199534,
+    "toe": -0.00149381,
+    "max_pressure_ratio": 1.34123
+   }
+  },
+  "flange": {
+   "Z": 711899.0,
+   "F": 2546330.0,
+   "Z1": 672158.0
+  }
+ }
+}

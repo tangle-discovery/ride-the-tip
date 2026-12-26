@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#20303a">
+<title>Ride the tip: a 15 megawatt wind turbine</title>
+<meta name="description" content="Sit on the blade tip of a rotor 242 metres across. See the gust coming, and pull the blade back before it lands.">
+<style>{{CSS}}</style>
+</head>
+<body class="ride whole one boot{{HEROCLASS}}">
+<div id="poster" role="img" aria-label="A wind turbine at sea, seen whole: three blades of 117 metres on a tower that stands on a yellow foundation"></div>
+{{HERO}}<canvas id="lite" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="ov" tabindex="0" aria-label="You are on the blade tip. Pull the tip back against the wind, or hold the right arrow key, to turn the blade out of the wind. The other way turns it in. Up and down arrows follow the force through the machine."></canvas>
+<header id="say"><p id="live" aria-live="off">A <span data-w="published" data-s="The published reference turbine: IEA-15-240-RWT, https://github.com/IEAWindSystems/IEA-15-240-RWT">15 megawatt</span> wind turbine at sea.</p><p id="high" hidden></p><p id="truth">Size, blade and tower follow a published reference turbine (IEA 15 MW). The power shown is that turbine’s too; ours will give a little less. The parts in it are our own design, drawn by programs. Nothing here has been built. <button id="limits">What we know is not right</button> <button id="wrong">What we got wrong</button></p><p id="come" hidden>The live machine is on its way: <b></b><i></i></p><div id="tools"><button id="home">Back to the tip</button><button id="sound" aria-pressed="false">Turn sound on</button><button id="slow" aria-pressed="false">Slow time</button><button id="step" hidden>Whole view</button></div></header>
+<script>{{COME}}</script>
+<style>{{TALL}}</style>
+<style>{{WIDE}}</style>
+<style>{{FONT}}</style>
+<nav id="line" aria-label="Load path"><canvas id="lc"></canvas><div id="bead" role="slider" tabindex="0" aria-label="Where you are on the load path" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="11" aria-valuenow="1" aria-valuetext="The tip"></div><ol id="names"></ol><p id="width">Its width is the load, now</p></nav>
+<aside id="note" hidden></aside>
+<section id="plate" aria-label="Where you are">
+  <div id="where"><h1 id="place">The tip</h1><button id="next">Follow the force: <b>into the blade</b></button></div>
+  <p id="text"></p>
+  <dl id="nums"></dl>
+  <div id="deeds"></div>
+</section>
+<div id="mk" hidden><button data-m="size" role="slider" aria-label="Rotor size: pull wider or narrower" aria-valuemin="12" aria-valuemax="387"></button><button data-m="blades" aria-label="Number of blades: press for another"></button><button data-m="ground" aria-label="Sea or land: press to change"></button><button data-m="wind" role="slider" aria-label="Average wind: pull right for more" aria-valuemin="4" aria-valuemax="13"></button><span data-m="known"></span></div>
+<svg id="wires" aria-hidden="true"></svg><div id="lead" aria-hidden="true"></div><div id="tags" aria-hidden="true"></div><div id="dots"></div><div id="veil" hidden></div>
+<section id="tag" aria-live="polite" hidden></section>
+<button id="grip" aria-label="Pull the cut through the machine" hidden></button><button id="spin" hidden>Turn it</button>
+<div id="foot"><div id="ctl" hidden></div><nav id="verbs" aria-label="What to do with the machine"><button data-v="cut" aria-pressed="false">Cut it open</button><button data-v="apart" aria-pressed="false">Take it apart</button><button data-v="inside">Stand in a blade</button><button data-v="run" aria-pressed="false">Start, stop, storm</button><button data-v="follow" aria-pressed="false">Follow force or current</button><button data-v="flow" id="vflow" aria-pressed="false" hidden>See the wind on it</button><button data-v="beat" id="vbeat" aria-pressed="false" hidden>Make it sway</button><button data-v="ride">Ride the tip</button></nav></div>
+<nav id="ways"><button id="in">Into the blade</button><button id="out">Back to the whole machine</button></nav>
+<p id="wait" role="status">Drawing the inside</p>
+<section id="broke" role="alertdialog" aria-modal="false" aria-labelledby="bt" hidden></section>
+<dialog id="sheet"></dialog>
+<noscript>This page draws a wind turbine with WebGL and needs JavaScript.</noscript>
+{{STILLS}}<script id="d" type="text/plain">{{DATA}}</script>
+<script id="x" type="text/plain">{{FACTS}}</script>
+<script id="g" type="text/plain">{{PACK}}</script>
+<script>{{JS}}</script>
+</body>
+</html>

@@ -1,0 +1,406 @@
+# kind, place, sentence: every number that stands in a sentence of the page and is not filled in from a file (page/numbers.mjs says what the kinds mean)
+source	say_a blade root_stud*	In 1978 the town's power company reported loud creaks from a turbine's root about when more loose fasteners were found, before the cracks in the blade were seen.
+chosen	say_a blade root_insert	The tail is hollow and thins to 1 mm, and the glue there is thicker and softer, so the load leaves it slowly.
+source	say_a blade root_seal_mark	On towers of the 100 m class, checking one bolt by hand takes a quarter of an hour or more.
+chosen	say_a blade cap_plank_*	Black planks, sixteen deep, and not one as long as the blade.
+published	say_a blade cap_plank_*	Thickest 38 to 51 m out.
+source	say_a blade cap_plank_*	Under squeeze, laminates with straight carbon stood 1 percent strain in tests; with wavy fibre, 0.6 to 0.8.
+source	say_a blade cap_plank_*	Layer lengths follow the published layup; the cutting into planks of 6 mm is ours.
+open	say_a blade web_glue*	Under the beam, 86 to 97 mm thick, a hammer rests as long over missing glue as over sound glue, so the blow gives nothing away.
+source	say_a blade web_glue*	In 2013 a Sandia report said most defects in blades can be found by looking closely, tapping and measuring.
+chosen	say_a blade web_glue*	Glue 6 mm: assumed.
+source	say_a blade vortex_strip*	Field tests on early turbines gave 4 to 10 percent more energy a year, for somewhat livelier loads.
+chosen	say_a blade receptor*	Our design: discs 70 mm across, 38 to 107 m from the root.
+chosen	say_a blade drain_grommet*	Ours sits 0.7 m from the tip and our last receptor 10 m from it.
+published	say_a blade edge_shell_*	Rain meets this edge at 340 kilometres an hour.
+published	say_a blade edge_shell_*	The tip runs at 95 m/s.
+source	say_a blade edge_shell_*	At Horns Rev 2, 273 blades were refurbished before they had run seven years.
+chosen	say_a blade web_foot*	Its glass runs at 45 degrees.
+source	say_a blade core_board_*	In sandwich panels a wrinkle can take up to 55 percent of the strength under squeeze.
+chosen	say_a blade serration_*	Cut or moulded from thin plastic sheet, stuck on in strips of half a metre.
+source	say_a blade serration_*	Bent six degrees, teeth that had cut the noise by up to 7 decibels did much less.
+published	say_a blade closing_*	Closes the root, so that people, tools and water stay out of a tube 117 m long.
+published	say_a blade balance_*	Reasoning ours: the rotor turns at most 0.126 times a second, the tower swings by itself {tower.hz} times.
+published	say_a hub pitch_ball	Each ball touches its grooves at four points, so one ring takes push, pull and the bending of a 117 m blade.
+source	say_a hub pitch_ball	Turn it regularly, said a seminar in 2011, with thick enough oil in the grease and additives against wear.
+source	say_a hub pitch_ball	Calculated: {pitch.roll} degrees, {pitch.GPa} GPa against a limit of 4.2.
+source	say_a hub pitch_ball	The {pitch.GPa} is for the largest gust with the code's margin of 1.35 on top.
+source	say_a hub pitch_ring_moving*	On turbines of 3 MW and more, up to one in ten may be replaced within eight years.
+chosen	say_a hub pitch_gear_tooth	Our design: {pitch.teeth} teeth of module {pitch.module}, a pinion of {pitch.pinion}, travel 90 degrees.
+source	say_a hub pitch_lock_*	The leader of a big 1940s turbine counted a blade locked upright, free neither to turn nor to pitch, as the hardest case in the greatest wind.
+source	say_a hub hub_stud	On a turbine in 1981 a stud joint like this one gave up: 22 studs broke and the hub came uncoupled.
+source	say_a hub hub_stud	In 1941 a crew heard creaking and traced it with stethoscopes to a hub-post that had not been pulled up tight.
+source	say_a hub hub_stud	The 1981 joint sat between hub and drive shaft, as here.
+source	say_a hub lightning_shoe	A builder of farm wind plants lost bearings this way around 1931.
+chosen	say_a hub spinner_brush	Our design: 15 mm from the blade.
+past	say_a bearing creep_window	By our sum a fit of 0.45 mm would let it walk a millimetre a turn, some {bearing.walk_km} kilometres in 25 years at full speed.
+source	say_a bearing creep_window	A main bearing on a 1,250 kW turbine failed in 1943.
+chosen	say_a bearing creep_window	Calculated with friction 0.15, assumed.
+source	say_a bearing creep_window	In 1943 it was the inner ring; here the outer one turns with the shaft.
+source	say_a bearing creep_window	The link between SKF's cracks and 1943 is ours.
+chosen	say_a bearing carb_roller	This one is {bearing.carb_d} mm thick, half a metre long and weighs {bearing.carb_kg} kilos.
+source	say_a bearing main_shaft	On a machine of 1982 the shaft cracked from bracket holes, from hole to hole, at low stress and many turns.
+published	say_a bearing shaft_clamp_*	This shaft bends once each turn, up to four million times a year.
+source	say_a bearing shaft_clamp_*	Learned the hard way: in 1982 the main shaft of a 2.5 MW turbine cracked from the little holes that held its pipes.
+published	say_a bearing shaft_clamp_*	7.56 turns a minute make about four million a year at full speed.
+source	say_a bearing srb_roller	A 2026 paper says main bearings may reach only half their 20-year design life in the field, and that no principal cause has been found.
+chosen	say_a bearing distributor*	Twenty-four separate lines would hide a blocked one for years.
+open	say_a bearing earth_*	The grease film in the bearing is 0.7 thousandths of a millimetre thick.
+open	say_a bearing earth_*	By our sum it holds back about 21 volts.
+chosen	say_a bearing earth_*	Calculated: film, and 30 volts a micrometre for grease, assumed.
+published	say_a bearing slip_power_ring	The rotor makes four million turns in a year of full wind; a cable would be wrung off in minutes.
+published	say_a bearing slip_power_ring	7.56 turns a minute, all year: our sum.
+chosen	say_a bearing grease_nozzle*	Twenty-four small mouths, each aimed at the end of a roller.
+published	say_a genrotor magnet_block_*	As they pass the coils, 25 poles a second, the coils give current.
+source	say_a genrotor magnet_block_*	A Delft thesis says it plainly for strong magnets: above about 0.8 tesla in the gap, the pull is some ten times the push.
+chosen	say_a genrotor magnet_block_*	The grade (45SH class) is assumed.
+chosen	say_a genrotor disc_plate	Two plates, half a metre apart.
+source	say_a genrotor disc_stud*	In 1981 such a joint let go.
+source	say_a genrotor disc_stud*	Made to hold 885,000 foot-pounds, badly tightened it is believed to have held 683,000.
+source	say_a genrotor brake_heat_ring*	Straw colour means some 230 degrees, blue about 300.
+published	say_a stator lam_packet*	Leads the magnetism round the coils, and stands up to it changing 25 times a second.
+source	say_a stator slot_wedge*	In one survey of wind generators above 2 MW, stator wedges made up 12 percent of failures.
+source	say_a stator coil_tape*	Of 69 breakdowns in a survey of 1,199 hydro generators, 56 percent came from the insulation.
+chosen	say_a stator coil_copper*	Twenty turns of copper, and each one is two strips.
+chosen	say_a stator coil_copper*	Strips of 16.5 by 10 mm are our design.
+published	say_a stator ring_bus_*	Collect the current of 240 coils and bring it to one box.
+chosen	say_a stator ring_bus_*	Flat copper bar, 40 by 10 mm, bent on edge to a hoop, taped, clamped in combs.
+source	say_a stator lock_*	The leader of a 1940s turbine wanted blades left free to turn and pitch in the greatest wind.
+source	say_a yaw bedplate	In 1945 a blade came off a big turbine; the man on duty was thrown down twice, reached the controls and stopped it in about ten seconds.
+plain	say_a yaw yaw_gear_tooth*	With {yaw.less}, it would know only 17 of them.
+chosen	say_a yaw yaw_pinion*	A small motor can move that if it takes its time: four planet stages give {yaw.gear} to 1, the big ring another {yaw.at_ring}.
+chosen	say_a yaw caliper*	Pressed from fibre, resin and filler on a steel back, 17 mm thick when new.
+source	say_a yaw foot_bolt*	On a test rig an M48 stud was drawn to 95 percent of yield.
+source	say_a yaw foot_bolt*	When the tool came off, 79 were left.
+source	say_a yaw foot_bolt*	Repeated load then took more, most of it within 10,000 cycles.
+source	say_a yaw foot_bolt*	The bolt check of 15 minutes or more is for towers of the 100 m class.
+source	say_a bearing srb_inner	By the easier of our two sums the two bearings together last {bearing.pair} years with the published weights, not 25.	assumed	The life we chose to design for, as the published turbine.
+chosen	say_a bearing shaft_end_cover	Calculated by hand with friction 0.12, assumed.
+source	say_a bearing nose_cable_band*	In 1982 the shaft of a big turbine cracked from the small holes that held its pipes, running from hole to hole.
+published	say_a hub spinner_hatch*	A door in the nose of the machine, a hundred and fifty metres up.
+source	say_a hub spinner_hatch*	150 m is the published hub height.	published	IEA
+published	say_a hub hub_*cable*	The hub turns head over heels four million times in a year of full wind.
+source	say_a hub pitch_hub_*	On a test rig a stud of similar size was drawn to 95 percent of yield.
+source	say_a hub pitch_hub_*	When the tool came off, 79 were left.
+source	say_a hub pitch_hub_*	The rig tested M48 studs of a tower flange.
+chosen	say_a genrotor box_*	The same steel set half a metre apart resists far more.
+source	say_a genrotor manhole_*	On a big turbine of the 1940s a repair closed off the very place where the spar was cracking.
+source	say_a genrotor manhole_*	A blade came off in 1945.
+plain	say_a genrotor speed_ring*	360 teeth, one for each degree.
+published	say_a genrotor speed_ring*	There are 200 of them, so a pole goes by in less than two degrees, and between two teeth the electronics must guess.
+chosen	say_a stator stator_disc*	Holds the coils against the turning force: {gen.mNm} million newton metres.
+chosen	say_a stator duct_spacer*	Eight millimetres of nothing, 24 times.
+source	say_a stator air_cooler*	In a study of 400 turbines with magnet generators over three years, the cooling system made 23 percent of the generators' failures.
+source	say_a stator air_cooler*	The turbines of the study had 1.5 to 2.5 MW.
+plain	say_a stator space_heater*	A few hundred watts stop that.
+plain	say_a stator space_heater*	'A few hundred watts' is our guess.
+chosen	say_a stator seal_carrier*	A brush, sixty metres long in all, against the salt of the sea.
+published	say_a stator terminal_*	240 coils come in here.
+plain	say_a yaw motor_*	Small motors for a house of many hundred tonnes.
+published	say_a yaw hpu_*	The tray under it holds the whole tank, for oil on a floor 150 metres up has a long way to go.
+plain	say_a *_gland*	Small, and there are hundreds.
+chosen	say_b transition tp_stud*	Forged and rolled thread, M{joint.stud}, grade 10.9.
+source	say_b transition tp_stud*	On a test rig an M48 stud was pulled to about 95% of yield.
+source	say_b transition tp_stud*	When the tool let go, about 79% was left.
+source	say_b transition tp_stud*	Moving loads took more, most of it within 10,000 cycles.
+source	say_b transition nut_mark*	Checking one tower bolt properly takes at least 15 minutes.
+source	say_b transition nut_mark*	In 2015 a turbine tower at Lemnhult in Sweden came down because of bolt fatigue.
+plain	say_b transition nut_mark*	At 15 minutes each, one round of these {joint.studs} is {joint.hours} hours of work (calculated).
+source	say_b transition tensioner*	A thesis reports losses of up to 60% where bolts work on each other, and there they were pulled twice.
+plain	say_b tower tower_shell*	An egg is about one in 125.
+chosen	say_b tower tower_shell*	Flat plates, rolled into cans 2.6 m high, welded into four sections.
+source	say_b tower tower_shell*	When typhoon Usagi crossed a Chinese wind farm in 2013, eight of 25 towers buckled.
+plain	say_b tower tower_shell*	The egg (44 mm, 0.35 mm) is our round figure.
+chosen	say_b tower door_frame	The door cuts away only 3 percent of the way round, but the wall beside it would fold inwards.
+source	say_b tower door_frame	In a computer study of a 10 MW tower, the bigger the opening the bigger the loss of strength, and a wall slightly out of round lost up to 18% as well.
+chosen	say_b tower door_frame	Calculated: 1.0 m of door in 31.4 m of wall is 3 percent.
+chosen	say_b tower export_cable_loop	Twenty metres of heavy cable hang loose here, and on purpose.
+published	say_b tower export_cable_loop	A sliding contact for 66,000 volts would be a machine of its own.
+plain	say_b tower export_cable_loop	A long free cable takes a turn gently: one full turn over 20 m is only 18 degrees a metre.
+plain	say_b tower export_cable_loop	Calculated: 18 degrees a metre.
+chosen	say_b tower export_cable_loop	The 20 m and the limit are our design.
+plain	say_b electrical power_module	Switches the current thousands of times a second and so turns the generator's uneven power into the grid's steady fifty beats.
+source	say_b electrical dc_capacitor	In turbines the group of modules, drivers, capacitors and busbars failed 0.16 times a year in each turbine on average, more than any other group in the converter.
+chosen	say_b transition anode_bar	Our {pile.anodes} bars weigh about {pile.anode_t} tonnes and feed the painted pile for 25 years.
+open	say_b transition anode_bar	Without paint the pile would need 156 of them.
+source	say_b transition anode_bar	In a laboratory a little indium gave about 2,500 ampere hours from a kilogram.
+source	say_b transition anode_bar	With ten times as much, 30% less.
+open	say_b transition anode_bar	Calculated: {pile.anodes} bars of about {pile.anode_kg} kg for a painted pile, 156 for a bare one.
+source	say_b transition weed_film	The piles of one German research platform, FINO 1, carried on average 4,300 kg of mussels.
+source	say_b transition scour_stone_*	The hole normally gets 0.8 to 2.5 pile widths deep.
+published	say_b transition scour_stone_*	For ours that is 8 to 25 m.
+source	say_b transition scour_stone_*	At Horns Rev the sand crept out between the stones and the whole bed sank, by up to 1.5 m.
+published	say_b transition scour_stone_*	Calculated: 8 to 25 m for a 10 m pile.
+chosen	say_b transition fender_tube_*	Two tubes, 2 m apart, hold the bow straight.
+chosen	say_b transition fender_tube_*	Pipe 450 mm wide with a 20 mm wall, bent back to the wall at the top, closed with a cone at the foot.
+plain	say_b transition airtight_deck_plate	By our sum, free rust of half a millimetre a year takes 12 millimetres off the wall in 25 years, and a thinner wall tires sooner at its welds.
+plain	say_b transition airtight_deck_plate	Calculated: 12 mm, at an assumed 0.5 mm a year.
+published	say_b cover *hoist_ring*	A target painted on a roof 150 metres above the sea.
+chosen	say_b cover *hoist_ring*	The rail is 1.5 m high, the floor is open grating so the downwash goes through, and nothing sticks up that could catch the rope.
+source	say_b cover *hoist_ring*	In 839 hoists in Norway a discharge was reported 28 times, about twice as often over water.
+plain	say_b electrical core_packet_*	One square block fills only 64% of a circle.
+plain	say_b electrical core_packet_*	Nine widths of sheet fill 95%.
+chosen	say_b electrical core_packet_*	Silicon steel sheet about a quarter of a millimetre thick, each coated, cut at 45 degrees and stacked by hand.
+plain	say_b electrical core_packet_*	Calculated: 64% and 95%, for the best possible steps.
+published	say_b electrical hv_socket	At 66,000 volts the current is small, no more than ten kettles take.
+published	say_b electrical hv_socket	Calculated: {gen.amps} A a phase at {gen.MW} MW, 66 kV and a power factor of one; a kettle taken as 3 kW at 230 V.
+published	say_b electrical gis_vessel*	Sixty-six thousand volts, switched inside a can you could hug.
+source	say_b electrical gis_vessel*	Older switchgear is filled with a gas called SF6.
+source	say_b electrical gis_vessel*	It warms the climate more than twenty thousand times as much as the same weight of carbon dioxide.
+source	say_b electrical gis_vessel*	Grid companies in Great Britain reported losing 1.29% of their stock a year on the high-voltage network, over three years.
+plain	say_b electrical bus_bellows	Aluminium grows by about a millimetre over two metres when it warms by twenty degrees.
+plain	say_b electrical bus_bellows	Calculated: 0.9 mm for 2 m and 20 degrees.
+source	say_b electrical surge_arrester	Switching a cable makes them too, and they were considered a possible cause of failures at Horns Rev 1 and Middelgrunden.
+source	say_b salt_filter_*	The whole 3.2 MW turbine burned out.
+source	say_b cooling fire_bottle	In counted accidents with turbines up to March 2023, fire was second after broken blades: 15 in a hundred.
+open	say_b cooling fire_bottle	Calculated: {fire.bottles} bottles hold 237 cubic metres of nitrogen, meant to last ten minutes in the cabinets of one area.
+open	say_b cooling fire_bottle	The whole room would take 32 bottles.
+source	say_b transition tp_flange_foot	About a thousand towers slid down it.
+source	say_b transition tp_flange_foot	Around 2009 it was found that about a thousand structures were slipping down on their grouted joints.
+source	say_b transition tp_flange_foot	The design rules were rewritten in 2011.
+published	say_b transition pile_can_*	Forty-five metres of it stand in the sea bed, thirty in the water.
+published	say_b transition pile_can_*	It is one plain tube, 10 m wide, with a wall of {pile.wall} mm at the sea bed and less above.
+plain	say_b transition pile_can_*	At an assumed half a millimetre a year the wall at the sea bed goes from {pile.wall} to {pile.wall25} mm in 25 years, and the stress there grows by {pile.more}%.
+source	say_b transition pile_can_*	A thesis lists 21 places; at six of them piles dropped 7 to 59 m without a blow.
+source	say_b transition inner_anode	Water inside a pile with aluminium anodes was measured at pH 4.5, about as sour as tomato juice.
+source	say_b transition inner_anode	The likeness to tomato juice (about pH 4.3) is ours.
+chosen	say_b transition armour_wire	Thirty-six wires are drawn; the number is assumed.
+source	say_b transition landing_ladder_rung	Of the technicians in one German survey, 27% said they had to climb all the time and 49% said often.
+chosen	say_b tower lift_safety_edge	The lift is ours, for two people and 240 kg, assumed.
+chosen	say_b tower tower_ladder_rung*	Ribbed aluminium tube, pressed and welded into the side rails, in lengths of 5.6 m.
+open	say_b tower tower_kick_plate	A spanner pushed over this edge would land at 180 kilometres an hour.
+published	say_b tower tower_kick_plate	Calculated: 50 metres a second after falling the 130 m from the top of the tower to the platform, without air drag and with nothing in between.
+chosen	say_b tower tower_bond_strap_*	Hundreds of steel studs, and still a copper braid beside them?
+published	say_b tower aviation_lens	The lamp on the roof stands 150 m up and can be in cloud while the tower below is clear.
+open	say_b cover panel_core	Put the glass outside and foam between: 22 times stiffer than the same glass in one slab.
+open	say_b cover panel_core	Calculated: 22 times, for two 7 mm skins 31 mm apart against one 14 mm plate, bending only.
+published	say_b cover tower_collar_brush	A broom, 20 metres round, that sweeps the tower as it turns.
+published	say_b cover tower_collar_brush	Calculated: the tower is 6.5 m wide there, so about 20 m round.
+chosen	say_b deck hoist_drum	To reach a vessel it would need over 600 m of rope; that is what the service winch is for.
+chosen	say_b deck descent_device	Two hundred metres of rope in a bag.
+published	say_b deck descent_device	The deck stands 146 m above the sea, so the rope has a third to spare (calculated).
+source	say_b electrical tank_fin	In wind transformers more gas is often found dissolved in the oil than in others, sometimes a hundred times as much.
+published	say_b tower export_clamp	Holds the three 66,000 volt cables to the wall and carries their weight, a piece each.
+plain	say_b deck hoist_rope	Calculated: about 1.3 tonnes in each length with five on the hook, block and rubbing left out.
+chosen	say_b deck hoist_rope	The rope is 14 mm, assumed.
+published	say_b deck hatch_leaf*	Below it are 146 metres of air.
+plain	say_b pile_flange	Lets two pieces of steel, each hundreds of tonnes, be joined and taken apart with bolts.
+chosen	say_b transition platform_beam	Twenty-four arms hold this floor.
+chosen	say_b transition platform_beam	Carry the platform out from the wall, 2.6 metres past it.
+open	say_b toe_plate*	From the nacelle floor to the sea a spanner would fall 146 m and arrive at over 190 km/h without air drag (calculated).
+chosen	say_b rail_top*	Height 1.1 m, assumed from common practice.
+published	say_b transition seal_band*	A steel belt with a buckle, thirty metres round.
+published	say_b transition seal_band*	Calculated: 31 m round for a 10 m wide pile.
+published	say_b tower tower_weld_outside*	By our sum the worst seam at the foot of the tower with the published, thinner wall would last {tower.weld} years at sea; 25 are wanted.
+source	say_b tower tower_stud*	At Lemnhult in Sweden a turbine tower came down in 2015 because of bolt fatigue.
+source	say_b tower tower_stud*	Checking one bolt properly takes at least 15 minutes.
+plain	say_b tower condensation_gutter*	Over 40 metres of wall those drops become a trickle, just above a ring of studs.
+published	say_b tower_tread_plate*	Steel plate 6 to 8 mm thick, the pattern rolled in while it is hot.
+chosen	say_b tower lift_rope	The lift is ours: two people, 240 kg, assumed.
+plain	say_b tower lift_guide_*	A rail would need brackets by the hundred, each one a weld on the wall.
+source	say_b tower lift_*	In one German survey 27% of technicians said they had to climb all the time, and 49% often.
+chosen	say_b tower lift_*	The cabin is our design: two people, 240 kg, assumed.
+published	say_b tower export_cable	Bring {gen.MW} megawatts at 66,000 volts from the nacelle to the foot.
+published	say_b tower export_cable	Calculated: {gen.amps} A; and 110 m of copper grow about 75 mm when it warms by 40 degrees.
+chosen	say_b tower aux_cable_loop	Carry light, data and 400 volts through the twist between nacelle and tower.
+chosen	say_b tower door_leaf	The sill is about 16 m above the sea; the make of the door is our design.
+source	say_b tower door_weld	In a computer study of a 10 MW tower, the bigger the opening, the bigger the loss of strength.
+source	say_b tower flange_sensor_*	Checking one bolt by hand takes at least 15 minutes, says a review of ways to watch them.
+chosen	say_b floor_edge_beam	Spacing and load are our design: upper decks 500 kg a square metre, assumed.
+past	say_b yaw yaw_brake_disc	Calculated: 18 smaller brakes held less than a quarter of what a storm asks for; these {yaw.calipers}, with the drives, hold far more, and still slip for a moment in the worst gusts.
+chosen	say_b yaw drive_*	Calculated from the teeth we drew: {yaw.gear} to 1 in the gearbox, {yaw.at_ring} to 1 at the ring, {yaw.turns} in all.
+chosen	say_b yaw drive_*	At 1,450 turns a minute, which is assumed, the house goes round in {yaw.round} minutes.
+plain	say_b back_pipe*	Water carries over three thousand times as much heat as the same space of air.
+plain	say_b back_pipe*	Warmed by 10 degrees, {gen.heat_l} litres of water a second carry that away, or {gen.heat_air} cubic metres of air.
+chosen	say_b yaw hpu_*	Our design: {yaw.tank} litres and 11 kW are assumed.
+plain	say_b electrical hv_disc	Paper, in a machine for millions?
+published	say_b electrical hv_connector	Sixty-six thousand volts inside, and you could lay a hand on it.
+plain	say_b electrical conv_*	House the converter: it takes power at whatever beat the rotor gives and hands it on at the grid's steady fifty.
+published	say_b electrical conv_*	The rotor turns from 5 to 7.6 times a minute with the wind; the grid does not wait.
+source	say_b electrical conv_*	On average 0.48 failures in the converter per turbine and year, says a study of many fleets.
+source	say_b electrical module_*	Such units failed 0.16 times a year in each turbine, more than anything else in the converter.
+source	say_b electrical gis_*	Grid companies in Great Britain reported losing 1.29% of it a year on their high-voltage network.
+chosen	say_b cover panel_*	Two skins of 7 mm with 31 mm of foam, our design.
+chosen	say_b cover joint_*	The gap is 25 mm, our design.
+chosen	say_b cover hoist_*	For the hoist the rotor is stopped, and the nacelle turned, by preference, 90 degrees to the wind.
+chosen	say_b cover hoist_*	The deck of 6 by 8 metres is our design.
+published	say_b lifting_*	These lugs do one day's work and then wait for twenty-five years.
+published	say_b lifting_*	25 years is the intended life.
+chosen	say_b cover lightning_*	The bands are 40 by 4 mm, our design.
+published	say_b cooling glycol_*	A drum of antifreeze, kept 146 metres up.
+plain	say_b cooling rack_*	A free pipe swings a little with each sway of the tower, and something that swings for 25 years wears through.
+published	say_b electrical export_*	Calculated: {gen.amps} amperes a phase at 66,000 volts for {gen.MW} MW.
+plain	say_b electrical dist_*	A lock asks the question at the right moment, better than a sign that one has seen a hundred times.
+plain	say_b electrical pressure_relief	It is there for one bad second in twenty years.
+plain	say_b electrical pressure_relief	The second and the twenty years are figures of speech.
+published	say_b tower tool_bag	From the top a spanner needs about five seconds to the ground, and lands at 50 metres a second.
+published	say_b tower tool_bag	Calculated without air: a fall of 129 m takes 5.1 seconds and ends at 50 m/s.
+source	say_b tower socket_*	Red for 400 and blue for 230 volts is the common European colouring.	assumed	Common European practice, written from memory; we opened no source for it.
+source	say_b transition rest_*	Of the technicians in one German survey, 27% said they had to climb all the time and 49% said often.
+chosen	say_b transition inner_tube*	The cable's 160 mm and its three cores are assumed.
+plain	say_b transition letter*	In a field of a hundred all look the same.
+chosen	say_b transition letter*	The letters are 1.15 m high, our design.
+source	say_b transition slime_*	The piles of one German research platform, FINO 1, carried on average 4,300 kg of mussels.
+chosen	say_b transition anode_*	Our {pile.anodes} bars weigh {pile.anode_t} tonnes; spread over 25 years they give about {pile.anode_A} amperes.
+source	say_b transition anode_*	A little indium helps, ten times as much does harm: 30% less current from a kilogram in a laboratory.
+source	say_b transition deck3_*	Checking one bolt properly takes at least 15 minutes.
+chosen	say_b transition hoist_*	500 kg is assumed.
+chosen	say_b transition name_board*	The big letters are on the wall below the platform, and the platform juts out over them by 2.6 metres.
+published	say_b deck winch_*	The winch has one long rope, {winch.rope} metres in three layers, and needs no more than one fall to reach a deck 150 m below.
+chosen	say_b deck winch_*	Calculated from the drum, 420 mm across with 40 turns in three layers.
+chosen	say_b deck winch_ball	Forty kilograms of iron above an empty hook.
+chosen	say_b deck winch_ball	40 kg on the winch, our design.
+chosen	say_b deck hoist_*	Five tonnes and a 14 mm rope are assumed.
+chosen	say_b deck chain_hoist_*	500 kg is assumed.
+published	say_b deck bench_*	A workbench, 146 metres above the sea.
+source	say_b deck tensioner_tank	Checking one bolt properly takes at least 15 minutes, says a review.
+chosen	say_b deck drum_tray	25 litres in each drum.
+source	say_b deck socket_box*	Red for 400 and blue for 230 volts is the common European colouring.	assumed	Common European practice, written from memory; we opened no source for it.
+published	say_b deck descent_rope	The length is 200 m for a height of 146 m; the device is assumed.
+chosen	say_b bearing grease_cartridge	Bought in: 400 grams of grease in a tube that fits a hand gun.
+plain	say_b blade cap_bond_*	If the cable jumps to thousands of volts and the carbon does not, a spark flies between them and burns the beam.
+chosen	say_b blade hover_mark_*	Painted on with a stencil, 600 mm across.
+chosen	say_b deck davit_*	Our design: 1,000 kg close to the mast, 500 kg at full reach.
+open	say_b electrical brake_resistor_*	Calculated: after three seconds at full power the grids are 600 degrees hotter.
+plain	say_b electrical chopper_*	A switch that opens the way to the heater, thousands of times a second.
+plain	say_b electrical surge_protector	A current in the tower next to it is enough to push thousands of volts into the control.
+chosen	say_b hub hub_rail_*	Our design: trolleys and hoists for 1.5 tonnes.
+source	say_b transition electrode*	Wanted are 0.80 volts below the electrode or lower.	assumed	The common rule for bare steel in sea water against a silver chloride electrode, written from memory; we opened no source for it.
+chosen	say_b transition scour_filter	Crushed stone, dropped before the pile was driven or soon after, half a metre deep.
+chosen	say_b electrical flap_cable_*	Nearly thirty small motors hold the flaps open.
+chosen	acts.js	The nose points 28° away from the wind.	assumed	Our choice for this trial; the page turns the machine by that much.
+live	film.js	Bolts of joint $1	in-source
+published	hud.js	: rotor speed × radius (121 m at full size) × cos 4° cone	in-source
+chosen	hud.js	: deflected position of the tip of blade 1	in-source
+chosen	hud.js	: sum of air, weight and inertia forces along blade 1 about its root	in-source
+source	hud.js	: bending moment × half thickness ÷ flapwise stiffness; the published failure strain of the carbon in compression is 0.91 %	in-source
+source	hud.js	: pitch actuator rate; the published limit is 2 °/s	in-source
+source	hud.js	: rotor speed × 100 pole pairs (200 poles, published generator)	in-source
+published	hud.js	: same model, at 30 m below the sea.	in-source
+chosen	hud.js	: 36 wave components from a JONSWAP spectrum with random phases	in-source
+chosen	hud.js	sim/turbine.js and yearEnergy() in sim/remix.js: this machine run in twelve steady winds and added up over a Weibull year, ready to run 95 % of the time (our assumption).	in-source
+source	hud.js	: the twisting moment of air and weight about the pitch axis, divided by the published torsion stiffness and added up from the root to the tip of blade 1	in-source
+chosen	hud.js	: the largest of all blades since the sixth second of this storm, which rises from 30 to 50 m/s: 11 % turbulence.	in-source
+published	hud.js	: mean of sixteen places on the disc.	in-source
+tested	hud.js	In 30 worst moments at 14 m/s, the wind over the rotor was below its mean in 93 % (validation/worst_wind.json)	in-source
+source	hud.js	: a second machine beside it, in the gust as IEC 61400-1 writes it, which begins with a drop	in-source
+plain	hud.js	: 2π ÷ rotor speed	in-source
+source	hud.js	sim/turbine.js, designGust(): the extreme operating gust formula of IEC 61400-1 for this rotor, class IB, at this wind speed.	in-source
+source	hud.js	: extreme operating gust shape of IEC 61400-1, 10.5 s long, carried by the mean wind; the blades and the streaks both feel it	in-source
+chosen	hud.js	In more wind than 11 m/s the controller spills, so less wind can push harder.	published	The published controller of the reference turbine (ROSCO) and its rated wind of 10.6 m/s: https://github.com/IEAWindSystems/IEA-15-240-RWT
+published	hud.js	The tip is past 45 % of the speed of sound.	computed	45 % of 340 m/s, the speed of sound we count with; the bound is set in sim/turbine.js.
+live	hud.js	Still locked, now 28° out of a · wind.	assumed	Our choice for this trial; the page turns the machine by that much.
+published	hud.js	The tip was past 45 % of the speed of sound, where our air forces stop being trustworthy.	computed	45 % of 340 m/s, the speed of sound we count with; the bound is set in sim/turbine.js.
+source	inside.js	IEA-15-240-RWT, WT_Ontology/IEA-15-240-RWT.yaml, commit 28ae083, https://github.com/IEAWindSystems/IEA-15-240-RWT, blade structure	in-source
+source	inside.js	, Spar_Cap thickness divided by the published ply thickness of 5.16 mm	in-source
+published	inside.js	, layers TE_SS_filler and LE_SS_filler; material Airex C70.130	in-source
+live	inside.js	· of glass cloth and resin under 1 mm of coat.	published	The layup of the reference blade: IEA-15-240-RWT, https://github.com/IEAWindSystems/IEA-15-240-RWT, WT_Ontology/IEA-15-240-RWT.yaml, commit 28ae083
+published	inside.js	, layers web0 and web1	in-source
+source	inside.js	frontier/craft_tap.py and page/src/knock.py: our own sum of a 100 g hammer at 1 m/s on the published skins, over a hand's width of missing glue.	in-source
+source	inside.js	the twisting moment of air and weight about the pitch axis, divided by the published torsion stiffness and added up from the root to this place on blade 1.	in-source
+live	inside.js	The two blows differ by less than one part in a hundred.	in-source
+source	inside.js	The published full speed of 7.56 turns a minute times the published life of 25 years, as if it never stopped or slowed down, so the real count is lower.	in-source
+source	inside.js	bending moment of blade 1 at this place ÷ published stiffness × distance from the line where nothing is stretched.	in-source
+source	inside.js	The published failure strain of this carbon when squeezed is 9.1 mm in every metre.	in-source
+live	inside.js	That is up to · million times in 25 years.	computed	7.56 turns a minute, the published full speed, for the published life of 25 years without a stop. The real count is lower.
+published	look.js	117 metres of glass, carbon and foam.	published	IEA
+live	flow.js	, · tries (· million)	computed	Counted in the result files of our own flow runs: flow/results.
+live	flow.js	The same method, tried on a small rotor that was measured, got the · ·.· · All misses and limits The measured rotor: ·. · · · · We cut the air round our blade into · million cells·. · ·	computed	The result files of our own flow runs: flow/results.
+live	look.js	Worked out for one blade 200 kg too heavy 40 m out·.·	assumed	Our choice, used only where the page lets the tower’s own beat be felt. No standard was opened for it.
+chosen	look.js	The storm: 50 m/s on average, with gusts far above.	published	The reference wind of class I in IEC 61400-1, 50 m/s in the worst ten minutes of fifty years; quoted by the documents of the reference turbine. We have not read the standard itself.
+chosen	look.js	Shown 20 times slower.	assumed	Our choice, so that the eye can follow it.
+plain	paths.js	Thousands of times	assumed	Our guess: common for switches of this size.
+published	paths.js	in each of three wires, at 66 000 volts	published	IEA
+chosen	paths.js	converter and transformer, if they lose 2 %	assumed	Our guess for converter and transformer together.
+plain	paths.js	go round, if the water warms by 10 degrees	assumed	Our choice for the cooling water.
+source	paths.js	at worst, for a blink: the highest level of IEC 62305-1
+tested	sheets.js	Power in kW, on a machine rated 100.	published	NASA’s reports on the MOD-0 turbine, named in validation/measured/README.md
+tested	sheets.js	About 11 low.	computed	Our model against the measured power: validation/measured/README.md
+source	sheets.js	One full-size machine in the open air, measured closely enough to check against: NASA’s MOD-0, 38 metres across, Ohio, 1978 and 1979.	published	NASA’s reports on the MOD-0 turbine, named in validation/measured/README.md
+source	sheets.js	We did not expect the fourth, and it is not settled. validation/measured/README.md, with NASA’s reports named there; expectations in PREDICTION-mod0.md.	in-source
+source	sheets.js	Published OpenFAST 4.2.1 This page ··· · Hits and misses · · Published: IEA-15-240-RWT_tabular.xlsx, sheet Rotor Performance, reference repository , commit 28ae083.	in-source
+tested	sheets.js	Running it: · of 12 winds.	computed	Counted while the page runs the machine in twelve steady winds.
+source	sheets.js	This turbine is specified for class IB: a yearly average of 10 m/s.	published	Wind class I of IEC 61400-1, named in the documents of the reference turbine. We have not read the standard itself.
+chosen	stations.js	The white rings are a metre apart at rest; stretch is drawn 100 times too large, bending 4 times.	assumed	Our choice of how the picture is drawn.
+published	stations.js	The rotor pushes 135 metres above your head.	published	IEA
+published	stations.js	The pile goes another 45 metres down, and the soil pushes back on its sides.	published	IEA
+chosen	text.js	$1 by us	in-source
+chosen	text.js	$1 work basket	in-source
+published	index.html	Ride the tip: a 15 megawatt wind turbine {{CSS}} {{HERO}} A 15 megawatt wind turbine at sea.	published	IEA
+source	index.html	Size, blade and tower follow a published reference turbine (IEA 15 MW).	published	IEA
+published	index.html	Sit on the blade tip of a rotor 242 metres across.	published	IEA
+published	index.html	A wind turbine at sea, seen whole: three blades of 117 metres on a tower that stands on a yellow foundation	published	IEA
+chosen	page.json page.boat	Our choice: a fishing boat 20 m long, drawn to scale beside the tower so the size of the machine can be judged.	in-source
+chosen	page.json page.house	Our choice: a house 9 m to the ridge, drawn to scale beside the tower so the size of the machine can be judged.	in-source
+chosen	page.json page.box	page/build.mjs: a box of 64 slices, 12 m apart.	in-source
+chosen	page.json page.box	At 11 m/s the same turbulence comes back every 70 s.	in-source
+chosen	page.json page.round3	The design standard asks for 4.1 m/s at this wind.	in-source
+chosen	page.json page.tries	The gust is 12 m/s, about three times the 4.1 m/s the design standard asks for at this wind.	in-source
+chosen	page.json page.tries	The pulls were ours, not visitors': to 6, 8 or 12 degrees, begun between two seconds before the gust and one second after.	in-source
+chosen	say_a blade web_glue*	Six millimetres of glue.
+open	say_a blade edge_shell_*	Our sum gives the tip coat three to five years.
+open	say_a blade serration_*	By our sum these flat strips lie about two degrees off the leaving air.
+open	say_a hub pitch_ball	Each weighs four kilos.
+plain	say_a bearing shaft_clamp_*	At a small hole the stress is about three times as high, however small the hole.
+chosen	say_a bearing waste_bottle*	If the pump log says two kilos and the bottles hold half of one, the rest is somewhere it should not be.
+chosen	say_a bearing waste_bottle*	The two kilos are an example of ours.
+published	say_a genrotor rim_segment	Ten metres across, and a finger's width from touching.
+source	say_a genrotor pole_cover*	In a test bath, magnets of this family showed fine cracks after five days, then pits; then pieces of the material came loose.
+published	say_a yaw bedplate	The worst hour we can compute is a lost blade: {blade.lost_t} tonnes of pull then go round with the rotor, once in eight seconds.
+open	say_a bearing shaft_end_cover	So the lid's lip presses on it, seven times harder than the walking needs, and two keys stand by.
+published	say_a hub hub_*cable*	Every eight seconds this cable hangs upside down.
+source	say_a hub pitch_grease_line*	The tests were on bearings the size of a hand; whether it holds at five metres is not known.
+chosen	say_a genrotor disc_ring*	Here the plate is ten centimetres thick.
+published	say_a genrotor rim_end_flange*	Are there to keep ten metres of thin steel round.
+published	say_a genrotor seal_labyrinth*	A tight seal ten metres round would rub, and rubbing makes heat and dust.
+chosen	say_a yaw drive_*	Each has small wheels going round a small wheel, four times over.
+plain	say_a *_sign*	Whoever stands here in ten years will not be the one who built it.
+source	say_b tower tower_flange_shim*	Flanges out of true by one or two millimetres can have a large effect on how long the joint lasts under moving loads.
+published	say_b transition girth_weld_*	No rolling mill makes a tube ten metres wide.
+open	say_b transition girth_weld_*	With the published wall the worst one, at the sea bed, would have lasted three years by our sum.	computed	Our sum: analysis/strength/standing_line.py, with the wall as published. With the loads of the published machine and blades that do not shake; above 21 m/s not proven. Our own is heavier, to be calculated again.
+source	say_b transition scour_stone_*	At Robin Rigg two piles were given up after six years.
+source	say_b electrical tap_contact	It can be ten times what the transformer makes and hide a real fault.
+chosen	say_b cooling dry_wheel	This wheel turns eight times an hour.
+chosen	say_b transition davit_hook_ball	The crane is ours: one tonne at three metres, assumed.
+chosen	say_b tower tower_ladder_rung*	Every nine metres there is a small folding step to stand on.
+chosen	say_b deck hoist_drum	It lifts five tonnes and stays indoors.
+chosen	say_b deck crane_hook_*	The size is assumed for five tonnes.
+chosen	say_b deck hoist_rope	A quarter of five tonnes needs a thin rope, a thin rope bends round small wheels, and small wheels fit under a low roof.
+source	say_b pile_flange	One or two millimetres of wave can take a good part of the joint's life.
+chosen	say_b toe_plate*	Ten centimetres of plate is enough.
+plain	say_b rail_top*	Two bars, not one.
+plain	say_b tower tower_torque_mark*	A paint pen, drawn across all four parts in one stroke.
+chosen	say_b tower lift_rope	Steel wire ropes ten millimetres thick, hung from a beam at the top, a weight at the lower end.
+chosen	say_b tower lift_guide_*	Steel wire twelve millimetres thick, a spring at the foot, an arm to the wall every so often.
+published	say_b tower lift_*	It has to pass a hole in each floor, and the tower gets narrower towards the top, from ten metres to six and a half.
+chosen	say_b floor_edge_beam	A plate six millimetres thick would drum and sag under a boot.
+chosen	say_b portal_*	Five tonnes on a hook need steel all the way down, so the legs go through the floor and stand on the main beams.
+chosen	say_b portal_*	Five tonnes and the portals are our design.
+source	say_b electrical tank	In wind transformers a switch in the same oil can make ten times the gas of the transformer itself and hide a fault.
+open	say_b cooling fire_*	Calculated: one bottle fills the cabinets of an area in under a minute; the other ten are to hold it for ten minutes.
+chosen	say_b transition davit_*	One tonne at three metres is assumed.
+chosen	say_b deck winch_*	Fetches loads of up to two tonnes from the boat, straight through the floor.
+chosen	say_b deck winch_*	The crane is strong but short of rope: it lifts five tonnes and stays indoors.
+chosen	say_b deck winch_*	Two tonnes is assumed.
+chosen	say_b deck hoist_*	Lifts five tonnes on four lengths of one rope.
+chosen	say_b bearing displacement_probe*	A finger that feels three millimetres of air.
+chosen	say_b deck stay_box*	Keeps four people warm, fed and heard for three days.
+chosen	say_b deck stay_box*	Four people and three days are assumed.
+chosen	say_b electrical brake_resistor_*	Takes the full power of the machine for about three seconds.
+chosen	say_b electrical brake_resistor_*	Three seconds, then it must cool.
+published	say_b genrotor pole_bolt*	The gap is ten millimetres.
+tested	hud.js	Two minutes in three winds: frontier/craft_storm.json	in-source
+tested	hud.js	One wind only: over three winds of two minutes, locked and drifting came out even for the blade (frontier/craft_storm.json)	in-source
+live	hud.js	Our simulation of the machine: from standstill, in this wind, it reaches full power after about {{start.s}} seconds; the page shows them four times faster.	in-source
+live	hud.js	Full power in about ·: time runs four times faster here.	assumed	Our choice, so that the start does not take over a minute: the page runs its clock four times faster here.
+live	hud.js	In our own tries a pull begun one second after the drop saved the tower · times, two seconds after ·, three seconds after ·.	computed	Counted by page/tries.mjs, which let a hand pull at many moments; kept in page/tries.json.
+tested	sheets.js	The same gusty wind, both codes Two minutes at · m/s, the same turbulence fed to both.	assumed	Our choice of the wind for this comparison.
+published	stations.js	Magnets sweep past copper across a gap of ten millimetres.	published	IEA
+chosen	page.json page.strike	page/src/hand.js: it comes nine seconds into the storm, once, and always to the tip.	in-source
+chosen	hud.js	Energy in a year, ready to run 95 % of the time (assumed)	assumed	Our assumption; no operating record was read for it. run/energy.json, inputs
+chosen	sheets.js	in a year, ready to run 95 % of the time (assumed)	assumed	Our assumption; no operating record was read for it. run/energy.json, inputs
+past	say_a bearing main_shaft	We computed less than half a year of life for it, on the kindest curve.	computed	The same tube with the step and without: analysis/shaft/results_fatigue.json. With the loads of the published machine and blades that do not shake; above 21 m/s not proven. Our own is heavier, to be calculated again.
+past	say_a bearing main_shaft	Calculated in analysis: less than half a year at the old inside corner.	computed	The same tube with the step and without: analysis/shaft/results_fatigue.json. With the loads of the published machine and blades that do not shake; above 21 m/s not proven. Our own is heavier, to be calculated again.
+past	say_a bearing front_sleeve*	It does the work of a shoulder without the shoulder's corner, where a crack would have started within half a year by our sum, on the kindest curve.	computed	The same tube with the step and without: analysis/shaft/results_fatigue.json. With the loads of the published machine and blades that do not shake; above 21 m/s not proven. Our own is heavier, to be calculated again.
+past	say_a bearing front_sleeve*	Calculated in analysis: less than half a year at the old corner.	computed	The same tube with the step and without: analysis/shaft/results_fatigue.json. With the loads of the published machine and blades that do not shake; above 21 m/s not proven. Our own is heavier, to be calculated again.
+past	say_a blade root_stud*	Our shorter joint of 168 studs would have lasted {root.old_life} years on the building code and {root.old_guide} on the bolt makers' guide.	computed	An earlier shape that we gave up: 168 studs a blade, analysis/root_joint.

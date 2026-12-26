@@ -1,0 +1,29 @@
+{
+ "claims": [
+  {
+   "id": "analysis.bearings.pitch_ball",
+   "label": "Pitch bearing: load on the worst ball at 1.35 x the extreme blade moment",
+   "value": 530431.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/pitch.py",
+   "note": "hand: 4.37 M / (D Z sin 45), rigid rings, even sharing between rows; dlc13_U12.csv.gz"
+  },
+  {
+   "id": "analysis.bearings.pitch_pressure",
+   "label": "Pitch bearing: contact pressure under that ball",
+   "value": 3823090000.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/bearings/pitch.py",
+   "note": "ISO 76 static limit for ball bearings is 4.2 GPa. Margin in load 1.33; real rings bend and overload a few balls, so this is thin. Groove radius 0.53 of the ball assumed"
+  }
+ ],
+ "data": {
+  "M": 121396000.0,
+  "Q": 530431.0,
+  "p": 3823090000.0,
+  "Qlim": 703286.0,
+  "margin": 1.32588
+ }
+}

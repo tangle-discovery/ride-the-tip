@@ -1,0 +1,128 @@
+{
+ "blade_or_insert": {
+  "chance_all_ten_in_one_blade_if_every_insert_had_the_same_odds": 1.0354264313392982e-06,
+  "good_blades_held_81_or_more": 90,
+  "their_failures_upper_95pct": 0.03273803383353457,
+  "bad_blade_passed_then_let_go_below_150pct": [
+   4,
+   20
+  ],
+  "that_share_95pct": [
+   0.05733399705003277,
+   0.4366140029966683
+  ]
+ },
+ "scatter": {
+  "shape_and_scale_kN": {
+   "ten first failures": [
+    1.4477490715050214,
+    99.97099087756956
+   ],
+   "eight, if #10 and #14 are counted in the ten": [
+    1.4051754596435881,
+    123.32138977728964
+   ]
+  },
+  "chance_second_pull_below_first_if_the_pull_does_no_harm": 0.0,
+  "seen": "2 of 4"
+ },
+ "creeping_crack": {
+  "n=6": {
+   "left below 8 kN": 7.146472039977662e-05,
+   "left below 25 kN": 0.006696700548216048,
+   "left below 54 kN": 0.11032950610760453
+  },
+  "n=10": {
+   "left below 8 kN": 1.72158636973651e-08,
+   "left below 25 kN": 0.0001564299986123518,
+   "left below 54 kN": 0.05331683230545081
+  },
+  "n=20": {
+   "left below 8 kN": 0.0,
+   "left below 25 kN": 3.147812133815994e-08,
+   "left below 54 kN": 0.023231119021338287
+  },
+  "chance_two_of_twenty_below_25": {
+   "n=6": 0.007864388583413859,
+   "n=10": 4.6406465427401185e-06,
+   "n=20": 1.8810930933089992e-13
+  }
+ },
+ "crack_that_stops": {
+  "glue_MPa_assumed": 20.0,
+  "good_glue_needed_mm": {
+   "8 kN": 3.9788735772973833,
+   "25 kN": 12.433979929054324,
+   "54 kN": 26.85739664675734,
+   "81 kN": 40.286094970136006
+  },
+  "in_reaches_at_least": {
+   "8 kN": 0.14924649427799827,
+   "25 kN": 0.5010760112402738
+  },
+  "note": "in an even, long glue line the load that drives a crack does not depend on how far it has run, so once it starts it does not stop: half-broken inserts need an uneven bond"
+ },
+ "our_insert": {
+  "largest_outside_pull_kN": 366.61050543998596,
+  "design_pull_kN": 494.9241823439811,
+  "assumed": "all of the outside pull goes through the glue (the pressed face takes part of it, so this is the hard side); glue wears by a power m of the swing, 10 as for the published resins, 8 and 14 tried",
+  "strength_needed_for_25_years_kN": {
+   "8": 1058.2211753351025,
+   "10": 741.8098479279437,
+   "14": 515.9305994609197
+  },
+  "over_design_pull": {
+   "8": 2.138148049916098,
+   "10": 1.4988353254728877,
+   "14": 1.0424437072713872
+  },
+  "one_year_over_design_pull": {
+   "8": 1.496031779476157,
+   "10": 1.1425267520660582,
+   "14": 0.8805411662537245
+  },
+  "scatter": {
+   "as in the bad blade, ten first failures": {
+    "weaker_than_design": 0.33633213147918517,
+    "m=8": {
+     "lets_go_in_25_years_unpulled": 0.7082557632530359,
+     "after_a_design_pull": 0.5604062655659303,
+     "after_a_150pct_pull": 0.3901225160179238
+    },
+    "m=10": {
+     "lets_go_in_25_years_unpulled": 0.5212380728048942,
+     "after_a_design_pull": 0.27861216445181847,
+     "after_a_150pct_pull": 0.0
+    },
+    "m=14": {
+     "lets_go_in_25_years_unpulled": 0.35299610900672895,
+     "after_a_design_pull": 0.02510891112550695,
+     "after_a_150pct_pull": 0.0
+    }
+   },
+   "as in the bad blade, eight": {
+    "weaker_than_design": 0.2690121189874224,
+    "m=8": {
+     "lets_go_in_25_years_unpulled": 0.5981176140818119,
+     "after_a_design_pull": 0.4502201796266535,
+     "after_a_150pct_pull": 0.30067045357448696
+    },
+    "m=10": {
+     "lets_go_in_25_years_unpulled": 0.42498451438459295,
+     "after_a_design_pull": 0.21337206737424264,
+     "after_a_150pct_pull": 0.0
+    },
+    "m=14": {
+     "lets_go_in_25_years_unpulled": 0.28266098763562963,
+     "after_a_design_pull": 0.018671812492021878,
+     "after_a_150pct_pull": 0.0
+    }
+   }
+  },
+  "good_blade": {
+   "held_over_design_pull": 2.685185185185185,
+   "note": "all 30 inserts of one good blade held this, after the blade had been through its fatigue and breaking tests"
+  }
+ },
+ "loads": "sim/turbine.js with the published controller (sim/rosco.js)"
+}

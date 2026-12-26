@@ -1,0 +1,6 @@
+205665 unknowns, 14 million entries, 74 s
+factored, 139 s
+  elbow_thick_flex                           4.7553 1        [computed] Bend r 0.5 t 0.05 R 1.5 m: times softer than a beam
+  elbow_thick_peak                           4.3585 1        [computed] Same bend: largest stress over M/W
+thick 68868 nodes: straight part 1.415 x M/W; softer 4.76 theory 5.5 ; peak 4.36 theory 4.02
+wrote analysis/strength/results_check_elbow.json  (169 s)

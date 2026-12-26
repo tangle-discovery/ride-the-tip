@@ -1,0 +1,9 @@
+#!/bin/bash
+# as farm_fe.sh, but in a folder of its own on the farm, so that it neither waits for another run nor wipes its results:  farm_own.sh NAME CPUS "ARGS OF ONE RUN" ...   Results come home under done/NAME/NAME/analysis/work/fe
+set -e; cd "$(dirname "$0")/../.."; [ $2 -gt 32 ] && { echo "at most 32 processors"; exit 1; }; export PATH=$HOME/shop/bin:$PATH; N=$1; C=$2; shift 2
+S0=$(mktemp -d "$HOME/scratch/tmp/send.XXXX"); S=$S0/$N; mkdir -p $S; cp --parents -r crew/*.py crew/font crew/facts cad/*.py cad/data data/reference.json renders/cut.py renders/common.py analysis/common analysis/env.sh analysis/strength/*.py analysis/generator/*.py analysis/reference_bedplate/*.py analysis/strength/fe_there.sh analysis/*/*.json analysis/loads $S/; mkdir -p $S/analysis/work; cp analysis/work/head_there.json $S/analysis/work/; mkdir -p $S/crew/checks; cp crew/checks/*_hold.py $S/crew/checks/
+[ -n "$COMMITTED" ] && git archive HEAD crew/*.py crew/checks cad/*.py renders/cut.py renders/common.py | tar x -C $S      # COMMITTED=1: others' parts as committed, not as they lie half done in the folder
+[ -n "$WILD" ] && cp -r "$WILD" $S/wild      # WILD=folder of the unpacked pytetwild, for mesher=wild
+[ -n "$CAST" ] && cp "$CAST" $S/cast.brep      # CAST=file of the drawn casting; the job reads it as cast=cast.brep
+for f in $EXTRA; do cp "$f" $S/; done      # EXTRA="FILE FILE": more files, read there by their bare names
+printf '%s\n' "$@" > $S/analysis/strength/fe_jobs.txt; cd $S0; farm run $N --cpus $C --hours ${HOURS:-1} --send $N --get "$N/analysis/work/fe/*.npz" "$N/analysis/work/fe/*.log" "$N/analysis/work/fe/*.json" -- "df -BG --output=avail . | tail -1 | tr -dc 0-9 | { read a; [ \"\$a\" -ge 20 ] || { echo less than 20 GB free; exit 1; }; } && cd $N && export FE_CURVE=${FE_CURVE:-14} MOST_MB=${MOST_MB:-30} && { bash analysis/strength/fe_there.sh; e=\$?; find . -type f ! -path './analysis/work/fe/*' -delete; exit \$e; }"; rm -rf "$S0"

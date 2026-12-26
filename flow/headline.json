@@ -1,0 +1,27 @@
+{
+ "ours_10_coarse": {
+  "torque": 17566000.0,
+  "thrust": 2047700.0,
+  "cells": 1105560
+ },
+ "ours_10_quick": {
+  "torque": 17385000.0,
+  "thrust": 2044100.0,
+  "cells": 430850
+ },
+ "phase6_7_coarse": {
+  "torque": 760.43,
+  "thrust": 1173.3,
+  "cells": 841926
+ },
+ "phase6_7_fine": {
+  "torque": 773.6,
+  "thrust": 1184.6,
+  "cells": 2183976
+ },
+ "phase6_7_quick": {
+  "torque": 735.97,
+  "thrust": 1151.3,
+  "cells": 333884
+ }
+}

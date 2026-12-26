@@ -1,0 +1,13 @@
+{"name": "bearing.flange_jack_screw", "why": "parked jacking screw: presses the disc off only when it is taken down"}
+{"name": "bearing.distributor_bolt", "why": "closing screw of the grease distributor: shuts a bore, joins nothing"}
+{"name": "transition.spare_stud", "why": "spare studs lying in their crate"}
+{"name": "yaw.motor_eyebolt", "why": "lifting eye: holds the motor to a hook, not to a second piece"}
+{"name": "electrical.terminal_screw", "why": "visible screw heads of bought terminals: they clamp a wire inside the device, no two of our pieces"}
+{"name": "electrical.contactor_screw", "why": "visible screw heads of bought contactors: they clamp a wire inside the device, no two of our pieces"}
+{"name": "cooling.cool_ubolt_*", "why": "U-bolts: they close round a pipe and through one strut; all 66 were cut with their pipes and each has its pipe in the bend (seventeen of the 34 mm, eighteen of 60, eleven of 27, five of 28, fifteen of 25)"}
+{"name": "cover.belly_hatch_bolt*", "why": "sliding latches and handles of the hatch leaves: a latch shoots into the frame, it screws nothing together"}
+{"name": "stator.bleed_screw", "why": "bleed nipples of the calipers: each shuts a bore, joins nothing"}
+{"name": "stator.jacking_screw", "why": "parked jacking screws in tapped holes of the disc: they only push it off the nose when it is taken down"}
+{"name": "deck.loose_bolt", "why": "spare bolts lying in the bins of the bench"}
+{"name": "deck.vice_screw", "why": "spindle of the bench vice with its handle: moves the jaw, joins nothing"}
+{"name": "deck.hatch_bolt_", "why": "sliding bolt that locks the leaf of the crane hatch when it is shut; the hatch is drawn open"}

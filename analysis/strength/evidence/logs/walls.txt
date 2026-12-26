@@ -1,0 +1,87 @@
+.5 drawn gust (24, 5.25) winds 1 rpm 9.14 root 87 bed 558 [424, 392, 360, 328, 295, 262, 228, 195, 161, 128]
+.5 drawn stop (13, None) winds 1 rpm 9.647 root 96 bed 300 [198, 186, 179, 174, 168, 162, 156, 150, 142, 133]
+1 drawn gust (24, 5.25) winds 1 rpm 9.112 root 87 bed 619 [470, 434, 397, 360, 323, 286, 248, 210, 172, 135]
+1 drawn stop (13, None) winds 1 rpm 9.12 root 96 bed 307 [242, 229, 218, 208, 197, 185, 172, 160, 149, 136]
+1 drawn stop (18, None) winds 1 rpm 8.527 root 80 bed 289 [220, 207, 193, 182, 173, 162, 150, 137, 124, 113]
+1 drawn stop (24, None) winds 1 rpm 5.688 root 28 bed 291 [182, 171, 165, 161, 156, 149, 142, 133, 123, 112]
+1.5 drawn stop (13, None) winds 1 rpm 8.82 root 97 bed 399 [316, 293, 271, 255, 239, 222, 204, 184, 163, 142]
+2 for 2 s, then .5 drawn gust (11.4, 2.6) winds 1 rpm 9.309 root 90 bed 376 [308, 287, 266, 245, 225, 204, 183, 162, 141, 120]
+2 for 2 s, then .5 drawn gust (11.4, 5.25) winds 1 rpm 9.392 root 96 bed 489 [344, 303, 261, 231, 212, 192, 173, 154, 135, 116]
+2 for 2 s, then .5 drawn gust (11.4, 7.9) winds 1 rpm 8.862 root 82 bed 469 [339, 299, 259, 218, 178, 138, 130, 122, 113, 105]
+2 for 2 s, then .5 drawn gust (24, 2.6) winds 1 rpm 8.55 root 77 bed 444 [354, 328, 303, 277, 251, 226, 200, 174, 148, 123]
+2 for 2 s, then .5 drawn gust (24, 5.25) winds 1 rpm 9.054 root 87 bed 683 [516, 476, 434, 393, 351, 309, 267, 225, 183, 141]
+2 for 2 s, then .5 drawn gust (24, 7.9) winds 1 rpm 8.512 root 74 bed 403 [300, 280, 260, 240, 219, 199, 178, 156, 135, 113]
+2 for 2 s, then .5 drawn stop (13, None) winds 3 rpm 8.904 root 97 bed 315 [230, 217, 207, 197, 188, 178, 167, 156, 145, 132]
+2 for 2 s, then .5 drawn stop (24, None) winds 1 rpm 6.743 root 58 bed 283 [191, 178, 169, 162, 154, 145, 136, 126, 115, 107]
+2 for 3 s, then .75 drawn stop (13, None) winds 1 rpm 8.621 root 97 bed 406 [308, 289, 273, 256, 239, 221, 202, 183, 164, 143]
+2 drawn gust (24, 5.25) winds 1 rpm 9.054 root 87 bed 724 [550, 506, 462, 418, 373, 327, 282, 236, 191, 147]
+2 drawn stop (13, None) winds 1 rpm 8.621 root 97 bed 473 [371, 346, 323, 303, 281, 258, 233, 207, 179, 150]
+2 drawn stop (18, None) winds 1 rpm 8.353 root 80 bed 382 [327, 304, 282, 262, 242, 220, 198, 175, 151, 126]
+2 drawn stop (24, None) winds 1 rpm 8.576 root 86 bed 394 [290, 270, 256, 242, 227, 209, 190, 168, 146, 123]
+storm drawn storm (50, None) winds 3 rpm 0.646 root 40 bed 385 [257, 233, 210, 192, 179, 166, 153, 140, 127, 114]
+--- .5 | cases ['gust 24', 'stop 13']
+15 to 28 before 39.496 needs 33.8 by gust 24 {'storm 50': 28.6, 'stop 13': 25.2, 'gust 24': 33.8}
+28 to 41 before 36.456 needs 32.1 by gust 24 {'storm 50': 27.0, 'stop 13': 24.3, 'gust 24': 32.1}
+41 to 54 before 33.779 needs 30.6 by gust 24 {'storm 50': 25.7, 'stop 13': 23.8, 'gust 24': 30.6}
+54 to 67 before 32.192 needs 30.1 by gust 24 {'storm 50': 25.2, 'stop 13': 24.1, 'gust 24': 30.1}
+67 to 80 before 30.708 needs 30.0 by gust 24 {'storm 50': 25.4, 'stop 13': 24.6, 'gust 24': 30.0}
+80 to 93 before 29.101 needs 30.0 by gust 24 {'storm 50': 25.9, 'stop 13': 25.6, 'gust 24': 30.0}
+93 to 106 before 27.213 needs 30.4 by gust 24 {'storm 50': 26.9, 'stop 13': 27.3, 'gust 24': 30.4}
+106 to 119 before 24.009 needs 29.5 by gust 24 {'storm 50': 27.3, 'stop 13': 28.4, 'gust 24': 29.5}
+119 to 132 before 20.826 needs 28.0 by stop 13 {'storm 50': 26.2, 'stop 13': 28.0, 'gust 24': 26.7}
+132 to 144.386 before 23.998 needs 27.5 by stop 13 {'storm 50': 25.1, 'stop 13': 27.5, 'gust 24': 23.8}
+--- 1 | cases ['gust 24', 'stop 13', 'stop 18', 'stop 24']
+15 to 28 before 39.496 needs 35.9 by gust 24 {'storm 50': 28.6, 'stop 13': 27.8, 'stop 24': 24.3, 'stop 18': 26.5, 'gust 24': 35.9}
+28 to 41 before 36.456 needs 34.0 by gust 24 {'storm 50': 27.0, 'stop 13': 26.8, 'stop 24': 23.4, 'stop 18': 25.5, 'gust 24': 34.0}
+41 to 54 before 33.779 needs 32.4 by gust 24 {'storm 50': 25.7, 'stop 13': 26.2, 'stop 24': 23.0, 'stop 18': 24.7, 'gust 24': 32.4}
+54 to 67 before 32.192 needs 31.8 by gust 24 {'storm 50': 25.2, 'stop 13': 26.3, 'stop 24': 23.2, 'stop 18': 24.6, 'gust 24': 31.8}
+67 to 80 before 30.708 needs 31.7 by gust 24 {'storm 50': 25.4, 'stop 13': 26.8, 'stop 24': 23.7, 'stop 18': 25.0, 'gust 24': 31.7}
+80 to 93 before 29.101 needs 31.7 by gust 24 {'storm 50': 25.9, 'stop 13': 27.6, 'stop 24': 24.5, 'stop 18': 25.6, 'gust 24': 31.7}
+93 to 106 before 27.213 needs 32.1 by gust 24 {'storm 50': 26.9, 'stop 13': 29.0, 'stop 24': 25.8, 'stop 18': 26.7, 'gust 24': 32.1}
+106 to 119 before 24.009 needs 30.9 by gust 24 {'storm 50': 27.3, 'stop 13': 29.6, 'stop 24': 26.3, 'stop 18': 26.9, 'gust 24': 30.9}
+119 to 132 before 20.826 needs 28.9 by stop 13 {'storm 50': 26.2, 'stop 13': 28.9, 'stop 24': 25.6, 'stop 18': 25.7, 'gust 24': 27.8}
+132 to 144.386 before 23.998 needs 28.0 by stop 13 {'storm 50': 25.1, 'stop 13': 28.0, 'stop 24': 24.8, 'stop 18': 24.9, 'gust 24': 24.5}
+--- 1.5 | cases ['stop 13']
+15 to 28 before 39.496 needs 32.1 by stop 13 {'storm 50': 28.6, 'stop 13': 32.1}
+28 to 41 before 36.456 needs 30.5 by stop 13 {'storm 50': 27.0, 'stop 13': 30.5}
+41 to 54 before 33.779 needs 29.3 by stop 13 {'storm 50': 25.7, 'stop 13': 29.3}
+54 to 67 before 32.192 needs 29.3 by stop 13 {'storm 50': 25.2, 'stop 13': 29.3}
+67 to 80 before 30.708 needs 29.9 by stop 13 {'storm 50': 25.4, 'stop 13': 29.9}
+80 to 93 before 29.101 needs 30.8 by stop 13 {'storm 50': 25.9, 'stop 13': 30.8}
+93 to 106 before 27.213 needs 32.3 by stop 13 {'storm 50': 26.9, 'stop 13': 32.3}
+106 to 119 before 24.009 needs 32.5 by stop 13 {'storm 50': 27.3, 'stop 13': 32.5}
+119 to 132 before 20.826 needs 30.7 by stop 13 {'storm 50': 26.2, 'stop 13': 30.7}
+132 to 144.386 before 23.998 needs 28.7 by stop 13 {'storm 50': 25.1, 'stop 13': 28.7}
+--- 2 | cases ['gust 24', 'stop 13', 'stop 18', 'stop 24']
+15 to 28 before 39.496 needs 39.6 by gust 24 {'storm 50': 28.6, 'stop 13': 35.2, 'stop 24': 30.5, 'stop 18': 32.7, 'gust 24': 39.6}
+28 to 41 before 36.456 needs 37.4 by gust 24 {'storm 50': 27.0, 'stop 13': 33.5, 'stop 24': 29.2, 'stop 18': 31.2, 'gust 24': 37.4}
+41 to 54 before 33.779 needs 35.4 by gust 24 {'storm 50': 25.7, 'stop 13': 32.3, 'stop 24': 28.4, 'stop 18': 29.9, 'gust 24': 35.4}
+54 to 67 before 32.192 needs 34.8 by gust 24 {'storm 50': 25.2, 'stop 13': 32.4, 'stop 24': 28.5, 'stop 18': 29.8, 'gust 24': 34.8}
+67 to 80 before 30.708 needs 34.6 by gust 24 {'storm 50': 25.4, 'stop 13': 33.0, 'stop 24': 29.0, 'stop 18': 30.1, 'gust 24': 34.6}
+80 to 93 before 29.101 needs 34.6 by gust 24 {'storm 50': 25.9, 'stop 13': 33.9, 'stop 24': 29.7, 'stop 18': 30.6, 'gust 24': 34.6}
+93 to 106 before 27.213 needs 35.3 by stop 13 {'storm 50': 26.9, 'stop 13': 35.3, 'stop 24': 30.8, 'stop 18': 31.7, 'gust 24': 35.0}
+106 to 119 before 24.009 needs 35.2 by stop 13 {'storm 50': 27.3, 'stop 13': 35.2, 'stop 24': 30.6, 'stop 18': 31.4, 'gust 24': 33.5}
+119 to 132 before 20.826 needs 32.6 by stop 13 {'storm 50': 26.2, 'stop 13': 32.6, 'stop 24': 28.5, 'stop 18': 29.1, 'gust 24': 29.7}
+132 to 144.386 before 23.998 needs 29.8 by stop 13 {'storm 50': 25.1, 'stop 13': 29.8, 'stop 24': 26.3, 'stop 18': 26.7, 'gust 24': 25.8}
+--- 2 for 2 s, then .5 | cases ['gust 11.4', 'gust 24', 'stop 13', 'stop 24']
+15 to 28 before 39.496 needs 38.1 by gust 24 {'storm 50': 28.6, 'stop 13': 27.1, 'stop 24': 24.8, 'gust 24': 38.1, 'gust 11.4': 30.0}
+28 to 41 before 36.456 needs 36.0 by gust 24 {'storm 50': 27.0, 'stop 13': 26.1, 'stop 24': 23.8, 'gust 24': 36.0, 'gust 11.4': 27.8}
+41 to 54 before 33.779 needs 34.1 by gust 24 {'storm 50': 25.7, 'stop 13': 25.5, 'stop 24': 23.2, 'gust 24': 34.1, 'gust 11.4': 26.1}
+54 to 67 before 32.192 needs 33.5 by gust 24 {'storm 50': 25.2, 'stop 13': 25.6, 'stop 24': 23.3, 'gust 24': 33.5, 'gust 11.4': 25.8}
+67 to 80 before 30.708 needs 33.3 by gust 24 {'storm 50': 25.4, 'stop 13': 26.1, 'stop 24': 23.6, 'gust 24': 33.3, 'gust 11.4': 25.7}
+80 to 93 before 29.101 needs 33.4 by gust 24 {'storm 50': 25.9, 'stop 13': 27.0, 'stop 24': 24.1, 'gust 24': 33.4, 'gust 11.4': 25.9}
+93 to 106 before 27.213 needs 33.7 by gust 24 {'storm 50': 26.9, 'stop 13': 28.5, 'stop 24': 25.2, 'gust 24': 33.7, 'gust 11.4': 26.5}
+106 to 119 before 24.009 needs 32.4 by gust 24 {'storm 50': 27.3, 'stop 13': 29.2, 'stop 24': 25.5, 'gust 24': 32.4, 'gust 11.4': 26.2}
+119 to 132 before 20.826 needs 28.9 by gust 24 {'storm 50': 26.2, 'stop 13': 28.4, 'stop 24': 24.7, 'gust 24': 28.9, 'gust 11.4': 24.6}
+132 to 144.386 before 23.998 needs 27.5 by stop 13 {'storm 50': 25.1, 'stop 13': 27.5, 'stop 24': 24.1, 'gust 24': 25.2, 'gust 11.4': 22.9}
+--- 2 for 3 s, then .75 | cases ['stop 13']
+15 to 28 before 39.496 needs 31.6 by stop 13 {'storm 50': 28.6, 'stop 13': 31.6}
+28 to 41 before 36.456 needs 30.3 by stop 13 {'storm 50': 27.0, 'stop 13': 30.3}
+41 to 54 before 33.779 needs 29.4 by stop 13 {'storm 50': 25.7, 'stop 13': 29.4}
+54 to 67 before 32.192 needs 29.4 by stop 13 {'storm 50': 25.2, 'stop 13': 29.4}
+67 to 80 before 30.708 needs 29.9 by stop 13 {'storm 50': 25.4, 'stop 13': 29.9}
+80 to 93 before 29.101 needs 30.7 by stop 13 {'storm 50': 25.9, 'stop 13': 30.7}
+93 to 106 before 27.213 needs 32.1 by stop 13 {'storm 50': 26.9, 'stop 13': 32.1}
+106 to 119 before 24.009 needs 32.4 by stop 13 {'storm 50': 27.3, 'stop 13': 32.4}
+119 to 132 before 20.826 needs 30.8 by stop 13 {'storm 50': 26.2, 'stop 13': 30.8}
+132 to 144.386 before 23.998 needs 28.9 by stop 13 {'storm 50': 25.1, 'stop 13': 28.9}

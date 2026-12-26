@@ -1,0 +1,8 @@
+// Drive our port of ROSCO's wind estimator with ROSCO's own logged inputs and compare with ROSCO's own logged answer.
+// usage: estimator_check.mjs [FILE.RO.dbg]   without a file: the 40 s extract kept here (OpenFAST 4.2.1, 12 m/s, turbulent). Fails above 0.01 m/s.
+import fs from 'node:fs';import {gunzipSync} from 'node:zlib';import {createController} from '../sim/rosco.js'
+const c=JSON.parse(fs.readFileSync(new URL('../data/reference.json',import.meta.url))).controller,L=(process.argv[2]?fs.readFileSync(process.argv[2],'utf8'):gunzipSync(fs.readFileSync(new URL('rosco_log.txt.gz',import.meta.url))).toString()).split('\n'),i=L.findIndex(l=>l.trim().startsWith('Time')),h=L[i].trim().split(/\s+/),k=n=>h.indexOf(n)
+const D=L.slice(i+2).map(l=>l.trim().split(/\s+/).map(Number)).filter(r=>r.length===h.length),dt=D[1][0]-D[0][0],C=createController(c);let s2=0,mx=0,n=0,m=0,v2=0,y2=0
+C.start(D[0][k('WE_w')],D[0][k('WE_b')],D[0][k('WE_t')],D[0][k('WE_Vw')]);const o=[]
+for(const r of D){const v=C.estimate(dt,r[k('WE_w')],r[k('WE_b')],r[k('WE_t')],r[k('WE_Vw')]),y=r[k('WE_Vw')];if(r[0]>5){s2+=(v-y)**2;mx=Math.max(mx,Math.abs(v-y));m+=y;y2+=y*y;n++}if(Math.round(r[0]/dt)%200===0)o.push([r[0],v,y])}
+const sd=Math.sqrt(y2/n-(m/n)**2);console.log('samples',n,'dt',dt,'ROSCO estimate sd',sd.toFixed(3),'| rms difference',Math.sqrt(s2/n).toExponential(2),'largest',mx.toExponential(2),'m/s');fs.writeFileSync(new URL('estimator_check.json',import.meta.url),JSON.stringify({rms:Math.sqrt(s2/n),largest:mx,sd,samples:o}));if(mx>.01){console.log('DRIFT: the controller port no longer matches ROSCO');process.exit(1)}

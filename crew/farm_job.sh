@@ -1,0 +1,6 @@
+#!/bin/bash
+# runs there; started by crew/farm.sh: DRAW WHAT ALL MODULE...   Source: the job's own folder src-NAME, removed at its end; build/ is shared by all jobs
+. $HOME/shop/env.sh 2>/dev/null; draw=$1 what=$2 all=$3; shift 3; export CREW_DIR=$PWD/build SLOT_GEO=14 SLOT_DIR=$PWD/build/slots SLOT_HELD=1 FIT_GATES=8 OMP_NUM_THREADS=2 CAD_THREADS=2 NUMBA_NUM_THREADS=${FARM_CPUS:-8}; mkdir -p build/log $SLOT_DIR; bad=0; W=$PWD; SRC=$(cd "$(dirname "$0")/.." && pwd); case $(basename "$SRC") in src-*) ln -sfn "$W/build" "$SRC/build"; trap 'cd "$W"; rm -rf "$SRC"' EXIT; cd "$SRC";; esac; n=${FARM_CPUS:-8}
+if [ -n "$draw" ]; then for m in "$@"; do for h in $([ $what = both ] && echo "closed open" || echo closed); do (exec 9>build/log/$m.$h.lock; flock 9; python crew/build.py $m $h > build/log/$m.$h.log 2>&1 || { echo "NOT DRAWN IN FULL: $m $h"; echo "$m $h" >> "$SRC/not_drawn"; }; grep -h "FAILED\|kinds,\|Error" build/log/$m.$h.log | tail -12) & done; done; wait; [ ! -s "$SRC/not_drawn" ] || bad=1; fi
+[ -f build/mod/tower/closed/parts.json ] && [ -f build/mod/yaw/closed/parts.json ] || { echo "not all modules are drawn there yet: no test of the fit"; exit $bad; }
+if [ -n "$all" ]; then python crew/fit.py all JOBS=$n show=40 || bad=$?; else for m in "$@"; do python crew/fit.py about=$m JOBS=$n show=40 || bad=$?; done; fi; exit $bad

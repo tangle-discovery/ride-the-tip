@@ -1,0 +1,295 @@
+=== 30_bed 13:47:22
+{'hub': {'mass': 107997, 'box': [8.125, 9.211, 8.207]}, 'bedplate': {'mass': 56046, 'box': [8.479, 7.574, 6.077]}, 'towertop': {'mass': 11904, 'box': [6.589, 6.589, 0.24]}}
+strength-bed-1: 1.6 MB to send. farm wait strength-bed-1
+./state
+./log.txt
+./exit
+  File "/work/wind-turbine/analysis/strength/fe_castings.py", line 68, in mesh
+    gmsh.model.mesh.generate(3); gmsh.model.mesh.setOrder(2); t, X, _ = gmsh.model.mesh.getNodes(); X = X.reshape(-1, 3) / 1e3; new = np.zeros(int(t.max()) + 1, int); new[t] = np.arange(len(t)); et, _
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/gmsh.py", line 2189, in generate
+    raise Exception(logger.getLastError())
+Exception: The 1D mesh seems not to be forming a closed loop
+== analysis/work/fe/bedplate_size_260_wall_150_rings_.2,.45,.62:450_door_.75.log
+  File "/work/wind-turbine/analysis/strength/fe_castings.py", line 132, in <module>
+    else: go(sys.argv[1], q)
+          ^^^^^^^^^^^^^^^^^^
+  File "/work/wind-turbine/analysis/strength/fe_castings.py", line 109, in go
+    s, m0 = solid(which, q); print(tag, f'solid {m0/1e3:.1f} t, {time.time()-t:.0f} s', flush=True); X, T, S = mesh(s, size, n_thr); bent = tet10.sound(X, T); C, n = faces(X, S)
+                                                                                                               ^^^^^^^^^^^^^^^^^^^^
+  File "/work/wind-turbine/analysis/strength/fe_castings.py", line 68, in mesh
+    gmsh.model.mesh.generate(3); gmsh.model.mesh.setOrder(2); t, X, _ = gmsh.model.mesh.getNodes(); X = X.reshape(-1, 3) / 1e3; new = np.zeros(int(t.max()) + 1, int); new[t] = np.arange(len(t)); et, _
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/gmsh.py", line 2189, in generate
+    raise Exception(logger.getLastError())
+Exception: The 1D mesh seems not to be forming a closed loop
+total 16
+drwxr-xr-x 2 root   root    170 Dec 24 14:12 .
+drwxr-xr-x 3 ubuntu ubuntu  154 Dec 24 14:07 ..
+-rw-r--r-- 1 root   root   1725 Dec 24 14:12 bedplate_size_130.log
+-rw-r--r-- 1 root   root   1725 Dec 24 14:12 bedplate_size_260.log
+-rw-r--r-- 1 root   root   1730 Dec 24 14:12 bedplate_size_260_wall_150.log
+-rw-r--r-- 1 root   root   1790 Dec 24 14:12 bedplate_size_260_wall_150_rings_.2,.45,.62:450_door_.75.log
+analysis/work/fe/bedplate_size_130.log
+analysis/work/fe/bedplate_size_260.log
+analysis/work/fe/bedplate_size_260_wall_150.log
+analysis/work/fe/bedplate_size_260_wall_150_rings_.2,.45,.62:450_door_.75.log
+ended 1; files in HOME/lane/farm/done/strength-bed-1:
+cp: cannot stat 'HOME/lane/farm/done/strength-bed-1/analysis/work/fe/*.npz': No such file or directory
+=== 40_tower 14:12:40
+strength-tower-4: 0.5 MB to send. farm wait strength-tower-4
+23 of 29 done
+22 of 29 done
+25 of 29 done
+29 tower_done.jsonl
+ended 0; files in HOME/lane/farm/done/strength-tower-4:
+=== 42_hub 14:22:53
+Traceback (most recent call last):
+  File "HOME/machine/analysis/strength/fe_castings.py", line 130, in <module>
+    if sys.argv[1] == 'meta': meta()
+                              ^^^^^^
+  File "HOME/machine/analysis/strength/fe_castings.py", line 14, in meta
+    import geo; R = np.linalg.inv(geo.frame('rotor')); r = geo.table()['hub.pitch_web_plate']; V = geo.mesh('hub.pitch_web_plate')[0]
+                                                           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'hub.pitch_web_plate'
+cp: cannot stat 'HOME/lane/farm/done/strength-hub-5/analysis/work/fe/*.npz': No such file or directory
+cp: cannot stat 'HOME/lane/farm/done/strength-hub-5/analysis/strength/results_check_elbow.json': No such file or directory
+mv: cannot stat 'HOME/scratch/strength/queue/42_hub': No such file or directory
+=== 41_ref 14:26:02
+{'hub': {'mass': 107997, 'box': [8.125, 9.211, 8.207]}, 'bedplate': {'mass': 56046, 'box': [8.479, 7.574, 6.077]}, 'towertop': {'mass': 11904, 'box': [6.589, 6.589, 0.24]}}
+strength-ref-1: 1.6 MB to send. farm wait strength-ref-1
+./state
+./log.txt
+./analysis/work/fe/bedref_t100_n96.npz
+./analysis/work/fe/bedref_t150_n96.npz
+./analysis/work/fe/bedref_t200_n96.npz
+./analysis/work/fe/bedref_t50_n144.npz
+./analysis/work/fe/bedref_t50_n64.npz
+./analysis/work/fe/bedref_t50_n96.npz
+./analysis/work/fe/bedref_t50_n96_ccx.npz
+./analysis/work/fe/bedref_t50_noring_n96.npz
+./analysis/work/fe/bedref_t50_webs3_n96.npz
+./exit
+factored, 23 s
+reactions against loads: 8.9e-11 of the forces, 7.1e-11 of the moments missing at worst
+done 29 s
+total 53240
+drwxr-xr-x 2 root   root       4096 Dec 24 14:38 .
+drwxr-xr-x 4 ubuntu ubuntu     4096 Dec 24 14:34 ..
+-rw-r--r-- 1 root   root       1934 Dec 24 14:34 analysis_strength_bedplate_ref.py_limit_n_64_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r-- 1 root   root       1934 Dec 24 14:34 analysis_strength_bedplate_ref.py_limit_n_64_t_100_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r-- 1 root   root       1934 Dec 24 14:34 analysis_strength_bedplate_ref.py_limit_n_64_webs_.25,.5,.75_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r-- 1 root   root        205 Dec 24 14:38 analysis_strength_bedplate_ref.py_run_n_144.log
+-rw-r--r-- 1 root   root        195 Dec 24 14:34 analysis_strength_bedplate_ref.py_run_n_64.log
+-rw-r--r-- 1 root   root        199 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96.log
+-rw-r--r-- 1 root   root         60 Dec 24 14:36 analysis_strength_bedplate_ref.py_run_n_96_ccx_1.log
+-rw-r--r-- 1 root   root        206 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_ring_0.log
+-rw-r--r-- 1 root   root        200 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_t_100.log
+-rw-r--r-- 1 root   root        201 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_t_150.log
+-rw-r--r-- 1 root   root        201 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_t_200.log
+-rw-r--r-- 1 root   root        205 Dec 24 14:35 analysis_strength_bedplate_ref.py_run_n_96_webs_.25,.5,.75.log
+-rw-r--r-- 1 root   root    5614540 Dec 24 14:35 bedref_t100_n96.npz
+-rw-r--r-- 1 root   root    5613074 Dec 24 14:35 bedref_t150_n96.npz
+-rw-r--r-- 1 root   root    5611452 Dec 24 14:35 bedref_t200_n96.npz
+-rw-r--r-- 1 root   root   12666968 Dec 24 14:38 bedref_t50_n144.npz
+-rw-r--r-- 1 root   root    2505015 Dec 24 14:34 bedref_t50_n64.npz
+-rw-r--r-- 1 root   root    5610250 Dec 24 14:35 bedref_t50_n96.npz
+-rw-r--r-- 1 root   root    5609543 Dec 24 14:36 bedref_t50_n96_ccx.npz
+-rw-r--r-- 1 root   root    5610874 Dec 24 14:35 bedref_t50_noring_n96.npz
+-rw-r--r-- 1 root   root    5606330 Dec 24 14:35 bedref_t50_webs3_n96.npz
+analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_t_100_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+analysis/work/fe/analysis_strength_bedplate_ref.py_limit_n_64_webs_.25,.5,.75_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+ended 1; files in HOME/lane/farm/done/strength-ref-1:
+=== 43_tower 14:38:46
+strength-tower-5: 0.5 MB to send. farm wait strength-tower-5
+./state
+./log.txt
+./exit
+
+ended -9; files in HOME/lane/farm/done/strength-tower-5:
+cp: cannot stat 'HOME/lane/farm/done/strength-tower-5/analysis/strength/tower_done.jsonl': No such file or directory
+=== 40a_ref 14:48:32
+{'hub': {'mass': 107997, 'box': [8.125, 9.211, 8.207]}, 'bedplate': {'mass': 56046, 'box': [8.479, 7.574, 6.077]}, 'towertop': {'mass': 11904, 'box': [6.589, 6.589, 0.24]}}
+strength-ref-3: 1.6 MB to send. farm wait strength-ref-3
+./state
+./log.txt
+./analysis/work/fe/bed_t100_n96.npz
+./analysis/work/fe/bed_t150_n96.npz
+./analysis/work/fe/bed_t200_n96.npz
+./analysis/work/fe/bed_t50_n144.npz
+./analysis/work/fe/bed_t50_n48.npz
+./analysis/work/fe/bed_t50_n48_ccx.npz
+./analysis/work/fe/bed_t50_n64.npz
+./analysis/work/fe/bed_t50_n96.npz
+./analysis/work/fe/bed_t50_n96_ccx.npz
+./analysis/work/fe/bed_t50_ringfoot_n96.npz
+./analysis/work/fe/bed_t50_ringfoot_softfoot_n96.npz
+./analysis/work/fe/bed_t50_ringnone_n96.npz
+./analysis/work/fe/bed_t50_ringnone_softfoot_n144.npz
+./analysis/work/fe/bed_t50_ringnone_softfoot_n96.npz
+./analysis/work/fe/bed_t50_webs3x100h900_n96.npz
+./analysis/work/fe/bed_t75_n96.npz
+./exit
+-rw-r--r-- 1 root   root        187 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_48.log
+-rw-r--r-- 1 root   root         51 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_48_ccx_1.log
+-rw-r--r-- 1 root   root        189 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_64.log
+-rw-r--r-- 1 root   root        192 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96.log
+-rw-r--r-- 1 root   root         52 Dec 24 15:00 analysis_reference_bedplate_bedplate.py_run_n_96_ccx_1.log
+-rw-r--r-- 1 root   root        201 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_rings_foot.log
+-rw-r--r-- 1 root   root        210 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_rings_foot_foot_soft.log
+-rw-r--r-- 1 root   root        201 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_rings_none.log
+-rw-r--r-- 1 root   root        210 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_rings_none_foot_soft.log
+-rw-r--r-- 1 root   root        193 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_t_100.log
+-rw-r--r-- 1 root   root        194 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_t_150.log
+-rw-r--r-- 1 root   root        194 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_t_200.log
+-rw-r--r-- 1 root   root        192 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_t_75.log
+-rw-r--r-- 1 root   root        206 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_webs_.25,.5,.75.log
+-rw-r--r-- 1 root   root    8232082 Dec 24 14:59 bed_t100_n96.npz
+-rw-r--r-- 1 root   root    8227886 Dec 24 14:59 bed_t150_n96.npz
+-rw-r--r-- 1 root   root    8225769 Dec 24 14:59 bed_t200_n96.npz
+-rw-r--r-- 1 root   root   18591664 Dec 24 15:02 bed_t50_n144.npz
+-rw-r--r-- 1 root   root    2194429 Dec 24 14:59 bed_t50_n48.npz
+-rw-r--r-- 1 root   root    2195428 Dec 24 14:59 bed_t50_n48_ccx.npz
+-rw-r--r-- 1 root   root    3671908 Dec 24 14:59 bed_t50_n64.npz
+-rw-r--r-- 1 root   root    8230512 Dec 24 14:59 bed_t50_n96.npz
+-rw-r--r-- 1 root   root    8224189 Dec 24 15:00 bed_t50_n96_ccx.npz
+-rw-r--r-- 1 root   root    8236547 Dec 24 14:59 bed_t50_ringfoot_n96.npz
+-rw-r--r-- 1 root   root    8266233 Dec 24 14:59 bed_t50_ringfoot_softfoot_n96.npz
+-rw-r--r-- 1 root   root    8236927 Dec 24 14:59 bed_t50_ringnone_n96.npz
+-rw-r--r-- 1 root   root   18692683 Dec 24 15:01 bed_t50_ringnone_softfoot_n144.npz
+-rw-r--r-- 1 root   root    8279173 Dec 24 14:59 bed_t50_ringnone_softfoot_n96.npz
+-rw-r--r-- 1 root   root    8219298 Dec 24 14:59 bed_t50_webs3x100h900_n96.npz
+-rw-r--r-- 1 root   root    8231393 Dec 24 14:59 bed_t75_n96.npz
+ended 0; files in HOME/lane/farm/done/strength-ref-3:
+=== 40b_limit 15:03:32
+Traceback (most recent call last):
+  File "HOME/machine/analysis/strength/fe_castings.py", line 131, in <module>
+    if sys.argv[1] == 'meta': meta()
+                              ^^^^^^
+  File "HOME/machine/analysis/strength/fe_castings.py", line 16, in meta
+    o = dict(shaft=(np.linalg.inv(geo.frame('nacelle')) @ geo.frame('nacelle_shaft')).tolist(), web=web, part={k: dict(mass=round(float(geo.mass_cg(n)[0])), box=geo.own(n).round(3).tolist()) for k, n in PART.items()}, tower_top=geo.TOP)
+                                                                                                                                        ^^^^^^^^^^^^^^
+  File "HOME/machine/analysis/strength/geo.py", line 61, in mass_cg
+    r = table()[name]; k = _file(name) + r['material']; q = _M.get(name)
+        ~~~~~~~^^^^^^
+KeyError: 'yaw.bedplate'
+=== 40b_limit 15:10:21
+a module is being rebuilt, the frames of the last build stay: KeyError('yaw.bedplate')
+strength-ref-4: 1.6 MB to send. farm wait strength-ref-4
+./state
+./log.txt
+./analysis/strength/results_check_elbow.json
+./analysis/work/fe/bedlim_t50_n48.npz
+./analysis/work/fe/bedlim_t50_n72.npz
+./analysis/work/fe/bedlim_t50_ringnone_n48.npz
+./analysis/work/fe/bedlim_t50_webs3x100h900_n48.npz
+./exit
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_limit_n_48_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+t50_n48 18144 nodes 8928 tets 52.4 t
+ended: nto account |  |  Divergence; the increment size is decreased to 4.394531e-04 |  the increment is reattempted |  |  |  *ERROR: increment size smaller than minimum |  best solution and residuals
+bedlim_t50_n48 lasting strain at the end of each step: largest, 1 in 100, share of the nodes []
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_limit_n_48_rings_none_foot_clamped_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+t50_ringnone_n48 15840 nodes 7776 tets 40.8 t
+ended: nto account |  |  Divergence; the increment size is decreased to 5.859375e-04 |  the increment is reattempted |  |  |  *ERROR: increment size smaller than minimum |  best solution and residuals
+bedlim_t50_ringnone_n48 lasting strain at the end of each step: largest, 1 in 100, share of the nodes []
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_limit_n_48_webs_.25,.5,.75_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+t50_webs3x100h900_n48 22752 nodes 11232 tets 89.5 t
+ended: nto account |  |  Divergence; the increment size is decreased to 2.929688e-04 |  the increment is reattempted |  |  |  *ERROR: increment size smaller than minimum |  best solution and residuals
+bedlim_t50_webs3x100h900_n48 lasting strain at the end of each step: largest, 1 in 100, share of the nodes []
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_limit_n_72_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+t50_n72 37584 nodes 18576 tets 52.5 t
+ended: nto account |  |  Divergence; the increment size is decreased to 4.394531e-04 |  the increment is reattempted |  |  |  *ERROR: increment size smaller than minimum |  best solution and residuals
+bedlim_t50_n72 lasting strain at the end of each step: largest, 1 in 100, share of the nodes []
+total 40
+drwxr-xr-x  2 root   root   4096 Dec 24 15:18 .
+drwxr-xr-x 10 ubuntu ubuntu 4096 Dec 24 15:13 ..
+-rw-r--r--  1 root   root    357 Dec 24 15:15 analysis_reference_bedplate_bedplate.py_limit_n_48_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r--  1 root   root    375 Dec 24 15:14 analysis_reference_bedplate_bedplate.py_limit_n_48_rings_none_foot_clamped_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r--  1 root   root    386 Dec 24 15:15 analysis_reference_bedplate_bedplate.py_limit_n_48_webs_.25,.5,.75_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r--  1 root   root    358 Dec 24 15:18 analysis_reference_bedplate_bedplate.py_limit_n_72_load_1188000,0,-8363000,30020000,-90740000,30070000.log
+-rw-r--r--  1 root   root   1506 Dec 24 15:15 bedlim_t50_n48.npz
+-rw-r--r--  1 root   root   1506 Dec 24 15:18 bedlim_t50_n72.npz
+-rw-r--r--  1 root   root   1506 Dec 24 15:14 bedlim_t50_ringnone_n48.npz
+-rw-r--r--  1 root   root   1506 Dec 24 15:15 bedlim_t50_webs3x100h900_n48.npz
+ended 0; files in HOME/lane/farm/done/strength-ref-4:
+=== 40c_ours 15:19:09
+a module is being rebuilt, the frames of the last build stay: KeyError('yaw.bedplate')
+strength-ours-1: 1.6 MB to send. farm wait strength-ours-1
+./state
+./log.txt
+./analysis/work/fe/bed_ours_t100to250_n64.npz
+./analysis/work/fe/bed_ours_t100to250_webs2x100h900_n64.npz
+./analysis/work/fe/bed_ours_t120to150_r1600_n64.npz
+./analysis/work/fe/bed_ours_t120to150_r1900_n64.npz
+./analysis/work/fe/bed_ours_t80to100_r1600_n64.npz
+./analysis/work/fe/bed_ours_t80to100_r1600_webs2x100h900_n64.npz
+./analysis/work/fe/bed_ours_t80to100_r1900_n64.npz
+./analysis/work/fe/bed_ours_t80to100_r1900_webs2x100h900_n64.npz
+./analysis/work/fe/bed_ours_t80to150_r1600_n64.npz
+./analysis/work/fe/bed_ours_t80to150_r1600_webs2x100h900_n64.npz
+./analysis/work/fe/bed_ours_t80to150_r1900_n64.npz
+./analysis/work/fe/bed_ours_t80to150_r1900_webs2x100h900_n64.npz
+./analysis/work/fe/bed_ours_t80to200_r1600_n64.npz
+./analysis/work/fe/bed_ours_t80to200_r1600_webs2x100h900_n64.npz
+./analysis/work/fe/bed_ours_t80to200_r1900_n64.npz
+./analysis/work/fe/bed_ours_t80to200_r1900_webs2x100h900_n64.npz
+./exit
+-rw-r--r--  1 root   root       207 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_120_tn_150_r0_1600.log
+-rw-r--r--  1 root   root       208 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_120_tn_150_r0_1900.log
+-rw-r--r--  1 root   root       205 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1600.log
+-rw-r--r--  1 root   root       220 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1600_webs_.3,.6.log
+-rw-r--r--  1 root   root       205 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1900.log
+-rw-r--r--  1 root   root       221 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1900_webs_.3,.6.log
+-rw-r--r--  1 root   root       205 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1600.log
+-rw-r--r--  1 root   root       220 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1600_webs_.3,.6.log
+-rw-r--r--  1 root   root       206 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1900.log
+-rw-r--r--  1 root   root       220 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1900_webs_.3,.6.log
+-rw-r--r--  1 root   root       204 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1600.log
+-rw-r--r--  1 root   root       220 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1600_webs_.3,.6.log
+-rw-r--r--  1 root   root       206 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1900.log
+-rw-r--r--  1 root   root       221 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1900_webs_.3,.6.log
+-rw-r--r--  1 root   root   3670278 Dec 24 15:25 bed_ours_t100to250_n64.npz
+-rw-r--r--  1 root   root   3774663 Dec 24 15:25 bed_ours_t100to250_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3672612 Dec 24 15:25 bed_ours_t120to150_r1600_n64.npz
+-rw-r--r--  1 root   root   3673873 Dec 24 15:25 bed_ours_t120to150_r1900_n64.npz
+-rw-r--r--  1 root   root   3673273 Dec 24 15:25 bed_ours_t80to100_r1600_n64.npz
+-rw-r--r--  1 root   root   3776540 Dec 24 15:25 bed_ours_t80to100_r1600_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3673680 Dec 24 15:25 bed_ours_t80to100_r1900_n64.npz
+-rw-r--r--  1 root   root   3777448 Dec 24 15:25 bed_ours_t80to100_r1900_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3672785 Dec 24 15:25 bed_ours_t80to150_r1600_n64.npz
+-rw-r--r--  1 root   root   3776538 Dec 24 15:25 bed_ours_t80to150_r1600_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3673493 Dec 24 15:25 bed_ours_t80to150_r1900_n64.npz
+-rw-r--r--  1 root   root   3777425 Dec 24 15:25 bed_ours_t80to150_r1900_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3671943 Dec 24 15:25 bed_ours_t80to200_r1600_n64.npz
+-rw-r--r--  1 root   root   3776677 Dec 24 15:25 bed_ours_t80to200_r1600_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3673432 Dec 24 15:25 bed_ours_t80to200_r1900_n64.npz
+-rw-r--r--  1 root   root   3777850 Dec 24 15:25 bed_ours_t80to200_r1900_webs2x100h900_n64.npz
+ended 0; files in HOME/lane/farm/done/strength-ours-1:
+=== 40d_limit 15:25:52
+a module is being rebuilt, the frames of the last build stay: KeyError('yaw.bedplate')
+strength-ref-5: 1.6 MB to send. farm wait strength-ref-5
+./state
+./log.txt
+./analysis/strength/results_check_elbow.json
+./analysis/work/fe/bedlim_t100_n48.npz
+./analysis/work/fe/bedlim_t50_n48.npz
+./analysis/work/fe/bedlim_t50_n48_hard2050.npz
+./analysis/work/fe/bedlim_t50_ringnone_n48.npz
+./analysis/work/fe/bedlim_t50_webs3x100h900_n48.npz
+./exit
+
+[farm] ended: asked to stop
+ended -9; files in HOME/lane/farm/done/strength-ref-5:
+=== 40a_limit 15:44:04
+{'hub': {'mass': 107996, 'box': [8.125, 9.211, 8.207]}, 'bedplate': {'mass': 56003, 'box': [8.479, 7.574, 6.077]}, 'towertop': {'mass': 11904, 'box': [6.589, 6.589, 0.24]}}
+strength-ref-6: 1.7 MB to send. farm wait strength-ref-6
+./state
+./log.txt
+./exit
+
+ended -9; files in HOME/lane/farm/done/strength-ref-6:
+cp: cannot stat 'HOME/lane/farm/done/strength-ref-6/analysis/work/fe/*.npz': No such file or directory
+=== 40b_limit 15:54:30
+{'hub': {'mass': 107996, 'box': [8.125, 9.211, 8.207]}, 'bedplate': {'mass': 56003, 'box': [8.479, 7.574, 6.077]}, 'towertop': {'mass': 11904, 'box': [6.589, 6.589, 0.24]}}
+strength-ref-7: 1.7 MB to send. farm wait strength-ref-7

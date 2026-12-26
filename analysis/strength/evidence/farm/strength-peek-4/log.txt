@@ -1,0 +1,9 @@
+analysis/work/bedlim_t100_n48/bedlim_t100_n48.sta      1         28     3U   12  0.619951E+00  0.619951E+00  0.385852E-05
+analysis/work/bedlim_t50_n48/bedlim_t50_n48.sta      1         28     1U    8  0.476835E+00  0.476835E+00  0.385852E-05
+analysis/work/bedlim_t50_n48_hard2050/bedlim_t50_n48_hard2050.sta      1         50     1U   10  0.452703E+00  0.452703E+00  0.231773E-05
+analysis/work/bedlim_t50_n48_small/bedlim_t50_n48_small.sta      1         26     1     7  0.790875E+00  0.790875E+00  0.832500E-02
+analysis/work/bedlim_t50_n72/bedlim_t50_n72.sta      1         21     2U    7  0.466793E+00  0.466793E+00  0.164630E-03
+analysis/work/bedlim_t50_n72_small/bedlim_t50_n72_small.sta      1         22     1     9  0.732600E+00  0.732600E+00  0.333000E-01
+analysis/work/bedlim_t50_ringnone_n48/bedlim_t50_ringnone_n48.sta      1         24     1U   10  0.349884E+00  0.349884E+00  0.171490E-05
+analysis/work/bedlim_t50_webs3x100h900_n48/bedlim_t50_webs3x100h900_n48.sta      1         25     3U    9  0.366899E+00  0.366899E+00  0.144694E-05
+Thu Dec 24 16:14:19 UTC 2026

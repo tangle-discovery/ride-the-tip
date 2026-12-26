@@ -1,0 +1,397 @@
+{
+ "claims": [
+  {
+   "id": "analysis.shaft.shoulder",
+   "label": "Fatigue life of the inside corner (R6) beside the front bearing, as we first drew it",
+   "value": 0.450203,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/shaft/fatigue.py",
+   "note": "One wind seed at a time: 0.4 to 0.47. On the kindest of four curves. Years by curve: forging curve 0.45, DNV B1 with factor 3 0.016, Eurocode 160 0.044, Eurocode 125 0.021. Local stress 4.6 times the plain bending figure (finer mesh 4.5, 8.4 if the bearing ring lends no stiffness). All fatigue constants from memory. "
+  },
+  {
+   "id": "analysis.shaft.wall",
+   "label": "Fatigue life of the published plain wall, 3.0 m outside and 100 mm thick, under the front bearing",
+   "value": 103.616,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/shaft/fatigue.py",
+   "note": "One wind seed at a time: 84 to 1.2e+02. Forging curve. By curve: forging curve 1e+02, DNV B1 with factor 3 0.38, Eurocode 160 0.45, Eurocode 125 0.21. The bearing bends the thin wall locally to 2.2 times the hand figure M/Z; M/Z alone gives forging curve 4.6e+04, DNV B1 with factor 3 8.5, Eurocode 160 5.6, Eurocode 125 2.1. All fatigue constants from memory. "
+  },
+  {
+   "id": "analysis.shaft.wall_swing",
+   "label": "Largest swing of stress in that wall in the runs",
+   "value": 346918000.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/shaft/fatigue.py",
+   "note": "hand M/Z 180 MPa"
+  },
+  {
+   "id": "analysis.shaft.wall_new",
+   "label": "Fatigue life of the shaft we propose: 3.2 m outside, plain bore, R150 at the flange",
+   "value": 7296.34,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/shaft/fatigue.py",
+   "note": "One wind seed at a time: 5.7e+03 to 8.2e+03. Forging curve. By curve: forging curve 7.3e+03, DNV B1 with factor 3 2.9, Eurocode 160 2.1, Eurocode 125 0.91; flange corner forging curve 3.9e+07, DNV B1 with factor 3 4.3e+02, Eurocode 160 5.1e+02, Eurocode 125 95. 18 t heavier. On plate curves it still falls short of 25 years. All fatigue constants from memory. "
+  }
+ ],
+ "data": {
+  "out": {
+   "drawn": {
+    "tonnes": 16.5565,
+    "flange_fillet": {
+     "per_newton": [
+      -6.02115,
+      -8.80921
+     ],
+     "factor": 0.988852,
+     "weight_amp": 13481400.0,
+     "life": {
+      "EN160": 2.12733,
+      "EN125": 0.928052,
+      "DNV_B1": 2.40045,
+      "endurance": 2185.19
+     },
+     "top_range": 260231000.0
+    },
+    "shoulder": {
+     "per_newton": [
+      -5.00877,
+      -13.8867
+     ],
+     "factor": 4.56485,
+     "weight_amp": 100804000.0,
+     "life": {
+      "EN160": 0.0437587,
+      "EN125": 0.020818,
+      "DNV_B1": 0.0164296,
+      "endurance": 0.450203
+     },
+     "top_range": 835292000.0
+    },
+    "tube": {
+     "per_newton": [
+      1.83189,
+      -1.74201
+     ],
+     "factor": 2.1958,
+     "weight_amp": 56303300.0,
+     "life": {
+      "EN160": 0.447518,
+      "EN125": 0.211906,
+      "DNV_B1": 0.381063,
+      "endurance": 103.616
+     },
+     "top_range": 346918000.0
+    },
+    "seat": {
+     "factor": 1.0,
+     "weight_amp": 25641400.0,
+     "life": {
+      "EN160": 5.61946,
+      "EN125": 2.08432,
+      "DNV_B1": 8.49679,
+      "endurance": 45797.4
+     },
+     "top_range": 179550000.0
+    }
+   },
+   "drawn_fine": {
+    "tonnes": 16.5565,
+    "flange_fillet": {
+     "per_newton": [
+      -6.02729,
+      -8.85234
+     ],
+     "factor": 1.02408,
+     "weight_amp": 13961800.0,
+     "life": {
+      "EN160": 2.03688,
+      "EN125": 0.890689,
+      "DNV_B1": 2.27418,
+      "endurance": 1948.37
+     },
+     "top_range": 263650000.0
+    },
+    "shoulder": {
+     "per_newton": [
+      -5.03225,
+      -13.8346
+     ],
+     "factor": 4.51374,
+     "weight_amp": 99675200.0,
+     "life": {
+      "EN160": 0.0450108,
+      "EN125": 0.0214126,
+      "DNV_B1": 0.0170507,
+      "endurance": 0.472939
+     },
+     "top_range": 827996000.0
+    },
+    "tube": {
+     "per_newton": [
+      1.83149,
+      -1.73361
+     ],
+     "factor": 2.19105,
+     "weight_amp": 56181500.0,
+     "life": {
+      "EN160": 0.450659,
+      "EN125": 0.213381,
+      "DNV_B1": 0.384654,
+      "endurance": 105.711
+     },
+     "top_range": 346075000.0
+    },
+    "seat": {
+     "factor": 1.0,
+     "weight_amp": 25641400.0,
+     "life": {
+      "EN160": 5.61946,
+      "EN125": 2.08432,
+      "DNV_B1": 8.49679,
+      "endurance": 45797.4
+     },
+     "top_range": 179550000.0
+    }
+   },
+   "drawn_bare": {
+    "tonnes": 16.5565,
+    "flange_fillet": {
+     "per_newton": [
+      -2.11478,
+      -0.395258
+     ],
+     "factor": 2.35664,
+     "weight_amp": 32129100.0,
+     "life": {
+      "EN160": 3.90424,
+      "EN125": 1.49514,
+      "DNV_B1": 6.19731,
+      "endurance": 41718.9
+     },
+     "top_range": 170331000.0
+    },
+    "shoulder": {
+     "per_newton": [
+      5.64964,
+      -6.19649
+     ],
+     "factor": 8.37302,
+     "weight_amp": 184898000.0,
+     "life": {
+      "EN160": 0.0122899,
+      "EN125": 0.00585633,
+      "DNV_B1": 0.0031895,
+      "endurance": 0.0584794
+     },
+     "top_range": 1148730000.0
+    },
+    "tube": {
+     "per_newton": [
+      3.87885,
+      -1.53383
+     ],
+     "factor": 3.50154,
+     "weight_amp": 89784200.0,
+     "life": {
+      "EN160": 0.116858,
+      "EN125": 0.0556005,
+      "DNV_B1": 0.0644203,
+      "endurance": 3.99734
+     },
+     "top_range": 528467000.0
+    },
+    "seat": {
+     "factor": 1.0,
+     "weight_amp": 25641400.0,
+     "life": {
+      "EN160": 5.61946,
+      "EN125": 2.08432,
+      "DNV_B1": 8.49679,
+      "endurance": 45797.4
+     },
+     "top_range": 179550000.0
+    }
+   },
+   "shoulder_R20": {
+    "tonnes": 16.5565,
+    "flange_fillet": {
+     "per_newton": [
+      -6.477,
+      -8.67441
+     ],
+     "factor": 0.260455,
+     "weight_amp": 3550890.0,
+     "life": {
+      "EN160": 4.27146,
+      "EN125": 1.76285,
+      "DNV_B1": 5.6923,
+      "endurance": 14312.8
+     },
+     "top_range": 213731000.0
+    },
+    "shoulder": {
+     "per_newton": [
+      3.01075,
+      -4.32956
+     ],
+     "factor": 5.09758,
+     "weight_amp": 112568000.0,
+     "life": {
+      "EN160": 0.0532922,
+      "EN125": 0.0253659,
+      "DNV_B1": 0.0224219,
+      "endurance": 0.746815
+     },
+     "top_range": 710439000.0
+    },
+    "tube": {
+     "per_newton": [
+      3.86662,
+      -1.53228
+     ],
+     "factor": 3.49225,
+     "weight_amp": 89546000.0,
+     "life": {
+      "EN160": 0.11778,
+      "EN125": 0.0560393,
+      "DNV_B1": 0.0650966,
+      "endurance": 4.06719
+     },
+     "top_range": 527115000.0
+    },
+    "seat": {
+     "factor": 1.0,
+     "weight_amp": 25641400.0,
+     "life": {
+      "EN160": 5.61946,
+      "EN125": 2.08432,
+      "DNV_B1": 8.49679,
+      "endurance": 45797.4
+     },
+     "top_range": 179550000.0
+    }
+   },
+   "smooth32": {
+    "tonnes": 34.2548,
+    "flange_fillet": {
+     "per_newton": [
+      -2.40106,
+      -3.32828
+     ],
+     "factor": 0.289606,
+     "weight_amp": 2854790.0,
+     "life": {
+      "EN160": 508.133,
+      "EN125": 94.5822,
+      "DNV_B1": 425.005,
+      "endurance": 38919000.0
+     },
+     "top_range": 88224100.0
+    },
+    "tube": {
+     "per_newton": [
+      1.20372,
+      -1.00949
+     ],
+     "factor": 2.85473,
+     "weight_amp": 35150000.0,
+     "life": {
+      "EN160": 2.11955,
+      "EN125": 0.90756,
+      "DNV_B1": 2.90676,
+      "endurance": 7296.34
+     },
+     "top_range": 215027000.0
+    },
+    "seat": {
+     "factor": 1.0,
+     "weight_amp": 12312900.0,
+     "life": {
+      "EN160": 451.725,
+      "EN125": 77.0437,
+      "DNV_B1": 316.897,
+      "endurance": 33734000.0
+     },
+     "top_range": 86219100.0
+    }
+   },
+   "smooth32_bare": {
+    "tonnes": 34.2548,
+    "flange_fillet": {
+     "per_newton": [
+      -2.79329,
+      -3.43741
+     ],
+     "factor": 0.265273,
+     "weight_amp": 2614920.0,
+     "life": {
+      "EN160": 6649.74,
+      "EN125": 522.11,
+      "DNV_B1": 1201.82,
+      "endurance": 377845000.0
+     },
+     "top_range": 68798100.0
+    },
+    "tube": {
+     "per_newton": [
+      1.95188,
+      -0.939035
+     ],
+     "factor": 3.85483,
+     "weight_amp": 47464100.0,
+     "life": {
+      "EN160": 0.800086,
+      "EN125": 0.374797,
+      "DNV_B1": 0.833678,
+      "endurance": 599.393
+     },
+     "top_range": 281922000.0
+    },
+    "seat": {
+     "factor": 1.0,
+     "weight_amp": 12312900.0,
+     "life": {
+      "EN160": 451.725,
+      "EN125": 77.0437,
+      "DNV_B1": 316.897,
+      "endurance": 33734000.0
+     },
+     "top_range": 86219100.0
+    }
+   }
+  },
+  "pull_only": [
+   3.63621,
+   3.3293,
+   0.87885,
+   740
+  ],
+  "pull_only_fine": [
+   3.68626,
+   3.31676,
+   0.877708,
+   1844
+  ],
+  "seeds": {
+   "drawn.shoulder": [
+    0.472032,
+    0.456968,
+    0.401723
+   ],
+   "drawn.tube": [
+    116.168,
+    98.6638,
+    84.1297
+   ],
+   "smooth32.tube": [
+    8195.25,
+    7058.34,
+    5748.99
+   ]
+  }
+ }
+}

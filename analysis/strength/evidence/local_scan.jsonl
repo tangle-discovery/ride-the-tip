@@ -1,0 +1,15 @@
+{"name":"2","weights":"drawn","z":106,"U":13,"seed":101,"pitch":[[0,2]],"ring":207.991,"foot":386.063,"seabed":485.121,"rpm":8.673,"root":95.873,"back":-1.166,"broken":null}
+{"name":"1","weights":"drawn","z":106,"U":13,"seed":101,"pitch":[[0,1]],"ring":165.329,"foot":242.896,"seabed":320.297,"rpm":9.099,"root":95.8,"back":-0.766,"broken":null}
+{"name":".5","weights":"drawn","z":106,"U":13,"seed":101,"pitch":[[0,0.5]],"ring":149.998,"foot":204.344,"seabed":294.371,"rpm":9.682,"root":95.764,"back":-0.652,"broken":null}
+{"name":"2 for 2 s, then .5","weights":"drawn","z":106,"U":13,"seed":101,"pitch":[[0,2],[2,0.5]],"ring":158.346,"foot":230.753,"seabed":296.678,"rpm":8.808,"root":95.871,"back":-0.579,"broken":null}
+{"name":"2 for 3 s, 0 for 3 s, then 2","weights":"drawn","z":106,"U":13,"seed":101,"pitch":[[0,2],[3,0.001],[6,2]],"ring":194.446,"foot":378.946,"seabed":482.171,"rpm":8.698,"root":95.871,"back":-1.006,"broken":null}
+{"name":"2","weights":"drawn","z":106,"U":13,"seed":102,"pitch":[[0,2]],"ring":196.655,"foot":405.247,"seabed":520.164,"rpm":8.459,"root":84.24,"back":-1.186,"broken":null}
+{"name":"1","weights":"drawn","z":106,"U":13,"seed":102,"pitch":[[0,1]],"ring":154.383,"foot":257.246,"seabed":343.733,"rpm":8.774,"root":84.181,"back":-0.767,"broken":null}
+{"name":".5","weights":"drawn","z":106,"U":13,"seed":102,"pitch":[[0,0.5]],"ring":131.058,"foot":183.468,"seabed":236.356,"rpm":9.096,"root":84.152,"back":-0.466,"broken":null}
+{"name":"2 for 2 s, then .5","weights":"drawn","z":106,"U":13,"seed":102,"pitch":[[0,2],[2,0.5]],"ring":157.036,"foot":240.371,"seabed":311.124,"rpm":8.481,"root":90.542,"back":-0.523,"broken":null}
+{"name":"2 for 3 s, 0 for 3 s, then 2","weights":"drawn","z":106,"U":13,"seed":102,"pitch":[[0,2],[3,0.001],[6,2]],"ring":185.798,"foot":376.894,"seabed":446.607,"rpm":8.482,"root":90.542,"back":-0.919,"broken":null}
+{"name":"2","weights":"drawn","z":106,"U":13,"seed":107,"pitch":[[0,2]],"ring":200.192,"foot":384.373,"seabed":475.415,"rpm":8.597,"root":90.307,"back":-1.329,"broken":null}
+{"name":"1","weights":"drawn","z":106,"U":13,"seed":107,"pitch":[[0,1]],"ring":149.137,"foot":227.392,"seabed":287.918,"rpm":9.055,"root":90.23,"back":-0.874,"broken":null}
+{"name":".5","weights":"drawn","z":106,"U":13,"seed":107,"pitch":[[0,0.5]],"ring":133.967,"foot":168.881,"seabed":287.918,"rpm":9.404,"root":90.191,"back":-0.464,"broken":null}
+{"name":"2 for 2 s, then .5","weights":"drawn","z":106,"U":13,"seed":107,"pitch":[[0,2],[2,0.5]],"ring":151.142,"foot":246.928,"seabed":312.08,"rpm":8.728,"root":90.311,"back":-0.693,"broken":null}
+{"name":"2 for 3 s, 0 for 3 s, then 2","weights":"drawn","z":106,"U":13,"seed":107,"pitch":[[0,2],[3,0.001],[6,2]],"ring":192.427,"foot":380.75,"seabed":494.513,"rpm":8.602,"root":90.311,"back":-0.962,"broken":null}

@@ -1,0 +1,72 @@
+{
+ "15.1": {
+  "D": 10.0,
+  "mm": 46.0,
+  "stored": {
+   "years": 88.6,
+   "direction_deg_from_wind": 0.0,
+   "in_line": 88.6
+  },
+  "sideways": {
+   "years": 88.6,
+   "direction_deg_from_wind": 0.0,
+   "in_line": 88.6
+  }
+ },
+ "-30.0": {
+  "D": 10.0,
+  "mm": 73.0,
+  "stored": {
+   "years": 25.8,
+   "direction_deg_from_wind": 0.0,
+   "in_line": 25.8
+  },
+  "sideways": {
+   "years": 25.8,
+   "direction_deg_from_wind": 0.0,
+   "in_line": 25.8
+  }
+ },
+ "41.1": {
+  "D": 9.922284329563812,
+  "mm": 40.0,
+  "stored": {
+   "years": 147.7,
+   "direction_deg_from_wind": 0.0,
+   "in_line": 147.7
+  },
+  "sideways": {
+   "years": 146.4,
+   "direction_deg_from_wind": 90.0,
+   "in_line": 147.7
+  }
+ },
+ "0.1": {
+  "D": 10.0,
+  "mm": 53.0,
+  "stored": {
+   "years": 164.1,
+   "direction_deg_from_wind": 0.0,
+   "in_line": 164.1
+  },
+  "sideways": {
+   "years": 103.8,
+   "direction_deg_from_wind": 90.0,
+   "in_line": 164.1
+  }
+ },
+ "93.1": {
+  "D": 7.38629971536272,
+  "mm": 38.0,
+  "stored": {
+   "years": 153.0,
+   "direction_deg_from_wind": 0.0,
+   "in_line": 153.0
+  },
+  "sideways": {
+   "years": 150.6,
+   "direction_deg_from_wind": 15.0,
+   "in_line": 153.0
+  }
+ }
+}

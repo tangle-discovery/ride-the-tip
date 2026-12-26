@@ -1,0 +1,5 @@
+[
+{"a": "cover.*mount_outer_nut", "b": "cover.*mount_bolt*", "kind": "thread", "deep": 5.5, "why": "M16 bolt screwed into its cap nut"},
+{"a": "cover.*aviation_light_cage*", "b": "cover.*aviation_light_cage*", "kind": "weld", "deep": 3, "why": "wires 7 mm of the cage, welded where they cross and at the top plate"},
+{"a": "cover.*roof_hatch_curb*", "b": "deck.small_bolt*", "kind": "thread", "deep": 3, "why": "M8 of the ladder angle (crew/deck.py) screwed into tapped holes in the 45 mm wall of the hatch frame"}
+]

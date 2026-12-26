@@ -1,0 +1,108 @@
+{
+ "loads": "sim/turbine.js with the published controller (sim/rosco.js)",
+ "wall": [
+  {
+   "where": "sea bed",
+   "years": 0,
+   "wall_mm": 55.341,
+   "stress_up_pct": 0.0
+  },
+  {
+   "where": "sea bed",
+   "years": 10,
+   "wall_mm": 50.341,
+   "stress_up_pct": 9.767201839429095
+  },
+  {
+   "where": "sea bed",
+   "years": 25,
+   "wall_mm": 42.841,
+   "stress_up_pct": 28.693369966183234
+  },
+  {
+   "where": "water line",
+   "years": 0,
+   "wall_mm": 45.517,
+   "stress_up_pct": 0.0
+  },
+  {
+   "where": "water line",
+   "years": 10,
+   "wall_mm": 40.517,
+   "stress_up_pct": 12.171876504512147
+  },
+  {
+   "where": "water line",
+   "years": 25,
+   "wall_mm": 33.017,
+   "stress_up_pct": 37.34261435884736
+  }
+ ],
+ "holes": [
+  {
+   "height_m": -30,
+   "wall_mm": 55.341,
+   "weld_here_over_sea_bed_weld": 1.0,
+   "hole_over_sea_bed_weld": 21.125184743422942,
+   "hole_life_years": 0.1423280337522998
+  },
+  {
+   "height_m": -20,
+   "wall_mm": 51.509,
+   "weld_here_over_sea_bed_weld": 0.7129257830262737,
+   "hole_over_sea_bed_weld": 16.06501906464813,
+   "hole_life_years": 0.18715857074840794
+  },
+  {
+   "height_m": -10,
+   "wall_mm": 47.516999999999996,
+   "weld_here_over_sea_bed_weld": 0.5007450078740767,
+   "hole_over_sea_bed_weld": 11.915871302912539,
+   "hole_life_years": 0.2523278349314292
+  },
+  {
+   "height_m": 0,
+   "wall_mm": 43.527,
+   "weld_here_over_sea_bed_weld": 0.3486666519811599,
+   "hole_over_sea_bed_weld": 8.647589835491912,
+   "hole_life_years": 0.34769294848434895
+  },
+  {
+   "height_m": 5,
+   "wall_mm": 42.242000000000004,
+   "weld_here_over_sea_bed_weld": 0.2741033182853843,
+   "hole_over_sea_bed_weld": 7.0235985255676265,
+   "hole_life_years": 0.4280862575274369
+  },
+  {
+   "height_m": 10,
+   "wall_mm": 41.058,
+   "weld_here_over_sea_bed_weld": 0.21581924228023822,
+   "hole_over_sea_bed_weld": 5.697975302566288,
+   "hole_life_years": 0.527679719115541
+  },
+  {
+   "height_m": 14.9,
+   "wall_mm": 41.058,
+   "weld_here_over_sea_bed_weld": 0.15575530270848684,
+   "hole_over_sea_bed_weld": 4.355522007837608,
+   "hole_life_years": 0.690320471754019
+  }
+ ],
+ "wear_when_thin": {
+  "sea bed": 2.4432754628349422,
+  "water line": 3.2949189936199317
+ },
+ "life sea bed": {
+  "protected, wall kept": 3.006706007185469,
+  "protected, thinning": 2.863273104652442,
+  "rusting, wall kept": 0.9454904207165661,
+  "rusting, thinning": 0.9354827719550336
+ },
+ "life water line": {
+  "protected, wall kept": 10.245049907310374,
+  "protected, thinning": 8.460952320692645,
+  "rusting, wall kept": 2.347756945805785,
+  "rusting, thinning": 2.2759609022863363
+ }
+}

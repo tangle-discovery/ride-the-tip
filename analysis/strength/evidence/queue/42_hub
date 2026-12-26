@@ -1,0 +1,1 @@
+CP=32 fe strength-hub-5 "analysis/strength/check_elbow.py" "hub size=200 ccx=1" "hub size=130 plate=100" "hub size=130 wall=100 plate=100"; cp ~/lane/farm/done/strength-hub-5/analysis/strength/results_check_elbow.json ~/machine/analysis/strength/

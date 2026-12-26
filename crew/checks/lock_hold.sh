@@ -1,0 +1,9 @@
+#!/bin/bash
+# the rotor lock housing on the farm, on two meshes; with the word mount: the mount of the turning tool instead; plastic: that mount with yielding; foot: the foot of the stator on the larger nose; forged: that foot with a turned corner. Brings home lock_hold.json, mount_hold.json, mount_plastic.json or foot_hold.json
+set -e; cd "$(dirname "$0")/../.."; export PATH=$HOME/shop/bin:$PATH; W=${1:-lock}; F=${W}_hold; [ $W = plastic ] && F=mount_plastic; [ $W = forged ] && F=foot_forged; N=$W-hold-$(date +%H%M%S); echo $N
+S0=$(mktemp -d "$HOME/scratch/tmp/send.XXXX"); S=$S0/$N; mkdir -p $S/crew/checks $S/analysis/strength $S/data; cp crew/*.py $S/crew/; cp -r crew/font crew/facts $S/crew/; cp crew/checks/{lock_hold,mount_hold,mount_plastic,foot_hold,foot_forged}.py $S/crew/checks/; cp -r cad renders/cut.py renders/common.py $S/ 2>/dev/null; mkdir -p $S/renders; mv $S/cut.py $S/common.py $S/renders/; cp analysis/strength/*.py $S/analysis/strength/; cp data/reference.json $S/data/; for f in analysis/*/*.json; do mkdir -p $S/$(dirname $f); cp $f $S/$f; done
+cat > $S/job.sh <<'J'
+. $HOME/shop/env.sh 2>/dev/null; cd "$(dirname "$0")"; export OMP_NUM_THREADS=2 SLOT_HELD=1 CREW_DIR=$PWD/build; mkdir -p build; bad=0
+for a in "size=40" "size=28"; do echo "== $a"; python crew/checks/$1.py $a || bad=1; done; exit $bad
+J
+cd $S0; farm run $N --cpus 4 --hours ${HOURS:-1} --send $N --get "$N/crew/checks/$F.json" -- bash $N/job.sh $F; farm wait $N > /dev/null || true; D=$HOME/lane/farm/done/$N; cd $HOME/machine; rm -rf $S0; cat $D/log.txt; python3 -c 'import json, pathlib, sys; a, b = map(pathlib.Path, sys.argv[1:]); d = json.loads(b.read_text()) if b.exists() else {}; d.update(json.loads(a.read_text())); b.write_text(json.dumps(d, indent=1)+"\n")' $D/$N/crew/checks/$F.json crew/checks/$F.json || true; exit $(cat $D/exit)

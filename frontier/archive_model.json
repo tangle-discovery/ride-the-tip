@@ -1,0 +1,160 @@
+{
+ "units": "MN m, m",
+ "A": [
+  {
+   "U": 10,
+   "case": "steady even wind: tower and weight only",
+   "flapDEL_MNm": 1.5,
+   "edgeDEL_MNm": 30.04,
+   "flapMean_MNm": 52.3,
+   "tipFlapRange_m": 0.38,
+   "rpm": 7.07,
+   "broken": null
+  },
+  {
+   "U": 10,
+   "case": "steady sheared wind, no turbulence",
+   "flapDEL_MNm": 5.73,
+   "edgeDEL_MNm": 30.68,
+   "flapMean_MNm": 51.5,
+   "tipFlapRange_m": 2.37,
+   "rpm": 7.02,
+   "broken": null
+  },
+  {
+   "U": 10,
+   "seed": 1,
+   "case": "turbulence 14 %, no shear",
+   "flapDEL_MNm": 17.2,
+   "edgeDEL_MNm": 35.04,
+   "flapMean_MNm": 53.6,
+   "tipFlapRange_m": 7.25,
+   "rpm": 7.53,
+   "broken": null
+  },
+  {
+   "U": 10,
+   "seed": 1,
+   "case": "both",
+   "flapDEL_MNm": 18.8,
+   "edgeDEL_MNm": 35.79,
+   "flapMean_MNm": 53.7,
+   "tipFlapRange_m": 8.15,
+   "rpm": 7.54,
+   "broken": null
+  },
+  {
+   "U": 10,
+   "seed": 2,
+   "case": "turbulence 14 %, no shear",
+   "flapDEL_MNm": 19.44,
+   "edgeDEL_MNm": 34.77,
+   "flapMean_MNm": 50.5,
+   "tipFlapRange_m": 6.88,
+   "rpm": 7.43,
+   "broken": null
+  },
+  {
+   "U": 10,
+   "seed": 2,
+   "case": "both",
+   "flapDEL_MNm": 18.16,
+   "edgeDEL_MNm": 35.29,
+   "flapMean_MNm": 49.7,
+   "tipFlapRange_m": 6.12,
+   "rpm": 7.26,
+   "broken": null
+  },
+  {
+   "U": 10,
+   "seed": 3,
+   "case": "turbulence 14 %, no shear",
+   "flapDEL_MNm": 19.82,
+   "edgeDEL_MNm": 34.73,
+   "flapMean_MNm": 52.1,
+   "tipFlapRange_m": 7.36,
+   "rpm": 7.44,
+   "broken": null
+  },
+  {
+   "U": 10,
+   "seed": 3,
+   "case": "both",
+   "flapDEL_MNm": 20.19,
+   "edgeDEL_MNm": 35.09,
+   "flapMean_MNm": 52,
+   "tipFlapRange_m": 7.93,
+   "rpm": 7.41,
+   "broken": null
+  }
+ ],
+ "sampling": [
+  {
+   "seed": 1,
+   "sdMast": 1.267,
+   "sdBlade": 1.393,
+   "shareAboveHalfP_mast": 0.053,
+   "shareAboveHalfP_blade": 0.776
+  },
+  {
+   "seed": 2,
+   "sdMast": 1.17,
+   "sdBlade": 1.397,
+   "shareAboveHalfP_mast": 0.113,
+   "shareAboveHalfP_blade": 0.807
+  },
+  {
+   "seed": 3,
+   "sdMast": 1.405,
+   "sdBlade": 1.396,
+   "shareAboveHalfP_mast": 0.066,
+   "shareAboveHalfP_blade": 0.833
+  }
+ ],
+ "B": [
+  {
+   "U": 10,
+   "pitch": 90,
+   "case": "locked, blade 1 up",
+   "flapDEL_MNm": 2.92,
+   "edgeDEL_MNm": 1.53,
+   "flapMean_MNm": 0.4,
+   "tipFlapRange_m": 0.52,
+   "rpm": 0,
+   "broken": null
+  },
+  {
+   "U": 25,
+   "pitch": 90,
+   "case": "locked, blade 1 up",
+   "flapDEL_MNm": 3.04,
+   "edgeDEL_MNm": 10.06,
+   "flapMean_MNm": 0.2,
+   "tipFlapRange_m": 0.57,
+   "rpm": 0,
+   "broken": null
+  },
+  {
+   "U": 35,
+   "pitch": 90,
+   "case": "locked, blade 1 up",
+   "flapDEL_MNm": 6.88,
+   "edgeDEL_MNm": 22.26,
+   "flapMean_MNm": 0,
+   "tipFlapRange_m": 1.23,
+   "rpm": 0,
+   "broken": null
+  },
+  {
+   "U": 25,
+   "pitch": 0,
+   "case": "locked, blade 1 up",
+   "flapDEL_MNm": 7.88,
+   "edgeDEL_MNm": 0.9,
+   "flapMean_MNm": 15.5,
+   "tipFlapRange_m": 2.91,
+   "rpm": 0,
+   "broken": null
+  }
+ ]
+}

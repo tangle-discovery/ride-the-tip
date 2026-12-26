@@ -1,0 +1,47 @@
+clash.py 08:00 UTC. 35793 pieces tested, 121724 pairs. Overlaps deeper than 5 mm, floating pieces, open solids. Frame nacelle (tower, transition: world), mm. Time was up: 59586 pairs and 30494 loose pieces are left for the next run.
+
+yaw: 11932 pieces, 488 kinds (its own file); 1 overlaps by kind, 427 pieces floating
+  not closed door_edge_rubber: 120 open edges
+  floating   288 x caliper_piston_cover at (2011, -1564, -134); nearest is yaw.caliper_lower, 9 mm away
+  floating   36 x caliper_piston_cover_lifted at (2424, -782, -134); nearest is yaw.caliper_lower_lifted, 9 mm away
+  floating   25 x ylube_pump_motor at (-3640, -3287, 1728); nothing within 60 mm
+  floating   19 x motor_terminal_box at (3076, -2156, 1512); nearest is yaw.motor_frame, 28 mm away
+  floating   19 x hpu_motor at (-4032, 3450, 2298); nothing within 60 mm
+  floating   12 x casting_cable_box at (3300, 4340, 845); nearest is yaw.outrigger_web_4, 14 mm away
+  floating   7 x motor_sticker at (3130, -2155, 1420); nearest is yaw.motor_terminal_box, 29 mm away
+  floating   4 x girder_stiffener at (-2645, 4108, 16); nothing within 60 mm
+  floating   3 x portal_corbel at (4495, 8, 3665); nothing within 60 mm
+  floating   3 x floor_edge_beam at (-3801, 5242, 1185); nothing within 60 mm
+  floating   3 x brake_line_post at (-4915, 3600, 1444); nearest is yaw.brake_line_clamp, 10 mm away
+  floating   2 x ylube_control at (-3274, -3242, 2084); nothing within 60 mm
+  floating   2 x under_floor_pipe_support at (3305, -2600, 459); nearest is yaw.back_pipe_tail_1, 8 mm away
+  floating   2 x hpu_accumulator_rack at (-2857, 3790, 1950); nearest is yaw.hpu_accumulator_strap, 28 mm away
+  floating   1 x ylube_sign at (-3360, -3248, 2230); nearest is yaw.ylube_control, 8 mm away
+  floating   1 x top_platform_rail at (-2582, 1320, 6948); nothing within 60 mm
+
+tower: 24721 pieces, 561 kinds (its own file); 27 overlaps by kind, 1294 pieces floating
+     84 mm   socket_box in tower_flange_1_lower, 7 places, deepest at (3810, -3015, 40916) world
+  floating   340 x aux_tray at (-2825, -3616, 21225) world; nearest is tower.earth_cable, 7 mm away
+     80 mm   socket_blue in tower_flange_1_lower, 1 place, deepest at (3716, -3033, 40920) world
+  floating   140 x tower_lamp at (3586, -3146, 18640) world; nearest is tower.tower_lamp_lens, 10 mm away
+     58 mm   socket_red in tower_flange_1_lower, 1 place, deepest at (3721, -3014, 40942) world
+  floating   98 x gate_hinge at (-1087, -1537, 16750) world; nothing within 60 mm
+     44 mm   phone_box in tower_flange_1_upper, 5 places, deepest at (3035, -3870, 41131) world
+  floating   70 x lamp_junction_box at (3856, -2992, 17831) world; nothing within 60 mm
+     40 mm   socket_box in tower_flange_1_upper, 7 places, deepest at (3849, -3069, 41045) world
+  floating   57 x lift_hoist_gear at (-516, -2226, 107236) world; nothing within 60 mm
+     28 mm   tower_flange_1_lower in tower_rail_hand, 2 places, deepest at (1140, -4480, 40887) world
+  floating   49 x emergency_light at (3218, -3702, 31900) world; nearest is tower.emergency_light_lens, 12 mm away
+     20 mm   tower_shell_window_0 in weather_hood, 1 place, deepest at (4934, -671, 18942) world
+  floating   48 x gate_call_box at (76, -1537, 17775) world; nothing within 60 mm
+     18 mm   socket_red in tower_flange_1_upper, 1 place, deepest at (3757, -3042, 41018) world
+  floating   42 x phone_box at (3059, -3777, 17850) world; nothing within 60 mm
+     13 mm   lamp_conduit_clip in tower_shell_window_1, 32 places of 32 tried (40 such pairs), deepest at (3016, -1892, 99370) world
+  floating   35 x cable_tie at (-2828, -3524, 21433) world; nothing within 60 mm
+     13 mm   lamp_conduit_clip in tower_shell, 52 places of 54 tried (196 such pairs), deepest at (3827, -2429, 61120) world
+  floating   30 x lift_wire_spring at (60, -2120, 16527) world; nearest is tower.lift_wire_anchor, 7 mm away
+     12 mm   antenna_cable_clip in tower_shell, 50 places of 51 tried (99 such pairs), deepest at (2246, -3502, 75959) world
+  floating   28 x air_duct_strut at (-4552, 438, 21900) world; nearest is tower.air_duct, 10 mm away
+     12 mm   smoke_pipe_clip in tower_shell, 48 places of 51 tried (99 such pairs), deepest at (3578, -1473, 86371) world
+  floating   25 x gallery_rail_front at (3872, 1262, 142030) world; nearest is tower.gallery_rail_clamp_front, 42 mm away
+     12 mm   antenna_cable_clip in tower_shell_window_1, 19 places, deepest at (1919, -2998, 99370) world

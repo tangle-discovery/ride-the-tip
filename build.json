@@ -1,0 +1,497 @@
+{
+ "about": "Build order from seabed to first power. Hours are ORBIT's defaults unless marked. They leave out crane travel, jacking, sailing and all waiting for weather. null means no source was found: say 'not known', do not fill it in.",
+ "turbine_hours": {
+  "sum_of_steps": 34.5,
+  "steps": [
+   "jack-up",
+   "tower",
+   "nacelle",
+   "blade-1",
+   "blade-2",
+   "blade-3"
+  ],
+  "kind": "computed",
+  "check": "An older DOE study gives 30 to 39 h, average 34.5, for seven lifts (OSTI 1087778, PDF p. 33). The match in size is a coincidence of scope: ORBIT's sum leaves out the lifts."
+ },
+ "order_note": "ORBIT's example crane reaches 100 m. This hub stands at 150 m, so a larger ship is needed than the one the default hours were written for.",
+ "steps": [
+  {
+   "n": 1,
+   "id": "survey",
+   "where": "soil",
+   "does": "Look at the seabed with a robot before anything touches it.",
+   "waits_for": [],
+   "duration": {
+    "hours": 1,
+    "made_of": "ROV survey 1 h",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 15,
+    "wave_hs_m": 3,
+    "says": "ORBIT example installation vessel (crane wind limit, vessel wave limit)",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/library/vessels/example_wtiv.yaml",
+    "kind": "assumed",
+    "note": "An example vessel in a model, not a real ship. A real limit comes from the ship, the lift and the forecast."
+   },
+   "order_says": "ORBIT, installation model, commit 0e797db",
+   "order_url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml",
+   "note": "Boreholes and unexploded ordnance checks come months earlier and are not counted."
+  },
+  {
+   "n": 2,
+   "id": "rock-filter",
+   "where": "soil",
+   "does": "Lay the first, fine layer of rock where the pile will stand.",
+   "waits_for": [
+    "survey"
+   ],
+   "duration": {
+    "hours": 14,
+    "made_of": "load rock 4 h, drop rock 10 h; sailing not included",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": null,
+    "wave_hs_m": null,
+    "says": null,
+    "url": null,
+    "kind": "assumed",
+    "note": "No limit found in an opened source."
+   },
+   "order_says": "TU Delft report on installation, PDF p. 10",
+   "order_url": "https://repository.tudelft.nl/file/File_383c6c93-208f-4956-a498-109c63282512",
+   "note": "The report puts scour protection first. The hours are ORBIT's for the whole rock job."
+  },
+  {
+   "n": 3,
+   "id": "pile-stand",
+   "where": "lift",
+   "does": "Hang the pile from the crane, turn it upright, lower it through the gripper to the seabed.",
+   "waits_for": [
+    "rock-filter"
+   ],
+   "duration": {
+    "hours": 5,
+    "made_of": "position ship 2 h, release pile 3 h; the turning and lowering are extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 15,
+    "wave_hs_m": 3,
+    "says": "ORBIT example installation vessel (crane wind limit, vessel wave limit)",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/library/vessels/example_wtiv.yaml",
+    "kind": "assumed",
+    "note": "An example vessel in a model, not a real ship. A real limit comes from the ship, the lift and the forecast."
+   },
+   "order_says": "ORBIT, installation model, commit 0e797db",
+   "order_url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml",
+   "note": "One thesis computed 34 % workability for turning a pile upright on one particular floating ship (TU Delft, van der Veen, 2019)."
+  },
+  {
+   "n": 4,
+   "id": "pile-drive",
+   "where": "monopile",
+   "does": "Drive the pile 45 m into the seabed.",
+   "waits_for": [
+    "pile-stand"
+   ],
+   "duration": {
+    "hours": 3.25,
+    "made_of": "change crane tool 1 h, then 45 m at 20 m/h = 2.25 h",
+    "kind": "computed",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 15,
+    "wave_hs_m": 3,
+    "says": "ORBIT example installation vessel (crane wind limit, vessel wave limit)",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/library/vessels/example_wtiv.yaml",
+    "kind": "assumed",
+    "note": "An example vessel in a model, not a real ship. A real limit comes from the ship, the lift and the forecast."
+   },
+   "order_says": "ORBIT, installation model, commit 0e797db",
+   "order_url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml",
+   "note": "The rate is ORBIT's default and takes no account of the soil or of pile size. ORBIT also stops driving when whales are near."
+  },
+  {
+   "n": 5,
+   "id": "rock-armour",
+   "where": "soil",
+   "does": "Lay the heavy rock around the pile.",
+   "waits_for": [
+    "pile-drive"
+   ],
+   "duration": {
+    "hours": null,
+    "made_of": "Included in the rock hours above.",
+    "kind": "assumed",
+    "says": null,
+    "url": null
+   },
+   "weather_limit": {
+    "wind_m_s": null,
+    "wave_hs_m": null,
+    "says": null,
+    "url": null,
+    "kind": "assumed",
+    "note": "No limit found in an opened source."
+   },
+   "order_says": "our reading; no source opened",
+   "order_url": null,
+   "note": "Splitting the rock into a layer before and a layer after the pile is common trade practice; no opened source says it."
+  },
+  {
+   "n": 6,
+   "id": "transition",
+   "where": "flange",
+   "does": "Set the transition piece on the pile and bolt it down.",
+   "waits_for": [
+    "pile-drive"
+   ],
+   "duration": {
+    "hours": 7,
+    "made_of": "change crane tool 1 h, release 2 h, bolt 4 h; the lift is extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 15,
+    "wave_hs_m": 3,
+    "says": "ORBIT example installation vessel (crane wind limit, vessel wave limit)",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/library/vessels/example_wtiv.yaml",
+    "kind": "assumed",
+    "note": "An example vessel in a model, not a real ship. A real limit comes from the ship, the lift and the forecast."
+   },
+   "order_says": "ORBIT, installation model, commit 0e797db",
+   "order_url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml",
+   "note": "Bolted, so no grout. A grouted joint would add 2 h pumping and 24 h curing, and must hardly move while it sets: 1 mm is the limit DNV's joint project quotes."
+  },
+  {
+   "n": 7,
+   "id": "cable",
+   "where": "monopile",
+   "does": "Pull the sea cable up into the foundation, connect and test it.",
+   "waits_for": [
+    "transition"
+   ],
+   "duration": {
+    "hours": 13,
+    "made_of": "prepare 1 h, lower 1 h, pull in 5.5 h, connect and test 5.5 h; laying is extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 25,
+    "wave_hs_m": 2,
+    "says": "ORBIT example cable ship",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/library/vessels/example_cable_lay_vessel.yaml",
+    "kind": "assumed",
+    "note": "An example vessel in a model."
+   },
+   "order_says": "TU Delft report on installation, PDF p. 10",
+   "order_url": "https://repository.tudelft.nl/file/File_383c6c93-208f-4956-a498-109c63282512",
+   "note": "The report puts cables before turbines. It can slip later, but nothing can be commissioned without it."
+  },
+  {
+   "n": 8,
+   "id": "jack-up",
+   "where": "lift",
+   "does": "The turbine ship arrives, puts its legs down and climbs out of the waves.",
+   "waits_for": [
+    "transition"
+   ],
+   "duration": {
+    "hours": 3,
+    "made_of": "position ship 2 h, ready crane 1 h; jacking is extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 15,
+    "wave_hs_m": 3,
+    "says": "ORBIT example installation vessel (crane wind limit, vessel wave limit)",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/library/vessels/example_wtiv.yaml",
+    "kind": "assumed",
+    "note": "An example vessel in a model, not a real ship. A real limit comes from the ship, the lift and the forecast."
+   },
+   "order_says": "ORBIT, installation model, commit 0e797db",
+   "order_url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml",
+   "note": "From here the crane stands on the seabed. The deck no longer moves under the load."
+  },
+  {
+   "n": 9,
+   "id": "tower",
+   "where": "tower",
+   "does": "Lift the tower in one piece and bolt it to the foundation.",
+   "waits_for": [
+    "jack-up"
+   ],
+   "duration": {
+    "hours": 9,
+    "made_of": "release 3 h, attach 6 h; the lift is extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 8,
+    "wave_hs_m": 2,
+    "says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+    "url": "https://www.osti.gov/servlets/purl/1087778",
+    "kind": "published"
+   },
+   "order_says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+   "order_url": "https://www.osti.gov/servlets/purl/1087778",
+   "note": "Do not leave it bare. Without the nacelle's mass a tower can shake itself in a light steady wind."
+  },
+  {
+   "n": 10,
+   "id": "nacelle",
+   "where": "bedplate",
+   "does": "Set the nacelle, with generator and hub, on the yaw bearing.",
+   "waits_for": [
+    "tower"
+   ],
+   "duration": {
+    "hours": 9,
+    "made_of": "release 3 h, attach 6 h; the lift is extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 8,
+    "wave_hs_m": 2,
+    "says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+    "url": "https://www.osti.gov/servlets/purl/1087778",
+    "kind": "published"
+   },
+   "order_says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+   "order_url": "https://www.osti.gov/servlets/purl/1087778",
+   "note": "The older study lifts nacelle and hub apart. Here they go up as one piece, as ORBIT has it."
+  },
+  {
+   "n": 11,
+   "id": "blade-1",
+   "where": "root",
+   "does": "Lift the first blade level, feel its long pins into the hub, tighten the root bolts.",
+   "waits_for": [
+    "nacelle"
+   ],
+   "duration": {
+    "hours": 4.5,
+    "made_of": "release 1 h, attach 3.5 h; the lift is extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 8,
+    "wave_hs_m": 2,
+    "says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+    "url": "https://www.osti.gov/servlets/purl/1087778",
+    "kind": "published"
+   },
+   "order_says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+   "order_url": "https://www.osti.gov/servlets/purl/1087778",
+   "note": "The half-built turbine wanders while they aim. See the item 'lift-orbit'."
+  },
+  {
+   "n": 12,
+   "id": "blade-2",
+   "where": "root",
+   "does": "Turn the hub a third of a turn, lock it, and bring in the second blade.",
+   "waits_for": [
+    "blade-1"
+   ],
+   "duration": {
+    "hours": 4.5,
+    "made_of": "release 1 h, attach 3.5 h; the lift is extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 8,
+    "wave_hs_m": 2,
+    "says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+    "url": "https://www.osti.gov/servlets/purl/1087778",
+    "kind": "published"
+   },
+   "order_says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+   "order_url": "https://www.osti.gov/servlets/purl/1087778",
+   "note": "The rotor is now lopsided and wants to turn: the lock matters most here. That is our reasoning."
+  },
+  {
+   "n": 13,
+   "id": "blade-3",
+   "where": "root",
+   "does": "Turn, lock, and close the rotor with the third blade.",
+   "waits_for": [
+    "blade-2"
+   ],
+   "duration": {
+    "hours": 4.5,
+    "made_of": "release 1 h, attach 3.5 h; the lift is extra",
+    "kind": "published",
+    "says": "ORBIT, installation model, commit 0e797db",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml"
+   },
+   "weather_limit": {
+    "wind_m_s": 8,
+    "wave_hs_m": 2,
+    "says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+    "url": "https://www.osti.gov/servlets/purl/1087778",
+    "kind": "published"
+   },
+   "order_says": "OSTI 1087778, PDF p. 33-34, Tables 10 and 11",
+   "order_url": "https://www.osti.gov/servlets/purl/1087778",
+   "note": "Balanced again."
+  },
+  {
+   "n": 14,
+   "id": "ship-leaves",
+   "where": "lift",
+   "does": "The ship comes down off its legs and goes to the next one.",
+   "waits_for": [
+    "blade-3"
+   ],
+   "duration": {
+    "hours": null,
+    "made_of": "Jacking down depends on the ship; not found for one this size.",
+    "kind": "assumed",
+    "says": null,
+    "url": null
+   },
+   "weather_limit": {
+    "wind_m_s": 15,
+    "wave_hs_m": 3,
+    "says": "ORBIT example installation vessel (crane wind limit, vessel wave limit)",
+    "url": "https://github.com/NLRWindSystems/ORBIT/blob/main/library/vessels/example_wtiv.yaml",
+    "kind": "assumed",
+    "note": "An example vessel in a model, not a real ship. A real limit comes from the ship, the lift and the forecast."
+   },
+   "order_says": "ORBIT, installation model, commit 0e797db",
+   "order_url": "https://github.com/NLRWindSystems/ORBIT/blob/main/ORBIT/core/defaults/process_times.yaml",
+   "note": "Ship tracks at 16 campaigns show how the plan meets the sea: half the turbines at Arkona took under 25 h, one position at Hohe See took 588 h (arXiv 1909.11313, p. 7)."
+  },
+  {
+   "n": 15,
+   "id": "bolts",
+   "where": "flange",
+   "does": "A crew goes round every ring of bolts to final tension, and comes back later to check.",
+   "waits_for": [
+    "blade-3"
+   ],
+   "duration": {
+    "hours": null,
+    "made_of": "No duration found in an opened source.",
+    "kind": "assumed",
+    "says": null,
+    "url": null
+   },
+   "weather_limit": {
+    "wind_m_s": 12,
+    "wave_hs_m": 1.5,
+    "says": "work boats in Europe, OSTI 1087778, PDF p. 51",
+    "url": "https://www.osti.gov/servlets/purl/1087778",
+    "kind": "published"
+   },
+   "order_says": "our reading; no source opened",
+   "order_url": null,
+   "note": "In tests on M48 flange bolts the tension fell from about 95 % of yield to about 79 % as soon as the tool let go."
+  },
+  {
+   "n": 16,
+   "id": "energise",
+   "where": "generator",
+   "does": "Bring in power from shore. Dry the generator, wake the pitch and yaw drives, charge the backups.",
+   "waits_for": [
+    "cable",
+    "bolts"
+   ],
+   "duration": {
+    "hours": null,
+    "made_of": "No duration found in an opened source.",
+    "kind": "assumed",
+    "says": null,
+    "url": null
+   },
+   "weather_limit": {
+    "wind_m_s": 12,
+    "wave_hs_m": 1.5,
+    "says": "work boats in Europe, OSTI 1087778, PDF p. 51",
+    "url": "https://www.osti.gov/servlets/purl/1087778",
+    "kind": "published"
+   },
+   "order_says": "ORBIT, array cable method page",
+   "order_url": "https://nlrwindsystems.github.io/ORBIT/methods/install/ArrayCableInstall.html",
+   "note": "ORBIT states that testing and final commissioning wait for the cable. The list of things to wake is ours."
+  },
+  {
+   "n": 17,
+   "id": "prove-stop",
+   "where": "pitch",
+   "does": "Prove that it stops, before you let it run. Every blade to feather, with the grid cut.",
+   "waits_for": [
+    "energise"
+   ],
+   "duration": {
+    "hours": null,
+    "made_of": "No duration found in an opened source.",
+    "kind": "assumed",
+    "says": null,
+    "url": null
+   },
+   "weather_limit": {
+    "wind_m_s": null,
+    "wave_hs_m": null,
+    "says": null,
+    "url": null,
+    "kind": "assumed",
+    "note": "Needs some wind but not much; no figure found."
+   },
+   "order_says": "our reading; no source opened",
+   "order_url": null,
+   "note": "Our order, and the reason is Hornslet: a turbine that cannot stop is lost."
+  },
+  {
+   "n": 18,
+   "id": "first-power",
+   "where": "generator",
+   "does": "Take off the lock. Let the wind turn it. Close the breaker.",
+   "waits_for": [
+    "prove-stop"
+   ],
+   "duration": {
+    "hours": null,
+    "made_of": "No duration found in an opened source.",
+    "kind": "assumed",
+    "says": null,
+    "url": null
+   },
+   "weather_limit": {
+    "wind_m_s": null,
+    "wave_hs_m": null,
+    "says": null,
+    "url": null,
+    "kind": "assumed",
+    "note": "Needs at least cut-in wind."
+   },
+   "order_says": "our reading; no source opened",
+   "order_url": null,
+   "note": ""
+  }
+ ]
+}

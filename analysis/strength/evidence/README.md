@@ -1,0 +1,7 @@
+Raw small results behind the verdicts of analysis/strength: printed output of the farm jobs (farm/), the job lists (queue/), logs, door runs, tower runs, and trial scripts with their output (trials/). Copies, kept so that a verdict can be traced; the programs one folder up make them again. Nothing here has been built.
+
+## A mistake in the life of cast parts, found on 24 December 2026
+Until 18:40Z that day the fatigue sum for cast iron (`cast_damage` in base.py) took every cycle as swinging up from zero, whatever its true mean stress, and used one wall of 100 mm for every part. The hub's cycles swing about zero, the bedplate's hang mostly on the pressing side: both looked worse than they are. Since then each cycle is counted at its own mean (a pressing mean gives no bonus), over the six worst directions, at the wall of the part.
+What it changed: bedplate shape H1 from 27 to 137 years on the finer mesh and from 10 to 40 on the coarser; hub shape r from 0.8 to about 2 years.
+The curve itself is **from memory**: the synthetic curve for cast iron of the Germanischer Lloyd wind guideline of 2010, section 5.B. It must be compared with the printed text, and with DNV-ST-0361 and the FKM guideline, before anybody relies on it. A cast part with stress left from cooling would do worse; stress-relieved castings are assumed.
+Checks of the hub model: elements of 70 mm in place of 170 at the worst places leave the stress at 171 MPa. The support matters far more: with inner ring, blade root and web plate in the model it falls to 131.

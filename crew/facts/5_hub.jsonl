@@ -1,0 +1,20 @@
+{"p": "pitch_waste_bottle", "in": "hub", "does": "{what}. It takes the grease that the fresh one pushes out."}
+{"p": "pitch_waste_grease", "in": "hub", "does": "{what}. Its amount shows that grease goes through the bearing."}
+{"p": "pitch_waste_cap", "in": "hub", "does": "{what}. It keeps the grease in while the hub turns round."}
+{"p": "pitch_drive_nose_rib", "in": "hub", "does": "{what}. It stiffens the housing where the pinion pushes sideways."}
+{"p": "pitch_gear_rib", "in": "hub", "does": "{what}. It gives the oil's heat to the air and stiffens the housing."}
+{"p": "pitch_gear_plate", "in": "hub", "does": "{what}. It gives ratio, oil and number of the gearbox."}
+{"p": "pitch_motor_box", "in": "hub", "does": "{what}. Here the cable is joined to the windings."}
+{"p": "pitch_motor_plate", "in": "hub", "does": "{what}. It gives power, voltage and number of the motor."}
+{"p": "pitch_lube_tank", "in": "hub", "does": "{what}. It holds the stock, and one sees from outside how much is left."}
+{"p": "pitch_lube_tank_grease", "in": "hub", "does": "{what}. The pump draws from it."}
+{"p": "hub_cable_star_clamp", "in": "hub", "does": "{what}. It holds the cable against its own weight, which pulls another way at every half turn."}
+{"p": "spinner_screw_washer", "in": "hub", "does": "{what}. It keeps water out of the hole and spreads the push of the head."}
+{"p": "hub_nose_cable_clip", "in": "hub", "does": "{what}. It keeps the cable on its way while the hub turns."}
+{"p": "hub_trunk_bar", "in": "hub", "does": "{what}. It leads them round the rail, so that a trolley can pass."}
+{"p": "hub_lift_yoke", "in": "hub", "does": "{what}. The gearbox hangs level on it while it is handed from one hoist to the next."}
+{"p": "hub_trunk_bar", "in": "hub", "without": "The main cables hang in the way of the trolley, are caught by a gearbox and torn, and the blades lose their supply."}
+{"p": "hub_lift_yoke", "in": "hub", "without": "The gearbox hangs crooked on slings and cannot be handed from one hoist to the next; it slips, or stays in the hub."}
+{"p": "hub_cable_star_screw", "in": "hub", "without": "The star that holds the cables comes loose in the turning hub, and the cables tear."}
+{"p": "hub_cable_star_bolt", "in": "hub", "without": "A cable slides through its clamp at every turn and rubs through, and the blades lose their supply."}
+{"p": "hub_stop_button", "in": "hub", "does": "{what}. One blow with the palm is meant to stop the machine; it stays pressed until somebody turns it out again. It opens the safety chain by wire: the three buttons and the three star switches stand one after the other in one loop."}

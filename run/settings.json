@@ -1,0 +1,22 @@
+{
+ "what": "Choices the cases are run with. stop_pitch: how fast the blades turn out after the grid is lost, [[seconds after the loss, degrees a second], ...], or two such programs with the blade angle at the loss as the switch: { switch_deg, below, above }. STOP_PITCH='[[0,2]]' overrides it for one run (2 degrees a second is the published fastest rate, used here until 24 December). The walls of the tower in analysis/CHANGES.md, table 1, hold only with this program.",
+ "stop_pitch": {
+  "switch_deg": 10,
+  "below": [
+   [
+    0,
+    2
+   ],
+   [
+    2,
+    0.5
+   ]
+  ],
+  "above": [
+   [
+    0,
+    0.5
+   ]
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "U": 3.5,
+  "rotor_kW": 4.8013,
+  "power_kW": -2.5638,
+  "thrust_kN": 10.133,
+  "flat_steady": -35.553,
+  "flat_cyclic": 26.375,
+  "edge_steady": 0.82826,
+  "edge_cyclic": 98.046,
+  "stalled": 0
+ },
+ {
+  "U": 4,
+  "rotor_kW": 14.658,
+  "power_kW": 6.7999,
+  "thrust_kN": 12.11,
+  "flat_steady": -26.204,
+  "flat_cyclic": 28.787,
+  "edge_steady": 2.2735,
+  "edge_cyclic": 98.048,
+  "stalled": 0
+ },
+ {
+  "U": 4.5,
+  "rotor_kW": 26.664,
+  "power_kW": 18.206,
+  "thrust_kN": 14.111,
+  "flat_steady": -16.983,
+  "flat_cyclic": 31.519,
+  "edge_steady": 4.0199,
+  "edge_cyclic": 98.049,
+  "stalled": 0
+ },
+ {
+  "U": 5,
+  "rotor_kW": 40.059,
+  "power_kW": 30.931,
+  "thrust_kN": 16.096,
+  "flat_steady": -7.4161,
+  "flat_cyclic": 33.978,
+  "edge_steady": 5.9658,
+  "edge_cyclic": 98.053,
+  "stalled": 0.0055083
+ },
+ {
+  "U": 5.5,
+  "rotor_kW": 53.739,
+  "power_kW": 43.927,
+  "thrust_kN": 17.976,
+  "flat_steady": 2.0803,
+  "flat_cyclic": 36.266,
+  "edge_steady": 7.9971,
+  "edge_cyclic": 98.055,
+  "stalled": 0.028923
+ },
+ {
+  "U": 6,
+  "rotor_kW": 67.152,
+  "power_kW": 56.669,
+  "thrust_kN": 19.742,
+  "flat_steady": 11.241,
+  "flat_cyclic": 38.149,
+  "edge_steady": 10.016,
+  "edge_cyclic": 98.056,
+  "stalled": 0.049481
+ },
+ {
+  "U": 6.5,
+  "rotor_kW": 79.176,
+  "power_kW": 68.092,
+  "thrust_kN": 21.328,
+  "flat_steady": 19.839,
+  "flat_cyclic": 39.399,
+  "edge_steady": 11.835,
+  "edge_cyclic": 98.05,
+  "stalled": 0.087298
+ },
+ {
+  "U": 7,
+  "rotor_kW": 88.391,
+  "power_kW": 76.846,
+  "thrust_kN": 22.69,
+  "flat_steady": 27.599,
+  "flat_cyclic": 39.909,
+  "edge_steady": 13.263,
+  "edge_cyclic": 98.04,
+  "stalled": 0.11988
+ },
+ {
+  "U": 7.5,
+  "rotor_kW": 93.675,
+  "power_kW": 81.866,
+  "thrust_kN": 23.82,
+  "flat_steady": 34.566,
+  "flat_cyclic": 39.761,
+  "edge_steady": 14.108,
+  "edge_cyclic": 98.004,
+  "stalled": 0.15958
+ }
+]

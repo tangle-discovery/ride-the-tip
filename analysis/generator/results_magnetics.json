@@ -1,0 +1,89 @@
+{
+ "claims": [
+  {
+   "id": "analysis.generator.torque_target",
+   "label": "Torque the generator must hold at 7.56 rpm (15 MW / 0.957 / speed)",
+   "value": 19798300.0,
+   "unit": "N m",
+   "kind": "published",
+   "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT (commit 28ae083f) assembly.rated_power, drivetrain.generator.rpm_efficiency",
+   "note": ""
+  },
+  {
+   "id": "analysis.generator.B1_open",
+   "label": "Air-gap flux density, fundamental, no load",
+   "value": 1.17414,
+   "unit": "T",
+   "kind": "computed",
+   "source": "analysis/generator/magnetics.py",
+   "note": "hand 1.299 T with Carter factor 1.008; finer mesh 1.174"
+  },
+  {
+   "id": "analysis.generator.NI_rated",
+   "label": "Peak ampere-turns per coil at rated torque",
+   "value": 9785.28,
+   "unit": "A",
+   "kind": "computed",
+   "source": "analysis/generator/magnetics.py",
+   "note": "hand 6184 A; 0.65 slot fill assumed by the reference"
+  },
+  {
+   "id": "analysis.generator.J_rated",
+   "label": "Copper current density at rated torque",
+   "value": 0.866164,
+   "unit": "A/mm2 rms",
+   "kind": "computed",
+   "source": "analysis/generator/magnetics.py",
+   "note": "reference design window 3 to 6 A/mm2"
+  },
+  {
+   "id": "analysis.generator.B_tooth",
+   "label": "Highest tooth flux density at rated load",
+   "value": 1.64421,
+   "unit": "T",
+   "kind": "computed",
+   "source": "analysis/generator/magnetics.py",
+   "note": ""
+  },
+  {
+   "id": "analysis.generator.shear_stress",
+   "label": "Air-gap shear stress at rated torque",
+   "value": 56417.5,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/generator/magnetics.py",
+   "note": "reference optimiser starts from 60 kPa"
+  }
+ ],
+ "data": {
+  "hand": {
+   "carter": 1.00771,
+   "Bplateau": 1.07259,
+   "B1": 1.29882,
+   "A_rms": 65841.4,
+   "NI_peak": 6184.3,
+   "shear": 56417.5
+  },
+  "B1": 1.17414,
+  "Brms": 0.844707,
+  "Bpeak": 1.1011,
+  "linkage": 17.7185,
+  "d_axis": -1.55633,
+  "sign": 1,
+  "NI": 9785.28,
+  "J": 866164.0,
+  "Acu": 0.0122898,
+  "B_tooth": 1.64421,
+  "B_yoke_s": 0.871825,
+  "B_yoke_r": 0.581387,
+  "torque": {
+   "coarse": 19689300.0,
+   "fine": 19688300.0,
+   "ne": [
+    12643,
+    29361
+   ]
+  },
+  "Trated": 19798300.0
+ }
+}

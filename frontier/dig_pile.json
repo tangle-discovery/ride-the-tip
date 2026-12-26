@@ -1,0 +1,257 @@
+{
+ "pile_t": 1138.0216690245074,
+ "toe_m2": 1.7289672661980469,
+ "face_m2_per_m": 62.484135313711235,
+ "needs": [
+  {
+   "depth": 5,
+   "weight_alone_MN": 10.555684491491128,
+   "weight_hammer_MN": 20.365684491491127,
+   "grip_needed_alone_kPa": 33.78676663602588,
+   "grip_needed_hammer_kPa": 65.1867370469066,
+   "dense": {
+    "friction_MN": 3.592837780538396,
+    "toe_MN": 3.457934532396094,
+    "mean_grip_kPa": 11.5
+   },
+   "loose": {
+    "friction_MN": 1.2496827062742246,
+    "toe_MN": 0.553269525183375,
+    "mean_grip_kPa": 4.0
+   }
+  },
+  {
+   "depth": 10,
+   "weight_alone_MN": 10.468758500973937,
+   "weight_hammer_MN": 20.27875850097394,
+   "grip_needed_alone_kPa": 16.75426642045044,
+   "grip_needed_hammer_kPa": 32.454251625890805,
+   "dense": {
+    "friction_MN": 14.371351122153584,
+    "toe_MN": 6.915869064792188,
+    "mean_grip_kPa": 23.0
+   },
+   "loose": {
+    "friction_MN": 4.9987308250968985,
+    "toe_MN": 1.10653905036675,
+    "mean_grip_kPa": 8.0
+   }
+  },
+  {
+   "depth": 15,
+   "weight_alone_MN": 10.381832510456748,
+   "weight_hammer_MN": 20.19183251045675,
+   "grip_needed_alone_kPa": 11.076766348591962,
+   "grip_needed_hammer_kPa": 21.543423152218868,
+   "dense": {
+    "friction_MN": 32.335540024845564,
+    "toe_MN": 10.373803597188282,
+    "mean_grip_kPa": 34.5
+   },
+   "loose": {
+    "friction_MN": 11.247144356468022,
+    "toe_MN": 1.659808575550125,
+    "mean_grip_kPa": 12.0
+   }
+  },
+  {
+   "depth": 20,
+   "weight_alone_MN": 10.294906519939559,
+   "weight_hammer_MN": 20.104906519939558,
+   "grip_needed_alone_kPa": 8.23801631266272,
+   "grip_needed_hammer_kPa": 16.0880089153829,
+   "dense": {
+    "friction_MN": 57.485404488614336,
+    "toe_MN": 13.831738129584377,
+    "mean_grip_kPa": 46.0
+   },
+   "loose": {
+    "friction_MN": 19.994923300387594,
+    "toe_MN": 2.2130781007335,
+    "mean_grip_kPa": 16.0
+   }
+  },
+  {
+   "depth": 30,
+   "weight_alone_MN": 10.129992283876634,
+   "weight_hammer_MN": 19.939992283876634,
+   "grip_needed_alone_kPa": 5.4040342843387075,
+   "grip_needed_hammer_kPa": 10.637362686152162,
+   "dense": {
+    "friction_MN": 117.36130667253089,
+    "toe_MN": 17.289672661980468,
+    "mean_grip_kPa": 62.608589142028
+   },
+   "loose": {
+    "friction_MN": 44.98857742587209,
+    "toe_MN": 3.2850378057762892,
+    "mean_grip_kPa": 24.0
+   }
+  },
+  {
+   "depth": 45,
+   "weight_alone_MN": 9.905882671899965,
+   "weight_hammer_MN": 19.715882671899966,
+   "grip_needed_alone_kPa": 3.5229858737265256,
+   "grip_needed_hammer_kPa": 7.011871474935495,
+   "dense": {
+    "friction_MN": 207.33858515730893,
+    "toe_MN": 17.289672661980468,
+    "mean_grip_kPa": 73.73910339759172
+   },
+   "loose": {
+    "friction_MN": 89.9771548517442,
+    "toe_MN": 3.2850378057762892,
+    "mean_grip_kPa": 32.000000000000014
+   }
+  }
+ ],
+ "rest": {
+  "dense, alone": 6.499999999999985,
+  "dense, with hammer": 9.750000000000004,
+  "loose, alone": 13.400000000000055,
+  "loose, with hammer": 19.000000000000135
+ },
+ "falls": [
+  {
+   "soil": "dense",
+   "hammer": false,
+   "layer_keeps": 0.5,
+   "still_rests_at": 6.499999999999985,
+   "start": 10.0,
+   "stop": 10.0,
+   "ran": 0.0,
+   "seconds": 0.0,
+   "top_speed": 0.0
+  },
+  {
+   "soil": "dense",
+   "hammer": false,
+   "layer_keeps": 0.3,
+   "still_rests_at": 6.499999999999985,
+   "start": 10.0,
+   "stop": 10.0,
+   "ran": 0.0,
+   "seconds": 0.0,
+   "top_speed": 0.0
+  },
+  {
+   "soil": "dense",
+   "hammer": false,
+   "layer_keeps": 0.1,
+   "still_rests_at": 6.499999999999985,
+   "start": 10.0,
+   "stop": 10.0,
+   "ran": 0.0,
+   "seconds": 0.0,
+   "top_speed": 0.0
+  },
+  {
+   "soil": "dense",
+   "hammer": true,
+   "layer_keeps": 0.5,
+   "still_rests_at": 9.750000000000004,
+   "start": 10.0,
+   "stop": 12.5,
+   "ran": 2.5,
+   "seconds": 3.3,
+   "top_speed": 1.2
+  },
+  {
+   "soil": "dense",
+   "hammer": true,
+   "layer_keeps": 0.3,
+   "still_rests_at": 9.750000000000004,
+   "start": 10.0,
+   "stop": 16.0,
+   "ran": 6.0,
+   "seconds": 4.0,
+   "top_speed": 2.4
+  },
+  {
+   "soil": "dense",
+   "hammer": true,
+   "layer_keeps": 0.1,
+   "still_rests_at": 9.750000000000004,
+   "start": 10.0,
+   "stop": 28.8,
+   "ran": 18.8,
+   "seconds": 6.0,
+   "top_speed": 5.0
+  },
+  {
+   "soil": "loose",
+   "hammer": false,
+   "layer_keeps": 0.5,
+   "still_rests_at": 16.700000000000102,
+   "start": 13.400000000000055,
+   "stop": 19.6,
+   "ran": 6.2,
+   "seconds": 3.5,
+   "top_speed": 2.8
+  },
+  {
+   "soil": "loose",
+   "hammer": false,
+   "layer_keeps": 0.3,
+   "still_rests_at": 20.250000000000153,
+   "start": 13.400000000000055,
+   "stop": 26.0,
+   "ran": 12.6,
+   "seconds": 4.2,
+   "top_speed": 4.7
+  },
+  {
+   "soil": "loose",
+   "hammer": false,
+   "layer_keeps": 0.1,
+   "still_rests_at": 30.00000000000029,
+   "start": 13.400000000000055,
+   "stop": 34.5,
+   "ran": 21.1,
+   "seconds": 3.9,
+   "top_speed": 8.7
+  },
+  {
+   "soil": "loose",
+   "hammer": true,
+   "layer_keeps": 0.5,
+   "still_rests_at": 25.400000000000226,
+   "start": 19.000000000000135,
+   "stop": 30.9,
+   "ran": 11.9,
+   "seconds": 3.8,
+   "top_speed": 4.8
+  },
+  {
+   "soil": "loose",
+   "hammer": true,
+   "layer_keeps": 0.3,
+   "still_rests_at": 30.00000000000029,
+   "start": 19.000000000000135,
+   "stop": 36.5,
+   "ran": 17.5,
+   "seconds": 3.6,
+   "top_speed": 8.0
+  },
+  {
+   "soil": "loose",
+   "hammer": true,
+   "layer_keeps": 0.1,
+   "still_rests_at": 32.55000000000029,
+   "start": 19.000000000000135,
+   "stop": 41.7,
+   "ran": 22.7,
+   "seconds": 3.4,
+   "top_speed": 11.2
+  }
+ ],
+ "check_no_ground": {
+  "start": 10.0,
+  "stop": 45.0,
+  "ran": 35.0,
+  "seconds": 2.8,
+  "top_speed": 25.0,
+  "by_hand": 25.02170049376676
+ }
+}

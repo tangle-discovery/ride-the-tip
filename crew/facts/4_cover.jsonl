@@ -1,0 +1,155 @@
+{"p": "panel_inner_skin|rear_outer_skin|rear_inner_skin|rear_flange", "in": "cover", "way": "laminate", "does": "{what}.", "without": "Rain, salt and wind reach everything in the machine house; the soft foam that is left would not last one gale.", "size": "Assumed: thickness chosen in {file}; wind and snow on the cover were not calculated."}
+{"p": "panel_outer_skin", "in": "cover", "way": "laminate", "does": "{what}. The flanges laminated to its edges hold it to the next panel; no screw goes through the skin along the edges, because it would end in the foam.", "without": "Rain, salt and wind reach everything in the machine house; the soft foam that is left would not last one gale.", "size": "Assumed: thickness chosen in {file}; wind and snow on the cover were not calculated."}
+{"p": "joint_flange", "in": "cover", "way": "laminate", "does": "{what}. It is part of its own panel, so nothing has to screw it to the skin; bolts every 300 mm at most tie it to the flange of the next panel.", "without": "Panels cannot be bolted together; the wind tears the shell open, and rain reaches the machines.", "size": "Assumed: 10 mm chosen in {file}; the bolts every 300 mm were checked against the gust.", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "the laminate under the washer governs, 0.71 used; prying x 3, the limits of the laminate and a laid corner of 10 mm radius, which is not drawn, are assumed"}
+{"p": "panel_core|rear_core", "in": "cover", "way": "laminate_small", "does": "{what}.", "without": "The thin skins flap in the wind until they crack, and rain reaches the machines.", "made": "Foam blown to a block, sawn to boards, slit so that it follows the curve, laid between the two skins and soaked with them. Tapped for places where the skin has let go.", "size": "Assumed: thickness chosen in {file}; the bending of the panel was not calculated."}
+{"p": "joint_sealant|rear_sealant", "in": "cover", "way": "sealant"}
+{"p": "post_collar_seal", "in": "cover", "way": "sealant", "does": "{what}.", "without": "Rain runs down the posts onto cabinets in the machine house."}
+{"p": "joint_cap|rear_rim", "in": "cover", "way": "laminate_small", "does": "{what}.", "without": "Rain finds a way through the joint onto the machines below.", "load": "none"}
+{"p": "rib_top_hat|stringer", "in": "cover", "way": "laminate", "does": "{what}. They stiffen a wide thin shell.", "without": "The panels breathe in and out with the wind until they crack at the bolts and let rain in.", "made": "Glass cloth laid over a form, soaked with resin, set, taken off, edges trimmed. Then set on a bed of glue on the inner skin of the panel. Tapped along its feet for places where the glue is missing.", "size": "Assumed: section chosen in {file}; wind and snow on the cover were not calculated."}
+{"p": "rib_end_plate", "in": "cover", "way": "galv", "does": "{what}.", "without": "Brackets would have to be screwed into thin laminate; it cracks there and lets rain in."}
+{"p": "insulation_mat|rear_insulation_mat", "in": "cover", "way": "insulation", "does": "{what}.", "without": "The machine house is loud, and warm air turns to water on the cold shell and drips on cabinets."}
+{"p": "insulation_pin|rear_insulation_pin", "in": "cover", "way": "galv_small", "does": "{what}.", "without": "The mats fall down when the glue gets old, and block a fan or lie on a hot machine.", "load": "none"}
+{"p": "*_washer", "in": "cover", "does": "{what}.", "without": "The screw head pulls through the laminate, and in a storm the panel comes loose."}
+{"p": "roof_hatch_curb|roof_hatch_rim|service_door_frame|belly_hatch_frame", "in": "cover", "way": "alu_sheet"}
+{"p": "roof_hatch_lid|service_door|belly_hatch_leaf", "in": "cover", "way": "laminate_small", "does": "{what}.", "without": "The opening stays open: rain comes in on the machines, and a person can fall through."}
+{"p": "service_door_latch|belly_hatch_bolt", "in": "cover", "way": "stainless_small"}
+{"p": "roof_hatch_lock", "in": "cover", "way": "stainless_small", "does": "{what}.", "without": "A storm lifts the lid and tears it off; by our sum it pulls with 18 kN.", "size": "Chosen after a sum of the gust on the lid (analysis/CHANGES.md): two locks with a thin bar were 2.4 times too weak, now four with a bar of twice the depth.", "load": "computed", "calc": "analysis/strength/danger_line.py", "note": "gust on the lid and bending of the bar"}
+{"p": "roof_hatch_spring", "in": "cover", "way": "bought", "does": "{what}.", "without": "The heavy lid falls shut on a hand or a head."}
+{"p": "roof_hatch_rod", "in": "cover", "way": "stainless_small", "does": "{what}.", "without": "The heavy lid falls shut on a hand or a head."}
+{"p": "walkway_strip", "in": "cover", "way": "paint_mark", "does": "{what}.", "without": "People walk on wet gelcoat, as slippery as ice, 150 metres up."}
+{"p": "hoist_ring|hoist_disc|hoist_marking_*", "in": "cover", "way": "paint_mark", "does": "{what}.", "without": "The winchman in the helicopter does not see where the deck ends, and can set a person down beside it."}
+{"p": "roof_rail_post|roof_rail_foot|roof_rail|hoist_rail_post|hoist_rail_foot|hoist_rail|hoist_gate", "in": "cover", "way": "yellow_tube", "does": "{what}.", "without": "A step back ends in a fall of 150 metres."}
+{"p": "service_door_grab|grab_handle", "in": "cover", "way": "yellow_tube", "does": "{what}.", "without": "People pull themselves through by a cable or a sharp edge, and tear it or cut a hand."}
+{"p": "anchor_plate|anchor_ring|rope_point_plate|rope_point_eye", "in": "cover", "way": "stainless_loaded", "does": "{what}.", "without": "People who work outside cannot tie themselves on."}
+{"p": "safety_wire", "in": "cover", "way": "wire_rope", "does": "{what}.", "without": "On the roof people must unhook at every step, and a slip then ends in the sea."}
+{"p": "safety_wire_end", "in": "cover", "way": "stainless_loaded", "does": "{what}.", "without": "The wire hangs slack and catches a falling person too late, over the edge."}
+{"p": "lifting_plate|lifting_backing", "in": "cover", "way": "weldment"}
+{"p": "lifting_lug", "in": "cover", "way": "lift_lug", "does": "{what}.", "without": "Slings go round the shell and crush it, and the cover cannot be set on in one piece."}
+{"p": "lifting_shackle", "in": "cover", "way": "forged_eye", "does": "{what}.", "without": "The crane's hook does not fit the lug, and the ship waits with the shell on deck."}
+{"p": "lifting_doubler", "in": "cover", "way": "laminate", "does": "{what}.", "without": "The lug tears out of the thin skin, and the half shell falls from the crane."}
+{"p": "post_collar", "in": "cover", "way": "alu_sheet", "does": "{what}.", "without": "Rain runs down the posts onto cabinets in the machine house."}
+{"p": "post_collar_flange", "in": "cover", "way": "rubber_moulded", "does": "{what}.", "without": "Rain runs down the posts onto cabinets in the machine house."}
+{"p": "hoist_truss_chord|hoist_truss_web*|hoist_gusset|hoist_beam_*|hoist_edge", "in": "cover", "way": "galv", "does": "{what}.", "without": "The helicopter deck gives way under the people who are set down on it.", "size": "Assumed: sections chosen in {file}. The deck is our own design; no sum covers snow, wind or a load set down hard."}
+{"p": "hoist_column_foot", "in": "cover", "way": "weldment", "does": "{what}.", "without": "The helicopter deck rests on the thin roof and breaks through it.", "size": "Assumed: sections chosen in {file}. The deck is our own design; no sum covers snow, wind or a load set down hard."}
+{"p": "hoist_column", "in": "cover", "way": "weldment", "does": "{what}.", "without": "The helicopter deck rests on the thin roof and breaks through it.", "size": "Chosen after a sum of buckling under the deck (analysis/CHANGES.md): 160 x 160 x 8 was 2.1 times too weak, 200 x 200 x 8 still 1.3 times over 9 m, now 200 x 200 x 12.5.", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "5 kN/m2 on the deck; snow and a load set down hard are not in it"}
+{"p": "hoist_beam_cross", "in": "cover", "way": "galv", "does": "{what}.", "without": "The helicopter deck gives way under the people who are set down on it.", "size": "Chosen after a sum of the deck load (analysis/CHANGES.md): I 160 was too weak, now I 200 with 180 cm3.", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "5 kN/m2 on the deck; snow and a load set down hard are not in it"}
+{"p": "hoist_grating", "in": "cover", "way": "grating", "does": "{what}.", "without": "People and loads cannot be set down by helicopter, and in bad seas nobody gets here.", "size": "Assumed: bars and mesh chosen in {file} after common walkway grating; no sum covers a load set down hard."}
+{"p": "grating_clip", "in": "cover", "way": "stainless_small"}
+{"p": "hoist_skirt|hoist_skirt_joint", "in": "cover", "way": "laminate_small", "does": "{what}.", "without": "The wind of the helicopter gets under the grating and throws up what is loose, at people and rotor."}
+{"p": "hoist_light_body", "in": "cover", "way": "lamp", "does": "{what}.", "without": "The pilot cannot see from above whether the rotor is locked, and may not come near."}
+{"p": "hoist_light_lens", "in": "cover", "way": "lens", "does": "{what}.", "without": "The pilot cannot see from above whether the rotor is locked, and may not come near."}
+{"p": "aviation_light_body", "in": "cover", "way": "lamp", "does": "{what}.", "without": "An aircraft sees the turbine at night when it is too late."}
+{"p": "aviation_light_lens", "in": "cover", "way": "lens", "does": "{what}.", "without": "An aircraft sees the turbine at night when it is too late."}
+{"p": "hoist_floodlight|hoist_rail_lamp", "in": "cover", "way": "lamp", "does": "{what}.", "without": "Nobody can be set down or fetched at dusk, not even a hurt person."}
+{"p": "hoist_floodlight_lens|hoist_rail_lamp_lens", "in": "cover", "way": "lens", "does": "{what}.", "without": "Nobody can be set down or fetched at dusk, not even a hurt person."}
+{"p": "hatch_lamp", "in": "cover", "way": "lamp", "does": "{what}.", "without": "People stumble over the rim of the hatch in the dark."}
+{"p": "hatch_lamp_lens", "in": "cover", "way": "lens", "does": "{what}.", "without": "Water gets into the lamp, and people stumble over the rim of the hatch in the dark."}
+{"p": "hoist_rail_mesh*|hoist_kick_plate", "in": "cover", "way": "galv", "does": "{what}.", "without": "A bag or a tool slides under the rail and falls 150 metres.", "load": "none"}
+{"p": "deck_hatch_plate", "in": "cover", "way": "tread_plate", "does": "{what}.", "without": "People step into the hole round the hatch of the deck."}
+{"p": "trunk_wall|trunk_flange", "in": "cover", "way": "alu_sheet"}
+{"p": "deck_hatch_lid", "in": "cover", "way": "yellow_plate", "load": "none"}
+{"p": "deck_hatch_hardware", "in": "cover", "way": "stainless_small"}
+{"p": "trunk_ladder", "in": "cover", "way": "alu_profile", "does": "{what}.", "without": "People set down by helicopter cannot get from the deck into the turbine."}
+{"p": "stowage_box", "in": "cover", "way": "bought", "does": "{what}.", "without": "The stretcher is two decks below when somebody is hurt here."}
+{"p": "stowage_box_fitting", "in": "cover", "way": "stainless_small"}
+{"p": "mast_tube|mast_foot|mast_stay|mast_arm", "in": "cover", "way": "galv"}
+{"p": "lightning_rod|lightning_mast", "in": "cover", "way": "alu_profile", "does": "{what}.", "without": "Lightning picks a sensor, a lamp or a person instead of the rod.", "load": "none"}
+{"p": "cup_sensor|wind_vane", "in": "cover", "way": "bought", "does": "{what}.", "without": "The turbine does not know whether there is wind, or from where; it cannot turn to it and stands still."}
+{"p": "ultrasonic_sensor", "in": "cover", "way": "electronics", "does": "{what}.", "without": "When ice stops the cups and the vane, the turbine does not know the wind and stands still."}
+{"p": "aviation_light_cage", "in": "cover", "way": "stainless_small", "does": "{what}.", "without": "One flash of lightning, and the lamp is dark; aircraft do not see the turbine."}
+{"p": "mast_cable|wall_cable", "in": "cover", "way": "cable", "does": "{what}.", "without": "Wind sensors or warning lamps at its end are dead, and the turbine must stop."}
+{"p": "mast_cable_clip", "in": "cover", "way": "stainless_small", "does": "{what}.", "without": "The wind beats the cable against the mast until it breaks, and the wind sensor goes dead."}
+{"p": "bird_spike", "in": "cover", "way": "stainless_small", "does": "{what}.", "without": "Gulls sit on the wind sensors, and the turbine turns to a wind that is not there."}
+{"p": "camera", "in": "cover", "way": "bought", "does": "{what}.", "without": "To see ice or a leak, somebody has to come out by boat."}
+{"p": "ice_detector", "in": "cover", "way": "electronics", "does": "{what}.", "without": "The turbine runs on with ice on its blades, and lumps of it fly off and can hit a boat."}
+{"p": "radio_aerial", "in": "cover", "way": "bought", "does": "{what}.", "without": "Ship and nacelle cannot talk."}
+{"p": "rear_frame_girt|rear_frame_foot|rear_frame_cleat|rear_frame_foot_1", "in": "cover", "way": "weldment", "does": "{what}.", "without": "The flat rear wall bulges in every gust until it cracks, and rain reaches the machines."}
+{"p": "rear_frame_post", "in": "cover", "way": "weldment", "without": "The flat rear wall bulges in every gust until it cracks, and rain reaches the machines.", "size": "Chosen after a sum of the gust on the rear wall (analysis/CHANGES.md): 80 x 80 was 3.7 times too weak, 150 x 100 x 6 still 1.3 times over the 8.7 m between the feet, now 200 x 100 x 6 on edge, 179 cm3.", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "bending in the 50-year gust"}
+{"p": "service_door_hood", "in": "cover", "way": "laminate_small"}
+{"p": "service_door_window", "in": "cover", "way": "glass"}
+{"p": "service_door_step", "in": "cover", "way": "galv"}
+{"p": "exhaust_frame|exhaust_blade|intake_frame|intake_blade", "in": "cover", "way": "alu_sheet", "does": "{what}.", "without": "Rain blows straight in with the air and wets what stands behind."}
+{"p": "exhaust_mesh_1|intake_mesh|roof_vent_mesh", "in": "cover", "way": "stainless_small", "does": "{what}.", "without": "A bird nests in the warmth and blocks the air, and the machine house grows hot."}
+{"p": "front_ring", "in": "cover", "way": "alu_profile", "does": "{what}.", "without": "The front edge of the shell flaps against the turning generator and breaks."}
+{"p": "front_seal", "in": "cover", "way": "rubber_profile"}
+{"p": "front_lip", "in": "cover", "way": "alu_sheet", "does": "{what}.", "without": "Rain that runs down the shell drops into the slit and onto the generator."}
+{"p": "front_brush|tower_collar_brush", "in": "cover", "way": "brush", "does": "{what}.", "without": "Birds and spray get in by the slit, and salt settles on what turns behind it."}
+{"p": "tower_opening_rim|tower_collar_brush_holder", "in": "cover", "way": "alu_profile", "load": "none"}
+{"p": "tower_collar_plate|tower_collar_rib", "in": "cover", "way": "laminate_small", "does": "{what}.", "without": "The machine house has a hole in its floor wider than the tower: spray comes in, and a person can fall out."}
+{"p": "drain_spout|drain_grate", "in": "cover", "way": "stainless_small", "does": "{what}.", "without": "Water stands in the belly of the cover, and steel and cables lie in it."}
+{"p": "oil_tray", "in": "cover", "way": "alu_sheet", "does": "{what}.", "without": "A burst hose above sends its oil into the sea.", "made": "Aluminium sheet, cut, folded, corners welded. Filled with water and left to stand for an hour."}
+{"p": "oil_tray_foot", "in": "cover", "way": "galv_small"}
+{"p": "oil_tray_hose", "in": "cover", "way": "hose", "does": "{what}."}
+{"p": "oil_tray_switch", "in": "cover", "way": "bought", "does": "{what}.", "without": "The tray runs over between two visits, and the oil goes into the sea."}
+{"p": "mount_fork|mount_head", "in": "cover", "way": "weldment", "does": "{what}.", "without": "The cover stands on nothing; it sinks onto the machines and tears at its joints."}
+{"p": "mount_foot|mount_rubber", "in": "cover", "way": "rubber_mount", "does": "{what}.", "without": "The hum of the generator goes into the big shell, and it sounds like a drum."}
+{"p": "mount_interleaf", "in": "cover", "way": "machined"}
+{"p": "mount_outer_plate", "in": "cover", "way": "stainless_loaded"}
+{"p": "lightning_band", "in": "cover", "way": "copper_bar", "does": "{what}.", "without": "Lightning runs over wet laminate and burns holes into the cover.", "size": "Assumed: 40 x 4 mm chosen in {file}; the lightning it must bear was not calculated."}
+{"p": "identification", "in": "cover", "way": "paint_mark", "does": "{what}.", "without": "A pilot cannot tell which of a hundred like turbines he is looking at."}
+{"p": "intake_gutter|rain_gutter", "in": "cover", "way": "alu_sheet", "does": "{what}.", "without": "Water runs down the walls into the air intakes and wets the filters."}
+{"p": "salt_filter_box", "in": "cover", "way": "stainless_small"}
+{"p": "salt_filter_mat", "in": "cover", "way": "webbing", "does": "{what}.", "without": "Salt gets in with the air, draws water wherever it settles, and eats contacts and windings.", "made": "Bought in: fine fibre sheet that sheds water, folded, glued into its frame. Held against a lamp to look for holes; exchanged at service."}
+{"p": "salt_filter_clip", "in": "cover", "way": "galv_small"}
+{"p": "roof_conduit", "in": "cover", "way": "tube_small", "does": "{what}.", "without": "Sun and salt make the cables brittle, and the wind sensors go dead."}
+{"p": "roof_cable_box*|mast_junction_box", "in": "cover", "way": "bought", "does": "{what}.", "without": "Each cable needs a hole of its own through the roof, and rain comes in by every one."}
+{"p": "smoke_pipe|smoke_pipe_cap", "in": "cover", "way": "plastic_tube", "does": "{what}.", "without": "Smoke gathers under the roof and no detector smells it; the alarm comes late."}
+{"p": "roof_vent_base", "in": "cover", "way": "alu_sheet"}
+{"p": "roof_vent_cap", "in": "cover", "way": "laminate_small"}
+{"p": "radome", "in": "cover", "way": "laminate_small", "does": "{what}.", "without": "Rain and ice settle on the dish, and the link fails when it is needed."}
+{"p": "radome_post", "in": "cover", "way": "galv"}
+{"p": "mount_bracket|mount_bracket_plate|mount_plate|mount_foot_plate", "in": "cover", "way": "galv"}
+{"p": "belly_hatch_seal|roof_hatch_seal|service_door_seal", "in": "cover", "way": "rubber_profile"}
+{"p": "tag", "in": "cover", "way": "label", "does": "{what}.", "without": "After a fault every cable must be followed by hand, and the turbine stands longer."}
+{"p": "roof_hatch_screw_*", "in": "cover", "way": "bolt_ss"}
+{"p": "mount_foot_stud", "in": "cover", "way": "bolt", "does": "{what}. One in every foot.", "without": "The bracket slides off its foot in a gust from the side.", "size": "Assumed: M16 of grade 8.8. A first sum by hand for a side gust of 70 m/s uses about 0.55 in shear, the most of all bolts of the mounts; bending is not in it, and the register does not have it yet.", "load": "by eye"}
+{"p": "panel_bolt|main_joint_bolt", "in": "cover", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "gust with the suction of edges and corners: the bolt is at 0.28, the laminate round its washer at 0.71; prying x 3 and the laminate limits are assumed"}
+{"p": "front_lip_bolt", "in": "cover", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "gust on the front edge, 96 bolts are enough; squeeze of the seal, shaking and foam crushed by the bolt are not counted, prying x 3 is assumed"}
+{"p": "main_joint_spacer|panel_spacer|rear_spacer", "in": "cover", "does": "{what}.", "without": "The bolt squeezes the seal out of the joint, and rain runs in."}
+{"p": "intake_damper_frame|exhaust_damper_frame", "in": "cover", "way": "galv", "does": "{what}. Behind each louvre they carry the blades that can shut the opening.", "without": "In a fire the openings stay open, and fresh air feeds the flames.", "size": "Assumed: sheet of 1.5 to 2 mm chosen in {file}; tightness and heat were not calculated or tested.", "load": "by eye"}
+{"p": "intake_damper_blade|exhaust_damper_blade|roof_vent_flap", "in": "cover", "way": "galv", "does": "{what}.", "without": "The opening stays open in a fire, and fresh air feeds the flames.", "size": "Assumed: sheet of 1.5 to 3 mm chosen in {file}; tightness and heat were not calculated or tested.", "load": "by eye"}
+{"p": "intake_damper_link|exhaust_damper_link", "in": "cover", "way": "galv", "does": "{what}.", "without": "The other blades of the damper stay open in a fire, and fresh air feeds the flames.", "load": "by eye"}
+{"p": "intake_damper_motor|exhaust_damper_motor|roof_vent_motor", "in": "cover", "way": "bought", "does": "{what}. No current, no hold: a cut cable shuts the opening too.", "without": "Somebody has to climb to every opening and shut it by hand, in smoke."}
+{"p": "intake_damper_switch|exhaust_damper_switch", "in": "cover", "way": "bought", "does": "{what}.", "without": "Nobody learns that a damper is stuck open, and in a fire it feeds the flames."}
+{"p": "exhaust_damper_screw", "in": "cover", "does": "{what}.", "without": "The fire damper falls off into the machine house, and the opening cannot be shut."}
+{"p": "roof_vent_duct", "in": "cover", "way": "galv", "does": "{what}. It leads the air through the shell and holds the fire flap.", "without": "Air and rain get into the foam between the two skins, and the roof grows heavy and rots.", "made": "Aluminium sheet rolled to a tube, welded along its length and into the neck of the ventilator; the holes for the shaft are drilled.", "load": "by eye"}
+{"p": "wall_cable_post", "in": "cover", "way": "galv", "does": "{what}.", "without": "The cable hangs in bows, rubs through, and lamps or sensors go dead."}
+{"p": "identification_roof", "in": "cover", "way": "paint_mark", "does": "{what}.", "without": "A rescue pilot above cannot tell which turbine he has found.", "size": "Assumed: 1.4 m high, what fits between walkway and hatch. A British rule on rescue at sea sets a height; we could not read it."}
+{"p": "oil_tray_cock", "in": "cover", "way": "bought", "does": "{what}. The floor drains run into these trays.", "without": "All oil that leaks above runs through the hose into the sea."}
+{"p": "oil_tray_label", "in": "cover", "does": "{what}.", "without": "Somebody opens the cock to let water out, and lets oil into the sea."}
+{"p": "relief_collar", "in": "cover", "way": "galv", "does": "{what}.", "without": "The burning gas of an arc goes between the two skins and sets the foam on fire.", "made": "Aluminium sheet folded to a square tube, corners welded, with one flange outside that is glued to the skin. Put into the wall from outside; the inner flange is a ring of its own.", "size": "Assumed: 200 x 200 mm inside, round a duct of 180 x 180, corners of 20 mm so that the skin does not tear there. The pressure of the gas was not calculated here.", "load": "by eye"}
+{"p": "relief_rubber", "in": "cover", "does": "{what}.", "without": "Every shake of the cover pulls at the duct until a seam opens."}
+{"p": "relief_flap|relief_flap_rod", "in": "cover", "does": "{what}.", "without": "Salt air and rain reach the switchgear through the duct all year, until it fails.", "size": "Assumed: sheet of 2 mm on a rod of 8 mm; the pressure that opens the flap was not calculated.", "load": "by eye"}
+{"p": "relief_mesh", "in": "cover", "does": "{what}.", "without": "A nest in the duct blocks the way out; when a breaker bursts, its hot gas blows back at the deck."}
+{"p": "hoist_rail_lamp_cap", "in": "cover", "does": "{what}.", "without": "The lamp slides along the rail and hangs on its cable.", "made": "Stainless steel sheet, cut, pressed round a form to a half shell, holes punched, pickled. The two halves are tried on a piece of the rail."}
+{"p": "relief_ring", "in": "cover", "does": "{what}. The rubber to the burst duct lies against them.", "without": "Hot gas leaks past the collar into the machine house.", "size": "Assumed: sheet of 3 to 4 mm with eight rivets a flange; not calculated.", "load": "by eye", "made": "Aluminium sheet cut to a ring with a turned-up edge, pushed over the collar from inside and riveted to it."}
+{"p": "relief_rivet", "in": "cover", "does": "{what}. They hold the flange on its collar.", "without": "The flange slides off its collar when the rubber pushes back."}
+{"p": "hoist_rail_lamp_clamp", "in": "cover", "made": "Stainless steel sheet, cut, pressed round a form to a half shell, holes punched, pickled. The two halves are tried on a piece of the rail."}
+{"p": "intake_packing|belly_hatch_packing", "in": "cover", "way": "laminate_small", "does": "{what}. It fills the wedge between a flat frame and a round cover.", "without": "The frame touches the cover at a few points only; rain and salt blow in behind it, and the screws hang in the air.", "load": "by eye"}
+{"p": "mount_fork_bolt", "in": "cover", "does": "{what}. Four in every fork.", "without": "Nothing but friction holds the cover to the main frame, and it weighs about 38 tonnes, added up from its drawn parts.", "size": "Assumed: M20 of grade 8.8, four in a fork, 76 by 64 mm apart. A first sum by hand for a side gust of 70 m/s uses about a quarter of what bolts and steel can carry; the register does not have it yet.", "load": "by eye"}
+{"p": "mount_foot_bolt", "in": "cover", "does": "{what}. Four in every foot.", "without": "The foot walks across the steel with every gust.", "size": "Assumed: M12 of grade 8.8, four in a foot, 170 by 110 mm apart. A first sum by hand for a side gust of 70 m/s uses about 0.45 of what they can carry; the register does not have it yet.", "load": "by eye"}
+{"p": "mount_foot_lock_washer", "in": "cover", "does": "{what}.", "without": "The one screw of the foot shakes loose, and there is no second beside it."}
+{"p": "anchor_bolt", "in": "cover", "without": "The anchor point tears off when somebody falls into the harness, and the person falls on."}
+{"p": "hoist_rail_bar", "in": "cover", "without": "A person can slip through under the top rail and fall from the deck, 150 metres above the sea."}
+{"p": "deck_hatch_lid", "in": "cover", "without": "The hole in the deck stays open. A person can step into it, and rain runs down into the nacelle."}
+{"p": "deck_hatch_hardware", "in": "cover", "without": "The lid lies loose. It has no handle to open it by, and wind can lift it off."}
+{"p": "trunk_wall", "in": "cover", "without": "Rain that gets in at the hatch of the deck runs into the nacelle, and the way out is wet."}
+{"p": "service_door_step", "in": "cover", "without": "The step from the floor to the door is higher, and somebody stumbles in front of an opening high above the sea."}
+{"p": "lifting_plate|lifting_backing|lifting_shackle_pin", "in": "cover", "without": "The crane has no sound hold on this lifting point. The half shell can tear off and fall."}
+{"p": "lifting_packing", "in": "cover", "without": "The flat backing plate touches the bent skin at its edges only. When the crane pulls, it presses hard there and can crush the skin."}
+{"p": "mount_bracket|mount_bracket_plate|mount_plate|mount_foot_plate|mount_outer_plate", "in": "cover", "without": "The cover has no sound hold at this mount. Its weight and the wind go to the mounts beside it."}
+{"p": "mount_pad", "in": "cover", "without": "The flat plate touches the bent skin at a few points only and presses into it."}
+{"p": "mount_interleaf", "in": "cover", "without": "The rubber is one thick block. It bulges and sinks more under the weight of the cover."}
+{"p": "rear_bolt", "in": "cover", "without": "The joint between the parts of the rear wall opens. Rain comes in, and a gust can pull a part loose."}
+{"p": "belly_hatch_frame", "in": "cover", "without": "The leaves of the hatch have nothing to hang on and nothing to close against. The hole in the floor of the cover stays open."}
+{"p": "roof_hatch_curb|roof_hatch_rim", "in": "cover", "without": "Water on the roof runs in under the lid, and the lid has no frame to be locked to."}
+{"p": "mast_tube|mast_foot|mast_stay|mast_arm", "in": "cover", "without": "The mast with the wind sensors does not stand or shakes in the wind. With wrong readings or none, the turbine must stop."}
+{"p": "lightning_mast_bolt", "in": "cover", "without": "The third mast comes off in a storm. Lightning can then strike a sensor or a lamp instead."}
+{"p": "lightning_clamp", "in": "cover", "without": "The copper band hangs loose, beats against the cover in the wind and can break. Then lightning has no safe way down there."}
+{"p": "radome_post", "in": "cover", "without": "The dish of the satellite link has nothing to stand on. When the cable to the shore fails, nobody can reach the turbine."}
+{"p": "roof_vent_base|roof_vent_cap", "in": "cover", "without": "Rain falls through the opening of the ventilator onto the machines."}
+{"p": "salt_filter_box|salt_filter_clip", "in": "cover", "without": "The filter is not held tight in its frame. Air goes past it, and salt settles on contacts and windings."}
+{"p": "service_door_hood", "in": "cover", "without": "Rain runs down the wall onto the top edge of the door and finds a way past its seal."}
+{"p": "service_door_window", "in": "cover", "without": "The hole in the door stays open. Rain comes in."}
+{"p": "stowage_box_fitting", "in": "cover", "without": "The box cannot be shut. Rain gets to the rescue gear, or the wind takes it."}
+{"p": "oil_tray_foot", "in": "cover", "without": "The tray does not stand firm. It tips, and the oil in it runs out."}

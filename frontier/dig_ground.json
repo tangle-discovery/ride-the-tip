@@ -1,0 +1,117 @@
+{
+ "rows": [
+  {
+   "ground": "usual rule",
+   "hertz": 0.1545197812688719,
+   "coarse_mesh": 0.15451744531096936,
+   "sea_bed_moves_per_top": 0.012490346513787947,
+   "sea_bed_tilt_mrad_per_m": 1.1722479072362126,
+   "over_usual_pct": 0.0,
+   "share_of_all_there_is_pct": 0.0,
+   "below_slowest_blade_beat_pct": 38.19208749245124,
+   "above_full_speed_turn_pct": 22.634747038787207
+  },
+  {
+   "ground": "usual rule x 2.4",
+   "hertz": 0.1572491086883445,
+   "coarse_mesh": 0.15724812598098106,
+   "sea_bed_moves_per_top": 0.008985106549547511,
+   "sea_bed_tilt_mrad_per_m": 1.032525556840421,
+   "over_usual_pct": 1.7663288137351518,
+   "share_of_all_there_is_pct": 13.590626851970308,
+   "below_slowest_blade_beat_pct": 37.1003565246622,
+   "above_full_speed_turn_pct": 24.80087991138451
+  },
+  {
+   "ground": "usual rule x 5",
+   "hertz": 0.1591238233152853,
+   "coarse_mesh": 0.15912509516711373,
+   "sea_bed_moves_per_top": 0.006845815384552584,
+   "sea_bed_tilt_mrad_per_m": 0.9332830306578981,
+   "over_usual_pct": 2.9795810016079116,
+   "share_of_all_there_is_pct": 22.925727788158657,
+   "below_slowest_blade_beat_pct": 36.35047067388588,
+   "above_full_speed_turn_pct": 26.28874866292483
+  },
+  {
+   "ground": "usual rule x 20",
+   "hertz": 0.16187171656461743,
+   "coarse_mesh": 0.16188171524472592,
+   "sea_bed_moves_per_top": 0.0041109506858930805,
+   "sea_bed_tilt_mrad_per_m": 0.7829514857138797,
+   "over_usual_pct": 4.757924995345952,
+   "share_of_all_there_is_pct": 36.60880278834965,
+   "below_slowest_blade_beat_pct": 35.25131337415303,
+   "above_full_speed_turn_pct": 28.469616321124946
+  },
+  {
+   "ground": "usual rule x 1000",
+   "hertz": 0.16593438546623684,
+   "coarse_mesh": 0.1661956039442653,
+   "sea_bed_moves_per_top": 0.0009966820714343828,
+   "sea_bed_tilt_mrad_per_m": 0.5497097132296023,
+   "over_usual_pct": 7.387147524822724,
+   "share_of_all_there_is_pct": 56.838774711499404,
+   "below_slowest_blade_beat_pct": 33.626245813505264,
+   "above_full_speed_turn_pct": 31.693956719235583
+  },
+  {
+   "ground": "published ground",
+   "hertz": 0.1646057157786373,
+   "coarse_mesh": 0.16463237873589104,
+   "sea_bed_moves_per_top": 0.0018869248253207003,
+   "sea_bed_tilt_mrad_per_m": 0.6274733966915931,
+   "over_usual_pct": 6.52727723722013,
+   "share_of_all_there_is_pct": 50.22269274022071,
+   "below_slowest_blade_beat_pct": 34.15771368854508,
+   "above_full_speed_turn_pct": 30.639456967172475
+  },
+  {
+   "ground": "published ground x 20",
+   "hertz": 0.16687444896162945,
+   "coarse_mesh": 0.16700124879432524,
+   "sea_bed_moves_per_top": 0.0004208086342527948,
+   "sea_bed_tilt_mrad_per_m": 0.4939459282090543,
+   "over_usual_pct": 7.995524968586287,
+   "share_of_all_there_is_pct": 61.519800553942524,
+   "below_slowest_blade_beat_pct": 33.25022041534822,
+   "above_full_speed_turn_pct": 32.44003885843607
+  },
+  {
+   "ground": "clamped at the sea bed",
+   "hertz": 0.1746022060841549,
+   "coarse_mesh": 0.17459439055579437,
+   "sea_bed_moves_per_top": -0.0,
+   "sea_bed_tilt_mrad_per_m": -0.0,
+   "over_usual_pct": 12.996669196896281,
+   "share_of_all_there_is_pct": 100.0,
+   "below_slowest_blade_beat_pct": 30.159117566338047,
+   "above_full_speed_turn_pct": 38.57317943186895
+  }
+ ],
+ "weld": {
+  "years": {
+   "damping 4%": {
+    "usual rule": 2.9757574403088416,
+    "usual rule x 2.4": 3.106427405353507,
+    "usual rule x 5": 3.1701476198641827,
+    "usual rule x 20": 3.2240735534162344,
+    "usual rule x 1000": 3.2025973179530456,
+    "published ground": 3.222681243684884,
+    "published ground x 20": 3.181574053170157,
+    "clamped at the sea bed": 2.8860296480493672
+   },
+   "damping 2%": {
+    "usual rule": 2.15304250656517,
+    "usual rule x 20": 2.718510342346184,
+    "clamped at the sea bed": 2.8940441875992984
+   },
+   "damping 8%": {
+    "usual rule": 3.6049014370647576,
+    "usual rule x 20": 3.480188872902113,
+    "clamped at the sea bed": 2.865433866980162
+   }
+  },
+  "loads": "sim/turbine.js with the published controller (sim/rosco.js)"
+ }
+}

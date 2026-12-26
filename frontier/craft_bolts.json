@@ -1,0 +1,207 @@
+{
+ "bolts": {
+  "his_short": {
+   "F": 171500.0,
+   "kb": 832038.8055796741,
+   "kc": 4664107.437066154,
+   "stretch_mm": 0.2061201939740268
+  },
+  "his_long": {
+   "F": 171500.0,
+   "kb": 367967.8966564966,
+   "kc": 3245041.145827387,
+   "stretch_mm": 0.46607326769078916
+  },
+  "tower": {
+   "F": 2422000.0,
+   "kb": 1961720.98323442,
+   "kc": 13127428.093691112,
+   "stretch_mm": 1.2346302153564608
+  },
+  "blade_stud": {
+   "F": 669800.0,
+   "kb": 325000.0,
+   "kc": 4220000.0,
+   "stretch_mm": 2.0609230769230766
+  }
+ },
+ "settling": {
+  "his_short": {
+   "stretch_mm": 0.2061201939740268,
+   "lost_pct_paint_0um": 2.8943100211695043,
+   "lost_pct_paint_200um": 4.294118566258595,
+   "lost_pct_paint_500um": 6.393831383892231,
+   "lost_pct_paint_1000um": 9.893352746614962
+  },
+  "his_long": {
+   "stretch_mm": 0.46607326769078916,
+   "lost_pct_paint_0um": 1.3547285716651998,
+   "lost_pct_paint_200um": 2.00993157929844,
+   "lost_pct_paint_500um": 2.9927360907483,
+   "lost_pct_paint_1000um": 4.630743609831402
+  },
+  "tower": {
+   "stretch_mm": 1.2346302153564608,
+   "lost_pct_paint_0um": 0.49537412986355567,
+   "lost_pct_paint_200um": 0.7349576350607233,
+   "lost_pct_paint_500um": 1.0943328928564746,
+   "lost_pct_paint_1000um": 1.6932916558493942
+  },
+  "blade_stud": {
+   "stretch_mm": 2.0609230769230766,
+   "lost_pct_paint_0um": 0.3167175332044999,
+   "lost_pct_paint_200um": 0.46989528752815557,
+   "lost_pct_paint_500um": 0.6996619190136392,
+   "lost_pct_paint_1000um": 1.0826063048227788
+  }
+ },
+ "ring": [
+  {
+   "gap_mm": 0.0,
+   "how": "round the ring",
+   "rounds": [
+    {
+     "round": 1,
+     "least": 0.9234560675664069,
+     "at_bolt": 0,
+     "mean": 0.9586193672161291,
+     "least_in_gap": 0.9581887117254487,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    },
+    {
+     "round": 2,
+     "least": 0.995463363243008,
+     "at_bolt": 0,
+     "mean": 0.996110104365006,
+     "least_in_gap": 0.9960698247922659,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    },
+    {
+     "round": 3,
+     "least": 0.9973186204790939,
+     "at_bolt": 0,
+     "mean": 0.9974140738569713,
+     "least_in_gap": 0.997410837577445,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    }
+   ]
+  },
+  {
+   "gap_mm": 1.0,
+   "how": "round the ring",
+   "rounds": [
+    {
+     "round": 1,
+     "least": 0.9227821436047032,
+     "at_bolt": 0,
+     "mean": 0.9576592624464183,
+     "least_in_gap": 0.9256185759723509,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    },
+    {
+     "round": 2,
+     "least": 0.9949639558333659,
+     "at_bolt": 18,
+     "mean": 0.9960768833143218,
+     "least_in_gap": 0.9949639558333659,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    },
+    {
+     "round": 3,
+     "least": 0.9973173402896394,
+     "at_bolt": 0,
+     "mean": 0.9974129261684888,
+     "least_in_gap": 0.9973734778785198,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    }
+   ]
+  },
+  {
+   "gap_mm": 2.0,
+   "how": "round the ring",
+   "rounds": [
+    {
+     "round": 1,
+     "least": 0.8125771862624181,
+     "at_bolt": 20,
+     "mean": 0.9547302320806983,
+     "least_in_gap": 0.8125771862624181,
+     "bolts_below_90pct": 6,
+     "bolts_below_70pct": 0
+    },
+    {
+     "round": 2,
+     "least": 0.9911403862963653,
+     "at_bolt": 19,
+     "mean": 0.9959752029136317,
+     "least_in_gap": 0.9911403862963653,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    },
+    {
+     "round": 3,
+     "least": 0.9972443889529011,
+     "at_bolt": 18,
+     "mean": 0.9974094009898928,
+     "least_in_gap": 0.9972443889529011,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    }
+   ]
+  },
+  {
+   "gap_mm": 2.0,
+   "how": "four tools",
+   "rounds": [
+    {
+     "round": 1,
+     "least": 0.8149955949436688,
+     "at_bolt": 20,
+     "mean": 0.9546918866246648,
+     "least_in_gap": 0.8149955949436688,
+     "bolts_below_90pct": 6,
+     "bolts_below_70pct": 0
+    },
+    {
+     "round": 2,
+     "least": 0.9912303999634783,
+     "at_bolt": 19,
+     "mean": 0.9960061500779068,
+     "least_in_gap": 0.9912303999634783,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    },
+    {
+     "round": 3,
+     "least": 0.9972481017479998,
+     "at_bolt": 18,
+     "mean": 0.9974114495703131,
+     "least_in_gap": 0.9972481017479998,
+     "bolts_below_90pct": 0,
+     "bolts_below_70pct": 0
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "all drawn alike, flat flange: pull / wanted": 1.0000000000099039
+ },
+ "life": {
+  "years": {
+   "1.00": 687.099132332145,
+   "0.95": 687.099132332145,
+   "0.90": 687.099132332145,
+   "0.80": 687.0991323321444,
+   "0.70": 677.5706377741709,
+   "0.60": 282.96495899379454,
+   "0.50": 71.0697376918491
+  },
+  "loads": "sim/turbine.js with the published controller (sim/rosco.js)"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "claims": [
+  {
+   "id": "analysis.lifting.crane_a",
+   "label": "Hook capacity and height of a common jack-up class",
+   "value": "700 t at 125 m",
+   "unit": "-",
+   "kind": "published",
+   "source": "https://en.wikipedia.org/wiki/Wind_turbine_installation_vessel",
+   "note": "opened; above deck"
+  },
+  {
+   "id": "analysis.lifting.crane_b",
+   "label": "Largest jack-up crane found",
+   "value": "3200 t at 162.5 m",
+   "unit": "-",
+   "kind": "published",
+   "source": "https://www.jandenul.com",
+   "note": "opened: false; from a search result, the maker's page is blocked"
+  },
+  {
+   "id": "analysis.lifting.nacelle_lift",
+   "label": "Heaviest high lift: nacelle with generator and hub",
+   "value": 779.1,
+   "unit": "t",
+   "kind": "computed",
+   "source": "analysis/lifting/lifting.py",
+   "note": "published masses 673 + 69 t and 5 % rigging (assumed), hook 166 m over water, 140 m above a deck at 25 m (assumed). The 700 t, 125 m class cannot do it: too heavy and 16 m too low"
+  },
+  {
+   "id": "analysis.lifting.generator_lift",
+   "label": "Generator alone",
+   "value": 387.24,
+   "unit": "t",
+   "kind": "computed",
+   "source": "analysis/lifting/lifting.py",
+   "note": "light enough for the 700 t class, still 16 m too high"
+  },
+  {
+   "id": "analysis.lifting.tower_lift",
+   "label": "Tower in one piece",
+   "value": 896.175,
+   "unit": "t",
+   "kind": "computed",
+   "source": "analysis/lifting/lifting.py",
+   "note": "hook 131 m above deck"
+  },
+  {
+   "id": "analysis.lifting.blade_lift",
+   "label": "Blade with its yoke",
+   "value": 131.295,
+   "unit": "t",
+   "kind": "computed",
+   "source": "analysis/lifting/lifting.py",
+   "note": "yoke 60 t assumed; a maker's data sheet would settle it"
+  },
+  {
+   "id": "analysis.lifting.wind_flat",
+   "label": "Mean wind at which the blade hangs 3 degrees out, wind on its flat side",
+   "value": 10.1509,
+   "unit": "m/s",
+   "kind": "computed",
+   "source": "analysis/lifting/lifting.py",
+   "note": "55 % of the hours of a 10 m/s site; 3 degrees and gust factor 1.3 assumed"
+  },
+  {
+   "id": "analysis.lifting.wind_edge",
+   "label": "The same with the wind along the chord",
+   "value": 21.3161,
+   "unit": "m/s",
+   "kind": "computed",
+   "source": "analysis/lifting/lifting.py",
+   "note": "97 % of the hours; so the blade is held with its leading edge into the wind. Only drag is counted: a few degrees off and the blade makes lift, so this is an upper bound, not a permit"
+  },
+  {
+   "id": "analysis.lifting.pendulum",
+   "label": "Swing period of the blade on 40 m of rope",
+   "value": 12.6875,
+   "unit": "s",
+   "kind": "computed",
+   "source": "analysis/lifting/lifting.py",
+   "note": "close to twice the tower period of 6 s and inside long swell"
+  }
+ ],
+ "data": {
+  "items": {
+   "tower_one_piece": {
+    "mass_t": 853.5,
+    "hook_load_t": 896.175,
+    "hook_height": 156.386,
+    "above_deck": 131.386,
+    "ok": {
+     "WTIV class on Wikipedia": false,
+     "Charybdis (boom 130 m)": false,
+     "Voltaire": true
+    }
+   },
+   "tower_heaviest_half": {
+    "mass_t": 428.292,
+    "hook_load_t": 449.707,
+    "hook_height": 156.386,
+    "above_deck": 131.386,
+    "ok": {
+     "WTIV class on Wikipedia": false,
+     "Charybdis (boom 130 m)": false,
+     "Voltaire": true
+    }
+   },
+   "generator": {
+    "mass_t": 368.8,
+    "hook_load_t": 387.24,
+    "hook_height": 165.5,
+    "above_deck": 140.5,
+    "ok": {
+     "WTIV class on Wikipedia": false,
+     "Charybdis (boom 130 m)": false,
+     "Voltaire": true
+    }
+   },
+   "nacelle_with_generator": {
+    "mass_t": 673.0,
+    "hook_load_t": 706.65,
+    "hook_height": 165.5,
+    "above_deck": 140.5,
+    "ok": {
+     "WTIV class on Wikipedia": false,
+     "Charybdis (boom 130 m)": false,
+     "Voltaire": true
+    }
+   },
+   "nacelle_with_hub": {
+    "mass_t": 742.0,
+    "hook_load_t": 779.1,
+    "hook_height": 165.5,
+    "above_deck": 140.5,
+    "ok": {
+     "WTIV class on Wikipedia": false,
+     "Charybdis (boom 130 m)": false,
+     "Voltaire": true
+    }
+   },
+   "blade_level": {
+    "mass_t": 67.9,
+    "hook_load_t": 131.295,
+    "hook_height": 162.0,
+    "above_deck": 137.0,
+    "ok": {
+     "WTIV class on Wikipedia": false,
+     "Charybdis (boom 130 m)": false,
+     "Voltaire": true
+    }
+   }
+  },
+  "blade": {
+   "8": {
+    "flat_kN": 41.0387,
+    "edge_kN": 9.30653,
+    "angle_flat": 1.86439,
+    "angle_edge": 0.422938,
+    "yaw_flat_kNm": 848.028,
+    "tag_kN": 62.9208
+   },
+   "10": {
+    "flat_kN": 64.123,
+    "edge_kN": 14.5415,
+    "angle_flat": 2.91163,
+    "angle_edge": 0.660823,
+    "yaw_flat_kNm": 1325.04,
+    "tag_kN": 98.3137
+   },
+   "12": {
+    "flat_kN": 92.3371,
+    "edge_kN": 20.9397,
+    "angle_flat": 4.18888,
+    "angle_edge": 0.95154,
+    "yaw_flat_kNm": 1908.06,
+    "tag_kN": 141.572
+   },
+   "15": {
+    "flat_kN": 144.277,
+    "edge_kN": 32.7183,
+    "angle_flat": 6.52841,
+    "angle_edge": 1.48658,
+    "yaw_flat_kNm": 2981.35,
+    "tag_kN": 221.206
+   }
+  },
+  "area": [
+   476.516,
+   200.686,
+   48.1984,
+   27.5343
+  ],
+  "blade_mass": 68516.0,
+  "tower_split": 61.5661,
+  "limits": [
+   10.1509,
+   21.3161
+  ]
+ }
+}

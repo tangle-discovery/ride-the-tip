@@ -1,0 +1,266 @@
+[
+ {
+  "U": 7,
+  "stalled": 0,
+  "torque": 775.94,
+  "thrust": 1219.6,
+  "torque_measured": 800.74,
+  "thrust_measured": 1149.1,
+  "deck": {
+   "torque": 822.11,
+   "thrust": 1289.1,
+   "stalled": 0
+  },
+  "snel": {
+   "torque": 789.89,
+   "thrust": 1239.8,
+   "stalled": 0
+  },
+  "error_percent": {
+   "torque": -3.1,
+   "thrust": 6.1,
+   "torque_deck": 2.7,
+   "thrust_deck": 12.2,
+   "torque_snel": -1.4,
+   "thrust_snel": 7.9
+  },
+  "computed_gap_percent": {
+   "torque_to_deck": -5.6,
+   "thrust_to_deck": -5.4,
+   "torque_to_snel": -1.8,
+   "thrust_to_snel": -1.6
+  }
+ },
+ {
+  "U": 8,
+  "stalled": 0,
+  "torque": 979.12,
+  "thrust": 1352.3,
+  "torque_measured": null,
+  "thrust_measured": null,
+  "deck": {
+   "torque": 1108.8,
+   "thrust": 1484.5,
+   "stalled": 0
+  },
+  "snel": {
+   "torque": 1033.6,
+   "thrust": 1419.1,
+   "stalled": 0
+  },
+  "error_percent": null,
+  "computed_gap_percent": {
+   "torque_to_deck": -11.7,
+   "thrust_to_deck": -8.9,
+   "torque_to_snel": -5.3,
+   "thrust_to_snel": -4.7
+  }
+ },
+ {
+  "U": 8.25,
+  "stalled": 0,
+  "torque": 1025,
+  "thrust": 1379.8,
+  "torque_measured": null,
+  "thrust_measured": null,
+  "deck": {
+   "torque": 1176.2,
+   "thrust": 1525.1,
+   "stalled": 0
+  },
+  "snel": {
+   "torque": 1089.7,
+   "thrust": 1457.7,
+   "stalled": 0
+  },
+  "error_percent": null,
+  "computed_gap_percent": {
+   "torque_to_deck": -12.9,
+   "thrust_to_deck": -9.5,
+   "torque_to_snel": -5.9,
+   "thrust_to_snel": -5.3
+  }
+ },
+ {
+  "U": 8.5,
+  "stalled": 0,
+  "torque": 1069.8,
+  "thrust": 1406.8,
+  "torque_measured": null,
+  "thrust_measured": null,
+  "deck": {
+   "torque": 1239.5,
+   "thrust": 1561.5,
+   "stalled": 0
+  },
+  "snel": {
+   "torque": 1146.2,
+   "thrust": 1496,
+   "stalled": 0
+  },
+  "error_percent": null,
+  "computed_gap_percent": {
+   "torque_to_deck": -13.7,
+   "thrust_to_deck": -9.9,
+   "torque_to_snel": -6.7,
+   "thrust_to_snel": -6
+  }
+ },
+ {
+  "U": 8.75,
+  "stalled": 0.138,
+  "torque": 1107.2,
+  "thrust": 1428.3,
+  "torque_measured": null,
+  "thrust_measured": null,
+  "deck": {
+   "torque": 1295.5,
+   "thrust": 1590.3,
+   "stalled": 0.033987
+  },
+  "snel": {
+   "torque": 1203.1,
+   "thrust": 1533.6,
+   "stalled": 0
+  },
+  "error_percent": null,
+  "computed_gap_percent": {
+   "torque_to_deck": -14.5,
+   "thrust_to_deck": -10.2,
+   "torque_to_snel": -8,
+   "thrust_to_snel": -6.9
+  }
+ },
+ {
+  "U": 9,
+  "stalled": 0.175,
+  "torque": 1133.8,
+  "thrust": 1441.3,
+  "torque_measured": null,
+  "thrust_measured": null,
+  "deck": {
+   "torque": 1347.3,
+   "thrust": 1614.1,
+   "stalled": 0.13775
+  },
+  "snel": {
+   "torque": 1260.8,
+   "thrust": 1571.8,
+   "stalled": 0
+  },
+  "error_percent": null,
+  "computed_gap_percent": {
+   "torque_to_deck": -15.9,
+   "thrust_to_deck": -10.7,
+   "torque_to_snel": -10.1,
+   "thrust_to_snel": -8.3
+  }
+ },
+ {
+  "U": 10,
+  "stalled": 0.368,
+  "torque": 1078.2,
+  "thrust": 1447.3,
+  "torque_measured": null,
+  "thrust_measured": null,
+  "deck": {
+   "torque": 1371,
+   "thrust": 1670.3,
+   "stalled": 0.40268
+  },
+  "snel": {
+   "torque": 1426.7,
+   "thrust": 1690.2,
+   "stalled": 0.24201
+  },
+  "error_percent": null,
+  "computed_gap_percent": {
+   "torque_to_deck": -21.4,
+   "thrust_to_deck": -13.3,
+   "torque_to_snel": -24.4,
+   "thrust_to_snel": -14.4
+  }
+ },
+ {
+  "U": 11,
+  "stalled": 0.492,
+  "torque": 967.02,
+  "thrust": 1456.2,
+  "torque_measured": null,
+  "thrust_measured": null,
+  "deck": {
+   "torque": 1307.8,
+   "thrust": 1728,
+   "stalled": 0.53533
+  },
+  "snel": {
+   "torque": 1416.9,
+   "thrust": 1770.5,
+   "stalled": 0.41841
+  },
+  "error_percent": null,
+  "computed_gap_percent": {
+   "torque_to_deck": -26.1,
+   "thrust_to_deck": -15.7,
+   "torque_to_snel": -31.8,
+   "thrust_to_snel": -17.8
+  }
+ },
+ {
+  "U": 13,
+  "stalled": 0.835,
+  "torque": 552.46,
+  "thrust": 1453.6,
+  "torque_measured": null,
+  "thrust_measured": null,
+  "deck": {
+   "torque": 1239.7,
+   "thrust": 1952.5,
+   "stalled": 0.81147
+  },
+  "snel": {
+   "torque": 1237.5,
+   "thrust": 1902.3,
+   "stalled": 0.76179
+  },
+  "error_percent": null,
+  "computed_gap_percent": {
+   "torque_to_deck": -55.4,
+   "thrust_to_deck": -25.5,
+   "torque_to_snel": -55.4,
+   "thrust_to_snel": -23.6
+  }
+ },
+ {
+  "U": 15,
+  "stalled": 0.913,
+  "torque": 6.2832,
+  "thrust": 1474.3,
+  "torque_measured": 1163.8,
+  "thrust_measured": 2279,
+  "deck": {
+   "torque": 1047.1,
+   "thrust": 2237,
+   "stalled": 0.88904
+  },
+  "snel": {
+   "torque": 976.78,
+   "thrust": 2054.2,
+   "stalled": 0.83935
+  },
+  "error_percent": {
+   "torque": -99.5,
+   "thrust": -35.3,
+   "torque_deck": -10,
+   "thrust_deck": -1.8,
+   "torque_snel": -16.1,
+   "thrust_snel": -9.9
+  },
+  "computed_gap_percent": {
+   "torque_to_deck": -99.4,
+   "thrust_to_deck": -34.1,
+   "torque_to_snel": -99.4,
+   "thrust_to_snel": -28.2
+  }
+ }
+]

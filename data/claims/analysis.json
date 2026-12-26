@@ -1,0 +1,1181 @@
+[
+ {
+  "id": "analysis.bearings.front_weight",
+  "label": "Front bearing radial load from weight alone",
+  "value": 17745600.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py statics on published masses and positions",
+  "note": "published masses and stations, centre of mass of the blades from the drawn blades: hub 69.0 t at 4.36 m and blades 203.8 t at 7.13 m ahead of the front bearing, generator rotor 130.3 t behind it, bearings 1.2 m apart"
+ },
+ {
+  "id": "analysis.bearings.rear_weight",
+  "label": "Rear bearing radial load from weight alone, pulling down",
+  "value": 13659600.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py statics on published masses and positions",
+  "note": "same inputs"
+ },
+ {
+  "id": "analysis.bearings.front_max",
+  "label": "Front bearing highest radial load in all runs",
+  "value": 57285500.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "Earlier loads: 5.34e+07 (first controller), 5.29e+07 (published controller, narrow repeating wind, no blade twist). Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+ },
+ {
+  "id": "analysis.bearings.rear_max",
+  "label": "Rear bearing highest radial load in all runs",
+  "value": 53215900.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "Earlier loads: 5.05e+07 (first controller), 4.99e+07 (published controller, narrow repeating wind, no blade twist). Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+ },
+ {
+  "id": "analysis.bearings.needed_front",
+  "label": "Dynamic rating a front bearing needs for 25 years at the published spacing",
+  "value": 66427100.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "Earlier loads: 6.18e+07 (first controller), 6.19e+07 (published controller, narrow repeating wind, no blade twist). loads x speed only; 3.6 times the catalogue figure below. 988 mm of roller in our ring space"
+ },
+ {
+  "id": "analysis.bearings.needed_rear",
+  "label": "Dynamic rating a rear bearing needs for 25 years at the published spacing",
+  "value": 77474500.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "Earlier loads: 6.95e+07 (first controller), 6.97e+07 (published controller, narrow repeating wind, no blade twist). 4.1 times the catalogue figure; 1215 mm of roller over two rows. Both sets together need 2.20 m of roller in a 1.2 m spacing: they do not fit"
+ },
+ {
+  "id": "analysis.bearings.catalogue",
+  "label": "Largest-bore spherical roller bearing we found listed: 248/1800, bore 1.8 m",
+  "value": 18700000.0,
+  "unit": "N",
+  "kind": "published",
+  "source": "https://medias.schaeffler.com/medias/en!hp.ec.br.pr/248*248/1800-B-MB",
+  "note": "opened: false. Read from a search result; the page refuses us. No listed bearing found at the published 2.2 m bore, so one would be made to order"
+ },
+ {
+  "id": "analysis.bearings.C_front",
+  "label": "Rating of the front roller set we drew",
+  "value": 39117700.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. ISO 281 formula; one row of 49 rollers 135 x 500 mm"
+ },
+ {
+  "id": "analysis.bearings.C_rear",
+  "label": "Rating of the rear roller set we drew",
+  "value": 34542300.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. two rows of 49 rollers 135 x 215 mm, 6.88 degrees"
+ },
+ {
+  "id": "analysis.bearings.L10_pair",
+  "label": "Basic life of our two roller sets together",
+  "value": 1.29445,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "Earlier loads: 1.77 (first controller), 1.75 (published controller, narrow repeating wind, no blade twist). Those hung the blades at the place of the hub, 4.36 m ahead of the front bearing instead of 7.13, and took 10 degrees for the contact angle instead of the 6.9 drawn, so they cannot be compared with this figure one to one. The number to quote: the pair fails when either one does, so it lasts shorter than each alone. belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. One wind seed at a time: 1.21 to 1.34. Weight alone, no wind: 4 front, 7 rear"
+ },
+ {
+  "id": "analysis.bearings.L10_front",
+  "label": "Basic life of the front roller set we drew",
+  "value": 4.27924,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "Earlier loads: 5.44 (first controller), 5.41 (published controller, narrow repeating wind, no blade twist). belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+ },
+ {
+  "id": "analysis.bearings.L10_rear",
+  "label": "Basic life of the rear roller set we drew",
+  "value": 1.69271,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "Earlier loads: 2.37 (first controller), 2.35 (published controller, narrow repeating wind, no blade twist). belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+ },
+ {
+  "id": "analysis.bearings.fa_fr",
+  "label": "Rear bearing mean axial over mean radial load",
+  "value": 0.128766,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "limit e = 0.18 for a contact angle of 6.9 degrees; above it one roller row unloads"
+ },
+ {
+  "id": "analysis.bearings.fa_fr_time",
+  "label": "Operating time with axial/radial above e",
+  "value": 29.5775,
+  "unit": "%",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+ },
+ {
+  "id": "analysis.bearings.hertz_front",
+  "label": "Contact pressure, our front set, life-equivalent load",
+  "value": 1307200000.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "most loaded roller 1485 kN, hand 4.08 F/Z 1484 kN"
+ },
+ {
+  "id": "analysis.bearings.hertz_rear",
+  "label": "Contact pressure, our rear set, mean load",
+  "value": 1470630000.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": ""
+ },
+ {
+  "id": "analysis.bearings.hertz_front_max",
+  "label": "Contact pressure, our front set, highest load",
+  "value": 2343920000.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/bearings/bearings.py",
+  "note": "ISO 76 static limit for rollers is 4 GPa"
+ },
+ {
+  "id": "analysis.bearings.hertz_front_fe",
+  "label": "Contact pressure, front bearing, CalculiX contact model",
+  "value": 1258160000.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/bearings/contact_fe.py",
+  "note": "Hertz 1.252 GPa; coarser mesh 1.257 GPa"
+ },
+ {
+  "id": "analysis.bearings.creep_drawn",
+  "label": "Main bearing outer ring walk per turn at our tightest drawn fit (0.45 mm), rotor weight alone",
+  "value": 1.0224,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/bearings/creep.py",
+  "note": "1.4 at the loosest, 0.24 mm; finer mesh 1.02; friction 0.15 assumed; no keys in the model"
+ },
+ {
+  "id": "analysis.bearings.creep_hand",
+  "label": "The same at the tightness a frictionless hand estimate asks for (0.85 mm)",
+  "value": 0.675903,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/bearings/creep.py",
+  "note": "finer mesh 0.67. The hand estimate leaves out that the ring lifts off the far side"
+ },
+ {
+  "id": "analysis.bearings.creep_stop",
+  "label": "Tightness on the diameter that brings the walk under 0.1 mm a turn, rotor weight alone",
+  "value": 1.61486,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/bearings/creep.py",
+  "note": "2.3 at friction 0.10, 1.3 at 0.20. A trace of up to 0.02 mm a turn stays at any tightness tried (to 4 mm), so the ring needs a key or a clamp as well"
+ },
+ {
+  "id": "analysis.bearings.creep_stop_wind",
+  "label": "The same under the mean load in wind",
+  "value": 2.05938,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/bearings/creep.py",
+  "note": "plane ring, smooth roller pressure, no heat; single gusts not run"
+ },
+ {
+  "id": "analysis.bearings.creep_stop_new",
+  "label": "The same for the thicker shaft (3.2 m outside) in mean wind",
+  "value": 1.26188,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/bearings/creep.py",
+  "note": "0.9 under weight alone. At the 1.5 mm we now draw the ring still walks 0.06 mm a turn, so it is clamped as well"
+ },
+ {
+  "id": "analysis.bearings.creep_hold",
+  "label": "Moment that stops the ring from walking in the thicker shaft, 1.5 mm tight, mean load in wind",
+  "value": 816120.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/bearings/creep.py",
+  "note": "reached after three turns and steady from there. The clamp we draw holds 5.9 MN m by hand (17.8 MN, friction 0.12 assumed); a single strong gust was not run"
+ },
+ {
+  "id": "analysis.bearings.pitch_ball",
+  "label": "Pitch bearing: load on the worst ball at 1.35 x the extreme blade moment",
+  "value": 530431.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/bearings/pitch.py",
+  "note": "hand: 4.37 M / (D Z sin 45), rigid rings, even sharing between rows; dlc13_U12.csv.gz"
+ },
+ {
+  "id": "analysis.bearings.pitch_pressure",
+  "label": "Pitch bearing: contact pressure under that ball",
+  "value": 3823090000.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/bearings/pitch.py",
+  "note": "ISO 76 static limit for ball bearings is 4.2 GPa. Margin in load 1.33; real rings bend and overload a few balls, so this is thin. Groove radius 0.53 of the ball assumed"
+ },
+ {
+  "id": "analysis.blade.freq_flap_published",
+  "label": "Blade first flap frequency, reference FAQ",
+  "value": 0.508286,
+  "unit": "Hz",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/wiki/Frequently-Asked-Questions-(FAQ) \"What are the values of structural damping?\"",
+  "note": ""
+ },
+ {
+  "id": "analysis.blade.freq_flap_own",
+  "label": "Blade first flap frequency, own layup integration + own beam FE",
+  "value": 0.512,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/blade/beam_modes.py",
+  "note": "published 0.508 Hz; gap +0.7 %"
+ },
+ {
+  "id": "analysis.blade.freq_edge_published",
+  "label": "Blade first edge frequency, reference FAQ",
+  "value": 0.694685,
+  "unit": "Hz",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/wiki/Frequently-Asked-Questions-(FAQ) \"What are the values of structural damping?\"",
+  "note": ""
+ },
+ {
+  "id": "analysis.blade.freq_edge_own",
+  "label": "Blade first edge frequency, own layup integration + own beam FE",
+  "value": 0.6989,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/blade/beam_modes.py",
+  "note": "published 0.695 Hz; gap +0.6 %"
+ },
+ {
+  "id": "analysis.blade.freq_torsion_published",
+  "label": "Blade first torsion frequency, reference FAQ",
+  "value": 4.08471,
+  "unit": "Hz",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/wiki/Frequently-Asked-Questions-(FAQ) \"What are the values of structural damping?\"",
+  "note": ""
+ },
+ {
+  "id": "analysis.blade.freq_torsion_own",
+  "label": "Blade first torsion frequency, own layup integration + own beam FE",
+  "value": 3.9405,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/blade/beam_modes.py",
+  "note": "published 4.085 Hz; gap -3.5 %"
+ },
+ {
+  "id": "analysis.blade.freq_flap_rated",
+  "label": "Blade first flap frequency at 7.56 rpm",
+  "value": 0.5366,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/blade/beam_modes.py",
+  "note": "centrifugal stiffening from 0.512 Hz at standstill; no gyroscopic coupling"
+ },
+ {
+  "id": "analysis.blade.freq_edge_rated",
+  "label": "Blade first edge frequency at 7.56 rpm",
+  "value": 0.7049,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/blade/beam_modes.py",
+  "note": "centrifugal stiffening from 0.699 Hz at standstill; no gyroscopic coupling"
+ },
+ {
+  "id": "analysis.blade.mass_published",
+  "label": "Blade mass, ElastoDyn deck / tabular file",
+  "value": 67921,
+  "unit": "kg",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT (commit 28ae083f) Documentation/IEA-15-240-RWT_tabular.xlsx Overview",
+  "note": ""
+ },
+ {
+  "id": "analysis.blade.mass_own",
+  "label": "Blade mass integrated from the published layup",
+  "value": 66722.0,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "analysis/blade/section.py + WT_Ontology/IEA-15-240-RWT.yaml",
+  "note": "no adhesive, root studs, paint beyond gelcoat, or lightning system: a real blade is heavier"
+ },
+ {
+  "id": "analysis.blade.freq_flap_shell",
+  "label": "Blade first flap frequency, CalculiX shell model of the layup",
+  "value": 0.5115,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/blade/shell_modes.py",
+  "note": "published 0.508 Hz; gap +0.6 %"
+ },
+ {
+  "id": "analysis.blade.freq_edge_shell",
+  "label": "Blade first edge frequency, CalculiX shell model of the layup",
+  "value": 0.6909,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/blade/shell_modes.py",
+  "note": "published 0.695 Hz; gap -0.5 %"
+ },
+ {
+  "id": "analysis.blade.freq_torsion_shell",
+  "label": "Blade first torsion frequency, CalculiX shell model of the layup",
+  "value": 3.9051,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/blade/shell_modes.py",
+  "note": "published 4.085 Hz; gap -4.4 %"
+ },
+ {
+  "id": "analysis.erosion.pressure",
+  "label": "Pressure under a rain drop hitting the tip at 95 m/s",
+  "value": 79960800.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/erosion/erosion.py",
+  "note": "water hammer against a polyurethane coat; 140 MPa against a rigid wall. Coat density and sound speed assumed"
+ },
+ {
+  "id": "analysis.erosion.field",
+  "label": "Years before a US onshore turbine needs its leading edges repaired",
+  "value": "10 to 15",
+  "unit": "years",
+  "kind": "published",
+  "source": "https://www.osti.gov/servlets/purl/1822650 slide 4",
+  "note": "opened; an assumption of that study, not a survey"
+ },
+ {
+  "id": "analysis.erosion.life",
+  "label": "Years until the tip coating starts to fail at our tip speed",
+  "value": 3.20992,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/erosion/erosion.py",
+  "note": "4.8 from the 15-year field figure; 4.4 to 3.4 if the fleet tip speed is 84 or 76 instead of 80 m/s (assumed; the slide shows it only as a plot). Hand (80/95)^6.7 gives 3.2. Same coat and same rain assumed; a modern shield lasts longer"
+ },
+ {
+  "id": "analysis.erosion.strength_25",
+  "label": "Coating strength needed for 25 years over what the field figure implies",
+  "value": 1.43349,
+  "unit": "x",
+  "kind": "computed",
+  "source": "analysis/erosion/erosion.py",
+  "note": "strength enters to the power 5.7, so a small gain in strength is a large gain in life"
+ },
+ {
+  "id": "analysis.erosion.reach",
+  "label": "Radius inside which the coat outlasts 25 years",
+  "value": 0.744242,
+  "unit": "r/R",
+  "kind": "computed",
+  "source": "analysis/erosion/erosion.py",
+  "note": "erosion is a problem of the outer third"
+ },
+ {
+  "id": "analysis.erosion.rain_mode",
+  "label": "Life gained by slowing the tip to 70 m/s in rain above 2 mm/h",
+  "value": 1.35184,
+  "unit": "x",
+  "kind": "computed",
+  "source": "analysis/erosion/erosion.py",
+  "note": "costs 0.23 % of the energy; rain statistics assumed (rain 8 % of the time, 772 mm a year), a site record would settle it. Only 1.07 x if limited to rain above 5 mm/h: in this model steady light rain does most of the damage. Tests that show big drops hurting more than the model says would raise the gain"
+ },
+ {
+  "id": "analysis.erosion.aep_published",
+  "label": "Energy lost with category 4 edges at 10 m/s mean wind",
+  "value": 1.6,
+  "unit": "%",
+  "kind": "published",
+  "source": "https://www.osti.gov/servlets/purl/1822650 slide 9",
+  "note": "1.9 at 8.5 m/s; category 3: 0.8 and 1.1; simulated for a small research turbine, not measured"
+ },
+ {
+  "id": "analysis.erosion.aep",
+  "label": "The same for this turbine, strip estimate",
+  "value": 1.41999,
+  "unit": "%",
+  "kind": "computed",
+  "source": "analysis/erosion/erosion.py",
+  "note": "1.9 at 8.5 m/s; category 3: 0.7 and 0.9. Added drag 0.012 and lift loss 10 % on the outer 30 % assumed; 1.1 GWh a year"
+ },
+ {
+  "id": "analysis.generator.power_factor",
+  "label": "Terminal power factor with all current on the torque axis",
+  "value": 0.601466,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": "reference assumes 0.85. The 447 mm deep slot leaks: a passive rectifier could not run this machine, the converter must supply the reactive current"
+ },
+ {
+  "id": "analysis.generator.efficiency",
+  "label": "Generator efficiency at rated load, copper filling the CAD slot",
+  "value": 0.96008,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": "published 0.957 (constant in the ontology, may include the converter); iron and magnet loss coefficients are the reference optimiser's"
+ },
+ {
+  "id": "analysis.generator.efficiency_published",
+  "label": "Generator efficiency in the ontology",
+  "value": 0.957,
+  "unit": "-",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT (commit 28ae083f) WT_Ontology drivetrain.generator.rpm_efficiency",
+  "note": ""
+ },
+ {
+  "id": "analysis.generator.copper_loss",
+  "label": "Copper loss at rated load",
+  "value": 168911.0,
+  "unit": "W",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": "1.19 MW if only the copper of the optimiser (6 A/mm2) were in the slot"
+ },
+ {
+  "id": "analysis.generator.iron_loss",
+  "label": "Iron loss at rated load",
+  "value": 341815.0,
+  "unit": "W",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": ""
+ },
+ {
+  "id": "analysis.generator.short_circuit",
+  "label": "Steady short-circuit current over rated current",
+  "value": 0.658967,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": "low because the machine reactance is high"
+ },
+ {
+  "id": "analysis.generator.demag_sc",
+  "label": "Magnet flux density exceeded in 98 % of the magnet, first short-circuit peak at 80 C",
+  "value": 0.718839,
+  "unit": "T",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": "demagnetisation knee -0.09 T for an assumed 45SH-class grade (Hcj 1592 kA/m at 20 C); the reference names no grade"
+ },
+ {
+  "id": "analysis.generator.cogging",
+  "label": "Cogging torque, peak to peak, perfect geometry",
+  "value": 2.56212,
+  "unit": "% rated",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": "1200 pulses a turn; real cogging comes from tolerances and is larger"
+ },
+ {
+  "id": "analysis.generator.pull_mean",
+  "label": "Mean radial magnetic traction in the gap",
+  "value": 275437.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": "19 MN total, balanced only while the gap is even"
+ },
+ {
+  "id": "analysis.generator.neg_stiffness",
+  "label": "Negative magnetic stiffness for a sideways rotor",
+  "value": 420089000.0,
+  "unit": "N/m",
+  "kind": "computed",
+  "source": "analysis/generator/machine.py",
+  "note": "hand B^2/(mu0 g) gives 301 MN/m; uses magnets and gap as the reluctance path"
+ },
+ {
+  "id": "analysis.generator.torque_target",
+  "label": "Torque the generator must hold at 7.56 rpm (15 MW / 0.957 / speed)",
+  "value": 19798300.0,
+  "unit": "N m",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT (commit 28ae083f) assembly.rated_power, drivetrain.generator.rpm_efficiency",
+  "note": ""
+ },
+ {
+  "id": "analysis.generator.B1_open",
+  "label": "Air-gap flux density, fundamental, no load",
+  "value": 1.17414,
+  "unit": "T",
+  "kind": "computed",
+  "source": "analysis/generator/magnetics.py",
+  "note": "hand 1.299 T with Carter factor 1.008; finer mesh 1.174"
+ },
+ {
+  "id": "analysis.generator.NI_rated",
+  "label": "Peak ampere-turns per coil at rated torque",
+  "value": 9785.28,
+  "unit": "A",
+  "kind": "computed",
+  "source": "analysis/generator/magnetics.py",
+  "note": "hand 6184 A; 0.65 slot fill assumed by the reference"
+ },
+ {
+  "id": "analysis.generator.J_rated",
+  "label": "Copper current density at rated torque",
+  "value": 0.866164,
+  "unit": "A/mm2 rms",
+  "kind": "computed",
+  "source": "analysis/generator/magnetics.py",
+  "note": "reference design window 3 to 6 A/mm2"
+ },
+ {
+  "id": "analysis.generator.B_tooth",
+  "label": "Highest tooth flux density at rated load",
+  "value": 1.64421,
+  "unit": "T",
+  "kind": "computed",
+  "source": "analysis/generator/magnetics.py",
+  "note": ""
+ },
+ {
+  "id": "analysis.generator.shear_stress",
+  "label": "Air-gap shear stress at rated torque",
+  "value": 56417.5,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/generator/magnetics.py",
+  "note": "reference optimiser starts from 60 kPa"
+ },
+ {
+  "id": "analysis.generator.pf_hand",
+  "label": "Power factor by hand, current on the torque axis",
+  "value": 0.536842,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/generator/power_factor.py",
+  "note": "slot leakage 2.40 mH per turn squared of 2.85; field code without saturation 2.48. Hand ignores saturation"
+ },
+ {
+  "id": "analysis.generator.pf_code2",
+  "label": "Power factor, second field code, current on the torque axis",
+  "value": 0.602822,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/generator/power_factor.py",
+  "note": "NGSolve 0.598; torque 19.72 against 19.79 MN m; no-load linkage 17.68 against 17.72 Wb"
+ },
+ {
+  "id": "analysis.generator.pf_best",
+  "label": "Best power factor at rated torque with the current advanced",
+  "value": 0.672441,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/generator/power_factor.py",
+  "note": "15 degrees of advance, -2.8 % current, copper loss x 0.94; the reference design tool assumes 0.85"
+ },
+ {
+  "id": "analysis.generator.converter_mva",
+  "label": "Apparent power the converter must carry at rated torque, best angle",
+  "value": 23.1129,
+  "unit": "MVA",
+  "kind": "computed",
+  "source": "analysis/generator/power_factor.py",
+  "note": "25.3 with the current on the torque axis; 17.6 MVA would do at power factor 0.85 for 15 MW"
+ },
+ {
+  "id": "analysis.generator.pull_gradient",
+  "label": "Growth of magnetic pull with gap closure",
+  "value": 12159800.0,
+  "unit": "N/m3",
+  "kind": "computed",
+  "source": "analysis/generator/pull.py",
+  "note": "travelling-wave formula 2 p k coth(k h) gives 1.24e+07; the one-dimensional B^2/(mu0 g) gives 8.71e+06, 28 % low because leakage between neighbouring poles changes too"
+ },
+ {
+  "id": "analysis.generator.drum_ratio",
+  "label": "Magnetic over structural stiffness of the rotor drum, worst pattern",
+  "value": 2.79336,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/generator/pull.py",
+  "note": "pattern n = 2; 1 means the drum snaps onto the stator; finer mesh changes the n=2 stiffness by -0.2 %; stator, bearings and shaft held rigid"
+ },
+ {
+  "id": "analysis.generator.drum_open_ring",
+  "label": "Same ratio for the rim without its end disc, oval pattern, hand formula",
+  "value": 25.5279,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/generator/pull.py",
+  "note": "above 1: the magnetised rim cannot stand round the stator without the disc or a brace"
+ },
+ {
+  "id": "analysis.generator.drum_published",
+  "label": "Drawn as published, with one disc at one end, this rotor drum is softer than the pull of its own magnets: 2.1 to 2.8 times too soft to stay round and square, in two codes",
+  "value": 2.79303,
+  "unit": "x",
+  "kind": "computed",
+  "source": "analysis/generator/stiff_drum.py",
+  "note": "oval; tipping 2.25 (solids, NGSolve). CalculiX shells: 2.79 and 2.13. The design tool's open source checks that the drum does not swell. It works out the force on an off-centre rotor and then multiplies its effect by zero. We could not read the design report, which may describe a stiffener. Tool read: WISDEM commit 552bb4a, newer than the version the design was made with; the same lines stand in release 3.0.0"
+ },
+ {
+  "id": "analysis.generator.drum_today",
+  "label": "The same ratio for the first drum we drew ourselves",
+  "value": 1.87808,
+  "unit": "x",
+  "kind": "computed",
+  "source": "analysis/generator/stiff_drum.py",
+  "note": "tipping; oval 1.07; 129 t of steel"
+ },
+ {
+  "id": "analysis.generator.drum_new",
+  "label": "The same ratio for our stiffened drum: boxed disc, thicker brake ring, flange on the open edge",
+  "value": 0.372538,
+  "unit": "x",
+  "kind": "computed",
+  "source": "analysis/generator/stiff_drum.py",
+  "note": "oval; tipping 0.25; finer mesh 0.37. Below 1 the drum holds. Solids (NGSolve) 0.33 and 0.27"
+ },
+ {
+  "id": "analysis.generator.drum_new_steel",
+  "label": "Steel the stiffening adds",
+  "value": 14.307,
+  "unit": "t",
+  "kind": "computed",
+  "source": "analysis/generator/stiff_drum.py",
+  "note": "143 t against 129 t, magnets not counted in either"
+ },
+ {
+  "id": "analysis.generator.winding_T",
+  "label": "Hottest winding point with 50 W/m2K of air cooling, 40 C air",
+  "value": 188.688,
+  "unit": "C",
+  "kind": "computed",
+  "source": "analysis/generator/thermal.py",
+  "note": "hand 183; 254 at 30 and 131 at 120 W/m2K; finer mesh 188.7. Class F insulation allows 155 C. The cooling is not in the reference: film coefficient assumed"
+ },
+ {
+  "id": "analysis.generator.film_needed",
+  "label": "Air-side film coefficient that keeps the winding at 130 C",
+  "value": 125.325,
+  "unit": "W/m2K",
+  "kind": "computed",
+  "source": "analysis/generator/thermal.py",
+  "note": "still air gives about 5 to 10, so fans or ducts are not optional"
+ },
+ {
+  "id": "analysis.generator.winding_T_small",
+  "label": "The same winding if the slot held only the copper of the published optimiser",
+  "value": 506.603,
+  "unit": "C",
+  "kind": "computed",
+  "source": "analysis/generator/thermal.py",
+  "note": "1.19 MW of copper loss at 6 A/mm2, spread over the same slot; so more copper in the slot means less heat. It does not show that this machine stays cool: crowding of the current in the slot and the coolers as drawn are not in this sum, and with them the machine as drawn overheats (crew/checks/heat_road.py, slot_eddy.py)"
+ },
+ {
+  "id": "analysis.generator.wedge_field",
+  "label": "Air-gap field with our open slots and magnetic wedges, fundamental",
+  "value": 1.15212,
+  "unit": "T",
+  "kind": "computed",
+  "source": "analysis/generator/wedges.py",
+  "note": "-1.9 % against the published tooth tips; -4.8 % with plain glass wedges. Wedge permeability 3 assumed; a maker's sheet would settle it"
+ },
+ {
+  "id": "analysis.generator.wedge_torque",
+  "label": "Torque at the same current with these wedges",
+  "value": 19063100.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/generator/wedges.py",
+  "note": "-3.2 % against the published tooth tips; -6.6 % at permeability 6, -1.2 % with plain glass wedges. By proportion: 3 % more current and 7 % more copper heat for the same torque. One code"
+ },
+ {
+  "id": "analysis.generator.wedge_cogging",
+  "label": "Cogging torque with these wedges, peak to peak",
+  "value": 183449.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/generator/wedges.py",
+  "note": "0.53 MN m with the published tooth tips, 0.27 with plain glass wedges. Coarse mesh, four rotor positions in one period: good for the order, not for the digits"
+ },
+ {
+  "id": "analysis.lifting.crane_a",
+  "label": "Hook capacity and height of a common jack-up class",
+  "value": "700 t at 125 m",
+  "unit": "-",
+  "kind": "published",
+  "source": "https://en.wikipedia.org/wiki/Wind_turbine_installation_vessel",
+  "note": "opened; above deck"
+ },
+ {
+  "id": "analysis.lifting.crane_b",
+  "label": "Largest jack-up crane found",
+  "value": "3200 t at 162.5 m",
+  "unit": "-",
+  "kind": "published",
+  "source": "https://www.jandenul.com",
+  "note": "opened: false; from a search result, the maker's page is blocked"
+ },
+ {
+  "id": "analysis.lifting.nacelle_lift",
+  "label": "Heaviest high lift: nacelle with generator and hub",
+  "value": 779.1,
+  "unit": "t",
+  "kind": "computed",
+  "source": "analysis/lifting/lifting.py",
+  "note": "published masses 673 + 69 t and 5 % rigging (assumed), hook 166 m over water, 140 m above a deck at 25 m (assumed). The 700 t, 125 m class cannot do it: too heavy and 16 m too low"
+ },
+ {
+  "id": "analysis.lifting.generator_lift",
+  "label": "Generator alone",
+  "value": 387.24,
+  "unit": "t",
+  "kind": "computed",
+  "source": "analysis/lifting/lifting.py",
+  "note": "light enough for the 700 t class, still 16 m too high"
+ },
+ {
+  "id": "analysis.lifting.tower_lift",
+  "label": "Tower in one piece",
+  "value": 896.175,
+  "unit": "t",
+  "kind": "computed",
+  "source": "analysis/lifting/lifting.py",
+  "note": "hook 131 m above deck"
+ },
+ {
+  "id": "analysis.lifting.blade_lift",
+  "label": "Blade with its yoke",
+  "value": 131.295,
+  "unit": "t",
+  "kind": "computed",
+  "source": "analysis/lifting/lifting.py",
+  "note": "yoke 60 t assumed; a maker's data sheet would settle it"
+ },
+ {
+  "id": "analysis.lifting.wind_flat",
+  "label": "Mean wind at which the blade hangs 3 degrees out, wind on its flat side",
+  "value": 10.1509,
+  "unit": "m/s",
+  "kind": "computed",
+  "source": "analysis/lifting/lifting.py",
+  "note": "55 % of the hours of a 10 m/s site; 3 degrees and gust factor 1.3 assumed"
+ },
+ {
+  "id": "analysis.lifting.wind_edge",
+  "label": "The same with the wind along the chord",
+  "value": 21.3161,
+  "unit": "m/s",
+  "kind": "computed",
+  "source": "analysis/lifting/lifting.py",
+  "note": "97 % of the hours; so the blade is held with its leading edge into the wind. Only drag is counted: a few degrees off and the blade makes lift, so this is an upper bound, not a permit"
+ },
+ {
+  "id": "analysis.lifting.pendulum",
+  "label": "Swing period of the blade on 40 m of rope",
+  "value": 12.6875,
+  "unit": "s",
+  "kind": "computed",
+  "source": "analysis/lifting/lifting.py",
+  "note": "close to twice the tower period of 6 s and inside long swell"
+ },
+ {
+  "id": "analysis.root_joint.extreme_moment",
+  "label": "Highest blade root moment in the runs, before load factor",
+  "value": 89923000.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "Earlier loads: 9.7e+07 (first controller), 9.34e+07 (published controller, narrow repeating wind, no blade twist). in dlc13_U12.csv.gz"
+ },
+ {
+  "id": "analysis.root_joint.stud_life_v1",
+  "label": "Stud life of our first joint (168 x M42), EN 1993-1-9 category 50",
+  "value": 2.21076,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "Earlier loads: 1.53 (first controller), 1.52 (published controller, narrow repeating wind, no blade twist). Load series: sim/turbine.js with the published controller (sim/rosco.js). One wind seed at a time: 2.14 to 2.28. Curve constants from memory. Rejected"
+ },
+ {
+  "id": "analysis.root_joint.stud_life_v1_vdi",
+  "label": "The same stud and load on VDI 2230",
+  "value": 32.3246,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "Earlier loads: 19.9 (first controller), 19.7 (published controller, narrow repeating wind, no blade twist). One wind seed at a time: 30.9 to 34. Curve constants from memory. The rule books differ by 1.8 in stress, which is tenfold in life"
+ },
+ {
+  "id": "analysis.root_joint.stud_life",
+  "label": "Stud life of the final joint (200 x M42, 36 mm waist, 250 mm sleeve), category 50",
+  "value": 138.719,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "Earlier loads: 84.8 (first controller), 84.2 (published controller, narrow repeating wind, no blade twist). Load series: sim/turbine.js with the published controller (sim/rosco.js). One wind seed at a time: 133 to 146. Curve constants from memory. 2.37e+03 if the ring takes the load at its ball rows"
+ },
+ {
+  "id": "analysis.root_joint.stud_margin",
+  "label": "Extra stress the final studs stand before life falls to 25 years",
+  "value": 1.40919,
+  "unit": "x",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "Earlier loads: 1.28 (first controller), 1.28 (published controller, narrow repeating wind, no blade twist). 2.49 held at the ball rows; covers uneven sharing and bending, which are not modelled"
+ },
+ {
+  "id": "analysis.root_joint.stud_ext",
+  "label": "Outside load on the worst stud at 1.35 x the extreme moment",
+  "value": 476063.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "preload 670 kN"
+ },
+ {
+  "id": "analysis.root_joint.stud_clamp",
+  "label": "Clamp force left under that stud",
+  "value": 227760.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "Earlier loads: 1.93e+05 (first controller), 2.11e+05 (published controller, narrow repeating wind, no blade twist). 161 kN after losing 10 % preload; at zero the joint opens"
+ },
+ {
+  "id": "analysis.root_joint.stud_util",
+  "label": "Waist stress at that load over yield",
+  "value": 0.735701,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "axial only"
+ },
+ {
+  "id": "analysis.root_joint.stud_open_life",
+  "label": "Stud life once preload is lost",
+  "value": 3.63565,
+  "unit": "days",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "why the preload is checked and the studs retightened"
+ },
+ {
+  "id": "analysis.root_joint.del_flap_m10",
+  "label": "Root flap damage-equivalent range, 25 years at 1e7 cycles, slope 10",
+  "value": 48880100.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "Earlier loads: 4.97e+07 (first controller), 4.96e+07 (published controller, narrow repeating wind, no blade twist). "
+ },
+ {
+  "id": "analysis.root_joint.del_edge_m10",
+  "label": "Root edge damage-equivalent range, 25 years at 1e7 cycles, slope 10",
+  "value": 53881500.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/root_joint/fatigue.py",
+  "note": "Earlier loads: 5.84e+07 (first controller), 5.84e+07 (published controller, narrow repeating wind, no blade twist). Mostly the blade's own weight, once a turn"
+ },
+ {
+  "id": "analysis.root_joint.glue_tip_old",
+  "label": "Shear in the glue at the deep tip of our first root insert, design load",
+  "value": 60153900.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/root_joint/insert_tip.py",
+  "note": "at 476 kN of pull. A second model, written separately, gives the same (frontier/joints_insert.py). It would crack there. Linear sum: mean over 5 mm, the very corner has no finite answer. Such glues bear some 20 to 30 MPa (from memory)"
+ },
+ {
+  "id": "analysis.root_joint.glue_tip",
+  "label": "The same with a hollow, thinning tail and thicker, softer glue at its end",
+  "value": 16708500.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/root_joint/insert_tip.py",
+  "note": "finer mesh 17 MPa; 29 without the soft glue. Pulled apart by 14 MPa at the same place. KNOWN WEAKNESS: whether a crack that starts there stops was not computed. Linear sum: mean over 5 mm, the very corner has no finite answer. Such glues bear some 20 to 30 MPa (from memory)"
+ },
+ {
+  "id": "analysis.root_joint.glue_tip_swing",
+  "label": "Swing of that shear in daily work, 25 years as 10 million equal swings",
+  "value": 6727660.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/root_joint/insert_tip.py",
+  "note": "flapwise bending, slope 10; no fatigue data for the glue in hand, a pull test of one insert would settle it"
+ },
+ {
+  "id": "analysis.root_joint.share_v1",
+  "label": "Share of an outside load felt by the stud, first joint",
+  "value": 0.144486,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/root_joint/joint_fe.py",
+  "note": "0.108 with the ring held at its two ball rows instead of its hub face"
+ },
+ {
+  "id": "analysis.root_joint.share_v2",
+  "label": "Share of an outside load felt by the stud, final joint",
+  "value": 0.0715465,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/root_joint/joint_fe.py",
+  "note": "0.041 held at the ball rows; finer mesh 0.0720; springs-in-series hand value 0.217 assumes the load enters at the very ends of the clamped stack, FE shows most enters beside the joint face"
+ },
+ {
+  "id": "analysis.root_joint.preload",
+  "label": "Stud preload, final joint, 70 % of yield in the 36 mm waist",
+  "value": 669762.0,
+  "unit": "N",
+  "kind": "computed",
+  "source": "analysis/root_joint/joint_fe.py",
+  "note": "200 x M42 grade 10.9"
+ },
+ {
+  "id": "analysis.root_joint.laminate_bearing",
+  "label": "Laminate pressure at the root face under preload",
+  "value": 38650800.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/root_joint/joint_fe.py",
+  "note": "published compressive strength of the triax is 449 MPa along the blade"
+ },
+ {
+  "id": "analysis.root_joint.bond_peak",
+  "label": "Bond shear beside the insert, peak in the FE",
+  "value": 16261400.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/root_joint/joint_fe.py",
+  "note": "from preload, linear bond, no plasticity"
+ },
+ {
+  "id": "analysis.root_joint.joint",
+  "label": "Blade root joint",
+  "value": "200 x M42 10.9",
+  "unit": "-",
+  "kind": "assumed",
+  "source": "analysis/root_joint/joint_fe.py V2",
+  "note": "our design, the reference gives none; a root element test would settle it"
+ },
+ {
+  "id": "analysis.shaft.shoulder",
+  "label": "Fatigue life of the inside corner (R6) beside the front bearing, as we first drew it",
+  "value": 0.450203,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/shaft/fatigue.py",
+  "note": "One wind seed at a time: 0.4 to 0.47. On the kindest of four curves. Years by curve: forging curve 0.45, DNV B1 with factor 3 0.016, Eurocode 160 0.044, Eurocode 125 0.021. Local stress 4.6 times the plain bending figure (finer mesh 4.5, 8.4 if the bearing ring lends no stiffness). All fatigue constants from memory. "
+ },
+ {
+  "id": "analysis.shaft.wall",
+  "label": "Fatigue life of the published plain wall, 3.0 m outside and 100 mm thick, under the front bearing",
+  "value": 103.616,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/shaft/fatigue.py",
+  "note": "One wind seed at a time: 84 to 1.2e+02. Forging curve. By curve: forging curve 1e+02, DNV B1 with factor 3 0.38, Eurocode 160 0.45, Eurocode 125 0.21. The bearing bends the thin wall locally to 2.2 times the hand figure M/Z; M/Z alone gives forging curve 4.6e+04, DNV B1 with factor 3 8.5, Eurocode 160 5.6, Eurocode 125 2.1. All fatigue constants from memory. "
+ },
+ {
+  "id": "analysis.shaft.wall_swing",
+  "label": "Largest swing of stress in that wall in the runs",
+  "value": 346918000.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/shaft/fatigue.py",
+  "note": "hand M/Z 180 MPa"
+ },
+ {
+  "id": "analysis.shaft.wall_new",
+  "label": "Fatigue life of the shaft we propose: 3.2 m outside, plain bore, R150 at the flange",
+  "value": 7296.34,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/shaft/fatigue.py",
+  "note": "One wind seed at a time: 5.7e+03 to 8.2e+03. Forging curve. By curve: forging curve 7.3e+03, DNV B1 with factor 3 2.9, Eurocode 160 2.1, Eurocode 125 0.91; flange corner forging curve 3.9e+07, DNV B1 with factor 3 4.3e+02, Eurocode 160 5.1e+02, Eurocode 125 95. 18 t heavier. On plate curves it still falls short of 25 years. All fatigue constants from memory. "
+ },
+ {
+  "id": "analysis.support.freq_published",
+  "label": "First tower fore-aft frequency (tower on a rigid base, HAWCStab2, 3 m/s)",
+  "value": 0.2,
+  "unit": "Hz",
+  "kind": "published",
+  "source": "https://zenodo.org/records/4056090 COREWIND D1.1 Table 7 (PDF page 26)",
+  "note": "aeroelastic, no pile, 2 decimals"
+ },
+ {
+  "id": "analysis.support.freq_tower_only",
+  "label": "First mode with the tower clamped at its foot, 15 m over water",
+  "value": 0.228342,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/support/frequencies.py",
+  "note": "closest like-for-like to the published 0.20 Hz, which is given with the rotor turning at 3 m/s and rounded to two figures"
+ },
+ {
+  "id": "analysis.support.freq_fixed",
+  "label": "First support mode, clamped at the mudline, as in the OpenFAST deck",
+  "value": 0.1746,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/support/frequencies.py",
+  "note": "hand 0.174; CalculiX shell 0.1756; rigid rotor"
+ },
+ {
+  "id": "analysis.support.freq_soil",
+  "label": "First support mode with the published soil springs",
+  "value": 0.1646,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/support/frequencies.py",
+  "note": "CalculiX shell 0.1696, which also feels vertical wall friction tilting the pile: beam with that added 0.1665; the reference has no geotechnical data, only G = 140 MPa"
+ },
+ {
+  "id": "analysis.support.freq_soil_soft",
+  "label": "First support mode with soil a quarter as stiff",
+  "value": 0.1625,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/support/frequencies.py",
+  "note": "sensitivity"
+ },
+ {
+  "id": "analysis.support.freq_soil_sand",
+  "label": "First support mode in dense sand, API initial stiffness 22 MN/m3",
+  "value": 0.1545,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "analysis/support/frequencies.py",
+  "note": "closest to a real North Sea or US East Coast site"
+ },
+ {
+  "id": "analysis.support.margin_1P",
+  "label": "First mode above 1P at 7.56 rpm (published soil)",
+  "value": 30.6349,
+  "unit": "%",
+  "kind": "computed",
+  "source": "analysis/support/frequencies.py",
+  "note": "1P band 0.083-0.126 Hz, 3P band 0.250-0.378 Hz: soft-stiff"
+ },
+ {
+  "id": "analysis.support.buckling_moment",
+  "label": "Tower base moment at which the wall buckles in an operating gust, no safety factors",
+  "value": 653635000.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/support/gust_buckling.py",
+  "note": "at z = 93 m; 620 and 602 for gusts of 9 and 11 instead of 6.5 m/s, 562 for a steady push at the hub. Strength is the code's lower bound for a class B shell, so a real wall probably holds more"
+ },
+ {
+  "id": "analysis.support.buckling_moment_can",
+  "label": "Bending moment that buckles the weakest can",
+  "value": 183016000.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/support/gust_buckling.py",
+  "note": "at z = 106 m under the real weight above it; does not depend on the wind. The core's own moment at that ring in the three gusts: 121, 150, 174; statics here: 132, 166, 190 MN m. Moments add up to the core's base moment within 20 MN m"
+ },
+ {
+  "id": "analysis.support.base_moment",
+  "label": "Highest tower base moment in the runs, before load factor",
+  "value": 295182000.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "Earlier loads: 3.25e+08 (first controller), 3.36e+08 (published controller, narrow repeating wind, no blade twist). in dlc13_U12.csv.gz"
+ },
+ {
+  "id": "analysis.support.buckling_util",
+  "label": "Highest buckling utilisation, EN 1993-1-6 class B",
+  "value": 0.836156,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "Earlier loads: 0.778 (first controller), 0.975 (published controller, narrow repeating wind, no blade twist). With load factor 1.35 and material factor 1.1; strength formula from memory. The ring at 106 m has 0.84, with its moment straight from the core; the others from thrust times arm. Can at z = 106 m, D/t = 288"
+ },
+ {
+  "id": "analysis.support.ring_moment",
+  "label": "Highest bending moment at the 106 m ring in the runs, before load factor",
+  "value": 94966400.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "straight from the core, in dlc13_U24; the ring folds at 183 MN m with no safety factors (gust_buckling.py). In the parked 50 m/s storm it carries 94"
+ },
+ {
+  "id": "analysis.support.seabed_moment",
+  "label": "Highest bending moment at the sea bed in the runs, before load factor",
+  "value": 466389000.0,
+  "unit": "N m",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "both directions together, in dlc13_U12"
+ },
+ {
+  "id": "analysis.support.sigma_cr",
+  "label": "Elastic critical stress of the lowest can, CalculiX",
+  "value": 908918000.0,
+  "unit": "Pa",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "hand 0.605 E t/r = 960 MPa; coarser meshes 947, 913; both assume a perfect shell, a real one keeps about a quarter"
+ },
+ {
+  "id": "analysis.support.weld_base",
+  "label": "Tower base weld life, DNV curve D in air, design factor 3",
+  "value": 23.3399,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "Earlier loads: 30.4 (first controller), 24.9 (published controller, narrow repeating wind, no blade twist). One wind seed at a time: 21.5 to 26.6. Curve constants from memory"
+ },
+ {
+  "id": "analysis.support.weld_mud",
+  "label": "Pile weld life at the mudline, curve D in sea water with cathodic protection, design factor 3",
+  "value": 2.98277,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "Earlier loads: 6.76 (first controller), 5.91 (published controller, narrow repeating wind, no blade twist). One wind seed at a time: 2.85 to 3.2. Curve constants from memory; the reference says it was designed without fatigue"
+ },
+ {
+  "id": "analysis.support.bolt_base",
+  "label": "Tower base bolt life, category 50",
+  "value": 871.831,
+  "unit": "years",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "Earlier loads: 1.07e+03 (first controller), 872 (published controller, narrow repeating wind, no blade twist). One wind seed at a time: 784 to 941. Flat, perfectly mated flanges; curve constants from memory"
+ },
+ {
+  "id": "analysis.support.pile_rot",
+  "label": "Pile rotation at the sea bed at the factored extreme, published soil",
+  "value": 0.0940758,
+  "unit": "deg",
+  "kind": "computed",
+  "source": "analysis/support/strength.py",
+  "note": "Earlier loads: 0.108 (first controller), 0.109 (published controller, narrow repeating wind, no blade twist). 0.20 deg in API dense sand; common installation-plus-permanent limit is 0.5 deg"
+ }
+]

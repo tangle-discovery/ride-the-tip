@@ -1,0 +1,785 @@
+[
+ {
+  "id": "cad.rotor_diameter",
+  "label": "rotor diameter",
+  "value": 241350.64632,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml assembly.rotor_diameter",
+  "note": ""
+ },
+ {
+  "id": "cad.hub_height",
+  "label": "hub height",
+  "value": 150000.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml assembly.hub_height",
+  "note": ""
+ },
+ {
+  "id": "cad.rated_power_MW",
+  "label": "rated power MW",
+  "value": 15.0,
+  "unit": "MW",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml",
+  "note": ""
+ },
+ {
+  "id": "cad.tip_speed",
+  "label": "tip speed",
+  "value": 95.0,
+  "unit": "m/s",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/Documentation/IEA-15-240-RWT_tabular.xlsx Overview",
+  "note": ""
+ },
+ {
+  "id": "cad.pole_pairs",
+  "label": "pole pairs",
+  "value": 100,
+  "unit": "-",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WISDEM/optimize_generator.py p=100; 200 magnets counted in Generator_detail.STEP",
+  "note": ""
+ },
+ {
+  "id": "cad.hub_diameter",
+  "label": "hub diameter",
+  "value": 7940.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml hub.diameter",
+  "note": "blade root face sits at half of this from the rotor axis"
+ },
+ {
+  "id": "cad.cone",
+  "label": "cone",
+  "value": 4.0,
+  "unit": "deg",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml",
+  "note": ""
+ },
+ {
+  "id": "cad.tilt",
+  "label": "tilt",
+  "value": 6.0,
+  "unit": "deg",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml",
+  "note": ""
+ },
+ {
+  "id": "cad.overhang",
+  "label": "overhang",
+  "value": 12031.3,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml drivetrain.outer_shape.overhang",
+  "note": "horizontal, yaw axis to rotor apex; the OpenFAST deck uses 12097.6 along the shaft"
+ },
+ {
+  "id": "cad.tt_hub",
+  "label": "tt hub",
+  "value": 5614.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml distance_tt_hub",
+  "note": ""
+ },
+ {
+  "id": "cad.hub_mb",
+  "label": "hub mb",
+  "value": 1000.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml distance_hub_mb",
+  "note": "hub flange to first main bearing centre"
+ },
+ {
+  "id": "cad.mb_mb",
+  "label": "mb mb",
+  "value": 1200.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml distance_mb_mb",
+  "note": ""
+ },
+ {
+  "id": "cad.shaft_od",
+  "label": "shaft od",
+  "value": 3200.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/shaft (parts analysis)",
+  "note": "published 3000 with a 100 mm wall; the front bearing presses beside the old shoulder and the shaft cracked early there on every curve tried"
+ },
+ {
+  "id": "cad.shaft_wall",
+  "label": "shaft wall",
+  "value": 200.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/shaft (parts analysis)",
+  "note": "published 100; bore stays 2800"
+ },
+ {
+  "id": "cad.shaft_flange_r",
+  "label": "shaft flange r",
+  "value": 2050.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/shaft (parts analysis)",
+  "note": "was 1900; room for the R150 corner and the larger disc bolts"
+ },
+ {
+  "id": "cad.shaft_flange_t",
+  "label": "shaft flange t",
+  "value": 300.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/shaft (parts analysis)",
+  "note": "the extra 100 grows towards the hub"
+ },
+ {
+  "id": "cad.shaft_fillet",
+  "label": "shaft fillet",
+  "value": 150.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/shaft (parts analysis)",
+  "note": "was 40"
+ },
+ {
+  "id": "cad.nose_od",
+  "label": "nose od",
+  "value": 2200.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml nose",
+  "note": ""
+ },
+ {
+  "id": "cad.nose_wall",
+  "label": "nose wall",
+  "value": 100.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml nose",
+  "note": ""
+ },
+ {
+  "id": "cad.r_rotor_o",
+  "label": "r rotor o",
+  "value": 5264.6,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": ""
+ },
+ {
+  "id": "cad.r_rotor_i",
+  "label": "r rotor i",
+  "value": 5137.3,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": ""
+ },
+ {
+  "id": "cad.r_magnet_i",
+  "label": "r magnet i",
+  "value": 5078.7,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": ""
+ },
+ {
+  "id": "cad.r_stator_o",
+  "label": "r stator o",
+  "value": 5068.7,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": "air gap = 10.0 mm"
+ },
+ {
+  "id": "cad.r_slot_o",
+  "label": "r slot o",
+  "value": 5059.8,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": ""
+ },
+ {
+  "id": "cad.r_slot_i",
+  "label": "r slot i",
+  "value": 4613.2,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": ""
+ },
+ {
+  "id": "cad.r_yoke_i",
+  "label": "r yoke i",
+  "value": 4520.1,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": ""
+ },
+ {
+  "id": "cad.gen_length",
+  "label": "gen length",
+  "value": 2169.5,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": "yaml says 2150 rounded"
+ },
+ {
+  "id": "cad.magnet_arc",
+  "label": "magnet arc",
+  "value": 0.8,
+  "unit": "-",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": "1.44 deg of a 1.80 deg pole pitch"
+ },
+ {
+  "id": "cad.slot_arc",
+  "label": "slot arc",
+  "value": 0.4346666666666667,
+  "unit": "-",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": "slot width over slot pitch"
+ },
+ {
+  "id": "cad.slot_open_arc",
+  "label": "slot open arc",
+  "value": 0.154,
+  "unit": "-",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": ""
+ },
+ {
+  "id": "cad.slots_per_10_poles",
+  "label": "slots per 10 poles",
+  "value": 12,
+  "unit": "-",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here); https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WISDEM/optimize_generator.py S=240",
+  "note": "240 slots with 200 poles: 0.4 slots per pole per phase, tooth coils"
+ },
+ {
+  "id": "cad.rotor_disc_t",
+  "label": "rotor disc t",
+  "value": 40.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/generator (parts analysis)",
+  "note": "published 81.8 as a single plate: too soft for its magnets. Now a box: this plate, 100 thick inside r 2560, a second skin and webs"
+ },
+ {
+  "id": "cad.stator_disc_t",
+  "label": "stator disc t",
+  "value": 80.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/CAD/Generator_detail.zip (sectioned here)",
+  "note": ""
+ },
+ {
+  "id": "cad.gen_centre_s",
+  "label": "gen centre s",
+  "value": 5490.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "cad/params.py",
+  "note": "reference centre is 5540 from hub centre; moved 50 upwind because the reference leaves no room for end windings. Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.root_od",
+  "label": "root od",
+  "value": 5200.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml chord at root",
+  "note": ""
+ },
+ {
+  "id": "cad.root_wall",
+  "label": "root wall",
+  "value": 100.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/WT_Ontology/IEA-15-240-RWT.yaml two 50 mm triax skins at root",
+  "note": ""
+ },
+ {
+  "id": "cad.ring_fit",
+  "label": "ring fit",
+  "value": 1.5,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/bearings (parts analysis)",
+  "note": "tightness of both outer rings on the diameter, band 1.3 to 1.7. The solids are drawn at nominal size, so this shows in the drawings only"
+ },
+ {
+  "id": "cad.drum_box",
+  "label": "drum box",
+  "value": 500.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/generator (parts analysis)",
+  "note": "depth of the box at the closed end of the rotor"
+ },
+ {
+  "id": "cad.drum_skin_t",
+  "label": "drum skin t",
+  "value": 25.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/generator (parts analysis)",
+  "note": ""
+ },
+ {
+  "id": "cad.drum_disc_in_t",
+  "label": "drum disc in t",
+  "value": 100.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/generator (parts analysis)",
+  "note": "disc inside the box radius; at 40 the rotor tips twice as easily"
+ },
+ {
+  "id": "cad.drum_box_ri",
+  "label": "drum box ri",
+  "value": 2560.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/generator (parts analysis)",
+  "note": "inside this radius the hub casting is in the way"
+ },
+ {
+  "id": "cad.brake_t",
+  "label": "brake t",
+  "value": 100.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/generator (parts analysis)",
+  "note": "was 40; the brake disc also stiffens the open edge"
+ },
+ {
+  "id": "cad.rim_flange_r",
+  "label": "rim flange r",
+  "value": 5570.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/generator (parts analysis)",
+  "note": "outward flange on the open edge"
+ },
+ {
+  "id": "cad.rim_flange_t",
+  "label": "rim flange t",
+  "value": 60.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/generator (parts analysis)",
+  "note": ""
+ },
+ {
+  "id": "cad.stud_n",
+  "label": "stud n",
+  "value": 200,
+  "unit": "-",
+  "kind": "computed",
+  "source": "analysis/root_joint (parts analysis)",
+  "note": "spacing 80 mm; the first joint, 168 without sleeves, lasted 1.7 to 2.5 years on EN 1993-1-9 category 50"
+ },
+ {
+  "id": "cad.stud_d",
+  "label": "stud d",
+  "value": 42.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "tolerances/stack.py",
+  "note": "M42 grade 10.9; reference only assumes a 30 mm fastener at 675 MPa. Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.insert_od",
+  "label": "insert od",
+  "value": 68.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "tolerances/stack.py",
+  "note": "bonded steel insert in a 70 mm straight pocket; leaves 15 mm of laminate each side. Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.insert_len",
+  "label": "insert len",
+  "value": 620.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "tolerances/stack.py",
+  "note": "Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.stud_shank",
+  "label": "stud shank",
+  "value": 36.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/root_joint (parts analysis)",
+  "note": "waist, below the thread root"
+ },
+ {
+  "id": "cad.stud_setback",
+  "label": "stud setback",
+  "value": 40.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/root_joint (parts analysis)",
+  "note": "first thread sits this far inside the insert; a deep set-back made the joint worse"
+ },
+ {
+  "id": "cad.stud_engage",
+  "label": "stud engage",
+  "value": 120.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/root_joint (parts analysis)",
+  "note": ""
+ },
+ {
+  "id": "cad.sleeve_len",
+  "label": "sleeve len",
+  "value": 250.0,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "analysis/root_joint (parts analysis)",
+  "note": "sleeve under the nut: a longer stud is a softer stud"
+ },
+ {
+  "id": "cad.sleeve_od",
+  "label": "sleeve od",
+  "value": 72.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "analysis/root_joint",
+  "note": "Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.preload_kN",
+  "label": "preload kN",
+  "value": 670.0,
+  "unit": "kN",
+  "kind": "computed",
+  "source": "analysis/root_joint (parts analysis)",
+  "note": "70 % of yield in the waist"
+ },
+ {
+  "id": "cad.pb_h",
+  "label": "pb h",
+  "value": 360.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "cad/hub.py",
+  "note": "double-row four-point ball slewing ring. Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.pb_ball",
+  "label": "pb ball",
+  "value": 100.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "cad/hub.py",
+  "note": "Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.pb_balls",
+  "label": "pb balls",
+  "value": 130,
+  "unit": "-",
+  "kind": "assumed",
+  "source": "cad/hub.py",
+  "note": "per row. Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.pb_pcd",
+  "label": "pb pcd",
+  "value": 5440.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "cad/hub.py",
+  "note": "Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.hub_wall",
+  "label": "hub wall",
+  "value": 70.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "cad/hub.py",
+  "note": "EN-GJS-400-18-LT. Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.water_depth",
+  "label": "water depth",
+  "value": 30000.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/Documentation/IEA-15-240-RWT_tabular.xlsx Tower Properties",
+  "note": ""
+ },
+ {
+  "id": "cad.embedment",
+  "label": "embedment",
+  "value": 45000.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/Documentation/IEA-15-240-RWT_tabular.xlsx",
+  "note": ""
+ },
+ {
+  "id": "cad.tower_base_z",
+  "label": "tower base z",
+  "value": 15000.0,
+  "unit": "mm",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/blob/28ae083f6e4d2e2e4ea35ac9100fcab104940484/Documentation/IEA-15-240-RWT_tabular.xlsx",
+  "note": ""
+ },
+ {
+  "id": "cad.mp_flange_z",
+  "label": "mp flange z",
+  "value": 5000.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "source": "cad/support.py",
+  "note": "reference runs the pile to +15 m with a 100 t lump; we split it here with a bolted transition piece. Our design choice; a strength check or a maker's catalogue would settle it."
+ },
+ {
+  "id": "cad.mass.blades",
+  "label": "Mass of three blades, our solids",
+  "value": 198476,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 203763 kg, miss -3%. solids built from the published layup; the integral of the layup alone gives 68.0 t per blade against 67.9 published. Root inserts, studs and sleeves (4.1 t per blade) are ours and not in this row"
+ },
+ {
+  "id": "cad.mass.hub_system",
+  "label": "Mass of hub, pitch system, spinner, our solids",
+  "value": 204958,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 69006 kg, miss +197%. the reference hub casting is only 21.4 t, a thin shell from a sizing rule. Ours carries three 5.9 m bosses in 70 mm iron. We have not stress-checked it and it may be too heavy"
+ },
+ {
+  "id": "cad.mass.lss",
+  "label": "Mass of main shaft, our solids",
+  "value": 50766,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 15734 kg, miss +223%. the published tube is 3.0 m with a 100 mm wall and no flanges. The parts analysis found it too weak beside the front bearing; ours is 3.2 m with 200 mm, a 300 mm flange and an R150 corner"
+ },
+ {
+  "id": "cad.mass.mb1",
+  "label": "Mass of upwind main bearing (CARB), our solids",
+  "value": 9452,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 48092 kg, miss -80%. the reference uses a regression that seems to include a housing; we count rings, rollers and cage in a 2200 x 2800 envelope"
+ },
+ {
+  "id": "cad.mass.mb2",
+  "label": "Mass of downwind main bearing (SRB), our solids",
+  "value": 8524,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 13479 kg, miss -37%. same"
+ },
+ {
+  "id": "cad.mass.nose",
+  "label": "Mass of nose, our solids",
+  "value": 13733,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 10876 kg, miss +26%. end flange"
+ },
+ {
+  "id": "cad.mass.generator_rotor",
+  "label": "Mass of generator rotor, our solids",
+  "value": 154243,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 130349 kg, miss +18%. the published single-disc drum is too soft for its own magnets (analysis/generator/stiff_drum.py). Ours is a box of two skins and 16 webs at the closed end and has a flange on the open one; the rim is also 155 mm longer, to clear the end windings"
+ },
+ {
+  "id": "cad.mass.generator_stator",
+  "label": "Mass of generator stator, our solids",
+  "value": 302138,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 238490 kg, miss +27%. laminations and copper at the published section already weigh 242 t; the spider comes on top. The published geometry and the published mass do not agree"
+ },
+ {
+  "id": "cad.mass.brake",
+  "label": "Mass of brake, our solids",
+  "value": 18151,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 24290 kg, miss -25%. parking brake only: a 100 mm ring, which also stiffens the rotor, and ten calipers"
+ },
+ {
+  "id": "cad.mass.bedplate",
+  "label": "Mass of bedplate, our solids",
+  "value": 63150,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 42274 kg, miss +49%. foot flange, nose flange and the yaw-drive ring are included; wall 62 mm against 50"
+ },
+ {
+  "id": "cad.mass.yaw",
+  "label": "Mass of yaw system, our solids",
+  "value": 36930,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 28187 kg, miss +31%. ten large gearmotors and a double-row ring"
+ },
+ {
+  "id": "cad.mass.platform",
+  "label": "Mass of platforms and frames, our solids",
+  "value": 32347,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 48672 kg, miss -34%. a lighter frame, not checked for the transformer inertia in an emergency stop"
+ },
+ {
+  "id": "cad.mass.cover",
+  "label": "Mass of nacelle cover, our solids",
+  "value": 17893,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 20556 kg, miss -13%. "
+ },
+ {
+  "id": "cad.mass.transformer",
+  "label": "Mass of transformer, our solids",
+  "value": 38510,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 30635 kg, miss +26%. "
+ },
+ {
+  "id": "cad.mass.converter",
+  "label": "Mass of converter, our solids",
+  "value": 11765,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 11984 kg, miss -2%. cabinet fill set to meet the published mass: not an independent check"
+ },
+ {
+  "id": "cad.mass.hvac",
+  "label": "Mass of cooling, our solids",
+  "value": 6882,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 9382 kg, miss -27%. cabinet and panel fill chosen near the published mass: not an independent check"
+ },
+ {
+  "id": "cad.mass.tower",
+  "label": "Mass of tower, our solids",
+  "value": 894096,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 853463 kg, miss +5%. the reference adds 7 % for outfitting; we draw flanges and bolts"
+ },
+ {
+  "id": "cad.mass.monopile",
+  "label": "Mass of monopile to +15 m, our solids",
+  "value": 1173139,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 1309948 kg, miss -10%. the reference adds 7 %; ours is bare plate and one flange"
+ },
+ {
+  "id": "cad.mass.transition_piece",
+  "label": "Mass of transition piece allowance, our solids",
+  "value": 58486,
+  "unit": "kg",
+  "kind": "computed",
+  "source": "cad/check.py + cad/params.py",
+  "note": "reference 100000 kg, miss -42%. platform and boat landing only; the shell is counted in the pile row, as in the reference"
+ },
+ {
+  "id": "cad.gap.lost",
+  "label": "Air gap always lost to magnets and heat",
+  "value": 3.05,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "tolerances/stack.py + tolerances/results.json",
+  "note": "Uses assumed tolerances and an assumed load; see tolerances/README.md"
+ },
+ {
+  "id": "cad.gap.median",
+  "label": "Typical smallest air gap round the ring",
+  "value": 6.01,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "tolerances/stack.py + tolerances/results.json",
+  "note": "Uses assumed tolerances and an assumed load; see tolerances/README.md"
+ },
+ {
+  "id": "cad.gap.worst",
+  "label": "Air gap with every error at its limit",
+  "value": 1.44,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "tolerances/stack.py + tolerances/results.json",
+  "note": "Uses assumed tolerances and an assumed load; see tolerances/README.md"
+ },
+ {
+  "id": "cad.stud.stretch",
+  "label": "Stretch of a blade-root stud at preload",
+  "value": 2.09,
+  "unit": "mm",
+  "kind": "computed",
+  "source": "tolerances/stack.py + tolerances/results.json",
+  "note": "Uses assumed tolerances and an assumed load; see tolerances/README.md"
+ },
+ {
+  "id": "cad.stud.share",
+  "label": "Share of the outside load a root stud feels while the joint is shut",
+  "value": 0.074,
+  "unit": "-",
+  "kind": "computed",
+  "source": "tolerances/stack.py + tolerances/results.json",
+  "note": "Uses assumed tolerances and an assumed load; see tolerances/README.md. analysis/root_joint has the finite-element value"
+ }
+]

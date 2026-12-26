@@ -1,0 +1,5 @@
+16:21:15 testing the solver
+{"flat": -0.2256, "standing": -0.2256, "sound": true, "mending_library": "foam-transpose.so"}
+16:21:16 ours_10_quick: meshing
+16:21:51 ours_10_quick: solving, start settings, to iteration 150
+16:32:52 ours_10_quick: solving, run settings, to iteration 800

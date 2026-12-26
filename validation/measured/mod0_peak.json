@@ -1,0 +1,182 @@
+{
+ "against_core": [
+  {
+   "U": 5,
+   "core_kW": 20.8,
+   "textbook_kW": 21.4,
+   "core_thrust": 14.7,
+   "textbook_thrust": 14.6
+  },
+  {
+   "U": 6,
+   "core_kW": 44.8,
+   "textbook_kW": 47.2,
+   "core_thrust": 18.2,
+   "textbook_thrust": 18.5
+  },
+  {
+   "U": 7,
+   "core_kW": 67.4,
+   "textbook_kW": 70.8,
+   "core_thrust": 21.3,
+   "textbook_thrust": 21.7
+  },
+  {
+   "U": 8,
+   "core_kW": 82.2,
+   "textbook_kW": 86.5,
+   "core_thrust": 23.8,
+   "textbook_thrust": 24.1
+  },
+  {
+   "U": 9,
+   "core_kW": 84.7,
+   "textbook_kW": 89.6,
+   "core_thrust": 25.6,
+   "textbook_thrust": 25.9
+  },
+  {
+   "U": 10,
+   "core_kW": 73.6,
+   "textbook_kW": 79.1,
+   "core_thrust": 27,
+   "textbook_thrust": 27.4
+  }
+ ],
+ "against_nasa_prandtl": [
+  {
+   "mph": 9.9,
+   "m_s": 4.43,
+   "nasa_kW": 5.7,
+   "drag_as_printed": 6.9,
+   "drag_held_to_stall": 6.9
+  },
+  {
+   "mph": 11.8,
+   "m_s": 5.28,
+   "nasa_kW": 27.5,
+   "drag_as_printed": 27.3,
+   "drag_held_to_stall": 27.3
+  },
+  {
+   "mph": 13.9,
+   "m_s": 6.21,
+   "nasa_kW": 52.4,
+   "drag_as_printed": 53.3,
+   "drag_held_to_stall": 55.1
+  },
+  {
+   "mph": 15.9,
+   "m_s": 7.11,
+   "nasa_kW": 75.6,
+   "drag_as_printed": 76.1,
+   "drag_held_to_stall": 81
+  },
+  {
+   "mph": 19.7,
+   "m_s": 8.81,
+   "nasa_kW": 110,
+   "drag_as_printed": 99.4,
+   "drag_held_to_stall": 118.3
+  },
+  {
+   "mph": 21.8,
+   "m_s": 9.75,
+   "nasa_kW": 118.4,
+   "drag_as_printed": 96,
+   "drag_held_to_stall": 127.6
+  },
+  {
+   "mph": 25.7,
+   "m_s": 11.49,
+   "nasa_kW": 113.6,
+   "drag_as_printed": 57.3,
+   "drag_held_to_stall": 122.9
+  },
+  {
+   "mph": 27.7,
+   "m_s": 12.38,
+   "nasa_kW": 97,
+   "drag_as_printed": 23.8,
+   "drag_held_to_stall": 103.4
+  },
+  {
+   "mph": 29.7,
+   "m_s": 13.28,
+   "nasa_kW": 74.7,
+   "drag_as_printed": -15.4,
+   "drag_held_to_stall": 78.6
+  },
+  {
+   "mph": 31.7,
+   "m_s": 14.17,
+   "nasa_kW": 46.8,
+   "drag_as_printed": -57.7,
+   "drag_held_to_stall": 38.7
+  }
+ ],
+ "highest_power": {
+  "as run": {
+   "peak_kW": 90,
+   "at_m_s": 9,
+   "reaches_100_at": null
+  },
+  "air 5 % denser (0 C)": {
+   "peak_kW": 95,
+   "at_m_s": 9,
+   "reaches_100_at": null
+  },
+  "pitch 1 deg toward feather": {
+   "peak_kW": 103,
+   "at_m_s": 9.5,
+   "reaches_100_at": 9
+  },
+  "pitch 2 deg toward feather": {
+   "peak_kW": 115,
+   "at_m_s": 10.25,
+   "reaches_100_at": 8.75
+  },
+  "no tip loss at all": {
+   "peak_kW": 100,
+   "at_m_s": 9,
+   "reaches_100_at": 8.75
+  },
+  "lift held up by rotation (Snel form)": {
+   "peak_kW": 102,
+   "at_m_s": 9,
+   "reaches_100_at": 8.5
+  },
+  "drag held low until stall": {
+   "peak_kW": 120,
+   "at_m_s": 10.25,
+   "reaches_100_at": 8.25
+  }
+ },
+ "core_drag_held_to_stall": [
+  {
+   "U": 7,
+   "kW": 72.2,
+   "stalled": 0.07
+  },
+  {
+   "U": 8,
+   "kW": 94.6,
+   "stalled": 0.14
+  },
+  {
+   "U": 9,
+   "kW": 109.2,
+   "stalled": 0.23
+  },
+  {
+   "U": 10,
+   "kW": 112.6,
+   "stalled": 0.32
+  },
+  {
+   "U": 11,
+   "kW": 107.5,
+   "stalled": 0.43
+  }
+ ]
+}

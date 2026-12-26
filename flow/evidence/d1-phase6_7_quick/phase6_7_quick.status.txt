@@ -1,0 +1,9 @@
+14:22:53 testing the solver
+{"flat": -0.2256, "standing": -0.2256, "sound": true, "mending_library": "foam-transpose.so"}
+14:22:54 phase6_7_quick: meshing
+14:23:24 phase6_7_quick: solving, start settings, to iteration 150
+14:31:19 phase6_7_quick: solving, run settings, to iteration 800
+14:58:55 phase6_7_quick: solver ended
+14:58:55 phase6_7_quick: iteration 800, change of torque -0.08%, of thrust -0.04%
+14:58:56 phase6_7_quick: sound; reducing
+14:58:57 phase6_7_quick: done

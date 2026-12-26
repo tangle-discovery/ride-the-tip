@@ -1,0 +1,99 @@
+{
+ "claims": [
+  {
+   "id": "analysis.generator.drum_published",
+   "label": "Drawn as published, with one disc at one end, this rotor drum is softer than the pull of its own magnets: 2.1 to 2.8 times too soft to stay round and square, in two codes",
+   "value": 2.79303,
+   "unit": "x",
+   "kind": "computed",
+   "source": "analysis/generator/stiff_drum.py",
+   "note": "oval; tipping 2.25 (solids, NGSolve). CalculiX shells: 2.79 and 2.13. The design tool's open source checks that the drum does not swell. It works out the force on an off-centre rotor and then multiplies its effect by zero. We could not read the design report, which may describe a stiffener. Tool read: WISDEM commit 552bb4a, newer than the version the design was made with; the same lines stand in release 3.0.0"
+  },
+  {
+   "id": "analysis.generator.drum_today",
+   "label": "The same ratio for the first drum we drew ourselves",
+   "value": 1.87808,
+   "unit": "x",
+   "kind": "computed",
+   "source": "analysis/generator/stiff_drum.py",
+   "note": "tipping; oval 1.07; 129 t of steel"
+  },
+  {
+   "id": "analysis.generator.drum_new",
+   "label": "The same ratio for our stiffened drum: boxed disc, thicker brake ring, flange on the open edge",
+   "value": 0.372538,
+   "unit": "x",
+   "kind": "computed",
+   "source": "analysis/generator/stiff_drum.py",
+   "note": "oval; tipping 0.25; finer mesh 0.37. Below 1 the drum holds. Solids (NGSolve) 0.33 and 0.27"
+  },
+  {
+   "id": "analysis.generator.drum_new_steel",
+   "label": "Steel the stiffening adds",
+   "value": 14.307,
+   "unit": "t",
+   "kind": "computed",
+   "source": "analysis/generator/stiff_drum.py",
+   "note": "143 t against 129 t, magnets not counted in either"
+  }
+ ],
+ "data": {
+  "out": {
+   "today": {
+    "steel_t": 129.041,
+    "ratio": {
+     "1": 1.87808,
+     "2": 1.0696,
+     "3": 0.182484
+    }
+   },
+   "new": {
+    "td": 0.04,
+    "tin": 0.1,
+    "box": [
+     0.025,
+     0.5,
+     0.015,
+     16
+    ],
+    "brake": 0.1,
+    "out": [
+     0.3,
+     0.06
+    ],
+    "rc": 2.05,
+    "rb": 2.56,
+    "steel_t": 143.348,
+    "ratio": {
+     "1": 0.254543,
+     "2": 0.372538,
+     "3": 0.079264
+    }
+   },
+   "new_fine": {
+    "td": 0.04,
+    "tin": 0.1,
+    "box": [
+     0.025,
+     0.5,
+     0.015,
+     16
+    ],
+    "brake": 0.1,
+    "out": [
+     0.3,
+     0.06
+    ],
+    "rc": 2.05,
+    "rb": 2.56,
+    "fz": 2,
+    "steel_t": 143.348,
+    "ratio": {
+     "1": 0.257789,
+     "2": 0.373897,
+     "3": 0.0793437
+    }
+   }
+  }
+ }
+}

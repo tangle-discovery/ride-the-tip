@@ -1,0 +1,2 @@
+B="analysis/strength/bedplate_ref.py"
+CP=32 fe strength-ref-1 "$B run n=64" "$B run n=96" "$B run n=144" "$B run n=96 ccx=1" "$B run n=96 ring=0" "$B run n=96 webs=.25,.5,.75" "$B run n=96 t=100" "$B run n=96 t=150" "$B run n=96 t=200" "$B limit n=64 load=1188000,0,-8363000,30020000,-90740000,30070000" "$B limit n=64 webs=.25,.5,.75 load=1188000,0,-8363000,30020000,-90740000,30070000" "$B limit n=64 t=100 load=1188000,0,-8363000,30020000,-90740000,30070000"

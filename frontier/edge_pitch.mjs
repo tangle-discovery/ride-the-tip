@@ -1,0 +1,27 @@
+// edge-pitch-thin-oil: does thick or thin oil protect this pitch bearing under the published controller?
+// Reads the runs of edge_bearing_run.mjs (frontier/edge_bearing_runs.jsonl.gz). Writes frontier/edge_pitch.json.
+// Bearing: OURS (100 mm balls, 130 a row, two rows, 5440 mm, 45 degrees, groove 0.53 of the ball, assumed). Oils: Wandel et al. 2022, Table 1, at 40 C.
+// Starvation number: their equation 1, SN = eta a fc / (sigma OSR) * D2, limit 0.65. OSR is used as a fraction, which is the reading that
+// puts their own harmless runs below 0.65 (their thin grease at 0.2 Hz and 7 degrees: 0.28; at 1 Hz: 1.4).
+// Carried to this size: contact half axes from Hertz; the worst travel xsw and the harmless travel xc as the same share of ball diameter as in theirs.
+import fs from 'node:fs'; import zlib from 'node:zlib'
+const runs = zlib.gunzipSync(fs.readFileSync(new URL('edge_bearing_runs.jsonl.gz', import.meta.url))).toString().trim().split('\n').map(JSON.parse).filter(r => r.idle || !(r.events ?? []).some(e => /feather/.test(e[1]))) // a run in which the machine shut itself down says nothing about pitching in service
+const D = 0.1, Dpw = 5.44, Z = 260, al = Math.PI / 4, E1 = 210e9 / (1 - 0.09), Ep = E1 / 2 * 2 // Hamrock-Dowson E' = 2/((1-v1^2)/E1+(1-v2^2)/E2)
+// Hertz ellipse, Hamrock and Brewe's fit, ball on the inner groove
+export function contact(Q, D, Dpw, conf = 0.53) { const g = D * Math.cos(al) / Dpw, Rx = 1 / (2 / D + 2 * g / (1 - g) / D), Ry = 1 / (2 / D - 1 / (conf * D)), k = 1.0339 * (Ry / Rx) ** 0.636, El = 1.0003 + 0.5968 * Rx / Ry, R = 1 / (1 / Rx + 1 / Ry)
+  const a = (6 * k * k * El * Q * R / (Math.PI * Ep)) ** (1 / 3) , b = (6 * El * Q * R / (Math.PI * k * Ep)) ** (1 / 3); return { a, b, p: 1.5 * Q / (Math.PI * a * b), Rx, k } }
+const oil = { thin: { eta: 0.0171, s: 0.02854, osr: 0.007 }, thick: { eta: 0.9603, s: 0.03116, osr: 0.012 }, thinRich: { eta: 0.0171, s: 0.02854, osr: 0.051 }, thinCold: { eta: 0.065, s: 0.02854, osr: 0.007 } } // thinCold: the thin oil near 10 C, viscosity about four times higher (from memory)
+const D7208 = 0.0119, xsw = 3.75e-3 / D7208 * D, xc = 7.5e-3 / D7208 * D, perDeg = Math.PI / 180 * Dpw / 4 // ball travel on the race per degree of pitch
+const SN = (o, a, b, x, dt) => o.eta * a / dt / (o.s * o.osr) * (x <= xsw ? x / 2 / b : x <= xc ? xsw / 2 / b * (xc - x) / (xc - xsw) : 0)
+// point-contact film, Hamrock and Dowson, minimum; speed = that of the ball rolling over the race
+const film = (o, C, Q, degPerS) => { const u = degPerS * perDeg, U = o.eta * u / (Ep * C.Rx), G = 2.0e-8 * Ep, W = Q / (Ep * C.Rx ** 2); return 3.63 * C.Rx * U ** 0.68 * G ** 0.49 * W ** -0.073 * (1 - Math.exp(-0.68 * C.k)) }
+const chk = contact(12400 / 14 / Math.sin(40 * Math.PI / 180), D7208, 0.06), rows = []
+for (const U of [...new Set(runs.filter(r => !r.idle && !r.broken).map(r => r.U))].sort((a, b) => a - b)) { const R = runs.filter(r => r.U === U), sw = R.flatMap(r => r.pitch.swings), h = R.length / 6, Q = 4.4 * Math.abs(R.reduce((s, r) => s + r.flapMean, 0) / R.length) / (Dpw * Z * Math.sin(al)), C = contact(Q, D, Dpw), N = sw.length, X = sw.map(([d]) => d * perDeg), sh = f => N ? X.filter(f).length / N : 0
+  const sn = Object.fromEntries(Object.keys(oil).map(k => [k, N ? sw.filter(([d, t], i) => SN(oil[k], C.a, C.b, X[i], t) > 0.65).length / N : 0])), v95 = R.reduce((s, r) => s + r.pitch.rateP95, 0) / R.length, vm = Math.max(...R.map(r => r.pitch.rateMax))
+  let gap = 0; for (const r of R) { let t = 0; for (const [d, dt] of r.pitch.swings) { t += dt; if (d * perDeg > xc) { gap = Math.max(gap, t); t = 0 } } gap = Math.max(gap, t) }
+  rows.push({ U, seeds: R.length, swingsPerHour: Math.round(N / h), ballLoad_kN: +(Q / 1e3).toFixed(0), contactPressure_GPa: +(C.p / 1e9).toFixed(2), contactWidth2b_mm: +(2e3 * C.b).toFixed(2), a_mm: +(1e3 * C.a).toFixed(1),
+    shareOfSwings: { neverUncoversContact: +sh(x => x < 2 * C.b).toFixed(3), upToWorstTravel: +sh(x => x >= 2 * C.b && x <= xsw).toFixed(3), worstToHarmless: +sh(x => x > xsw && x <= xc).toFixed(3), beyond: +sh(x => x > xc).toFixed(3) }, shareOverLimit065: Object.fromEntries(Object.entries(sn).map(([k, v]) => [k, +v.toFixed(3)])),
+    longestTimeWithoutFreshGreaseSweep_s: +gap.toFixed(0), filmAtFastest5pct_nm: { thin: +(1e9 * film(oil.thin, C, Q, v95)).toFixed(1), thick: +(1e9 * film(oil.thick, C, Q, v95)).toFixed(1) }, filmAtFastestEver_nm: { thin: +(1e9 * film(oil.thin, C, Q, vm)).toFixed(1), thick: +(1e9 * film(oil.thick, C, Q, vm)).toFixed(1) }, pitchRateP95_degps: +v95.toFixed(3) }) }
+const C0 = contact(1.7e5, D, Dpw), hand = { note: 'individual pitch by hand: one swing each way per turn at 7.56 rpm (half period 3.97 s)', cases: [0.5, 1, 1.5, 2, 3, 4].map(amp => ({ amplitudeDeg: amp, travel_mm: +(2e3 * amp * perDeg).toFixed(0), SN: Object.fromEntries(Object.keys(oil).map(k => [k, +SN(oil[k], C0.a, C0.b, 2 * amp * perDeg, 3.97).toFixed(1)])) })) }
+const out = { check7208: { a_mm: chk.a * 1e3, b_mm: chk.b * 1e3, p_GPa: chk.p / 1e9, paper: 'a 1.6, b 0.17, about 2 GPa' }, travelPerDegree_mm: 1e3 * perDeg, worstSwingDeg: xsw / perDeg, harmlessSwingDeg: xc / perDeg, rows, individualPitch: hand, roughness_nm: 'about 300 assumed for ground or worn races' }
+fs.writeFileSync(new URL('edge_pitch.json', import.meta.url), JSON.stringify(out, null, 1)); console.log(JSON.stringify({ ...out, rows: undefined }, null, 0)); for (const r of rows) console.log(JSON.stringify(r))

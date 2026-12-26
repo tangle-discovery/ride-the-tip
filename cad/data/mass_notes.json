@@ -1,0 +1,21 @@
+{
+ "Blades": "solids built from the published layup; the integral of the layup alone gives 68.0 t per blade against 67.9 published. Root inserts, studs and sleeves (4.1 t per blade) are ours and not in this row",
+ "Hub_System": "the reference hub casting is only 21.4 t, a thin shell from a sizing rule. Ours carries three 5.9 m bosses in 70 mm iron. We have not stress-checked it and it may be too heavy",
+ "lss": "the published tube is 3.0 m with a 100 mm wall and no flanges. The parts analysis found it too weak beside the front bearing; ours is 3.2 m with 200 mm, a 300 mm flange and an R150 corner",
+ "mb1": "the reference uses a regression that seems to include a housing; we count rings, rollers and cage in a 2200 x 2800 envelope",
+ "mb2": "same",
+ "nose": "end flange",
+ "generator_rotor": "the published single-disc drum is too soft for its own magnets (analysis/generator/stiff_drum.py). Ours is a box of two skins and 16 webs at the closed end and has a flange on the open one; the rim is also 155 mm longer, to clear the end windings",
+ "generator_stator": "laminations and copper at the published section already weigh 242 t; the spider comes on top. The published geometry and the published mass do not agree",
+ "brake": "parking brake only: a 100 mm ring, which also stiffens the rotor, and ten calipers",
+ "bedplate": "foot flange, nose flange and the yaw-drive ring are included; wall 62 mm against 50",
+ "yaw": "ten large gearmotors and a double-row ring",
+ "platform": "a lighter frame, not checked for the transformer inertia in an emergency stop",
+ "cover": "",
+ "transformer": "",
+ "converter": "cabinet fill set to meet the published mass: not an independent check",
+ "hvac": "cabinet and panel fill chosen near the published mass: not an independent check",
+ "Tower": "the reference adds 7 % for outfitting; we draw flanges and bolts",
+ "Monopile": "the reference adds 7 %; ours is bare plate and one flange",
+ "Transition piece": "platform and boat landing only; the shell is counted in the pile row, as in the reference"
+}

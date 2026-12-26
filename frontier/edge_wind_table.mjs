@@ -1,0 +1,22 @@
+// Pairs the runs of edge_wind_run.mjs (frontier/edge_wind_runs.jsonl) by seed and says whether a difference stands clear of the seeds. Writes frontier/edge_wind_table.json
+// UNFINISHED, 24 December: edge_wind_runs.jsonl, edge_wind_runs_hold.jsonl and edge_wind_table.json are from the old core and the old load counter. New runs so far are in edge_wind_runs_new.jsonl: seed 1 at all
+// three speeds, part of seed 2. To finish: node frontier/edge_wind_run.mjs U seed for 8 2, 12 2, 18 2, then seeds 3 and 4; join them all as edge_wind_runs.jsonl; remove the old hold file unless a new run shut down; run this.
+import fs from 'node:fs'
+const L = fs.readFileSync(new URL('edge_wind_runs.jsonl', import.meta.url), 'utf8').trim().split('\n').map(JSON.parse), t95 = [0, 12.71, 4.30, 3.18, 2.78, 2.57, 2.45, 2.36], out = []
+const mean = a => a.reduce((x, y) => x + y, 0) / a.length, sd = a => { const m = mean(a); return Math.sqrt(a.reduce((s, x) => s + (x - m) ** 2, 0) / (a.length - 1)) }
+for (const U of [8, 12, 18]) for (const v of ['neutral', 'stable', 'neutral08']) for (const k of ['towerFA', 'flap', 'yaw', 'tilt', 'discMeanSd']) {
+  const get = r => k === 'discMeanSd' ? r.discMeanSd : r.del[k], pick = w => L.filter(r => r.U === U && r.wind === w && !r.broken), base = pick('iec'), d = [], b = []
+  for (const r of pick(v)) { const q = base.find(x => x.seed === r.seed); if (q) { d.push(100 * (get(r) / get(q) - 1)); b.push(get(q)) } } if (d.length < 2) continue
+  const m = mean(d), band = t95[d.length - 1] * sd(d) / Math.sqrt(d.length), seeds = 100 * sd(b) / mean(b)
+  out.push({ U, wind: v, against: 'iec', quantity: k, seeds: d.length, standardMean: +mean(b).toPrecision(4), changePct: +m.toFixed(1), band95Pct: +band.toFixed(1), eachSeed: d.map(x => +x.toFixed(1)), spreadBetweenSeedsOfTheStandardPct: +seeds.toFixed(1), verdict: Math.abs(m) > band ? (m > 0 ? 'higher' : 'lower') : 'cannot tell' }) }
+// all three winds together: one number per seed, the mean of its three changes
+for (const v of ['neutral', 'stable', 'neutral08']) for (const k of ['towerFA', 'flap', 'yaw', 'tilt']) { const rows = out.filter(r => r.wind === v && r.quantity === k && r.U); if (rows.length < 3 || new Set(rows.map(r => r.seeds)).size > 1) continue
+  const per = rows[0].eachSeed.map((_, i) => mean(rows.map(r => r.eachSeed[i]))), m = mean(per), band = t95[per.length - 1] * sd(per) / Math.sqrt(per.length); out.push({ U: 'all three', wind: v, against: 'iec', quantity: k, seeds: per.length, changePct: +m.toFixed(1), band95Pct: +band.toFixed(1), eachSeed: per.map(x => +x.toFixed(1)), verdict: Math.abs(m) > band ? (m > 0 ? 'higher' : 'lower') : 'cannot tell' }) }
+// If a machine shut itself down in a run, the same pair with the trip switched off (edge_wind_runs_hold.jsonl, made with "hold") takes its place here, and only here; the rows above keep the shutdowns.
+const hf = new URL('edge_wind_runs_hold.jsonl', import.meta.url), H = fs.existsSync(hf) ? fs.readFileSync(hf, 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse) : [], at = (U, s, w) => H.find(r => r.U === U && r.seed === s && r.wind === w) ?? L.find(r => r.U === U && r.seed === s && r.wind === w)
+const full = [1, 2, 3, 4].filter(s => [8, 12, 18].every(U => at(U, s, 'stable') && at(U, s, 'iec')))
+if (H.length && full.length > 1) for (const k of ['towerFA', 'flap', 'yaw', 'tilt']) { const per = full.map(s => mean([8, 12, 18].map(U => 100 * (at(U, s, 'stable').del[k] / at(U, s, 'iec').del[k] - 1)))), m = mean(per), band = t95[per.length - 1] * sd(per) / Math.sqrt(per.length)
+  out.push({ U: 'all three', wind: 'stable', tripHeldOff: true, against: 'iec', quantity: k, seeds: per.length, changePct: +m.toFixed(1), band95Pct: +band.toFixed(1), eachSeed: per.map(x => +x.toFixed(1)), verdict: Math.abs(m) > band ? (m > 0 ? 'higher' : 'lower') : 'cannot tell' }) }
+console.log('runs', L.length, 'shut down or broken:', L.filter(r => r.broken || r.events.length).map(r => `${r.U} ${r.seed} ${r.wind}`).join(', ') || 'none')
+fs.writeFileSync(new URL('edge_wind_table.json', import.meta.url), JSON.stringify({ note: 'equivalent load ranges at 1 Hz over 600 s; slope 4 for tower and hub moments, 10 for the blade root; still sea; blade root spread about 9 % high against OpenFAST', rows: out }, null, 1))
+for (const r of out) console.log(r.U, r.tripHeldOff ? 'held' : '', r.wind.padEnd(9), r.quantity.padEnd(10), 'n', r.seeds, `${r.changePct} +- ${r.band95Pct} %`, r.verdict, JSON.stringify(r.eachSeed), 'seed spread', r.spreadBetweenSeedsOfTheStandardPct ?? '')

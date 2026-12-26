@@ -1,0 +1,340 @@
+{
+ "what": "Written by run/energy.mjs. Computed; nothing built or measured.",
+ "mark": "ff512dea9957",
+ "rating": "published",
+ "rating_says": "the generator the page shows (page/rating.json); both are given here",
+ "GWh_a_year": {
+  "published": {
+   "site": 64.368,
+   "class_I": 73.702,
+   "output_is": "shaft power times 95.756 %, the efficiency in the published controller file",
+   "full_load_share": 0.48946
+  },
+  "drawn": {
+   "site": 62.941,
+   "class_I": 72.273,
+   "output_is": "shaft power less the losses of the drawn generator, run/generator_losses.json: a hand sum, not proven; at its terminals",
+   "full_load_share": 0.48455
+  }
+ },
+ "twenty_winds_instead_of_twelve_GWh": {
+  "published": 64.34,
+  "drawn": 62.913
+ },
+ "inputs": {
+  "ready_to_run": {
+   "value": 0.95,
+   "kind": "assumed"
+  },
+  "hours_a_year": 8766,
+  "from_m_s": 3,
+  "to_m_s": 25,
+  "wind": {
+   "site": {
+    "scale": 9.77,
+    "shape": 2.12,
+    "mean_m_s": 8.65,
+    "what": "US East Coast site that comes with the reference turbine",
+    "source": "ArchetypeOffshoreSites-DistributionParameters.xlsx, sheet East Coast, cells C4 and E4: 9.76747 and 2.11978, rounded as on the page; IEA-15-240-RWT repository, commit 28ae083; after Stewart et al. 2016, doi 10.1002/we.1881, from buoys. File opened, paper not",
+    "assumed": "the file names no height; we take the wind to be that at the hub, 150 m"
+   },
+   "class_I": {
+    "scale": 11.283790721790242,
+    "shape": 2,
+    "mean_m_s": 10,
+    "what": "the windiest class of the standard, mean 10 m/s",
+    "source": "IEC 61400-1, from memory"
+   }
+  },
+  "power_curve": "computed by sim/turbine.js, this weighing: steady wind, shear exponent 0.14, no turbulence, no waves; no power at 3 m/s; straight lines between the points"
+ },
+ "left_out": [
+  "the wake of other turbines: she stands alone",
+  "turbulence",
+  "dirty or worn blades, ice",
+  "cables and the station on land; with the drawn generator also pumps, converter and transformer",
+  "hot weather, when the generator must be held back",
+  "slowing down in strong wind against the shaking of the blades, if that is chosen"
+ ],
+ "recount": "For each row: share of the year = F(to) - F(from) with F(u) = 1 - exp(-(u/scale)^shape); energy = share x 8766 h x mean of the two powers x 0.95. Add the rows.",
+ "rows": [
+  {
+   "from": 3,
+   "to": 4,
+   "year_share": 0.061225,
+   "hours": 536.7,
+   "published_GWh": 0.13929,
+   "drawn_GWh": 0.070764
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "year_share": 0.074894,
+   "hours": 656.52,
+   "published_GWh": 0.6068,
+   "drawn_GWh": 0.4491
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "year_share": 0.084637,
+   "hours": 741.92,
+   "published_GWh": 1.4255,
+   "drawn_GWh": 1.2717
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "year_share": 0.090008,
+   "hours": 789.01,
+   "published_GWh": 2.5967,
+   "drawn_GWh": 2.4594
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "year_share": 0.091012,
+   "hours": 797.81,
+   "published_GWh": 4.0418,
+   "drawn_GWh": 3.9137
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "year_share": 0.088056,
+   "hours": 771.9,
+   "published_GWh": 5.6372,
+   "drawn_GWh": 5.51
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "year_share": 0.081855,
+   "hours": 717.54,
+   "published_GWh": 7.2043,
+   "drawn_GWh": 7.0831
+  },
+  {
+   "from": 10,
+   "to": 11,
+   "year_share": 0.073312,
+   "hours": 642.66,
+   "published_GWh": 8.2869,
+   "drawn_GWh": 8.1759
+  },
+  {
+   "from": 11,
+   "to": 12,
+   "year_share": 0.063388,
+   "hours": 555.66,
+   "published_GWh": 7.9128,
+   "drawn_GWh": 7.8156
+  },
+  {
+   "from": 12,
+   "to": 15,
+   "year_share": 0.12943,
+   "hours": 1134.6,
+   "published_GWh": 16.156,
+   "drawn_GWh": 15.957
+  },
+  {
+   "from": 15,
+   "to": 20,
+   "year_share": 0.073215,
+   "hours": 641.8,
+   "published_GWh": 9.1454,
+   "drawn_GWh": 9.0331
+  },
+  {
+   "from": 20,
+   "to": 25,
+   "year_share": 0.0097356,
+   "hours": 85.342,
+   "published_GWh": 1.2161,
+   "drawn_GWh": 1.2011
+  }
+ ],
+ "power_curve": [
+  {
+   "wind_m_s": 4,
+   "in_the_sum": true,
+   "rpm": 5.0002,
+   "torque_MNm": 1.0897,
+   "shaft_MW": 0.5706,
+   "published_MW": 0.54638,
+   "drawn_MW": 0.27758
+  },
+  {
+   "wind_m_s": 4.5,
+   "in_the_sum": false,
+   "rpm": 5.0009,
+   "torque_MNm": 1.8414,
+   "shaft_MW": 0.96434,
+   "published_MW": 0.92342,
+   "drawn_MW": 0.66931
+  },
+  {
+   "wind_m_s": 5,
+   "in_the_sum": true,
+   "rpm": 5.001,
+   "torque_MNm": 2.7907,
+   "shaft_MW": 1.4615,
+   "published_MW": 1.3995,
+   "drawn_MW": 1.1625
+  },
+  {
+   "wind_m_s": 5.5,
+   "in_the_sum": false,
+   "rpm": 5,
+   "torque_MNm": 3.9322,
+   "shaft_MW": 2.0589,
+   "published_MW": 1.9715,
+   "drawn_MW": 1.7532
+  },
+  {
+   "wind_m_s": 6,
+   "in_the_sum": true,
+   "rpm": 4.9991,
+   "torque_MNm": 5.2772,
+   "shaft_MW": 2.7626,
+   "published_MW": 2.6454,
+   "drawn_MW": 2.446
+  },
+  {
+   "wind_m_s": 6.5,
+   "in_the_sum": false,
+   "rpm": 4.9981,
+   "torque_MNm": 6.8226,
+   "shaft_MW": 3.571,
+   "published_MW": 3.4194,
+   "drawn_MW": 3.2378
+  },
+  {
+   "wind_m_s": 7,
+   "in_the_sum": true,
+   "rpm": 4.9984,
+   "torque_MNm": 8.5454,
+   "shaft_MW": 4.473,
+   "published_MW": 4.2831,
+   "drawn_MW": 4.1163
+  },
+  {
+   "wind_m_s": 7.5,
+   "in_the_sum": false,
+   "rpm": 5.3101,
+   "torque_MNm": 9.9132,
+   "shaft_MW": 5.5124,
+   "published_MW": 5.2785,
+   "drawn_MW": 5.1101
+  },
+  {
+   "wind_m_s": 8,
+   "in_the_sum": true,
+   "rpm": 5.6575,
+   "torque_MNm": 11.25,
+   "shaft_MW": 6.6653,
+   "published_MW": 6.3824,
+   "drawn_MW": 6.2111
+  },
+  {
+   "wind_m_s": 8.5,
+   "in_the_sum": false,
+   "rpm": 6.0025,
+   "torque_MNm": 12.66,
+   "shaft_MW": 7.9575,
+   "published_MW": 7.6198,
+   "drawn_MW": 7.4461
+  },
+  {
+   "wind_m_s": 9,
+   "in_the_sum": true,
+   "rpm": 6.3439,
+   "torque_MNm": 14.136,
+   "shaft_MW": 9.3909,
+   "published_MW": 8.9924,
+   "drawn_MW": 8.8168
+  },
+  {
+   "wind_m_s": 9.5,
+   "in_the_sum": false,
+   "rpm": 6.6815,
+   "torque_MNm": 15.673,
+   "shaft_MW": 10.966,
+   "published_MW": 10.501,
+   "drawn_MW": 10.323
+  },
+  {
+   "wind_m_s": 10,
+   "in_the_sum": true,
+   "rpm": 7.0144,
+   "torque_MNm": 17.266,
+   "shaft_MW": 12.683,
+   "published_MW": 12.145,
+   "drawn_MW": 11.965
+  },
+  {
+   "wind_m_s": 10.5,
+   "in_the_sum": false,
+   "rpm": 7.3425,
+   "torque_MNm": 18.908,
+   "shaft_MW": 14.539,
+   "published_MW": 13.922,
+   "drawn_MW": 13.739
+  },
+  {
+   "wind_m_s": 11,
+   "in_the_sum": true,
+   "rpm": 7.5611,
+   "torque_MNm": 19.787,
+   "shaft_MW": 15.667,
+   "published_MW": 15.002,
+   "drawn_MW": 14.818
+  },
+  {
+   "wind_m_s": 11.5,
+   "in_the_sum": false,
+   "rpm": 7.5647,
+   "torque_MNm": 19.787,
+   "shaft_MW": 15.674,
+   "published_MW": 15.009,
+   "drawn_MW": 14.825
+  },
+  {
+   "wind_m_s": 12,
+   "in_the_sum": true,
+   "rpm": 7.5487,
+   "torque_MNm": 19.787,
+   "shaft_MW": 15.641,
+   "published_MW": 14.978,
+   "drawn_MW": 14.794
+  },
+  {
+   "wind_m_s": 15,
+   "in_the_sum": true,
+   "rpm": 7.5597,
+   "torque_MNm": 19.787,
+   "shaft_MW": 15.664,
+   "published_MW": 14.999,
+   "drawn_MW": 14.815
+  },
+  {
+   "wind_m_s": 20,
+   "in_the_sum": true,
+   "rpm": 7.5597,
+   "torque_MNm": 19.787,
+   "shaft_MW": 15.664,
+   "published_MW": 14.999,
+   "drawn_MW": 14.815
+  },
+  {
+   "wind_m_s": 25,
+   "in_the_sum": true,
+   "rpm": 7.5595,
+   "torque_MNm": 19.787,
+   "shaft_MW": 15.664,
+   "published_MW": 14.999,
+   "drawn_MW": 14.815
+  }
+ ]
+}

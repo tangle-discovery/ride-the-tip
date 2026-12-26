@@ -1,0 +1,166 @@
+{"p": "*_base", "in": "electrical", "way": "galv", "does": "{what}.", "without": "The cabinet stands on its cables, crushes them, and cannot be bolted down."}
+{"p": "*_frame", "in": "electrical", "mat": "cabinet", "way": "sheet_cabinet", "does": "{what}.", "without": "The cabinet has nothing to hold it together; live parts shake loose and short."}
+{"p": "conv_side|conv_back|conv_roof|ctrl_side|ctrl_back|ctrl_roof|gis_side|gis_back|gis_roof|dist_side|dist_back|dist_roof", "in": "electrical", "way": "sheet_cabinet", "does": "{what}.", "without": "Drops and dust fall onto live parts, and hands get at them."}
+{"p": "*_floor", "in": "electrical", "way": "galv_sheet", "does": "{what}.", "without": "Smoke, damp and mice come up out of the floor with the cables, and the cabinet shorts."}
+{"p": "*_roof_gland", "in": "electrical", "way": "plastic"}
+{"p": "*_roof_seal_*", "in": "electrical", "way": "rubber_moulded", "does": "{what}.", "without": "Drops from the roof run along the cable into the cabinet, and it shorts."}
+{"p": "*_door", "in": "electrical", "way": "sheet_cabinet", "does": "{what}.", "without": "People stand before open bars under voltage, and damp gets in."}
+{"p": "*_door_field", "in": "electrical", "way": "sheet_cabinet", "does": "{what}.", "without": "The thin door bends and does not press its seal; damp gets in, and the cabinet shorts.", "made": "It is pressed into the door sheet itself between two steel tools, before folding and painting. Flatness is tried with a straight edge.", "size": "Assumed: chosen in {file}; common cabinet sizes, no maker's drawing."}
+{"p": "*_plate", "in": "electrical", "mat": "steel_machined", "way": "label", "does": "{what}. It carries type, limits and number.", "without": "The wrong spare is ordered, or the device is loaded more than it can bear."}
+{"p": "*_number_*|vessel_number", "in": "electrical", "way": "paint_mark", "does": "{what}.", "without": "An order to switch off number three is carried out on number four, and somebody works on live parts."}
+{"p": "conv_lamp_*|panel_lamp|card_led|card_led_red|relay_lamp|gis_lamp|gis_lamp_red|isolator_mark|isolator_mark_open", "in": "electrical", "way": "lens", "does": "{what}.", "without": "Nobody sees whether the device is on, off or faulty, and somebody opens it live."}
+{"p": "conv_lamp_strip|cabinet_lamp", "in": "electrical", "way": "lens", "does": "{what}.", "without": "People work in a dark cabinet full of terminals and touch the wrong one."}
+{"p": "conv_panel|hmi_panel", "in": "electrical", "way": "electronics", "does": "{what}.", "without": "Nobody can read here why the machine has stopped; it stands until somebody brings a computer."}
+{"p": "conv_screen|hmi_screen", "in": "electrical", "way": "electronics", "does": "{what}.", "without": "Nobody can read here why the machine has stopped; it stands until somebody brings a computer."}
+{"p": "hmi_lines", "in": "electrical", "way": "electronics", "does": "{what}.", "without": "A dark screen tells people that the panel has no power.", "made": "Not a part of its own: light from the screen. It is drawn so that the screen shows something.", "size": "Assumed: a picture drawn by us in {file}."}
+{"p": "hmi_glass|conv_panel_glass", "in": "electrical", "way": "glass", "does": "{what}.", "without": "A tool or a glove breaks the screen, and nobody can read the faults."}
+{"p": "conv_isolator", "in": "electrical", "way": "bought", "does": "{what}.", "without": "Somebody switches on while hands are in the cabinet."}
+{"p": "conv_socket", "in": "electrical", "way": "bought", "does": "{what}.", "without": "People run a cable through the open door for lamp and computer, and stumble over it."}
+{"p": "conv_folder|door_pocket", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "The drawings lie on shore, and a fault takes much longer to find."}
+{"p": "door_drawing|door_notice", "in": "electrical", "way": "label", "does": "{what}.", "without": "Wires must be traced by hand to find a fuse, while the turbine stands."}
+{"p": "door_strut", "in": "electrical", "way": "galv_small", "does": "{what}.", "without": "The door bends and stands open at one corner; damp gets in, and the cabinet shorts.", "load": "none"}
+{"p": "module_tray|module_runner", "in": "electrical", "way": "galv_small", "does": "{what}.", "without": "A heavy module has to be lifted out by hand from between the bars, and falls on them.", "load": "by eye"}
+{"p": "module_front", "in": "electrical", "way": "sheet_cabinet"}
+{"p": "module_label", "in": "electrical", "way": "label"}
+{"p": "module_terminal|phase_bar|rear_bar|choke_lead|choke_lead_top|lv_flag|lv_plate|lv_lead|battery_link|aux_terminal", "in": "electrical", "way": "copper_bar", "does": "{what}.", "without": "The circuit is open at this place, and the turbine sends no power."}
+{"p": "bus_conductor", "in": "electrical", "way": "alu_profile", "does": "{what}.", "without": "The three bays are not joined, and the power does not get to the shore.", "load": "none"}
+{"p": "module_hose_*", "in": "electrical", "way": "hose", "does": "{what}.", "without": "The power modules get no water, burn out within seconds, and the machine stops."}
+{"p": "module_loom|wire_up|wire_dark|wire_down|cable_tail|hub_cable_*|control_bundle_*|drive_cable|aux_supply_*|aux_cable_*", "in": "electrical", "way": "cable", "does": "{what}.", "without": "What it feeds or listens to is cut off, and the machine stops."}
+{"p": "cold_plate", "in": "electrical", "way": "alu_sheet", "does": "{what}.", "without": "The power modules burn out within seconds, and the machine stops.", "made": "Aluminium plate, channels milled, a lid brazed or welded on, face milled flat. Put under pressure for hours and watched for drops, flatness measured.", "size": "Assumed: chosen in {file}; what heat it takes away was not calculated."}
+{"p": "cold_plate_foot", "in": "electrical", "way": "galv_small", "does": "{what}.", "without": "The plate hangs on its hoses until one leaks into the live cabinet."}
+{"p": "power_module", "in": "electrical", "way": "electronics", "does": "{what}. It chops the current a few thousand times a second.", "without": "One phase is missing, and the machine stops.", "made": "Bought in: silicon chips soldered on a ceramic plate, joined by thin wires, covered with gel, shut in plastic. Tested hot and cold by the maker; here a thin film of paste goes under it and the screws are turned crosswise."}
+{"p": "pcb|pcb_card|driver_chips", "in": "electrical", "way": "electronics", "does": "{what}.", "without": "The switches of the converter or the control get no orders, and the machine stops."}
+{"p": "driver_standoff", "in": "electrical", "way": "brass_turned", "does": "{what}.", "without": "The board lies on live terminals, shorts, and the machine stops."}
+{"p": "laminated_bus_*|bank_bus_plus|bank_bus_minus", "in": "electrical", "way": "copper_bar", "does": "{what}.", "without": "At each switching the voltage jumps until a power module fails, and the machine stops.", "made": "Copper sheet cut and punched, plastic film laid between, pressed together hot. Each layer is tried against the next with high voltage.", "size": "Assumed: chosen in {file}; heat and peaks were not calculated."}
+{"p": "bus_insulation|bank_bus_insulation", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "Plus meets minus, and the whole bank of capacitors empties itself in one bang.", "made": "Plastic film, cut wider than the copper, laid between and pressed hot with it. Tried with high voltage.", "size": "Assumed: thickness chosen in {file}; the voltage it holds was not calculated."}
+{"p": "snubber", "in": "electrical", "way": "bought", "does": "{what}.", "without": "At each switching the voltage jumps until a power module fails, and the machine stops."}
+{"p": "water_port", "in": "electrical", "way": "fitting_brass", "does": "{what}.", "without": "To change one module all the cooling water must be let out, beside live parts."}
+{"p": "riser_pipe", "in": "electrical", "way": "pipe_ss", "does": "{what}.", "without": "The power modules get no water, burn out within seconds, and the machine stops.", "load": "none"}
+{"p": "header_cold|header_warm|header_drop_*|cooler_water_cold|cooler_water_warm", "in": "electrical", "way": "pipe_ss", "load": "none"}
+{"p": "gas_line", "in": "electrical", "way": "tube_small", "does": "{what}.", "without": "Nobody hears that the pressure falls, and the switchgear can no longer cut off a fault."}
+{"p": "header_cap_*", "in": "electrical", "way": "pipe_ss", "load": "none"}
+{"p": "header_flange_*|water_flange_*", "in": "electrical", "way": "flange", "does": "{what}.", "without": "The pipes of cooling and cabinet do not meet, and the converter gets no water.", "load": "none"}
+{"p": "riser_rail", "in": "electrical", "way": "galv", "does": "{what}.", "without": "The pipes hang on their couplings, which leak into the live cabinet."}
+{"p": "header_frame|capacitor_shelf|choke_shelf", "in": "electrical", "way": "galv"}
+{"p": "fan_plate|mount_plate|ctrl_mount_plate|gis_mount_plate", "in": "electrical", "way": "galv_sheet", "does": "{what}.", "without": "The devices hang on their wires and tear them off, and the cabinet shorts."}
+{"p": "dc_capacitor", "in": "electrical", "way": "bought", "does": "{what}.", "without": "The voltage in the middle jumps with every gust, and the converter trips.", "made": "Bought in: metal vaporised on plastic film, wound, pressed into an aluminium can, sealed with resin. The maker measures each one's charge and losses."}
+{"p": "capacitor_lid", "in": "electrical", "way": "plastic"}
+{"p": "capacitor_post|battery_post", "in": "electrical", "way": "brass_turned"}
+{"p": "discharge_resistor", "in": "electrical", "way": "porcelain", "does": "{what}.", "without": "Whoever opens the cabinet after switching off touches a bank that is still charged, and that can kill.", "made": "Bought in: wire wound on a ceramic tube, covered with cement or enamel, fired. Its resistance is measured."}
+{"p": "choke_core|aux_core|core_packet_*", "in": "electrical", "way": "lam_core", "does": "{what}.", "without": "The magnetic field spreads into the steel round about and heats it, and the power cannot be passed on."}
+{"p": "choke_gap", "in": "electrical", "way": "epoxy_glass", "does": "{what}.", "without": "The iron core fills up; the choke no longer smooths the current, and the converter trips."}
+{"p": "choke_turn", "in": "electrical", "way": "winding"}
+{"p": "choke_comb", "in": "electrical", "way": "epoxy_glass"}
+{"p": "choke_fan", "in": "electrical", "way": "bought_machine", "does": "{what}.", "without": "The copper of the choke overheats, its insulation burns, and the machine stops."}
+{"p": "breaker_body|breaker_front", "in": "electrical", "way": "bought", "does": "{what}.", "without": "A short circuit flows on until something burns.", "made": "Bought in and finished: contacts, springs and arc chutes in a moulded case. The maker sets and tests the current at which it trips; here it is tripped once by hand."}
+{"p": "breaker_button|breaker_button_on", "in": "electrical", "way": "plastic"}
+{"p": "bar_support|support_post|rear_post|earth_bar_post|interrupter_post", "in": "electrical", "way": "epoxy_cast", "does": "{what}.", "without": "The live bar touches the metal behind it or its neighbour, and the short circuit stops the machine.", "load": "none"}
+{"p": "current_transformer", "in": "electrical", "way": "bought", "does": "{what}.", "without": "The protection does not know how much current flows, and a fault burns on.", "made": "Bought in: fine wire wound on a ring of thin steel strip, cast in resin. The maker compares it with a known current."}
+{"p": "fuse_base", "in": "electrical", "way": "plastic"}
+{"p": "fuse_link", "in": "electrical", "way": "porcelain", "does": "{what}.", "without": "A small fault burns a whole cable, and perhaps the machine house.", "made": "Bought in: silver or copper strip with weak spots in a ceramic tube filled with sand, metal caps pressed on. Samples are blown on purpose; each one is measured."}
+{"p": "fuse_blade", "in": "electrical", "way": "brass_turned", "does": "{what}.", "without": "The circuit is dead, and what it feeds stands still."}
+{"p": "contactor|relay|small_breaker", "in": "electrical", "way": "bought", "does": "{what}.", "without": "Its circuit cannot be switched on, or in a fault not off."}
+{"p": "terminal_screw|contactor_screw", "in": "electrical", "way": "brass_turned", "does": "{what}.", "without": "A loose wire runs warm, burns its terminal and can start a fire.", "load": "none"}
+{"p": "subrack|rack_bracket", "in": "electrical", "way": "alu_sheet", "does": "{what}.", "without": "The cards of the control have no hold and no contact, and the machine stops."}
+{"p": "card_front|card_connector|card_lever", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "A card of the control sits crooked and loses contact, and the machine stops."}
+{"p": "panel_switch", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "People at the machine cannot switch it to service; it can start while they work."}
+{"p": "stop_mushroom", "in": "electrical", "way": "bought", "does": "{what}.", "without": "Whoever is caught by the machine cannot stop it, and has to hope that somebody hears."}
+{"p": "din_rail_*", "in": "electrical", "way": "galv_small", "does": "{what}.", "without": "Small devices hang on their wires, shake loose, and the machine stops.", "load": "none"}
+{"p": "terminal_block", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "Wires have to be twisted together; they come loose, and the fault is hard to find."}
+{"p": "wire_duct_*|duct_lid_*", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "A thousand wires hang loose in front of the devices, and a repair takes much longer."}
+{"p": "tail_sleeve|phase_sleeve*|lug_sleeve*|plug_sleeve", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "Two phases are swapped: motors run backwards, or worse."}
+{"p": "battery_rack|battery_shelf", "in": "electrical", "way": "weldment", "does": "{what}.", "without": "Heavy lead batteries slide on the floor until their cables tear and short."}
+{"p": "battery", "in": "electrical", "way": "bought", "does": "{what}.", "without": "When the grid fails, lamps, control and radio die with it.", "made": "Bought in: lead plates and acid in a mat, sealed in plastic, charged and tested by the maker. Here they are linked and discharged once a year to see how much is left."}
+{"p": "battery_cap", "in": "electrical", "way": "plastic"}
+{"p": "lockout_board", "in": "electrical", "way": "sheet_painted", "does": "{what}.", "without": "The locks are not at hand; people work without them, and somebody switches on."}
+{"p": "padlock", "in": "electrical", "way": "tool", "does": "{what}.", "without": "A colleague switches on what one is working on."}
+{"p": "insulating_mat", "in": "electrical", "way": "rubber_moulded", "does": "{what}.", "without": "Whoever touches a live part stands with wet boots on bare metal."}
+{"p": "tank|tank_cover|tank_stiffener", "in": "electrical", "way": "weldment", "does": "{what}.", "without": "Oil runs out; without oil the windings spark through, and the transformer burns.", "made": "Plate cut by laser, folded, welded from both sides; blasted, painted. Filled with oil or gas under pressure and left for a day, seams searched with dye or by leak lamp.", "size": "Assumed: 10 mm plate chosen in {file}; the pressure of a fault in the oil was not calculated.", "load": "none"}
+{"p": "tank_fin", "in": "electrical", "way": "sheet_painted"}
+{"p": "tank_skid", "in": "electrical", "way": "weldment", "does": "{what}.", "without": "The transformer has no firm stand and cannot be pulled out when it must be changed."}
+{"p": "skid_mount|aux_mount", "in": "electrical", "way": "rubber_mount", "does": "{what}.", "without": "The hum of the core shakes the whole deck, and bolts and pipes work loose."}
+{"p": "skid_mount_plate", "in": "electrical", "way": "galv", "does": "{what}.", "without": "The rubber creeps out from under the bolt, and the hum of the transformer shakes the deck."}
+{"p": "core_band", "in": "electrical", "way": "epoxy_glass"}
+{"p": "lv_winding|hv_disc", "in": "electrical", "way": "winding", "does": "{what}.", "without": "The voltage stays low, and the power could reach the shore only through a cable as thick as a tree.", "made": "Flat copper wrapped in paper, wound on a pressboard tube, dried in a hot vacuum, pressed to height, soaked in oil. Turns and resistance are counted by measurement, the insulation tried with high voltage.", "size": "Assumed: number, height and width chosen in {file}; neither heat, voltage nor short circuit was calculated."}
+{"p": "pressboard_cylinder|disc_spacer|end_ring|pressure_block", "in": "electrical", "way": "pressboard", "does": "{what}.", "without": "The windings touch or get no oil between them; they spark through, and the transformer burns."}
+{"p": "core_frame|core_foot", "in": "electrical", "way": "weldment"}
+{"p": "tie_rod", "in": "electrical", "way": "machined"}
+{"p": "lead_support", "in": "electrical", "way": "wood", "does": "{what}.", "without": "The leads swing in the oil and touch the tank; the transformer burns out."}
+{"p": "hv_lead|tap_lead", "in": "electrical", "way": "winding", "does": "{what}.", "without": "The winding is joined to nothing, and no power leaves the transformer."}
+{"p": "tap_cylinder", "in": "electrical", "way": "epoxy_glass"}
+{"p": "tap_contact|interrupter_ring", "in": "electrical", "way": "copper_bar"}
+{"p": "tap_head", "in": "electrical", "way": "bought_machine", "does": "{what}.", "without": "The voltage cannot follow that of the grid, and the turbine is cut off when it wanders."}
+{"p": "hv_socket|lv_bushing", "in": "electrical", "way": "epoxy_cast", "does": "{what}.", "without": "Current jumps from the conductor to the tank, and the burning oil can set the machine house on fire.", "load": "none"}
+{"p": "bushing_ring|plug_ring", "in": "electrical", "way": "alu_sheet", "does": "{what}.", "without": "The seal is not pressed evenly; oil or gas leaks out, and the high voltage sparks through."}
+{"p": "hv_connector|cable_end", "in": "electrical", "way": "rubber_moulded", "does": "{what}.", "without": "The cable ends in bare metal at 66,000 volts; it sparks to the nearest steel, and the turbine is cut off.", "made": "Bought in: silicone rubber shot into a mould with its conducting layers, baked. Each one is tried with high voltage while an instrument listens for tiny sparks."}
+{"p": "connector_arrester|surge_arrester", "in": "electrical", "way": "porcelain", "does": "{what}.", "without": "Lightning, or a switching far away, breaks through the winding, and the transformer must be changed.", "made": "Bought in: discs of zinc oxide pressed and baked, stacked in a sealed housing. The voltage at which it lets go is measured."}
+{"p": "connector_earth|braid|bus_braid", "in": "electrical", "way": "copper_braid", "does": "{what}.", "without": "A flange that is painted all round is not earthed, and in a fault whoever touches it gets the shock."}
+{"p": "conservator|conservator_cover|conservator_saddle", "in": "electrical", "way": "tank_sheet"}
+{"p": "oil_level_gauge|relay_window|breather_glass|drive_window", "in": "electrical", "way": "glass", "does": "{what}.", "without": "Nobody sees that oil is missing or a spring is slack, until the device fails.", "not": "breather_glass"}
+{"p": "gauge_bezel|breather_cap", "in": "electrical", "way": "cast_small", "does": "{what}.", "without": "The glass sits loose and leaks, and damp gets into the oil."}
+{"p": "relay_pipe|breather_pipe|cooler_oil_pipe", "in": "electrical", "way": "pipe_steel", "load": "none"}
+{"p": "buchholz_relay", "in": "electrical", "way": "bought", "does": "{what}.", "without": "A small fault in the winding cooks on unnoticed until the tank bursts."}
+{"p": "silica_gel", "in": "electrical", "way": "bought", "does": "{what}.", "without": "The transformer breathes in damp air; wet oil lets the voltage through, and the winding burns.", "made": "Bought in: beads of silica with a dye, dried in an oven. They change colour when they are full of water; then they are exchanged."}
+{"p": "thermometer|density_monitor|header_gauge|arrester_counter", "in": "electrical", "way": "bought", "does": "{what}.", "without": "A slow loss of pressure or a rising heat is found only when the device fails."}
+{"p": "thermometer_face|density_face|header_gauge_face", "in": "electrical", "way": "label", "does": "{what}.", "without": "The pointer tells nothing, and a slow loss is not noticed until the device fails."}
+{"p": "pressure_relief|burst_disc", "in": "electrical", "way": "bought", "does": "{what}.", "without": "After a fault inside, the vessel bursts where it likes, at people too.", "made": "Bought in and sealed: a thin disc or a spring that gives at a set pressure. Samples from the lot are burst on purpose."}
+{"p": "oil_valve", "in": "electrical", "way": "valve_body", "does": "{what}.", "without": "Nobody can test the oil without emptying the tank, and a winding that is failing is not found."}
+{"p": "branch_valve", "in": "electrical", "way": "valve_body", "does": "{what}.", "without": "For one leaking hose the water of all cabinets must be let out, and the machine stands longer."}
+{"p": "cooler_head", "in": "electrical", "way": "cast_small"}
+{"p": "oil_cooler", "in": "electrical", "way": "bought_machine", "does": "{what}.", "without": "The oil grows hot, the paper round the windings ages, and the transformer must run at less power."}
+{"p": "cooler_tubes", "in": "electrical", "way": "pipe_copper"}
+{"p": "cooler_bracket", "in": "electrical", "way": "galv"}
+{"p": "marshalling_box", "in": "electrical", "way": "sheet_cabinet", "does": "{what}.", "without": "The warnings of the transformer do not reach the control; it runs on when the oil is too hot."}
+{"p": "box_conduit", "in": "electrical", "way": "plastic_tube", "does": "{what}.", "without": "Thin wires lie on a tank that shakes and gets hot; they break, and its warnings do not arrive."}
+{"p": "gis_vessel|gis_dome|gis_elbow|gis_bus|cable_box|vessel_branch|bus_end", "in": "electrical", "way": "alu_cast", "does": "{what}. It keeps the gas in, and its wall is earthed.", "without": "The gas gets out, and what is under 66,000 volts has only air round it.", "made": "Aluminium poured in a mould or welded from sheet, flanges machined, inside washed and wiped without a thread left. Filled with helium in a closed room while a probe sniffs for leaks, then tried with high voltage.", "size": "Assumed: outline and wall chosen in {file}; neither pressure nor voltage was calculated.", "load": "by eye"}
+{"p": "branch_blind", "in": "electrical", "way": "alu_sheet", "does": "{what}.", "without": "The vessel is open at this branch and holds no gas, and the turbine cannot be joined to the sea cable."}
+{"p": "gis_foot", "in": "electrical", "way": "weldment"}
+{"p": "interrupter_tube|interrupter_rod", "in": "electrical", "way": "epoxy_glass"}
+{"p": "interrupter_top|interrupter_foot|interrupter_plate", "in": "electrical", "way": "alu_sheet"}
+{"p": "gis_drive|isolator_drive", "in": "electrical", "way": "bought_machine", "does": "{what}.", "without": "The switch does not move, whatever the control orders; a fault is not cut off."}
+{"p": "drive_flag", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "Nobody sees that the spring is slack, and the breaker may not open at the next fault."}
+{"p": "gis_base_frame", "in": "electrical", "way": "galv"}
+{"p": "bus_bellows", "in": "electrical", "way": "stainless_small", "does": "{what}.", "without": "The warm busbar pushes its bays apart until a flange leaks and the insulation is lost.", "made": "Thin stainless tube, pressed from inside with oil into folds, rings welded on. Tried for leaks with helium."}
+{"p": "epoxy_barrier", "in": "electrical", "way": "epoxy_cast", "does": "{what}.", "without": "A leak in one bay empties all three, and the turbine is cut off from the shore."}
+{"p": "voltage_transformer", "in": "electrical", "way": "bought", "does": "{what}.", "without": "Protection and meter do not know the voltage, and the turbine may not feed the grid."}
+{"p": "mimic_line", "in": "electrical", "way": "label", "does": "{what}.", "without": "One must know by heart which handle belongs to which switch, and the wrong one kills."}
+{"p": "generator_cable_*|lv_cable_*", "in": "electrical", "way": "cable", "does": "{what}.", "without": "The power of the generator does not reach the grid; the turbine stands still.", "size": "Assumed: diameter, number and bends chosen in {file}; the heat in them was not calculated, and the bends are tighter than usual."}
+{"p": "generator_cleat|lv_cleat|aux_cleat|hub_out_clip|walkway_block", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "In a short circuit cables throw each other apart; a loose one breaks its neighbours."}
+{"p": "export_cleat", "in": "electrical", "way": "alu_cast", "does": "{what}.", "without": "In a short circuit cables throw each other apart; a loose one breaks its neighbours."}
+{"p": "hv_cable_*|export_cable_*", "in": "electrical", "way": "cable_hv", "does": "{what}.", "without": "The power does not get off the turbine, and it must stand still.", "size": "Assumed: diameter chosen in {file}; the current it can carry was not calculated, and the bends are tighter than usual."}
+{"p": "tray_joint", "in": "electrical", "way": "galv_small"}
+{"p": "hanging_grip", "in": "electrical", "way": "wire_rope", "does": "{what}.", "without": "The cable hangs by its last clamp, which cuts into it until it shorts.", "made": "Stainless wires woven to a sleeve that tightens when it is pulled. A length is pulled with more than the weight of the cable."}
+{"p": "hub_plug|trunk_plug", "in": "electrical", "way": "plastic", "does": "{what}.", "without": "The hub cannot be parted from the control without cutting cables, and each repair takes longer."}
+{"p": "hub_plug_ring", "in": "electrical", "way": "stainless_small", "does": "{what}.", "without": "The plug shakes loose under current, burns, and the blades lose their supply."}
+{"p": "rear_rail", "in": "electrical", "way": "galv", "does": "{what}.", "without": "The insulators have no hold; live bars fall against the cabinet and short."}
+{"p": "earth_bar", "in": "electrical", "way": "copper_bar", "does": "{what}.", "without": "The cabinets are earthed by chance, over bolts and paint, and in a fault people get the shock."}
+{"p": "main_earth|door_earth", "in": "electrical", "way": "cable", "does": "{what}.", "without": "A fault puts a door or a frame under voltage, and whoever touches it gets the shock."}
+{"p": "aux_coil|aux_coil_side", "in": "electrical", "way": "winding", "does": "{what}.", "without": "Pumps, lamps and control get no power, and the machine stops."}
+{"p": "aux_clamp", "in": "electrical", "way": "weldment", "load": "none"}
+{"p": "cage_mesh|cage_mesh_side", "in": "electrical", "way": "galv_small", "load": "none"}
+{"p": "cage_latch", "in": "electrical", "way": "plastic"}
+{"p": "deck_rail_*", "in": "electrical", "way": "galv", "does": "{what}.", "without": "Cabinets of a tonne stand on grating, bend it and sink in."}
+{"p": "choke_clamp", "in": "electrical", "way": "galv", "does": "{what}.", "without": "The sheets of the choke hum and work loose, rub through, and the converter stops.", "load": "none"}
+{"p": "conv_isolator_plate", "in": "electrical", "way": "label", "does": "{what}.", "without": "In a hurry people look for the main switch among other knobs, and lose time while somebody is caught."}
+{"p": "conv_name_strip", "in": "electrical", "way": "label", "does": "{what}.", "without": "An order to switch off one cabinet is carried out on another."}
+{"p": "module_screw", "in": "electrical", "way": "bolt", "does": "{what}. They press the module flat on its cold plate.", "without": "The module lies hollow, its heat stays in, and it burns through.", "load": "none"}
+{"p": "cage_post", "in": "electrical", "without": "The mesh of the cage has nothing to hang on. Somebody can touch a coil under voltage."}
+{"p": "main_earth_bolt", "in": "electrical", "without": "The main earthing lead hangs loose. In a fault, metal that people touch can come under voltage."}
+{"p": "earth_bar_bolt", "in": "electrical", "without": "The earthing leads lie loose on the bar. In a fault, the metal at their other ends can come under voltage."}
+{"p": "overhead_ladder|overhead_post|bridge_beam|bridge_post|bridge_tray|walkway_rail", "in": "electrical", "without": "The heavy cables over the walkway sag or come down where people walk."}
+{"p": "main_tray|main_tray_short|main_tray_starboard|tray_hanger|tray_joint", "in": "electrical", "without": "The cable ladder under the upper deck is broken at this place. Its cables sag, pull at their ends, and can come down on people."}
+{"p": "drop_ladder|drop_arm|hub_ladder*|hub_out_arm", "in": "electrical", "without": "The cables hang by their own weight along the casting. They rub on it and pull at their ends."}
+{"p": "mesh_tray|mesh_arm", "in": "electrical", "without": "The thin control cables hang loose. They can be torn off by whoever passes, and a signal goes dead."}
+{"p": "bank_bolt|bar_bolt|lv_lug_bolt|lv_plate_bolt", "in": "electrical", "without": "The current has to pass through a loose joint. It gets hot there, and an arc or a fire can start."}
+{"p": "bus_bolt", "in": "electrical", "without": "The flange leaks. The gas that keeps the high voltage off the metal tube gets out, and the switch must be shut off."}
+{"p": "bus_spider", "in": "electrical", "without": "The three conductors have nothing that keeps them apart from one another and from the metal tube. The voltage jumps across."}
+{"p": "module_rail", "in": "electrical", "without": "The drawer with the power electronics has nothing to run on and cannot be put into the cabinet."}
+{"p": "capacitor_shelf", "in": "electrical", "without": "The capacitors have nothing to stand on. Their weight would hang on their copper bars."}
+{"p": "choke_shelf", "in": "electrical", "without": "The choke has nothing to stand on in the cabinet."}
+{"p": "choke_bolt", "in": "electrical", "without": "The iron sheets of the core are not pressed together. They hum and shake, and rub through their coating."}
+{"p": "core_frame", "in": "electrical", "without": "The sheets of the lower yoke are not pressed together, and the core has no frame to stand on."}
+{"p": "core_foot", "in": "electrical", "without": "The core with its windings does not stand firm in the tank. It can shift when the nacelle sways, and tear its leads."}
+{"p": "cooler_tube_sheet", "in": "electrical", "without": "Nothing keeps water and oil apart at the ends of the tubes. Water gets into the oil of the transformer, and the oil no longer insulates."}
+{"p": "cooler_bracket", "in": "electrical", "without": "The oil cooler hangs on its pipes. They crack, and the oil runs out."}
+{"p": "gis_foot|gis_base_frame", "in": "electrical", "without": "The switch for the high voltage does not stand firm. Its weight pulls at the busbar and the cables."}
+{"p": "header_frame", "in": "electrical", "without": "The water pipes over the cabinets hang on their joints. A joint opens, and water runs onto cabinets under voltage."}

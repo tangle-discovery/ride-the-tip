@@ -1,0 +1,60 @@
+hub_newc2, counter-proof
+made bad on purpose: [3.282, -2.723, -0.053], steady pull of 420 N/mm2 added, 39.4 years when asked alone
+hub_newc2_w120_rdrawn55_135 30000 nodes at home, judged 1969 down to a swing of 49 of 98 N/mm2
+  20.5 years, stress may be 0.98 of it, swing 70, at [3.24, -2.77, -0.17] s 15.79
+  83.1 years, stress may be 1.10 of it, swing 88, at [-3.03, 1.27, 2.93] s 9.23
+  83.7 years, stress may be 1.10 of it, swing 87, at [-3.17, -2.98, -0.69] s 9.48
+  93.6 years, stress may be 1.11 of it, swing 88, at [-3.23, 0.65, 2.92] s 9.03
+  109 years, stress may be 1.12 of it, swing 87, at [-2.84, 1.63, 2.94] s 9.42
+  112 years, stress may be 1.12 of it, swing 85, at [-3.26, 2.27, -1.89] s 9.51
+  119 years, stress may be 1.13 of it, swing 87, at [-3.29, 0.25, 2.91] s 8.98
+  146 years, stress may be 1.14 of it, swing 84, at [-3.3, 2.5, -1.5] s 9.43
+  157 years, stress may be 1.15 of it, swing 82, at [-3.27, -2.75, -1.06] s 9.41
+  166 years, stress may be 1.15 of it, swing 83, at [-2.94, -3.26, -0.21] s 9.65
+  192 years, stress may be 1.16 of it, swing 82, at [-2.67, -3.49, 0.14] s 9.88
+  201 years, stress may be 1.16 of it, swing 84, at [-3.14, 2.03, -2.32] s 9.68
+  283 years, stress may be 1.19 of it, swing 82, at [-2.82, 1.71, -2.92] s 10.05
+  297 years, stress may be 1.20 of it, swing 78, at [-3.3, -2.49, -1.5] s 9.43
+  380 years, stress may be 1.21 of it, swing 83, at [-2.4, 2.17, 2.98] s 9.85
+the bad place is number 1 of the sweep, 20.5 years, swing 64, rank by swing 951
+under 25 years: 2 of 1969
+
+bedplate w5 (corner 330 in seven pieces, mesh of 200)
+bedplate_neww5_200 9000 nodes at home, judged 541 down to a swing of 63 of 126 N/mm2
+  65.2 years, stress may be 1.22 of it, swing 105, at [-4.92, 0.02, 6.18] s 7.01 steel, B1, factor 3
+  68.5 years, stress may be 1.23 of it, swing 107, at [-5.12, 1.13, 4.22] s 7.02 steel, B1, factor 3
+  69.3 years, stress may be 1.24 of it, swing 109, at [-5.01, -1.25, 5.29] s 7.02 steel, B1, factor 3
+  69.7 years, stress may be 1.23 of it, swing 112, at [-4.92, -0.49, 6.09] s 7.02 steel, B1, factor 3
+  81.6 years, stress may be 1.28 of it, swing 118, at [-4.93, 0.43, 6.11] s 7.01 steel, B1, factor 3
+  82.9 years, stress may be 1.28 of it, swing 105, at [-5.14, 0.85, 3.87] s 7.04 steel, B1, factor 3
+  84.7 years, stress may be 1.28 of it, swing 104, at [-4.94, -0.85, 5.88] s 7.03 steel, B1, factor 3
+  86.7 years, stress may be 1.14 of it, swing 126, at [-4.05, -0.68, 3.4] s 8.17
+  87.1 years, stress may be 1.31 of it, swing 116, at [-5.13, -0.98, 4.0] s 7.04 steel, B1, factor 3
+  88.9 years, stress may be 1.30 of it, swing 102, at [-5.19, 0.14, 3.58] s 7.02 steel, B1, factor 3
+  90 years, stress may be 1.31 of it, swing 118, at [-5.16, -0.61, 3.72] s 7.03 steel, B1, factor 3
+  91.4 years, stress may be 1.32 of it, swing 111, at [-4.99, 1.18, 5.44] s 7.02 steel, B1, factor 3
+  97.3 years, stress may be 1.15 of it, swing 114, at [-3.77, -0.12, 3.0] s 8.49
+  100 years, stress may be 1.34 of it, swing 115, at [-4.94, 0.87, 5.87] s 7.03 steel, B1, factor 3
+  111 years, stress may be 1.16 of it, swing 118, at [-4.08, -0.29, 3.28] s 8.15
+under 25 years: 0 of 541
+
+bedplate w5, counter-proof
+made bad on purpose: [-3.724, -0.779, 3.169], steady pull of 160 N/mm2 added, 6.25 years when asked alone
+bedplate_neww5_200 9000 nodes at home, judged 541 down to a swing of 63 of 126 N/mm2
+  5.36 years, stress may be 0.86 of it, swing 111, at [-3.73, -0.88, 3.22] s 8.51
+  65.2 years, stress may be 1.22 of it, swing 105, at [-4.92, 0.02, 6.18] s 7.01 steel, B1, factor 3
+  68.5 years, stress may be 1.23 of it, swing 107, at [-5.12, 1.13, 4.22] s 7.02 steel, B1, factor 3
+  69.3 years, stress may be 1.24 of it, swing 109, at [-5.01, -1.25, 5.29] s 7.02 steel, B1, factor 3
+  69.7 years, stress may be 1.23 of it, swing 112, at [-4.92, -0.49, 6.09] s 7.02 steel, B1, factor 3
+  81.6 years, stress may be 1.28 of it, swing 118, at [-4.93, 0.43, 6.11] s 7.01 steel, B1, factor 3
+  82.9 years, stress may be 1.28 of it, swing 105, at [-5.14, 0.85, 3.87] s 7.04 steel, B1, factor 3
+  84.7 years, stress may be 1.28 of it, swing 104, at [-4.94, -0.85, 5.88] s 7.03 steel, B1, factor 3
+  86.7 years, stress may be 1.14 of it, swing 126, at [-4.05, -0.68, 3.4] s 8.17
+  87.1 years, stress may be 1.31 of it, swing 116, at [-5.13, -0.98, 4.0] s 7.04 steel, B1, factor 3
+  88.9 years, stress may be 1.30 of it, swing 102, at [-5.19, 0.14, 3.58] s 7.02 steel, B1, factor 3
+  90 years, stress may be 1.31 of it, swing 118, at [-5.16, -0.61, 3.72] s 7.03 steel, B1, factor 3
+  91.4 years, stress may be 1.32 of it, swing 111, at [-4.99, 1.18, 5.44] s 7.02 steel, B1, factor 3
+  97.3 years, stress may be 1.15 of it, swing 114, at [-3.77, -0.12, 3.0] s 8.49
+  100 years, stress may be 1.34 of it, swing 115, at [-4.94, 0.87, 5.87] s 7.03 steel, B1, factor 3
+the bad place is number 1 of the sweep, 5.36 years, swing 111, rank by swing 38
+under 25 years: 4 of 541

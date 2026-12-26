@@ -1,0 +1,8 @@
+__pycache__/
+node_modules/
+*.outb
+*.frd
+look/
+/build/
+/cad/out/
+/step/kernel/target/

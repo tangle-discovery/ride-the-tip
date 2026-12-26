@@ -1,0 +1,4 @@
+import sys,numpy as np; sys.path.insert(0,__import__('os').path.expanduser('~/machine/flow')); import mesh as M, shapes
+ro,l=sys.argv[1:3]; S=shapes.phase6() if ro=='phase6' else shapes.ours(); lv=dict(M.LEVEL[l]); r,Kb,g=M.radii(S,lv,ro); K=len(r); sec=M.sections(S,r,Kb); W=M.blow_up(M.wall_points(sec,lv),r,lv,S,Kb); G,Q,xc,hw,H,full,i0,nb=M.ring(W,sec,r,lv,ro,S,False); c=np.hypot(np.ptp(W[...,0],axis=1),np.ptp(W[...,1],axis=1)); G,h1=M.layers(G,r,c,S,lv,ro,Kb)
+import hashlib; print(ro,l,'mesh print',hashlib.md5(G.tobytes()+r.tobytes()).hexdigest()[:10]); L=np.linalg.norm(np.diff(G,axis=2),axis=3).sum(2)
+for k in range(Kb,K,2): print('r/R %.3f dr %.3g first %.3g x%.0f dr/first %.2g line %.3g shortest width %.3g'%(r[k]/S['R'],r[k]-r[k-1],h1[k],h1[k]/h1[0],(r[k]-r[k-1])/h1[k],L[k].min(),np.linalg.norm(np.diff(W[k],axis=0),axis=1).min()))

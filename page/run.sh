@@ -1,0 +1,3 @@
+#!/bin/bash
+# build, then photograph: page/run.sh OUT name=js ...
+. ~/shop/env.sh >/dev/null 2>&1; cd "$(dirname "$0")"; node build.mjs && timeout ${LIMIT:-900} python shoot.py "$@"

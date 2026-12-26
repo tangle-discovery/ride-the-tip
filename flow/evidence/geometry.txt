@@ -1,0 +1,93 @@
+# our blade: the outer surface the flow uses against the one cad/blade.py draws today (24 December, 21:05 UTC); tools/shape_now.py
+s largest difference 0.0 of 1.0
+loop largest difference 0.0 of 3854.615478515625
+twist largest difference 0.0 of 15.5946
+prebend largest difference 0.0 of 4.0
+chord largest difference 0.0 of 5.7642103741452155
+L largest difference 0.0 of 117.00000000006924
+hub_r largest difference 0.0 of 3.97
+cone largest difference 0.0 of 4.0
+
+# how the flow surface cuts the corner near the tip; tools/tip.py
+chord mm at 0.65 1498.6255555554028 at 0.325 1040.2666666663404
+largest cut mm 65.5 at 0.585 m from the end; area m2 0.0106
+
+# trailing edge: thickness, and how far cells on its small radius slide against their neighbours, in cell heights; "old" is the spacing of the runs that broke up; tools/trailing_edge.py
+stations of the solid 366
+around r 24 w mm 25.92
+around r 25 w mm 36.89
+around r 26 w mm 50.02
+around r 27 w mm 61.84
+around r 28 w mm 72.46
+around r 29 w mm 78.59
+around r 30 w mm 83.83
+around r 31 w mm 86.85
+around r 78 w mm 27.55; around r 79 w mm 25.72; around r 80 w mm 23.92; around r 81 w mm 21.96; around r 82 w mm 19.99; around r 83 w mm 18.02; around r 84 w mm 16.04; around r 85 w mm 14.12; around r 86 w mm 12.31; around r 87 w mm 10.54; around r 88 w mm 9.6; around r 89 w mm 9.48; around r 90 w mm 9.35; around r 91 w mm 9.23; 
+quick old 38 slide in cell heights, worst: [(50.9, 79.1), (28.6, 86.1), (18.5, 71.5), (11.4, 20.4), (10.7, 63.4), (9.6, 25.9)] near 82 m: [50.9 28.6]
+quick new 50 slide in cell heights, worst: [(6.0, 85.6), (5.1, 83.7), (5.0, 22.6), (4.5, 81.5), (4.3, 75.4), (4.2, 25.3)] near 82 m: [4.1 4.5 5.1 6.  3.2]
+coarse old 52 slide in cell heights, worst: [(27.2, 80.3), (25.3, 85.4), (11.8, 74.8), (10.8, 25.0), (7.7, 69.1), (5.3, 14.4)] near 82 m: [27.2 25.3]
+coarse new 70 slide in cell heights, worst: [(2.9, 85.8), (2.7, 23.2), (2.6, 25.0), (2.5, 84.6), (2.4, 83.2), (2.4, 87.0)] near 82 m: [2.2 2.3 2.4 2.5 2.9 2.4]
+fine old 72 slide in cell heights, worst: [(23.0, 84.3), (12.8, 80.6), (8.2, 24.8), (6.8, 76.6), (4.8, 72.6), (3.6, 68.4)] near 82 m: [12.8 23.   2.5]
+fine new 96 slide in cell heights, worst: [(1.9, 23.6), (1.8, 86.2), (1.5, 24.9), (1.4, 85.3), (1.4, 87.1), (1.3, 83.4)] near 82 m: [1.1 1.2 1.2 1.2 1.3 1.3 1.4 1.8 1.4]
+
+# beyond the tip: length of a cell along the blade over the thickness of the first layer; tools/layers.py
+phase6 quick mesh print 6ae1bd5c9f
+r/R 1.000 dr 0.00195 first 1.99e-05 x1 dr/first 98 line 2.43 shortest width 0.000347
+r/R 1.001 dr 0.00259 first 2.19e-05 x1 dr/first 1.2e+02 line 2.43 shortest width 0.000349
+r/R 1.003 dr 0.00584 first 2.64e-05 x1 dr/first 2.2e+02 line 2.44 shortest width 0.000364
+r/R 1.007 dr 0.0132 first 3.66e-05 x2 dr/first 3.6e+02 line 2.45 shortest width 0.000458
+r/R 1.017 dr 0.0298 first 5.95e-05 x3 dr/first 5e+02 line 2.47 shortest width 0.000572
+r/R 1.039 dr 0.0673 first 0.000111 x6 dr/first 6e+02 line 2.52 shortest width 0.00102
+r/R 1.090 dr 0.152 first 0.000228 x11 dr/first 6.7e+02 line 2.6 shortest width 0.00303
+r/R 1.203 dr 0.344 first 0.000493 x25 dr/first 7e+02 line 2.78 shortest width 0.00917
+r/R 1.460 dr 0.776 first 0.00109 x55 dr/first 7.1e+02 line 3.32 shortest width 0.0118
+r/R 2.041 dr 1.75 first 0.00181 x91 dr/first 9.7e+02 line 4.56 shortest width 0.0164
+r/R 3.353 dr 3.96 first 0.00289 x145 dr/first 1.4e+03 line 7.3 shortest width 0.0269
+ours quick mesh print c90631d411
+r/R 1.000 dr 0.0266 first 1.15e-05 x1 dr/first 2.3e+03 line 11.8 shortest width 0.000489
+r/R 1.001 dr 0.0395 first 1.79e-05 x2 dr/first 2.2e+03 line 11.8 shortest width 0.000494
+r/R 1.002 dr 0.0872 first 4.3e-05 x4 dr/first 2e+03 line 11.8 shortest width 0.000512
+r/R 1.004 dr 0.192 first 0.000137 x12 dr/first 1.4e+03 line 11.8 shortest width 0.000587
+r/R 1.010 dr 0.425 first 0.000303 x26 dr/first 1.4e+03 line 11.9 shortest width 0.000835
+r/R 1.023 dr 0.937 first 0.000669 x58 dr/first 1.4e+03 line 12 shortest width 0.00128
+r/R 1.052 dr 2.07 first 0.00147 x128 dr/first 1.4e+03 line 12.3 shortest width 0.00353
+r/R 1.115 dr 4.56 first 0.00323 x282 dr/first 1.4e+03 line 12.8 shortest width 0.0165
+r/R 1.255 dr 10.1 first 0.0071 x619 dr/first 1.4e+03 line 13.6 shortest width 0.0603
+r/R 1.564 dr 22.2 first 0.0156 x1360 dr/first 1.4e+03 line 16.1 shortest width 0.119
+r/R 2.244 dr 49 first 0.0343 x2994 dr/first 1.4e+03 line 21.3 shortest width 0.25
+r/R 3.746 dr 108 first 0.0752 x6556 dr/first 1.4e+03 line 32.6 shortest width 0.537
+r/R 7.059 dr 238 first 0.164 x14279 dr/first 1.5e+03 line 57 shortest width 1.17
+phase6 coarse mesh print af014305c2
+r/R 1.000 dr 0.00137 first 1.95e-05 x1 dr/first 70 line 2.43 shortest width 0.000236
+r/R 1.001 dr 0.00169 first 2.09e-05 x1 dr/first 81 line 2.44 shortest width 0.000237
+r/R 1.002 dr 0.00307 first 2.34e-05 x1 dr/first 1.3e+02 line 2.44 shortest width 0.00024
+r/R 1.004 dr 0.00561 first 2.79e-05 x1 dr/first 2e+02 line 2.44 shortest width 0.000252
+r/R 1.007 dr 0.0102 first 3.61e-05 x2 dr/first 2.8e+02 line 2.45 shortest width 0.000303
+r/R 1.014 dr 0.0186 first 5.1e-05 x3 dr/first 3.7e+02 line 2.46 shortest width 0.000379
+r/R 1.025 dr 0.034 first 7.83e-05 x4 dr/first 4.3e+02 line 2.49 shortest width 0.000501
+r/R 1.047 dr 0.0619 first 0.000128 x7 dr/first 4.8e+02 line 2.53 shortest width 0.000894
+r/R 1.086 dr 0.113 first 0.000219 x11 dr/first 5.2e+02 line 2.6 shortest width 0.00207
+r/R 1.157 dr 0.206 first 0.000384 x20 dr/first 5.4e+02 line 2.7 shortest width 0.00502
+r/R 1.287 dr 0.375 first 0.000685 x35 dr/first 5.5e+02 line 2.95 shortest width 0.0076
+r/R 1.524 dr 0.684 first 0.00123 x63 dr/first 5.5e+02 line 3.46 shortest width 0.00899
+r/R 1.955 dr 1.25 first 0.00173 x89 dr/first 7.2e+02 line 4.38 shortest width 0.0115
+r/R 2.742 dr 2.27 first 0.00238 x122 dr/first 9.5e+02 line 6.03 shortest width 0.0161
+ours coarse mesh print 89b66f5ee2
+r/R 1.000 dr 0.0189 first 1.13e-05 x1 dr/first 1.7e+03 line 11.8 shortest width 0.000332
+r/R 1.000 dr 0.0252 first 1.46e-05 x1 dr/first 1.7e+03 line 11.8 shortest width 0.000334
+r/R 1.001 dr 0.0451 first 2.58e-05 x2 dr/first 1.7e+03 line 11.8 shortest width 0.00034
+r/R 1.002 dr 0.0805 first 5.75e-05 x5 dr/first 1.4e+03 line 11.8 shortest width 0.000353
+r/R 1.004 dr 0.144 first 0.000103 x9 dr/first 1.4e+03 line 11.8 shortest width 0.00039
+r/R 1.008 dr 0.257 first 0.000184 x16 dr/first 1.4e+03 line 11.8 shortest width 0.000514
+r/R 1.015 dr 0.46 first 0.000328 x29 dr/first 1.4e+03 line 11.9 shortest width 0.000677
+r/R 1.027 dr 0.821 first 0.000587 x52 dr/first 1.4e+03 line 12 shortest width 0.00103
+r/R 1.048 dr 1.47 first 0.00105 x93 dr/first 1.4e+03 line 12.2 shortest width 0.00223
+r/R 1.086 dr 2.62 first 0.00187 x165 dr/first 1.4e+03 line 12.6 shortest width 0.00659
+r/R 1.154 dr 4.69 first 0.00334 x295 dr/first 1.4e+03 line 13 shortest width 0.0215
+r/R 1.276 dr 8.38 first 0.00595 x526 dr/first 1.4e+03 line 13.8 shortest width 0.0471
+r/R 1.493 dr 15 first 0.0106 x938 dr/first 1.4e+03 line 15.5 shortest width 0.0776
+r/R 1.882 dr 26.8 first 0.019 x1675 dr/first 1.4e+03 line 18.5 shortest width 0.132
+r/R 2.576 dr 47.8 first 0.0339 x2992 dr/first 1.4e+03 line 23.8 shortest width 0.23
+r/R 3.817 dr 85.5 first 0.0603 x5324 dr/first 1.4e+03 line 33.1 shortest width 0.404
+r/R 6.036 dr 153 first 0.107 x9449 dr/first 1.4e+03 line 49.5 shortest width 0.716
+r/R 10.000 dr 273 first 0.19 x16794 dr/first 1.4e+03 line 78.5 shortest width 1.27

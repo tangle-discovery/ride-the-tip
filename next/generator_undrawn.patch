@@ -1,0 +1,238 @@
+# apply on the frozen source: git apply --3way generator_undrawn.patch. Coil of 80 turns, overlaps, plugs, flange of the cold pipe, larger head's foot. Never drawn.
+diff --git a/crew/stator.py b/crew/stator.py
+index 84071c0..552798c 100644
+--- a/crew/stator.py
++++ b/crew/stator.py
+@@ -1,7 +1,7 @@
+ """Generator stator: 24 segments with their windings, end connections, ring buses, water cooling, frame, rotor brakes, rotor lock and seal. Millimetres.
+ Drawn as if at the top: x along the shaft (aft), y round the machine (towards port), z = radius from the axis; at(phi, s, r) carries it to its angle, phi degrees from up towards port.
+ The published stamping is kept (240 slots, 240 teeth, all radii, slot width, length). It is turned by half a slot against cad/ so that the 24 segments part in the middle of a slot, on every full 15 degrees.
+-Everything not from the reference design is assumed: 25 packets with 24 ducts of 8 mm, 20 turns in two strips a coil, one water circuit a segment, eight ring buses (two systems of three phases, two star rings), ten calipers, two locks."""
++Everything not from the reference design is assumed: 25 packets with 24 ducts of 8 mm, 80 turns of one strip a coil, one water circuit a segment, eight ring buses (two systems of three phases, two star rings), ten calipers, two locks."""
+ import math, random, functools
+ from OCP.BRepOffsetAPI import BRepOffsetAPI_ThruSections as TS
+ from layout import P, S
+@@ -142,7 +142,8 @@ CAL = [9+36*k for k in range(10)]; LOCK = (0, 90, 180, 270); TUBE = 3.; ARM = [{
+ BRK = [4420, 4445, 4470, 4495]; BRS = 6985.; LOOMR = 4394.; MNT = (15, 195, 75, 255); ARMT = [19.5, 34.5, 55.5, 70.5, 199.5, 214.5, 235.5, 250.5]; SPR = 5311.; SPY = (-78, -138); RLK = 5044.                      # four hard lines round the back
+ LW = ((-379., -321.), (90., 149.)); LS = (3965., 4512.); HD = getattr(P, 'head', None)      # the larger shaft and nose of crew/layout.py, or None: as drawn today
+ TI, TO, TAPR = (1995., 2060., 2015.) if HD else (1650., 1690., 1670.)      # inner tube of the spider: inside, outside, circle of the tapped holes in its front edge. The larger shaft (outside r 1945) runs inside it, so its foot on the nose lies further back: a disc of its own, from HD['disc']
+-LUG = 2360 if HD else 1790      # lifting lugs on the rear face
++WF, RF_ = 6870., 60.                                            # foot of the stator with HD: weld between forging and inner tube, radius of its turned corner (crew/checks/foot_forged.py)
++LUG = 2400 if HD else 1790      # lifting lugs on the rear face
+ PX_ = 6955.; LD = 30.; LX = 6806.          # side plates of the rotor lock, between the straps of the coils; their slot in the disc; middle of the hand pump on one of them; how much thicker they are behind the straps, from LX on
+ AGS = (1, 4.2, 7.5, 10.8, 14)                                   # degrees of the screws of an air guide
+ RC, RW, SM = 3808., 3630., 6880.                                 # cold and warm ring main
+@@ -217,12 +218,12 @@ def parts(P_, N):
+     add('key_bar', 'steel_machined', keybar, KEYS, 'dovetail bar in the back of the segment; the bolts from inside the drum pull on it')
+     add('key_bolt', 'zinc_flake', lambda: group([lbolt(16, 60).moved(Location((x, 0, 4475))*INW) for x in KX]), KEYS, 'M16 bolts through the drum into the key bars')
+     # ---------------------------------------------------------------- coils
+-    L = LEN/2+10; R0, WL, CU = 38.2, 2.6, 16.5; H0, H1 = 4617., 5056.5; NT = 40; hs = (H1-H0-2*WL)/NT
++    L = LEN/2+10; R0, WL, CU = 38.2, 2.6, 16.5; H0, H1 = 4617., 5056.5; NT = 80; hs = (H1-H0-2*WL)/NT
+     def tape():
+         s = loop(R0, R0+CU+2*WL, L, H0, H1)
+         return _one(s-loop(R0+WL-.15, R0+WL+CU+.15, L, H0+WL-.15, H1-WL+.15)).moved(Location((mid, 0, 0)))
+-    add('coil_tape', 'coil_tape_mica', tape, TOOTH, 'tooth coil, mica tape and resin round forty copper strips', 'cut', coat=(.075, .034, .022))
+-    add('coil_copper', 'copper', lambda: group([ploop(R0+WL, R0+WL+CU, L, H0+WL+i*hs+.7, H0+WL+(i+1)*hs-.7).moved(Location((mid, 0, 0))) for i in range(NT)]), TOOTH, 'the copper of a coil: twenty turns, each of two strips 16.5 x 10 mm', 'cut', coat=(.46, .21, .115))
++    add('coil_tape', 'coil_tape_mica', tape, TOOTH, 'tooth coil, mica tape and resin round eighty copper strips', 'cut', coat=(.075, .034, .022))
++    add('coil_copper', 'copper', lambda: group([ploop(R0+WL, R0+WL+CU, L, H0+WL+i*hs+.3, H0+WL+(i+1)*hs-.3).moved(Location((mid, 0, 0))) for i in range(NT)]), TOOTH, 'the copper of a coil: eighty turns of one flat strip 16.5 x 4.8 mm', 'cut', coat=(.46, .21, .115))
+     def block(): 
+         a = [(0, -37.6), (12.2, -37.6), (12.2, 37.6), (0, 37.6)]; f = [(A1+11.5+0, -37)]+[(A1+11.5, 37)]+[(A1+10+37.5*math.cos(t), 37.5*math.sin(t)) for t in [math.pi/2-.05-i*(math.pi-.1)/12 for i in range(13)]]
+         s = kit.prism(f, 436, 4619); return _one(s-kit.rod((A1+0, 0, 4720), (A1+90, 0, 4720), 9)-kit.rod((A1+0, 0, 4950), (A1+90, 0, 4950), 9))
+@@ -341,7 +342,7 @@ def parts(P_, N):
+     MS = [15*k+10.5 for k in range(24)]
+     def msad():
+         o = []
+-        for r in (RC, RW): o += [_one(cube(D1, SM-1, -22, 22, r-76, r+76)-kit.rod((SM, -50, r), (SM, 50, r), 57.4)-[tap(12, SM-28, SM+9).moved(Location((0, 0, r+z))*AFT) for z in (-66, 66)]), _one(cube(SM+1, SM+72, -22, 22, r-76, r+76)-kit.rod((SM, -50, r), (SM, 50, r), 57.4)-[tap(12, SM-9, SM+90, 8, .55).moved(Location((0, 0, r+z))*AFT) for z in (-66, 66)])]+[bolt(12, 96).moved(Location((SM+72, 0, r+z), (0, 90, 0))) for z in (-66, 66)]
++        for r in (RC, RW): o += [_one(cube(D1, SM-1, -22, 22, r-76, r+76)-kit.rod((SM, -50, r), (SM, 50, r), 58.3)-[tap(12, SM-28, SM+9).moved(Location((0, 0, r+z))*AFT) for z in (-66, 66)]), _one(cube(SM+1, SM+72, -22, 22, r-76, r+76)-kit.rod((SM, -50, r), (SM, 50, r), 58.3)-[tap(12, SM-9, SM+90, 8, .55).moved(Location((0, 0, r+z))*AFT) for z in (-66, 66)])]+[bolt(12, 96).moved(Location((SM+72, 0, r+z), (0, 90, 0))) for z in (-66, 66)]
+         return group(o)
+     add('water_main_clamp', 'plastic_black', msad, [at(a) for a in MS], 'two-part block clamps of the ring mains', 'cut')
+     PR, PA = math.hypot(1900, 3300), math.degrees(math.atan2(1900, 3300))
+@@ -379,18 +380,19 @@ def parts(P_, N):
+         s = sec(rect(A0-20, D0, fr, YI-2), 0, 15)
+         return _one(s-[cube(x-60, x+60, -90, 90, 4400, 4600).moved(at(7.5)) for x in WXS]-[kit.cyl(8.8, 100, 4450, x, 0).moved(at(a)) for a in (3.75, 11.25) for x in KX]-[tap(8, 4460, 4500).moved(at(7.5, x-50, 0, y)) for x in WXS for y in (-80, 80)])
+     add('stator_drum', 'steel_painted', drum, SEG, 'drum that carries the segments, welded from 24 plates and turned, with windows for the air', 'cut')
+-    add('stator_hub_tube', 'steel_painted', lambda: sec(rect(S['mb2'], HD['disc'][0] if HD else D0, TI, TO))-[tap(12, -5, 33).moved(Location((0, 0, 0), (a, 0, 0))*Location((S['mb2'], TAPR, z))*AFT) for a in (120, 150, 210, 240, 300, 330) for z in (-20, 20)], None, 'inner tube of the spider; tapped holes in its front edge hold the brackets of the earthing brushes', 'cut')
++    add('stator_hub_tube', 'steel_painted', lambda: sec(rect(S['mb2'], WF-.05 if HD else D0, TI, TO))-[tap(12, -5, 33).moved(Location((0, 0, 0), (a, 0, 0))*Location((S['mb2'], TAPR, z))*AFT) for a in (120, 150, 210, 240, 300, 330) for z in (-20, 20)], None, 'inner tube of the spider; tapped holes in its front edge hold the brackets of the earthing brushes', 'cut')
+     add('stator_rib', 'steel_painted', lambda: group([sr([(S['mb2'], TO), (D0-15, TO), (D0, TO+15), (D0, fr-15), (D0-15, fr), (A0+500, fr), (A0+500, fr-90), (S['mb2']-260, fr-520), (S['mb2'], fr-900)], 30)]), [at(a) for a in RIB[-1:]+RIB[:-1]], 'twelve ribs, with a gusset forward along the drum; corners cut free for the ring welds')
+     def ribfl(): 
+         p = [(A0+500, fr-90), (S['mb2']-260, fr-520), (S['mb2'], fr-900), (S['mb2'], TO)]; q = [(A0+500, fr-90-22), (S['mb2']-260-14, fr-520-17), (S['mb2']-20, fr-900-4), (S['mb2']-20, TO)]; return _one(sr(p+q[::-1], 160)-tap(6, -40, 40).moved(Location((S['mb2']-10, 0, 3530.5))*AFT))
+     add('stator_rib_flange', 'steel_painted', ribfl, [at(a) for a in RIB[-1:]+RIB[:-1]], 'flange on the free edge of each rib')
+     add('drum_hoop', 'steel_painted', lambda: group([sec([(x, fr), (x+16, fr), (x+16, fr-90), (x+50, fr-90), (x+50, fr-106), (x-34, fr-106), (x-34, fr-90), (x, fr-90)])-[tap(8, -3, 18).moved(at(15*k+a, x-34, 4376.8)*AFT) for k in range(24) for a in AGS] for x in (A0-16,)]+[sec([(x, fr), (x+16, fr), (x+16, fr-90), (x+50, fr-90), (x+50, fr-106), (x-34, fr-106), (x-34, fr-90), (x, fr-90)], a+.24, a+29.76) for x in (A0+445, A0+865) for a in RIB]), None, 'three hoops inside the drum keep it round', 'cut')
+-    add('frame_weld', 'steel_painted', lambda: group([sec([(D0, r), (D0-13, r), (D0, r+d*13)]) for r, d in ((TO, 1), *(() if HD else ((TI, -1),)), (fr, -1), (YI-2, 1))]+([sec([(D1, TO), (D1+13, TO), (D1, TO+13)]), sec([(HD['disc'][0], TI), (HD['disc'][0]-13, TI), (HD['disc'][0], TI-13)])] if HD else [])+[sec([(D1, YI+20-0), (D1, YI+8), (D1+1, YI+19)])]), None, 'fillet welds between drum, tube and disc', 'cut', coat=(.62, .64, .63))
++    add('frame_weld', 'steel_painted', lambda: group([sec([(D0, r), (D0-13, r), (D0, r+d*13)]) for r, d in ((TO, 1), *(() if HD else ((TI, -1),)), (fr, -1), (YI-2, 1))]+([sec([(D1, TO), (D1+13, TO), (D1, TO+13)])] if HD else [])+[sec([(D1, YI+20-0), (D1, YI+8), (D1+1, YI+19)])]), None, 'fillet welds between drum, tube and disc', 'cut', coat=(.62, .64, .63))
+     if HD:                                                      # the foot of the spider on the ring of the nose: a disc behind the tube, bolts from the front with nuts behind the ring
+         E0, E1, EB, (en, ed, er) = HD['disc']; R1 = HD['cone']['seat'][1]
+-        add('stator_foot', 'steel_machined', lambda: _one(sec(rect(E0+.05, E1, EB, TO+20))-[kit.rod((E0-9, er*math.sin(rad(a)), er*math.cos(rad(a))), (E1+9, er*math.sin(rad(a)), er*math.cos(rad(a))), ed/2+.05) for a in [360/en*i for i in range(en)]]-[kit.rod((E0-9, 1630*math.sin(rad(a)), 1630*math.cos(rad(a))), (E1+9, 1630*math.sin(rad(a)), 1630*math.cos(rad(a))), 10.4) for a in [30*i+7.5 for i in range(12)]]), None, 'ring behind the inner tube, 80 mm: with it the stator stands on the nose', 'cut')
+-        add('flange_bolt', 'steel_bolt', lambda: group([bolt(ed, round(R1-E0+72)).moved(Location((-.17*ed, 0, 0))*FWD), washer(ed).moved(FWD)]), [at(360/en*i, E0, er) for i in range(en)], f'fitted M{ed} bolts, stator to the ring of the nose')
+-        add('flange_nut', 'steel_bolt', lambda: group([washer(ed).moved(AFT), nut(ed).moved(Location((.17*ed+.1, 0, 0))*AFT)]), [at(360/en*i, R1, er) for i in range(en)], 'their nuts behind the ring of the nose')
++        add('stator_foot', 'steel_machined', lambda: _one(sec([(E0, EB), (E1, EB), (E1, TO+20), (E0, TO+20), (E0, TO), (WF+.05, TO), (WF+.05, TI), (E0-RF_, TI), *[(E0-RF_+RF_*math.sin(rad(q)), TI-RF_+RF_*math.cos(rad(q))) for q in range(5, 90, 5)], (E0, TI-RF_)])-[kit.rod((E0-9, er*math.sin(rad(a)), er*math.cos(rad(a))), (E1+9, er*math.sin(rad(a)), er*math.cos(rad(a))), ed/2+.05) for a in [360/en*i for i in range(en)]]-[kit.rod((E0-9, 1630*math.sin(rad(a)), 1630*math.cos(rad(a))), (E1+9, 1630*math.sin(rad(a)), 1630*math.cos(rad(a))), 10.4) for a in [30*i+7.5 for i in range(12)]]), None, 'foot of the stator: ring of 80 mm and the end of the inner tube, turned from one forging, the corner between them a radius of 60 mm; with it the stator stands on the nose', 'cut', held_by='72 fitted bolts to the ring of the nose; welded to the inner tube 146 mm in front of the corner, the weld dressed flush')
++        # washers 105 across: they must stay outside the backing sleeve on the nose (r 1520 in front) and on the flat face behind (down to r 1515)
++        add('flange_bolt', 'steel_bolt', lambda: group([bolt(ed, round(R1-E0+72)).moved(Location((-.17*ed, 0, 0))*FWD), kit.tube(52.5, .54*ed, .17*ed).moved(FWD)]), [at(360/en*i, E0, er) for i in range(en)], f'fitted M{ed} bolts, stator to the ring of the nose')
++        add('flange_nut', 'steel_bolt', lambda: group([kit.tube(52.5, .54*ed, .17*ed).moved(AFT), nut(ed).moved(Location((.17*ed+.1, 0, 0))*AFT)]), [at(360/en*i, R1, er) for i in range(en)], 'their nuts behind the ring of the nose')
+         add('jacking_screw', 'steel_bolt', lambda: group([bolt(24, 98).moved(Location((-19.3, 0, 0))*FWD), nut(24).moved(FWD)]), [at(30*i+7.5, E0, 1630) for i in range(12)], 'screws in tapped holes of the ring that push it off its seat on the nose, with lock nut')
+     else:
+         add('flange_bolt', 'steel_bolt', lambda: group([bolt(56, 190).moved(Location((-9.2, 0, 0))*FWD), washer(56).moved(FWD)]), [at(5*i, D0, 1290) for i in range(72)], 'M56 bolts, stator disc to nose flange')
+@@ -576,9 +578,9 @@ def more(add, rnd):
+     add('gap_lead_rear', 'cable_black', lambda: ptube([(A1+38.1, 66.2, 5059.4), (6654, 66.2, 5059.4), (6654, 15, 5030), (6654, 15, 4850), (6650, 15, 4640), (6659, 15, 4571), (6776, 15, 4571), (6776, 15, 4400), (6776, 15, 3926)], 4, 9, None, 8), [at(a) for a in GR], 'leads of the rear air gap sensors, beside those of the temperature sensors into the ring conduit', held_by='cable ties')
+     add('gap_lead_front', 'stainless', lambda: ptube([(A0-38.1, 0, 5060), (4326.2, 0, 5060), (4326.2, 0, 4353), (6136, 0, 4353), (6136, 0, 3557.5)], 5, 12, None, 8), [at(a) for a in GF], 'leads of the front air gap sensors in a stiff steel tube: under the hoops of the drum to the conduits on the ribs', held_by='clips under the hoops')
+     add('gap_lead_clip', 'plastic_black', lambda: group([_one(cube(x-6, x+6, -8, 8, 4349, 4368.9)-kit.rod((x-9, 0, 4353), (x+9, 0, 4353), 2.6)) for x in (A0-2, A0+461, A0+881)]), [at(a) for a in GF], 'clips of these leads under the hoops', held_by='glued')
+-    RL_ = [(3916, 18), (3895, 14)]
++    RL_ = [(3916, 18), (3892.5, 14)]
+     add('sensor_ring_conduit', 'plastic_black', lambda: group([tor(6767+d/2, r, d, 112, 454) for r, d in RL_]), None, 'ring conduits that collect the sensor leads', 'cut', coat=(.02, .02, .022))
+-    add('conduit_clip', 'zinc_flake', lambda: group([_one(cube(D1, D1+2.5, -8, 8, 3884, 3936)), cube(6785, 6787.5, -8, 8, 3886, 3936)]+[bolt(6, 26).moved(Location((6787.5, 0, 3905.5), (0, 90, 0)))]), [at(a) for a in [12*k+1.5 for k in range(30)] if not inbox(a)], 'clips of the conduits')
++    add('conduit_clip', 'zinc_flake', lambda: group([_one(cube(D1, D1+2.5, -8, 8, 3884, 3936)-kit.rod((D1-5, 0, 3903.2), (D1+9, 0, 3903.2), 3.05)), _one(cube(6785, 6787.5, -8, 8, 3886, 3936)-kit.rod((6780, 0, 3903.2), (6792, 0, 3903.2), 3.3))]+[bolt(6, 26).moved(Location((6787.5, 0, 3903.2), (0, 90, 0)))]), [at(a) for a in [12*k+1.5 for k in range(30)] if not inbox(a)], 'clips of the conduits')
+     JB = [45, 135, 225, 315]
+     add('sensor_box', 'cabinet', lambda: kit.junction_box(420, 240, 140), [face(a, 2950) for a in JB], 'junction box of the temperature sensors', None, fill=.15)
+     add('sensor_box_gland', 'plastic_black', lambda: kit.gland(16), [face(a, 2950)*Location((210, -100+i*40, 55), (0, 90, 0)) for a in JB for i in range(6)], 'glands of the boxes, one a sensor cable')
+@@ -697,7 +699,7 @@ def more(add, rnd):
+     add('air_deflector', 'galvanised', lambda: apart([lbolt(8, 14).moved(Location((x-50, y, 4470.4), (180, 0, 0))) for x in WXS for y in (-80, 80)], [_ext(_face(_poly([(x-66, -110, 4473.5), (x-66, -110, 4470.5), (x-30, -110, 4470.5), (x+48, -110, 4402), (x+50, -110, 4404), (x-28, -110, 4473.5)])), (0, 220, 0)) for x in WXS]), [at(15*k+7.5) for k in range(24)], 'bent sheets behind the windows of the drum: turn the warm air towards the coolers')
+     add('segment_shim', 'stainless', lambda: group([sec(rect(x-55, x+55, 4518.2, 4520), a-.35, a+.35) for x in (A0+300, mid_, A1-300) for a in (1.4, 6.2, 8.8, 13.6)]), [at(15*k) for k in range(24)], 'shims that set the air gap of each segment')
+     add('inner_loom', 'plastic_black', lambda: group([tor(6136, r, d, 172, 172+358.8) for r, d in ((3512, 28), (3545, 22))]), None, 'conduits of the fans, lamps and heaters, on the ribs', 'cut', coat=(.02, .02, .022))
+-    add('inner_loom_clip', 'zinc_flake', lambda: group([_one(cube(6122, 6150, -10, 10, 3490, 3566)-kit.rod((6136, -40, 3512), (6136, 40, 3512), 14.1)-kit.rod((6136, -40, 3545), (6136, 40, 3545), 11.1)-tap(6, -40, 40, 8, .55).moved(Location((6136, 0, 3530.5))*AFT))]+[lbolt(6, 38).moved(Location((6122, 0, 3530.5))*FWD)]), [at(a) for a in RIBS], 'clamps of these conduits')
++    add('inner_loom_clip', 'zinc_flake', lambda: group([_one(cube(6122, 6150, -10, 10, 3490, 3566)-kit.rod((6136, -40, 3512), (6136, 40, 3512), 14.7)-kit.rod((6136, -40, 3545), (6136, 40, 3545), 11.7)-tap(6, -40, 40, 8, .55).moved(Location((6136, 0, 3530.5))*AFT))]+[lbolt(6, 38).moved(Location((6122, 0, 3530.5))*FWD)]), [at(a) for a in RIBS], 'clamps of these conduits')
+     def fcab(v):
+         q = random.Random(v+90); j = lambda a: q.uniform(-a, a); return group([cable([(5842, y+68, 3800), (5842, y+100, 3790), (5900+j(20), y+110+j(15), 3680+j(25)), (6060, y+100+j(30), 3640+j(15)), (6136, y+100, 3610), (6136, y+100, math.sqrt(3556.4**2-(y+100)**2))], 11) for y in (-300, 300)])
+     for v in range(2): add(f'fan_cable_{v}', 'cable_black', (lambda v=v: fcab(v)), CO[v::2], 'cables of the fans', 'cut')
+diff --git a/crew/genrotor.py b/crew/genrotor.py
+index 800f654..9083027 100644
+--- a/crew/genrotor.py
++++ b/crew/genrotor.py
+@@ -13,7 +13,7 @@ import kit as K
+ REPLACES = ['gen_rotor_disc', 'gen_rotor_skin', 'gen_rotor_web', 'gen_rotor_box_ring', 'gen_rotor_rim', 'magnet_n', 'magnet_s', 'brake_disc', 'disc_stud']
+ OPEN = {}; COAT = {}
+ R, RI, RM = P.r_rotor_o, P.r_rotor_i, P.r_magnet_i; D0, D1, A0, A1, B0, B1 = (S[k] for k in ('disc0', 'disc1', 'act0', 'act1', 'brake0', 'brake1')); M0 = S['drum0']; SK = P.drum_skin_t; DT = P.rotor_disc_t; RB = P.drum_box_ri; RQ = (R+RI)/2; HD = getattr(P, 'head', None)      # HD: the larger shaft of crew/layout.py, or None: as drawn today
+-DB, DR, DW, DJ, JT, JA = (HD['disc_bore'], HD['disc_studs'][1], HD['disc_studs'][1], HD['jack'], 2485., 13.125) if HD else (1760, 1900, 2010, 1990, 2470, 11.25); DM, DP = (HD['disc_stud'], 82) if HD else (48, 68)      # end disc: thread of the studs, how far they stand out; bore; circles of studs, dowels, jacking screws, jacking threads; angle of the first of these
++DB, DR, DW, DJ, JT, JA = (HD['disc_bore'], HD['disc_studs'][1], HD['disc_studs'][1], HD['jack'], 2485., 13.125) if HD else (1760, 1900, 2010, 1990, 2470, 11.25); DM, DP = (HD['disc_stud'], 82) if HD else (48, 68)      # end disc: thread of the studs, how far they stand out; bore; circles of studs, dowels, jacking screws, jacking threads (with HD they lie over the edge of the shaft flange, so they are blind and only for lifting; the eight jacking screws push the joint apart); angle of the first of these
+ RO0, RO1 = RQ-15, RQ+15                                        # outer closing ring of the box
+ CUTS = (7., 277.); J0 = 15.3; G0 = 2.8; H0 = 4.                # the two cut planes; first rim joint; first rib; first man-hole
+ rnd = random.Random(15)
+@@ -248,7 +248,7 @@ def parts(P, N):
+     add('pole_number_plate', 'aluminium', lambda: K.data_plate(64, 34), at=[T(6675, RI-.1, a+.9, INW, 90) for a in pc[::5]], what='number of the pole, every fifth', held='drive screws')
+     # ---- closed end: disc, skin, webs --------------------------------------------------------------------------------------
+     hr, hR = 3550., 430.; ha = [H0+22.5*i for i in range(16)]; wa = [h+11.25 for h in ha]; sg = [ha[k]+3.6 for k in (1, 6, 10, 14)]
+-    add('disc_ring', 'steel_machined', lambda: disc(DB, RB, D0, D1, [(DR, 3.75*i, 31 if DM == 56 else 27) for i in range(96)]+[(JT, JA+22.5*i, 33) for i in range(16)]+[(DJ, 16.875+45*i, 13.3) for i in range(8)]+[(DW, 1.875+45*i, 20.05) for i in range(8) if HD]), rule='turn', what='forged middle ring of the end disc, 100 mm: machined faces for the shaft joint, eight tapped holes for the jacking screws', held=f'96 M{DM} to the shaft flange')
++    add('disc_ring', 'steel_machined', lambda: disc(DB, RB, D0, D1, [(DR, 3.75*i, 31 if DM == 56 else 27) for i in range(96)]+[(JT, JA+22.5*i, 33) for i in range(16) if not HD]+[(DJ, 16.875+45*i, 13.3) for i in range(8)]+[(DW, 1.875+45*i, 20.05) for i in range(8) if HD])-([cutter(33, -85, 2).moved(T(D1, JT, JA+22.5*i, AFT)) for i in range(16)] if HD else []), rule='turn', what='forged middle ring of the end disc, 100 mm: machined faces for the shaft joint, eight tapped holes for the jacking screws', held=f'96 M{DM} to the shaft flange')
+     pl = lambda s0, s1, r1: cp([sector(RB, r1, w+.01, w+44.99, s0, s1, [(hr, w+11.25+22.5*i, hR) for i in (0, 1)]) for w in wa[::2]])
+     add('disc_plate', 'steel_painted', lambda: pl(D1-DT, D1, R)-[cyl(D1-DT-5, D1+5, 12.5).moved(l) for l in around(120, 5241, phase=1.5)]-[cyl(D1-DT-5, D1+5, 6.6).moved(T(0, 4276, a, spin=0)*Location((0, 0, 62))) for a in sg]-[cutter(2.7, -12, 2).moved(T(0, 0, a, spin=0)*Location((D1, q, 77.05))*AFT) for a in sg for q in range(4420, 5100, 160)]-[cutter(5.3, -20, 2).moved(T(D1, 0, a+dz, spin=0)*Location((0, r, 18))*AFT) for a in ha for dz in (-7.5, -2.5, 2.5, 7.5) for r in range(4100, 5001, 180)], rule='turn', what='end disc, 40 mm, eight pieces welded under the webs, sixteen man-holes', held='weld to the middle ring, 120 M24 to the rim', coat=inner)
+     add('box_skin', 'steel_painted', lambda: pl(M0-SK, M0, RO1)-[cutter(4.3, -17, 2).moved(T(M0-SK, 5168, 2.5*i+.6, FWD, 0)) for i in range(144)], rule='turn', what='second skin of the box, 500 mm towards the hub, 25 mm', held='weld to webs and closing rings', coat=(.72, .74, .72))
+@@ -311,9 +311,9 @@ def parts(P, N):
+     fil = lambda x, y, dx, dy, q: rev([(x, y), (x+dx*q, y), (x+dx*q*.45, y+dy*q*.45), (x, y+dy*q)])
+     add('disc_ring_weld', 'steel_painted', lambda: cp(rev([(D1-.2, RB-14), (D1+4, RB-7), (D1+4, RB+7), (D1-.2, RB+14)]), fil(D1, RI, 1, -1, 13)), rule='turn', what='weld between middle ring and disc, and fillet between disc and rim', coat=(.55, .58, .55))
+     add('disc_dowel', 'steel_ground', lambda: K.rev([(0, -155), (18, -155), (20, -152), (20, -5), (18, -3), (9, -3), (9, -45), (0, -45)]) if HD else K.rev([(9, 0), (20, 0), (20, 3), (18, 5), (9, 5)]), at=[T(D1, DW, 1.875+45*i, AFT) for i in range(8)], what=('fitted pin 40 mm between disc and shaft flange, sunk so that the tensioner can stand over it, thread for pulling it' if HD else 'end of a fitted pin between disc and shaft flange, thread for pulling it'), held='pressed in')
+-    add('jack_plug', 'plastic_red', lambda: K.rev([(0, -20), (32.5, -20), (32.5, 0), (40, 0), (40, 5), (36, 8), (0, 8)]), at=[T(D1, JT, JA+22.5*i, AFT) for i in range(16) if i % 4 != 1]+[T(D0, JT, JA+22.5*i, FWD) for i in range(16) if i % 5 != 2 and not HD], what='plug in a jacking thread')
+-    add('lifting_eye', 'steel_yellow', lambda: K.eyebolt(48), at=[T(D1, JT, JA+22.5*i, AFT, 90) for i in (1, 9)], what='M48 eye left in a jacking thread')
+-    add('rotor_data_plate', 'stainless', lambda: K.data_plate(300, 200), at=[T(D1+.2, 2425, a, AFT, 90) for a in (101., 281.5)], what='data plate of the rotor', held='drive screws')
++    add('jack_plug', 'plastic_red', lambda: K.rev([(0, -20), (32.5, -20), (32.5, 0), (40, 0), (40, 5), (36, 8), (0, 8)]), at=[T(D1, JT, JA+22.5*i, AFT) for i in range(16) if i % 4 != 1]+[T(D0, JT, JA+22.5*i, FWD) for i in range(16) if i % 5 != 2 and not HD], what='plug in a lifting thread, 85 mm deep' if HD else 'plug in a jacking thread')
++    add('lifting_eye', 'steel_yellow', lambda: K.eyebolt(48), at=[T(D1, JT, JA+22.5*i, AFT, 90) for i in (1, 9)], what='M48 eye left in a lifting thread' if HD else 'M48 eye left in a jacking thread')
++    add('rotor_data_plate', 'stainless', lambda: K.data_plate(300, 200), at=[T(D1+.2, 2760 if HD else 2425, a, AFT, 90) for a in (101., 281.5)], what='data plate of the rotor', held='drive screws')
+     tr = lambda h: [(-h*.577, -h/3), (h*.577, -h/3), (0, h*2/3)]
+     wp = [(D1+.1, 4030, a+z, AFT, 90) for a, z in zip(ha[::2], (6.2, 5.9, 6.3, 6.1, 6, 6.2, 5.8, 6.1))]+[(M0-SK-.1, 4040, a+z, FWD, 90) for a, z in zip(ha[1::2], (6.2, 5.9, 6.3, 6.1, 6, 6.2, 5.8, 6.1))]
+     add('magnet_warning', 'label_yellow', lambda: K.prism(tr(150), .6), at=[T(*q) for q in wp], what='sign: strong magnets, keep off with a pacemaker', cut=False)
+diff --git a/crew/cooling.py b/crew/cooling.py
+index 4c19cf1..5c5e232 100644
+--- a/crew/cooling.py
++++ b/crew/cooling.py
+@@ -415,7 +415,7 @@ def links():
+     # transformer at starboard
+     run('transformer_warm', [(2653, -4400, 2300), (2775, -4400, 2300), (2775, -4400, 3560), (2775, -5300, 3560), (3150, -5300, 3560)], 76, B=N, bend=76, what='warm coolant from the transformer'); run('transformer_cold', [(2653, -4400, 2000), (2945, -4400, 2000), (2945, -4400, 3700), (2945, -5490, 3700), (3380, -5490, 3700)], 76, B=N, bend=85, what='cold coolant to the transformer')
+     for z in (2000, 2300): single(N, (2653, -4400, z), (1, 0, 0), 76)
+-    wafer(N, (2775, -4400, 2900), (0, 0, 1), 76, (0, 1, 0), 'butterfly', True); wafer(N, (2945, -4400, 2600), (0, 0, 1), 76, (0, 1, 0), 'butterfly', True); band(N, (2775, -4900, 3560), (0, -1, 0), 76, True); band(N, (2945, -4900, 3700), (0, 1, 0), 76, False)
++    wafer(N, (2775, -4400, 2900), (0, 0, 1), 76, (0, 1, 0), 'butterfly', True); wafer(N, (2945, -4400, 2600), (0, 0, 1), 76, (0, 1, 0), 'butterfly', True); band(N, (2775, -4900, 3560), (0, -1, 0), 76, True); band(N, (2945, -4900, 3700), (0, 1, 0), 76, False); joint(N, (2945, -5040, 3700), (0, 1, 0), 76)      # the upper end of the cold pipe comes in past the tank by itself
+     G.put('trafo_pipe_post', 'steel_painted', lambda: K.box(2500, 70, 70, 5).moved(Location((0, 0, 0), (0, -90, 0))), [T(2860, y, FLOOR+10) for y in (-4560, -5180)], 'post for the transformer pipes', 'foot plate'); G.put('trafo_pipe_post_foot', 'steel_painted', lambda: _one(K.plate(180, 160, 10, 8)-[c for a in (-70, 70) for b in (-60, 60) for c in (K.cyl(6.6, 40, -10, a, b), K.cyl(9, 4.5, -1, a, b))]), [T(2860, y, FLOOR) for y in (-4560, -5180)], 'foot of the post', 'four M12'); G.put('cool_floor_stud', 'zinc_flake', lambda: studnut(12, 10), [T(2860+a, y+b, FLOOR+10) for y in (-4560, -5180) for a in (-70, 70) for b in (-60, 60)], 'M12 stud welded to the floor, with its nut', 'weld and nut'); ring_at(12, [T(2860+a, y+b, FLOOR) for y in (-4560, -5180) for a in (-70, 70) for b in (-60, 60)])
+     for y in (-4560, -5180): saddle(N, (2945, y, 3700), (0, 1, 0), 76, (-1, 0, 0)); saddle(N, (2775, y, 3560), (0, 1, 0), 76, (1, 0, 0))
+     G.put('trafo_pipe_post_cap', 'steel_painted', lambda: K.plate(74, 74, 5, 5), [T(2860, y, FLOOR+2510) for y in (-4560, -5180)], 'cap of the post', 'weld')
+diff --git a/crew/cover.py b/crew/cover.py
+index 2366872..362daa3 100644
+--- a/crew/cover.py
++++ b/crew/cover.py
+@@ -847,7 +847,7 @@ def below(A, R):
+     A.put('oil_tray_cock', 'brass', tc, 'cocks between tray and hose, drawn shut: oil is let into a can, not into the sea', 'screwed into the tray'); A.pla('oil_tray_label', 'label_yellow', _one(kit.label(90, 50)), tl, 'labels at the cocks: keep shut, drain only clean water, oil into a can', 'glued')
+     A.put('oil_tray', 'aluminium', tr, 'oil-tight trays under the floor: nothing drips into the sea', 'feet on the inner skin'); A.put('oil_tray_foot', 'galvanised', tf, 'feet of the trays', 'glued pads'); A.put('oil_tray_hose', 'hose_black', th, 'hose from the cock to the drain: its end is lifted out of the drain and held into a can when there is oil in the tray', 'hose fittings'); A.put('oil_tray_switch', 'plastic_grey', tp, 'level switch: calls when oil stands in the tray', 'two screws')
+     # mounts between the skin and the ends of the outriggers of the main frame (crew/yaw.py): 95 mm of room
+-    OFF = 9.; m0 = [side(x, z, p) for x in OUTR for z in (990, 740) for p in (True, False)]; ml = [at_in(*q, 45.05)*T(0, 0, OFF) for q in m0]; mp = [pad(at_in(*q, 45.05), 250, 210, OFF-.05, 45.1, *q) for q in m0]; c_ = P.cover_half(False, 120); nh = len(c_[0])//2
++    OFF = 9.; m0 = [side(x, z, p) for x in OUTR for z in (990, 740) for p in (True, False)]; ml = [at_in(*q, 45.05)*T(0, 0, OFF) for q in m0]; mp = [pad(at_in(*q, 45.05), 250, 210, OFF-.05, 45.6, *q) for q in m0]; c_ = P.cover_half(False, 120); nh = len(c_[0])//2
+     def end(x, z, X=[], Y=[]):      # half width at which the outriggers end, as crew/yaw.py reckons it
+         X, Y = [], []
+         for c in c_[:-1]: o = np.argsort(c[:nh, 2]); X.append(np.interp(z, c[o, 2], c[o, 0])); Y.append(np.interp(z, c[o, 2], c[o, 1]))
+@@ -862,7 +862,7 @@ def below(A, R):
+                     x0 = x+(7.2 if h > 0 else -19.2); Y_ = lambda z_: min(yo(x0, z_), yo(x0+12, z_)); fk.append(poly3([(x0, g*y, z_) for y, z_ in ((ye(z-70)-130, z-70), (Y_(z-70), z-70), (Y_(z+70), z+70), (ye(z+70)-130, z+70))], (12, 0, 0))); fb += [T(x+22.65, g*(ye(z+q)-d), z+q)*Ry(90) for q in (-38, 38) for d in (32, 96) if h > 0]
+         if x not in TOPM: continue
+         for p in (True, False):
+-            g = 1 if p else -1; yc = w0-105; Yd = lambda x_, z_: abs(float(K.p(*side(x_, z_, p), 59.+OFF)[1])); tb.append(T(x, g*yc, 1270.1)); q = side(x, 1432, p); ts.append(at_in(*q, 45.05)*T(0, 0, OFF)); mp.append(pad(at_in(*q, 45.05), 250, 210, OFF-.05, 45.1, *q))
++            g = 1 if p else -1; yc = w0-105; Yd = lambda x_, z_: abs(float(K.p(*side(x_, z_, p), 59.+OFF)[1])); tb.append(T(x, g*yc, 1270.1)); q = side(x, 1432, p); ts.append(at_in(*q, 45.05)*T(0, 0, OFF)); mp.append(pad(at_in(*q, 45.05), 250, 210, OFF-.05, 45.6, *q))
+             tr_.append(poly3([(x-90, g*(yc-85), 1330.4), (x+90, g*(yc-85), 1330.4), (x+90, g*Yd(x+90, 1330), 1330.4), (x-90, g*Yd(x-90, 1330), 1330.4)], (0, 0, 12)))
+             for q in (-70, 60): Y_ = lambda z_: min(Yd(x+q, z_), Yd(x+q+10, z_)); tr_.append(poly3([(x+q, g*(yc-60), 1342.5), (x+q, g*Y_(1342.5), 1342.5), (x+q, g*Y_(1515), 1515), (x+q, g*(Y_(1515)-25), 1515)], (10, 0, 0)))
+     A.put('mount_fork', 'steel_painted', fk, 'fork plates from the outriggers of the main frame to the rubber mounts', 'M20 through the outrigger, welded to the head plate'); A.pla('mount_fork_bolt', 'zinc_flake', kit.bolt(20, 65), fb, 'M20 right through both fork plates and the outrigger between them'); A.pla('mount_fork_washer', 'zinc_flake', kit.washer(20), [l*q for l in fb for q in (T(0, 0, -3.42), T(0, 0, -41.88-3.42))], 'washers of the fork bolts'); A.pla('mount_fork_nut', 'zinc_flake', kit.nut(20), [l*T(0, 0, -45.35)*Rx(180) for l in fb], 'nuts of the fork bolts')
+diff --git a/crew/electrical.py b/crew/electrical.py
+index fa8e195..31b3b81 100644
+--- a/crew/electrical.py
++++ b/crew/electrical.py
+@@ -79,7 +79,7 @@ def parts(P, N):
+         add(f'{tag}_base', 'galvanised', lambda: _all(*[_one(cube(-w/2+2, w/2-2, y0, y0+60, zc, 0)-[cube(x-70, x+70, y0-1, y0+61, zc+pk[0], zc+pk[0]+pk[1]) for x in (-w/4, w/4-(66 if tag == 'gis' else 0))]-wells) for y0 in (-60, -d)], *[cube(x-25, x+25, -d+60, -60, -28.5 if rail else -60, -2) for x in (-w/2+40, w/2-40)]), at_, 'plinth frame with openings for the fork: cables pass under the cabinet', 'four M16 8.8 through the deck')
+         add(f'{tag}_frame', mat, lambda: _all(*[cube(x-t/2, x+t/2, y-t/2, y+t/2, 0, h-2) for x in (-w/2+t/2+2, w/2-t/2-2) for y in (-t/2-4, -d+t/2+2)], *[cube(-w/2+t+2, w/2-t-2, y-t/2, y+t/2, z, z+t) for y in (-t/2-4, -d+t/2+2) for z in (0, h-t-2)], *[cube(x-t/2, x+t/2, -d+t+2, -t-4, z, z+t) for x in (-w/2+t/2+2, w/2-t/2-2) for z in (0, h-t-2)]), at_, 'cabinet frame of folded profiles', 'welded corners')
+         add(f'{tag}_side', mat, lambda: _all(cube(-w/2, -w/2+2, -d+2, -4, 2, h-2), cube(w/2-2, w/2, -d+2, -4, 2, h-2)), at_, 'side sheets', 'screws')
+-        add(f'{tag}_roof', mat, lambda: _one(cube(-w/2, w/2, -d, 0, h-2, h)-[cyl(62, 9, h-5, x, -d+190) for x in np.linspace(-w/2+130, w/2-130, 3)]-[cyl(24, 9, h-5, x, y) for x, y in {'conv': [(q, -200) for q in ROOF_], 'ctrl': [(0, -200)], 'gis': [(110, -130)], 'dist': [(110, -110)]}[tag]]), at_, 'roof sheet with cable openings', 'screws')
++        add(f'{tag}_roof', mat, lambda: _one(cube(-w/2, w/2, -d, 0, h-2, h)-[cyl(62, 9, h-5, x, -d+190) for x in np.linspace(-w/2+130, w/2-130, 3)]-[cyl(24, 9, h-5, x, y) for x, y in {'conv': [(q, -200) for q in ROOF_], 'ctrl': [(0, -200)], 'gis': [(110, -130)], 'dist': [(110, -110)]}[tag]]-[cyl(6.4, 9, h-5, x, y) for x in (-w/2+48, w/2-48) for y in (-60, -d+60)]), at_, 'roof sheet with cable openings', 'screws')
+         add(f'{tag}_roof_gland', 'plastic_black', lambda: _all(*[tube(76, 47, 14, h).moved(at(x, -d+190)) for x in np.linspace(-w/2+130, w/2-130, 3)], *[tube(61.8, 47, 6, h-6).moved(at(x, -d+190)) for x in np.linspace(-w/2+130, w/2-130, 3)]), at_, 'sealing grommets in the roof', 'pressed in')
+         gl = glands or [(x, y, 24) for x in np.linspace(-w/2+140, w/2-140, 4) for y in ((-d+160, -d+280) if d > 400 else (-d+130,))]
+         rf = roof or [0]*len(at_)                          # what goes through the three roof openings of each cabinet: radius of the cable, 0 = blind
+@@ -105,7 +105,7 @@ def parts(P, N):
+         add(f'{tag}_door', mat, lambda: kit.door(hw, h-8), dl, 'door leaf with folded edge and stiffener', 'three hinges')
+         add(f'{tag}_door_field', mat, lambda: _all(frame(hw-130, h*.42, hw-144, h*.42-14, 5)), [q*at(0, h*.02, 25) for q in dl], 'pressed field that stiffens the door', 'pressed')
+         add(f'{tag}_door_screw', 'zinc_flake', lambda: kit.bolt(8, 38, 'button'), [q*at(x, y, 25) for q in dl for x in (-hw/2+24, hw/2-24) for y in (-h/2+26, h/2-26)], 'captive corner screws, in threads of the frame when the door is shut', 'thread')
+-        add(f'{tag}_gasket', 'rubber', lambda: _all(frame(w-14, h-14, w-40, h-40, 7)), [a*at(0, -3.4, h/2)*F*at(0, 0, -3.2) for a in at_], 'door seal', 'glued')
++        add(f'{tag}_gasket', 'rubber', lambda: _all(frame(w-14, h-14, w-40, h-40, 4.3)), [a*at(0, -3.4, h/2)*F*at(0, 0, -.55) for a in at_], 'door seal, drawn pressed as behind the shut door', 'glued')
+         add(f'{tag}_hinge', 'plastic_black', lambda: kit.hinge(110), [q*at(-s*(hw/2-24), z, 25) for s, q in D for z in (-h*.38, 0, h*.38)], 'door hinges', 'screws')
+         add(f'{tag}_latch', 'plastic_black', lambda: kit.latch(), [q*at(s*(hw/2-34), 0, 25) for s, q in D if s < 0], 'swing lever latch', 'screws')
+         if louv: add(f'{tag}_louvre', 'plastic_grey', lambda: kit.louvre(hw*.66, 210, 8), [q*at(0, z, 25) for s, q in D for z in (-h*.36, h*.37)], 'air grille with filter', 'clips')
+@@ -300,7 +300,7 @@ def parts(P, N):
+     add('battery_label', 'label', lambda: kit.label(90, 60), [b*at(0, 115, 110)*F for b in ba], 'battery labels', 'glued')
+     # ---- lock-out board, mats, signs
+     add('lockout_board', 'paint_red', lambda: _all(kit.plate(500, 380, 4, 12), *[rod((x, y, 4), (x, y, 26), 3) for x in (-180, -90, 0, 90, 180) for y in (60, -60)]), [ko[0]*at(-KW/2, -KD/2, 1350, 0, 0, 90)*F], 'lock-out board: hooks for padlocks and tags', 'screws')
+-    add('padlock', 'brass', lambda: _one(kit.plate(38, 34, 16, 4)+Solid.make_torus(12, 3, Plane(origin=(0, 17, 8), z_dir=(0, 0, 1)))), [ko[0]*at(-KW/2, -KD/2, 1350, 0, 0, 90)*F*at(x, y-29, 10) for x, y in ((-180, 60), (-90, 60), (90, 60), (0, -60))], 'padlocks', 'hook')
++    add('padlock', 'brass', lambda: _one(kit.plate(38, 34, 16, 4)+Solid.make_torus(12, 3, Plane(origin=(0, 17, 8), z_dir=(0, 0, 1)))), [ko[0]*at(-KW/2, -KD/2, 1350, 0, 0, 90)*F*at(x, y-22.7, 10) for x, y in ((-180, 60), (-90, 60), (90, 60), (0, -60))], 'padlocks', 'hook')
+     add('insulating_mat', 'rubber', lambda: kit.plate(2300, 330, 6, 10), [at(-1860, 5900, MEZZ)], 'insulating mat in front of the control cabinets', 'laid')
+     # ======================================================================== transformer. Local frame: middle of the tank bottom
+     T = at(500, -5180, FLOOR+170); TW, TD, TH = 3260, 1440, 2560
+@@ -605,7 +605,8 @@ def wires(add):
+     add('safety_box_bar', 'galvanised', lambda: _one(cube(-20, 20, 4110, 4287, 4696.2, 4711)+cube(-20, 20, 4050, 4111, 4705.4, 4711)), [at(x) for x in (180, 380)], 'bar under the terminal box, across the tray', 'clamped on the tray')
+     add('safety_box_gland', 'plastic_black', lambda: kit.gland(14), [at(129.9, y, z, 0, -90, 0) for y in (4110, 4170) for z in (4740, 4790)]+[*[at(x, 4270.1, 4766, -90, 0, 0) for x in (180, 280, 330, 380)], at(885, -5045, 5609.9, 180, 0, 0), *[at(x+150, 5060, 2910.1) for x in (-1970, 2430)], at(-3990, 2670, 2360.1), at(840, -5045, 5609.9, 180, 0, 0)], 'gland of a single cable of the safety chain', 'thread'); add('safety_loom_gland', 'plastic_black', lambda: kit.gland(40), [at(430.1, 4170, 4766, 0, 90, 0)], 'gland of the loom', 'thread')
+     def out(a, b): a, b = Vector(*a), Vector(*b); return Plane(origin=a, z_dir=(b-a)).location
+-    add('safety_plug', 'plastic_black', lambda: rev([(7.1, .3), (17, .3), (17, 14), (13.5, 18), (13.5, 40), (7.1, 46)]), [out((-4998.7, 560, 5652.7), (-4899.3, 560, 5642.2)), out((-4588.3, -1416.4, 9328.2), (-4468.9, -1416.4, 9315.7))], 'plug of the safety chain, at the slip ring and at the speed switch', 'bayonet')
++    from layout import nodes, world_loc; SF = world_loc(nodes(P), 'nacelle').inverse()*world_loc(nodes(P), 'stator')      # shaft frame seen from the nacelle
++    add('safety_plug', 'plastic_black', lambda: rev([(7.1, .3), (17, .3), (17, 14), (13.5, 18), (13.5, 40), (7.1, 46)]), [out(*[tuple((SF*Location((s_, q*math.cos(math.radians(54.1)), q*math.sin(math.radians(54.1))))).position) for s_, q in ((6990, 805), (7090, 805))]) if P.head else out((-4998.7, 560, 5652.7), (-4899.3, 560, 5642.2)), out((-4588.3, -1416.4, 9328.2), (-4468.9, -1416.4, 9315.7))], 'plug of the safety chain, at the slip ring and at the speed switch', 'bayonet')
+     add('wire_gland', 'plastic_black', lambda: kit.gland(12), [at(-2445, y, 2900.1) for y in (5150, 5250)]+[at(x, 4676, 2880.1) for x in (-1735, -855)]+[at(-1230, -4760, 2719.9, 180, 0, 0)]+[at(x, y, z-.1, 180, 0, 0) for x, y, z in ((3600, 2632, 9586), (3600, 2666, 9586), (-2532, 2355, 9962), (-2532, 2391, 9962), (-2532, -2373, 9962))], 'gland of a single cable', 'thread')
+     add('oil_cable_grommet', 'rubber', lambda: _one(tube(13.8, 6.2, 34, -32)+tube(18, 6.2, 5, .2)), [at(1700, -4315, 1330)], 'grommet where the cable of the oil level switch comes up through the floor', 'pressed in')
+     tee = []
+@@ -757,7 +758,8 @@ def cabling(P, add, cabinet, g):
+     add('aux_ladder', 'galvanised', lambda: _all(kit.tray(1750, 420)), [at(420, 2600-37, 2880)*L((0, 0, 0), (0, -90, 0))*L((0, 0, 0), (90, 0, 0))], 'ladder up the casting', 'arms')
+     add('aux_arm', 'galvanised', lambda: _all(*[arm(x, 2549.9, z, 20, [2550-k for k in d]) for x, z, d in ((260, 3255, (309.9, 321.2, 329.6, 340.9)), (580, 3255, (418.3, 435.7, 440.8, 458)), (260, 3755, (587.2, 603.3, 612.9, 629.8)), (580, 3755, (742.5, 765.9, 773.3, 797.6)))]), None, 'arms that hold the ladder off the casting', 'M12')
+     # ---- six hub power cables and the signal trunk: from the bearing builder's plugs at s = 6990 along the port wall of the casting, out of the port door, up to control cabinet 1
+-    ns = lambda q, a, r=925: xyz(SL*at(q, r*math.cos(math.radians(a)), r*math.sin(math.radians(a)))); HA = (62.5, 58.3, 66.7, 70.9, 75.1, 79.3, 83.5); PA = [SL*at(0, *[925*f(math.radians(a)) for f in (math.cos, math.sin)]) for k, a in enumerate(HA) if k != 1]      # along the top of the nose: the middle stays free to crawl through
++    RP = 775 if P.head else 925                                 # circle of the plugs at the end of the nose; the larger head has a narrower bore there
++    ns = lambda q, a, r=RP: xyz(SL*at(q, r*math.cos(math.radians(a)), r*math.sin(math.radians(a)))); HA = (62.5, 58.3, 66.7, 70.9, 75.1, 79.3, 83.5); PA = [SL*at(0, *[RP*f(math.radians(a)) for f in (math.cos, math.sin)]) for k, a in enumerate(HA) if k != 1]      # along the top of the nose: the middle stays free to crawl through
+     W_ = [(-4400, 1120, 4450), (-3826.4, 1118.4, 4274.3), (-3300, 1400, 4000), (-2200, 1730, 3500), (-1300, 2050, 3000), (-760, 2250, 2700)]      # up to the second point the cables keep within 1300 of the shaft: past the joint of the nose, so its bolts stay in reach
+     HD = [(KX[1]-150, 5300), (KX[1]-150, 5360), (KX[1]-70, 5300), (KX[1]-70, 5360), (KX[1]+130, 5360), (KX[1]+130, 5300), (KX[1]+200, 5300)]
+     HW = {0: -1372, 1: -1400, 2: -1310, 3: -1345, 4: -1034, 5: -1008, 6: -973}      # x where each crosses the walkway: 0 to 3 between the hanging sign and the air pipe, 4 to 6 behind the column of the deck
+@@ -775,7 +777,7 @@ def cabling(P, add, cabinet, g):
+         add(f'hub_cable_comb_{ia}', 'plastic_black', comb, [SL*L((0, 0, 0), (a-90, 0, 0))], 'comb that holds the hub cables to the wall of the casting, over the head of who crawls into the hub', 'two M10 in the casting')
+     add('hub_plug', 'plastic_black', lambda: rev([(0, 6990.1), (25, 6990.1), (25, 7030), (22, 7034), (22, 7056), (17, 7072), (0, 7072)]).moved(kit.X), PA, 'plugs that meet those of the bearing builder', 'bayonet ring')
+     add('hub_plug_ring', 'stainless', lambda: tube(29, 25.1, 22, 6996).moved(kit.X), PA, 'bayonet rings', 'turn to lock')
+-    add('trunk_plug', 'plastic_grey', lambda: rev([(0, 6990.1), (17, 6990.1), (17, 7050), (11, 7072), (0, 7072)]).moved(kit.X), [SL*at(0, 925*math.cos(math.radians(58.3)), 925*math.sin(math.radians(58.3)))], 'plug of the signal trunk', 'ring')
++    add('trunk_plug', 'plastic_grey', lambda: rev([(0, 6990.1), (17, 6990.1), (17, 7050), (11, 7072), (0, 7072)]).moved(kit.X), [SL*at(0, RP*math.cos(math.radians(58.3)), RP*math.sin(math.radians(58.3)))], 'plug of the signal trunk', 'ring')
+     V_ = [Vector(*p) for p in W_[1:]]; WY = [1340, 1580, 1890, 2240, 2330]; tl = []; bl = []
+     for j in range(4):
+         d_ = V_[j+1]-V_[j]; t = d_.normalized(); n = t.cross(Vector(0, 0, 1)).normalized(); n = n if n.Y < 0 else n*-1; o = V_[j]+t*70-n*29; ln = d_.length-140; tl.append((round(ln), Plane(origin=o, x_dir=t, z_dir=n).location))
+diff --git a/crew/kit.py b/crew/kit.py
+index ca75b6f..bad65d0 100644
+--- a/crew/kit.py
++++ b/crew/kit.py
+@@ -151,7 +151,7 @@ def valve_length(d): return 2.6*d+20
+ def valve(d):
+     L = valve_length(d)/2; R = .5*d; h = _hexc(1.5*d+4, .55*d, 0, True); b = rev([(R*.7, -L), (.66*d, -L), (.66*d, -.72*d)]+[(1.02*d*math.cos(t), .98*d*math.sin(t)) for t in (-.8, -.5, -.2, .2, .5, .8)]+[(.66*d, .72*d), (.66*d, L), (R*.7, L)]).moved(X)
+     e = [_one(h-cyl(.661*d, d)).moved(Location((s, 0, 0), (0, 90, 0))) for s in (-L, L-.55*d)]; z = 1.02*d
+-    st = rev([(0, z-.05*d), (.3*d, z-.05*d), (.3*d, z+.3*d), (.18*d, z+.3*d), (.18*d, z+.62*d), (0, z+.62*d)]); w = .17*d; t = max(3, .08*d); zz = z+.34*d
++    st = rev([(0, z-.0195*d), (.3*d, z-.0195*d), (.3*d, z+.3*d), (.18*d, z+.3*d), (.18*d, z+.62*d), (0, z+.62*d)]); w = .17*d; t = max(3, .08*d); zz = z+.34*d
+     lv = _ext(_face(_poly([(-.3*d, -w, zz), (-.3*d, -w, zz+t), (1.1*d, -w, zz+t), (1.5*d, -w, zz+t+.35*d), (3.4*d, -w, zz+t+.35*d), (3.4*d, -w, zz+.35*d), (1.5*d+t*.4, -w, zz+.35*d), (1.1*d+t*.4, -w, zz)])), (0, 2*w, 0))-cyl(.181*d, 2*d, z)
+     return _all(b, *e, st, lv, cyl(.3*d, .1*d, z+.62*d))
+ @part

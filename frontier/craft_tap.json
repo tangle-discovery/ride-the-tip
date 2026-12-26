@@ -1,0 +1,387 @@
+{
+ "hammer": {
+  "kg": 0.1,
+  "nose_m": 0.01,
+  "speed": 1.0
+ },
+ "places": [
+  {
+   "eta": 0.3,
+   "place": "front edge",
+   "thick_mm": 6.878715394790374,
+   "sound": {
+    "rest_ms": 0.27,
+    "force_N": 1145.7924124176427,
+    "ninety_pct_below_Hz": 3100.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.325,
+    "force_N": 1025.0490007754279,
+    "ninety_pct_below_Hz": 2500.0,
+    "note_Hz": 8672.774120567376,
+    "touches": 1
+   },
+   "longer_50mm": 1.2037037037037037,
+   "unglued_100mm": {
+    "rest_ms": 0.49949999999999994,
+    "force_N": 554.334362619779,
+    "ninety_pct_below_Hz": 1500.0,
+    "note_Hz": 2170.5516031889288,
+    "touches": 1
+   },
+   "longer_100mm": 1.8499999999999996,
+   "unglued_200mm": {
+    "rest_ms": 1.02125,
+    "force_N": 503.19629619005383,
+    "ninety_pct_below_Hz": 2600.0,
+    "note_Hz": 544.9959738443167,
+    "touches": 1
+   },
+   "longer_200mm": 3.782407407407407
+  },
+  {
+   "eta": 0.3,
+   "place": "spar cap over the web",
+   "thick_mm": 97.21197759325447,
+   "sound": {
+    "rest_ms": 0.26225,
+    "force_N": 1329.3697532806948,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.26225,
+    "force_N": 1332.0014385594652,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 109864.05667246503,
+    "touches": 1
+   },
+   "longer_50mm": 1.0,
+   "unglued_100mm": {
+    "rest_ms": 0.26225,
+    "force_N": 1331.3500823246513,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 27571.93870885267,
+    "touches": 1
+   },
+   "longer_100mm": 1.0,
+   "unglued_200mm": {
+    "rest_ms": 0.26275,
+    "force_N": 1328.1582539282588,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 6976.921482594889,
+    "touches": 1
+   },
+   "longer_200mm": 1.001906577693041
+  },
+  {
+   "eta": 0.3,
+   "place": "rear edge",
+   "thick_mm": 34.164429680504654,
+   "sound": {
+    "rest_ms": 0.26275,
+    "force_N": 1316.5689298984632,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.2625,
+    "force_N": 1329.928910576905,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 43594.50865611038,
+    "touches": 1
+   },
+   "longer_50mm": 0.9990485252140819,
+   "unglued_100mm": {
+    "rest_ms": 0.26425,
+    "force_N": 1319.0697120669142,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 10913.227087170791,
+    "touches": 1
+   },
+   "longer_100mm": 1.005708848715509,
+   "unglued_200mm": {
+    "rest_ms": 0.27125,
+    "force_N": 1256.2402357028147,
+    "ninety_pct_below_Hz": 3050.0,
+    "note_Hz": 2742.9066949358976,
+    "touches": 1
+   },
+   "longer_200mm": 1.0323501427212178
+  },
+  {
+   "eta": 0.6,
+   "place": "front edge",
+   "thick_mm": 6.2857142857142865,
+   "sound": {
+    "rest_ms": 0.27099999999999996,
+    "force_N": 1127.0374589182948,
+    "ninety_pct_below_Hz": 3100.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.34175,
+    "force_N": 967.2920340664358,
+    "ninety_pct_below_Hz": 2350.0,
+    "note_Hz": 7925.110584995327,
+    "touches": 1
+   },
+   "longer_50mm": 1.261070110701107,
+   "unglued_100mm": {
+    "rest_ms": 0.54775,
+    "force_N": 508.1558324979058,
+    "ninety_pct_below_Hz": 1350.0,
+    "note_Hz": 1983.4324342562036,
+    "touches": 1
+   },
+   "longer_100mm": 2.0212177121771218,
+   "unglued_200mm": {
+    "rest_ms": 1.1577499999999998,
+    "force_N": 448.828581807288,
+    "ninety_pct_below_Hz": 2500.0,
+    "note_Hz": 498.0128965714227,
+    "touches": 1
+   },
+   "longer_200mm": 4.272140221402214
+  },
+  {
+   "eta": 0.6,
+   "place": "spar cap over the web",
+   "thick_mm": 85.88469400440334,
+   "sound": {
+    "rest_ms": 0.26225,
+    "force_N": 1328.6661591905379,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.26225,
+    "force_N": 1332.0014385594652,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 97062.53409303982,
+    "touches": 1
+   },
+   "longer_50mm": 1.0,
+   "unglued_100mm": {
+    "rest_ms": 0.26225,
+    "force_N": 1331.0424728048354,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 24359.215579647785,
+    "touches": 1
+   },
+   "longer_100mm": 1.0,
+   "unglued_200mm": {
+    "rest_ms": 0.263,
+    "force_N": 1325.5144555017284,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 6163.960259429896,
+    "touches": 1
+   },
+   "longer_200mm": 1.0028598665395616
+  },
+  {
+   "eta": 0.6,
+   "place": "rear edge",
+   "thick_mm": 23.745419836734694,
+   "sound": {
+    "rest_ms": 0.263,
+    "force_N": 1303.0940058897095,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.2635,
+    "force_N": 1324.3511881937382,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 30299.63972166665,
+    "touches": 1
+   },
+   "longer_50mm": 1.0019011406844107,
+   "unglued_100mm": {
+    "rest_ms": 0.26849999999999996,
+    "force_N": 1292.2089843442357,
+    "ninety_pct_below_Hz": 3100.0,
+    "note_Hz": 7585.057364688546,
+    "touches": 1
+   },
+   "longer_100mm": 1.020912547528517,
+   "unglued_200mm": {
+    "rest_ms": 0.27624999999999994,
+    "force_N": 1177.8798138477066,
+    "ninety_pct_below_Hz": 3050.0,
+    "note_Hz": 1906.4117754440206,
+    "touches": 1
+   },
+   "longer_200mm": 1.050380228136882
+  },
+  {
+   "eta": 0.85,
+   "place": "front edge",
+   "thick_mm": 2.974355976604001,
+   "sound": {
+    "rest_ms": 0.28425,
+    "force_N": 953.4322433890447,
+    "ninety_pct_below_Hz": 2950.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.7052499999999999,
+    "force_N": 442.76799732629036,
+    "ninety_pct_below_Hz": 1100.0,
+    "note_Hz": 3750.106823547713,
+    "touches": 1
+   },
+   "longer_50mm": 2.4810905892700084,
+   "unglued_100mm": {
+    "rest_ms": 1.37075,
+    "force_N": 206.89262931327076,
+    "ninety_pct_below_Hz": 550.0,
+    "note_Hz": 938.5463364804801,
+    "touches": 1
+   },
+   "longer_100mm": 4.822339489885664,
+   "unglued_200mm": {
+    "rest_ms": 3.0595,
+    "force_N": 132.14129018216866,
+    "ninety_pct_below_Hz": 1150.0,
+    "note_Hz": 235.65621471367191,
+    "touches": 1
+   },
+   "longer_200mm": 10.763412489006155
+  },
+  {
+   "eta": 0.85,
+   "place": "spar cap over the web",
+   "thick_mm": 22.99097904285455,
+   "sound": {
+    "rest_ms": 0.26325,
+    "force_N": 1295.8903082282316,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.26399999999999996,
+    "force_N": 1319.8745255662664,
+    "ninety_pct_below_Hz": 3150.0,
+    "note_Hz": 26004.041532285395,
+    "touches": 1
+   },
+   "longer_50mm": 1.0028490028490027,
+   "unglued_100mm": {
+    "rest_ms": 0.27175,
+    "force_N": 1264.5551745722487,
+    "ninety_pct_below_Hz": 3050.0,
+    "note_Hz": 6520.861736590045,
+    "touches": 1
+   },
+   "longer_100mm": 1.0322886989553657,
+   "unglued_200mm": {
+    "rest_ms": 0.27675,
+    "force_N": 1143.6002960565434,
+    "ninety_pct_below_Hz": 3050.0,
+    "note_Hz": 1650.066787666208,
+    "touches": 1
+   },
+   "longer_200mm": 1.0512820512820513
+  },
+  {
+   "eta": 0.85,
+   "place": "rear edge",
+   "thick_mm": 2.974355976604001,
+   "sound": {
+    "rest_ms": 0.28150000000000003,
+    "force_N": 984.2984330133265,
+    "ninety_pct_below_Hz": 3000.0,
+    "note_Hz": 0.0,
+    "touches": 1
+   },
+   "unglued_50mm": {
+    "rest_ms": 0.66975,
+    "force_N": 467.00932373266477,
+    "ninety_pct_below_Hz": 1150.0,
+    "note_Hz": 3795.338853334004,
+    "touches": 1
+   },
+   "longer_50mm": 2.3792184724689163,
+   "unglued_100mm": {
+    "rest_ms": 1.2994999999999999,
+    "force_N": 215.46184837014422,
+    "ninety_pct_below_Hz": 550.0,
+    "note_Hz": 950.1057829537183,
+    "touches": 1
+   },
+   "longer_100mm": 4.616341030195381,
+   "unglued_200mm": {
+    "rest_ms": 2.88575,
+    "force_N": 146.90543806962876,
+    "ninety_pct_below_Hz": 1250.0,
+    "note_Hz": 238.79751535864668,
+    "touches": 1
+   },
+   "longer_200mm": 10.251332149200708
+  }
+ ],
+ "widths": {
+  "0.1 kg": {
+   "thick_mm": [
+    3.0,
+    5.0,
+    7.0,
+    9.0,
+    12.0,
+    16.0,
+    22.0,
+    30.0
+   ],
+   "longer": [
+    9.721830985915494,
+    3.445255474452555,
+    1.659870250231696,
+    1.2607476635514017,
+    1.1101694915254234,
+    1.052034058656575,
+    1.0246913580246915,
+    1.0123691722169363
+   ],
+   "told_up_to_mm": 7.801108509350064
+  },
+  "0.5 kg": {
+   "thick_mm": [
+    3.0,
+    5.0,
+    7.0,
+    9.0,
+    12.0,
+    16.0,
+    22.0,
+    30.0
+   ],
+   "longer": [
+    20.853262919652963,
+    8.627876682587928,
+    4.556932966023875,
+    2.655644780349551,
+    1.510135135135135,
+    1.1879588839941262,
+    1.0766188828472565,
+    1.0352882703777335
+   ],
+   "told_up_to_mm": 12.12583342315569
+  }
+ },
+ "checks": {
+  "hertz_by_hand_ms": 0.27618197412476464,
+  "model_on_a_block_ms": 0.26225,
+  "wide_strip_ms": 0.5524999999999999,
+  "endless_thin_plate_ms": 0.5569999999999999
+ }
+}

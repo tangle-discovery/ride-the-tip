@@ -1,0 +1,181 @@
+{
+ "state": "gap 12 but for the last lines; cooling not drawn yet",
+ "rated, outside 40 C, film outside 20": {
+  "copper": 147,
+  "tooth": 123,
+  "yoke": 90,
+  "drum": 85,
+  "rim": 68,
+  "gap_air": 75,
+  "gap_smaller_mm": [
+   1.19,
+   1.49
+  ]
+ },
+ "rated, outside 40 C, film outside 40": {
+  "copper": 147,
+  "tooth": 123,
+  "yoke": 90,
+  "drum": 85,
+  "rim": 61,
+  "gap_air": 75,
+  "gap_smaller_mm": [
+   1.57,
+   1.87
+  ]
+ },
+ "rated, outside 40 C, film outside 100": {
+  "copper": 147,
+  "tooth": 123,
+  "yoke": 90,
+  "drum": 85,
+  "rim": 52,
+  "gap_air": 75,
+  "gap_smaller_mm": [
+   2.08,
+   2.38
+  ]
+ },
+ "rated, outside 20 C, film outside 20": {
+  "copper": 123,
+  "tooth": 100,
+  "yoke": 69,
+  "drum": 63,
+  "rim": 47,
+  "gap_air": 54,
+  "gap_smaller_mm": [
+   1.15,
+   1.44
+  ]
+ },
+ "rated, outside 20 C, film outside 40": {
+  "copper": 123,
+  "tooth": 100,
+  "yoke": 69,
+  "drum": 63,
+  "rim": 41,
+  "gap_air": 54,
+  "gap_smaller_mm": [
+   1.52,
+   1.81
+  ]
+ },
+ "rated, outside 20 C, film outside 100": {
+  "copper": 123,
+  "tooth": 100,
+  "yoke": 69,
+  "drum": 63,
+  "rim": 32,
+  "gap_air": 54,
+  "gap_smaller_mm": [
+   2.02,
+   2.31
+  ]
+ },
+ "rated, outside -10 C, film outside 20": {
+  "copper": 87,
+  "tooth": 67,
+  "yoke": 37,
+  "drum": 32,
+  "rim": 16,
+  "gap_air": 23,
+  "gap_smaller_mm": [
+   1.1,
+   1.37
+  ]
+ },
+ "rated, outside -10 C, film outside 40": {
+  "copper": 87,
+  "tooth": 67,
+  "yoke": 37,
+  "drum": 32,
+  "rim": 10,
+  "gap_air": 23,
+  "gap_smaller_mm": [
+   1.46,
+   1.73
+  ]
+ },
+ "rated, outside -10 C, film outside 100": {
+  "copper": 87,
+  "tooth": 67,
+  "yoke": 37,
+  "drum": 32,
+  "rim": 2,
+  "gap_air": 23,
+  "gap_smaller_mm": [
+   1.95,
+   2.22
+  ]
+ },
+ "as drawn but coil of 80 turns, 0.3 of the torque, outside 40 C": {
+  "copper": 171,
+  "tooth": 160,
+  "yoke": 121,
+  "drum": 136,
+  "rim": 92,
+  "gap_air": 132,
+  "gap_smaller_mm": [
+   2.66,
+   1.92
+  ]
+ },
+ "start cold at -10 C to rated": {
+  "most_the_gap_closes_mm": 1.73,
+  "after_hours": 8.6,
+  "stator_time_constant_h": 2.3
+ },
+ "start cold at 20 C to rated": {
+  "most_the_gap_closes_mm": 1.81,
+  "after_hours": 10.8,
+  "stator_time_constant_h": 2.4
+ },
+ "gust: outside 20 K colder at once, from 20 C": {
+  "most_the_gap_closes_mm": 1.81,
+  "after_hours": 0.0,
+  "stator_time_constant_h": 2.3
+ },
+ "fans out for 10 minutes at full load, outside 40 C": {
+  "stator_K_hotter": 3.3,
+  "gap_smaller_mm": [
+   1.77,
+   2.07
+  ]
+ },
+ "gap 10": {
+  "current_more_than_gap_10": 1.0,
+  "kW": {
+   "copper_plain": 267,
+   "copper_crowding": 112,
+   "iron": 342,
+   "stray": 68
+  },
+  "hottest_copper_C_slices": 142,
+  "hottest_copper_C_plus_11": 153,
+  "torque_share_at_40_C": 0.87
+ },
+ "gap 11": {
+  "current_more_than_gap_10": 1.02,
+  "kW": {
+   "copper_plain": 280,
+   "copper_crowding": 116,
+   "iron": 342,
+   "stray": 68
+  },
+  "hottest_copper_C_slices": 144,
+  "hottest_copper_C_plus_11": 155,
+  "torque_share_at_40_C": 0.85
+ },
+ "gap 12": {
+  "current_more_than_gap_10": 1.042,
+  "kW": {
+   "copper_plain": 294,
+   "copper_crowding": 120,
+   "iron": 342,
+   "stray": 68
+  },
+  "hottest_copper_C_slices": 147,
+  "hottest_copper_C_plus_11": 158,
+  "torque_share_at_40_C": 0.84
+ }
+}

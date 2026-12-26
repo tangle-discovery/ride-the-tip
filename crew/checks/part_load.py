@@ -1,0 +1,7 @@
+"""Losses of the generator below rated power, gap 12, coil of 80 turns, on top of heat_road.py.     python crew/checks/part_load.py     (seconds)
+Copper with the square of the torque and the temperature found; crowding also with the square of the speed; iron and stray with 4 f + f squared (f in parts of 60 Hz, the coefficients of analysis/generator/machine.py) at the same field in the iron, so too high at small torque; magnets with the square of the speed, bearing and seal in step with it (both ASSUMED); fans all running. Not in it: pumps, converter, transformer. Outside air 25 C. The cooling is not drawn. Nothing here has been built."""
+import json, math, pathlib, heat_road as H
+H.GAP[0] = 12.; CASE = dict(ed=2, cu=80*16.5*4.83, win=6, slit=20., rows=2, fan=(1100., 2.2), pitch=3.2, thick=.5, out_air=25.); TR, L = 19.787, H.MA['losses']; o = {}
+for nm, n, t in (('5 m/s', 5., 2.8), ('7 m/s', 5.02, 8.4), ('8 m/s', 5.7, 11.1), ('9 m/s', 6.41, 14.1), ('10 m/s', 7.12, 17.4), ('full torque at 7.0 rpm', 7., TR), ('rated', 7.56, TR)):
+    q = H.solve(share=t/TR, speed=n/7.56, **CASE); k = {**q['kW'], 'magnets': round(L['magnets']/1e3*(n/7.56)**2), 'bearing_and_seal': round(L['bearing_and_seal']/1e3*n/7.56), 'fans': q['air']['fan_kW']}; P = t*n*2*math.pi/60*1e3; s = sum(k.values()); o[nm] = dict(rpm=n, torque_MNm=t, shaft_kW=round(P), losses_kW=s, output_kW=round(P-s), efficiency=round(1-s/P, 4), parts=k, hottest_copper_slices_C=q['hottest_copper_C']); print(nm, o[nm])
+pathlib.Path(__file__).with_suffix('.json').write_text(json.dumps(o, indent=1)+'\n')

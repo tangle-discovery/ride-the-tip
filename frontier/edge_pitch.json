@@ -1,0 +1,420 @@
+{
+ "check7208": {
+  "a_mm": 1.4197956166081567,
+  "b_mm": 0.20082601409650924,
+  "p_GPa": 2.307393895958393,
+  "paper": "a 1.6, b 0.17, about 2 GPa"
+ },
+ "travelPerDegree_mm": 23.736477827122883,
+ "worstSwingDeg": 1.3276024046840007,
+ "harmlessSwingDeg": 2.6552048093680014,
+ "rows": [
+  {
+   "U": 4,
+   "seeds": 3,
+   "swingsPerHour": 56,
+   "ballLoad_kN": 58,
+   "contactPressure_GPa": 1.83,
+   "contactWidth2b_mm": 3.06,
+   "a_mm": 9.9,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.321,
+    "upToWorstTravel": 0.679,
+    "worstToHarmless": 0,
+    "beyond": 0
+   },
+   "shareOverLimit065": {
+    "thin": 0,
+    "thick": 0.714,
+    "thinRich": 0,
+    "thinCold": 0
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 600,
+   "filmAtFastest5pct_nm": {
+    "thin": 0.9,
+    "thick": 14.7
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 1.4,
+    "thick": 22.3
+   },
+   "pitchRateP95_degps": 0.016
+  },
+  {
+   "U": 6,
+   "seeds": 3,
+   "swingsPerHour": 144,
+   "ballLoad_kN": 99,
+   "contactPressure_GPa": 2.18,
+   "contactWidth2b_mm": 3.65,
+   "a_mm": 11.8,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.514,
+    "upToWorstTravel": 0.333,
+    "worstToHarmless": 0.139,
+    "beyond": 0.014
+   },
+   "shareOverLimit065": {
+    "thin": 0,
+    "thick": 0.819,
+    "thinRich": 0,
+    "thinCold": 0.111
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 600,
+   "filmAtFastest5pct_nm": {
+    "thin": 2.1,
+    "thick": 33.1
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 3.9,
+    "thick": 60.3
+   },
+   "pitchRateP95_degps": 0.058
+  },
+  {
+   "U": 8,
+   "seeds": 3,
+   "swingsPerHour": 148,
+   "ballLoad_kN": 157,
+   "contactPressure_GPa": 2.54,
+   "contactWidth2b_mm": 4.26,
+   "a_mm": 13.8,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.973,
+    "upToWorstTravel": 0.027,
+    "worstToHarmless": 0,
+    "beyond": 0
+   },
+   "shareOverLimit065": {
+    "thin": 0,
+    "thick": 0.824,
+    "thinRich": 0,
+    "thinCold": 0.378
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 600,
+   "filmAtFastest5pct_nm": {
+    "thin": 1,
+    "thick": 15
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 3,
+    "thick": 45.9
+   },
+   "pitchRateP95_degps": 0.019
+  },
+  {
+   "U": 10,
+   "seeds": 3,
+   "swingsPerHour": 358,
+   "ballLoad_kN": 212,
+   "contactPressure_GPa": 2.82,
+   "contactWidth2b_mm": 4.71,
+   "a_mm": 15.3,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.441,
+    "upToWorstTravel": 0.363,
+    "worstToHarmless": 0.151,
+    "beyond": 0.045
+   },
+   "shareOverLimit065": {
+    "thin": 0.302,
+    "thick": 0.922,
+    "thinRich": 0,
+    "thinCold": 0.743
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 445,
+   "filmAtFastest5pct_nm": {
+    "thin": 7.5,
+    "thick": 116.6
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 13.8,
+    "thick": 214
+   },
+   "pitchRateP95_degps": 0.399
+  },
+  {
+   "U": 12,
+   "seeds": 3,
+   "swingsPerHour": 734,
+   "ballLoad_kN": 184,
+   "contactPressure_GPa": 2.68,
+   "contactWidth2b_mm": 4.5,
+   "a_mm": 14.6,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.319,
+    "upToWorstTravel": 0.392,
+    "worstToHarmless": 0.226,
+    "beyond": 0.063
+   },
+   "shareOverLimit065": {
+    "thin": 0.39,
+    "thick": 0.935,
+    "thinRich": 0,
+    "thinCold": 0.768
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 376,
+   "filmAtFastest5pct_nm": {
+    "thin": 9,
+    "thick": 139.2
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 12.6,
+    "thick": 194.8
+   },
+   "pitchRateP95_degps": 0.51
+  },
+  {
+   "U": 14,
+   "seeds": 3,
+   "swingsPerHour": 708,
+   "ballLoad_kN": 145,
+   "contactPressure_GPa": 2.48,
+   "contactWidth2b_mm": 4.15,
+   "a_mm": 13.5,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.424,
+    "upToWorstTravel": 0.412,
+    "worstToHarmless": 0.124,
+    "beyond": 0.04
+   },
+   "shareOverLimit065": {
+    "thin": 0.288,
+    "thick": 0.96,
+    "thinRich": 0,
+    "thinCold": 0.771
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 279,
+   "filmAtFastest5pct_nm": {
+    "thin": 7,
+    "thick": 107.9
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 12.2,
+    "thick": 189
+   },
+   "pitchRateP95_degps": 0.342
+  },
+  {
+   "U": 16,
+   "seeds": 3,
+   "swingsPerHour": 578,
+   "ballLoad_kN": 119,
+   "contactPressure_GPa": 2.32,
+   "contactWidth2b_mm": 3.89,
+   "a_mm": 12.6,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.429,
+    "upToWorstTravel": 0.381,
+    "worstToHarmless": 0.125,
+    "beyond": 0.066
+   },
+   "shareOverLimit065": {
+    "thin": 0.194,
+    "thick": 0.92,
+    "thinRich": 0,
+    "thinCold": 0.709
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 306,
+   "filmAtFastest5pct_nm": {
+    "thin": 6.2,
+    "thick": 95.8
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 11.8,
+    "thick": 183
+   },
+   "pitchRateP95_degps": 0.281
+  },
+  {
+   "U": 18,
+   "seeds": 3,
+   "swingsPerHour": 506,
+   "ballLoad_kN": 98,
+   "contactPressure_GPa": 2.18,
+   "contactWidth2b_mm": 3.65,
+   "a_mm": 11.8,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.455,
+    "upToWorstTravel": 0.368,
+    "worstToHarmless": 0.13,
+    "beyond": 0.047
+   },
+   "shareOverLimit065": {
+    "thin": 0.059,
+    "thick": 0.945,
+    "thinRich": 0,
+    "thinCold": 0.605
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 412,
+   "filmAtFastest5pct_nm": {
+    "thin": 5.7,
+    "thick": 87.5
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 8.4,
+    "thick": 129.8
+   },
+   "pitchRateP95_degps": 0.241
+  },
+  {
+   "U": 20,
+   "seeds": 3,
+   "swingsPerHour": 460,
+   "ballLoad_kN": 81,
+   "contactPressure_GPa": 2.04,
+   "contactWidth2b_mm": 3.42,
+   "a_mm": 11.1,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.491,
+    "upToWorstTravel": 0.378,
+    "worstToHarmless": 0.07,
+    "beyond": 0.061
+   },
+   "shareOverLimit065": {
+    "thin": 0.03,
+    "thick": 0.935,
+    "thinRich": 0,
+    "thinCold": 0.561
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 392,
+   "filmAtFastest5pct_nm": {
+    "thin": 4.6,
+    "thick": 71.1
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 7.7,
+    "thick": 119.4
+   },
+   "pitchRateP95_degps": 0.174
+  },
+  {
+   "U": 22,
+   "seeds": 3,
+   "swingsPerHour": 284,
+   "ballLoad_kN": 68,
+   "contactPressure_GPa": 1.93,
+   "contactWidth2b_mm": 3.23,
+   "a_mm": 10.5,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.359,
+    "upToWorstTravel": 0.331,
+    "worstToHarmless": 0.197,
+    "beyond": 0.113
+   },
+   "shareOverLimit065": {
+    "thin": 0.007,
+    "thick": 0.845,
+    "thinRich": 0,
+    "thinCold": 0.465
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 350,
+   "filmAtFastest5pct_nm": {
+    "thin": 5.1,
+    "thick": 78.8
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 7.1,
+    "thick": 109.2
+   },
+   "pitchRateP95_degps": 0.199
+  },
+  {
+   "U": 24,
+   "seeds": 3,
+   "swingsPerHour": 226,
+   "ballLoad_kN": 57,
+   "contactPressure_GPa": 1.82,
+   "contactWidth2b_mm": 3.05,
+   "a_mm": 9.9,
+   "shareOfSwings": {
+    "neverUncoversContact": 0.283,
+    "upToWorstTravel": 0.363,
+    "worstToHarmless": 0.212,
+    "beyond": 0.142
+   },
+   "shareOverLimit065": {
+    "thin": 0,
+    "thick": 0.841,
+    "thinRich": 0,
+    "thinCold": 0.442
+   },
+   "longestTimeWithoutFreshGreaseSweep_s": 394,
+   "filmAtFastest5pct_nm": {
+    "thin": 4.5,
+    "thick": 70.2
+   },
+   "filmAtFastestEver_nm": {
+    "thin": 6,
+    "thick": 92.5
+   },
+   "pitchRateP95_degps": 0.164
+  }
+ ],
+ "individualPitch": {
+  "note": "individual pitch by hand: one swing each way per turn at 7.56 rpm (half period 3.97 s)",
+  "cases": [
+   {
+    "amplitudeDeg": 0.5,
+    "travel_mm": 24,
+    "SN": {
+     "thin": 1.7,
+     "thick": 49.7,
+     "thinRich": 0.2,
+     "thinCold": 6.3
+    }
+   },
+   {
+    "amplitudeDeg": 1,
+    "travel_mm": 47,
+    "SN": {
+     "thin": 1.1,
+     "thick": 32.6,
+     "thinRich": 0.1,
+     "thinCold": 4.1
+    }
+   },
+   {
+    "amplitudeDeg": 1.5,
+    "travel_mm": 71,
+    "SN": {
+     "thin": 0,
+     "thick": 0,
+     "thinRich": 0,
+     "thinCold": 0
+    }
+   },
+   {
+    "amplitudeDeg": 2,
+    "travel_mm": 95,
+    "SN": {
+     "thin": 0,
+     "thick": 0,
+     "thinRich": 0,
+     "thinCold": 0
+    }
+   },
+   {
+    "amplitudeDeg": 3,
+    "travel_mm": 142,
+    "SN": {
+     "thin": 0,
+     "thick": 0,
+     "thinRich": 0,
+     "thinCold": 0
+    }
+   },
+   {
+    "amplitudeDeg": 4,
+    "travel_mm": 190,
+    "SN": {
+     "thin": 0,
+     "thick": 0,
+     "thinRich": 0,
+     "thinCold": 0
+    }
+   }
+  ]
+ },
+ "roughness_nm": "about 300 assumed for ground or worn races"
+}

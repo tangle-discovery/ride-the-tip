@@ -1,0 +1,185 @@
+{
+ "weight_MN": 17.658,
+ "bending_MNm": 298.68022720796233,
+ "bending_from": "dlc13_U12.csv.gz",
+ "loads": "sim/turbine.js with the published controller (sim/rosco.js)",
+ "holds_above_friction": 0.030378068381685337,
+ "rows": [
+  {
+   "overlap_m": 10.0,
+   "friction": 0.1,
+   "squeeze_MPa": 0.4311090078262685,
+   "ring_MPa": 54.57076048433778,
+   "sinks_mm": 83.97743083628595,
+   "side_pressure_from_bending_MPa": 1.1408744295349829,
+   "one_side_opens": true,
+   "crane_pull_over_weight": 1.5340003305962053,
+   "closed, no help": {
+    "squeeze_MPa": 1.1408744295349829,
+    "ring_mean_MPa": 144.41448475126364,
+    "ring_worst_side_MPa": 288.8289695025273,
+    "further_sinking_mm": 138.25801718239825
+   },
+   "closed, full help": {
+    "squeeze_MPa": 0.9808238545171225,
+    "ring_mean_MPa": 124.15491829330665,
+    "ring_worst_side_MPa": 248.3098365866133,
+    "further_sinking_mm": 107.08113187062908
+   }
+  },
+  {
+   "overlap_m": 10.0,
+   "friction": 0.2,
+   "squeeze_MPa": 0.24397791029834903,
+   "ring_MPa": 30.883279784601143,
+   "sinks_mm": 47.525423305276526,
+   "side_pressure_from_bending_MPa": 1.1408744295349829,
+   "one_side_opens": true,
+   "crane_pull_over_weight": 1.7362763860719967,
+   "closed, no help": {
+    "squeeze_MPa": 1.1408744295349829,
+    "ring_mean_MPa": 144.41448475126364,
+    "ring_worst_side_MPa": 288.8289695025273,
+    "further_sinking_mm": 174.71002471340768
+   },
+   "closed, full help": {
+    "squeeze_MPa": 0.7684320929793804,
+    "ring_mean_MPa": 97.26988518726334,
+    "ring_worst_side_MPa": 194.53977037452668,
+    "further_sinking_mm": 102.1605070953323
+   }
+  },
+  {
+   "overlap_m": 10.0,
+   "friction": 0.3,
+   "squeeze_MPa": 0.17012981514680237,
+   "ring_MPa": 21.535419638835744,
+   "sinks_mm": 33.140260410513655,
+   "side_pressure_from_bending_MPa": 1.1408744295349829,
+   "one_side_opens": true,
+   "crane_pull_over_weight": 1.8161011805021536,
+   "closed, no help": {
+    "squeeze_MPa": 1.1408744295349829,
+    "ring_mean_MPa": 144.41448475126364,
+    "ring_worst_side_MPa": 288.8289695025273,
+    "further_sinking_mm": 189.09518760817056
+   },
+   "closed, full help": {
+    "squeeze_MPa": 0.6316515784989865,
+    "ring_mean_MPa": 79.95589601252992,
+    "ring_worst_side_MPa": 159.91179202505984,
+    "further_sinking_mm": 89.90165192040597
+   }
+  },
+  {
+   "overlap_m": 10.0,
+   "friction": 0.5,
+   "squeeze_MPa": 0.10597564841592283,
+   "ring_MPa": 13.414639039990233,
+   "sinks_mm": 20.643416220997,
+   "side_pressure_from_bending_MPa": 1.1408744295349829,
+   "one_side_opens": true,
+   "crane_pull_over_weight": 1.885447494183248,
+   "closed, no help": {
+    "squeeze_MPa": 1.1408744295349829,
+    "ring_mean_MPa": 144.41448475126364,
+    "ring_worst_side_MPa": 288.8289695025273,
+    "further_sinking_mm": 201.5920317976872
+   },
+   "closed, full help": {
+    "squeeze_MPa": 0.4658201040674204,
+    "ring_mean_MPa": 58.9645701351165,
+    "ring_worst_side_MPa": 117.929140270233,
+    "further_sinking_mm": 70.09552650886016
+   }
+  },
+  {
+   "overlap_m": 15.0,
+   "friction": 0.1,
+   "squeeze_MPa": 0.2874060052175123,
+   "ring_MPa": 36.380506989558526,
+   "sinks_mm": 55.9849538908573,
+   "side_pressure_from_bending_MPa": 0.5070553020155479,
+   "one_side_opens": true,
+   "crane_pull_over_weight": 1.5340003305962053,
+   "closed, no help": {
+    "squeeze_MPa": 0.5070553020155479,
+    "ring_mean_MPa": 64.18421544500606,
+    "ring_worst_side_MPa": 128.36843089001212,
+    "further_sinking_mm": 42.786356339669
+   },
+   "closed, full help": {
+    "squeeze_MPa": 0.4801598423654565,
+    "ring_mean_MPa": 60.77972688170336,
+    "ring_worst_side_MPa": 121.55945376340672,
+    "further_sinking_mm": 37.54728324777513
+   }
+  },
+  {
+   "overlap_m": 15.0,
+   "friction": 0.2,
+   "squeeze_MPa": 0.1626519401988994,
+   "ring_MPa": 20.5888531897341,
+   "sinks_mm": 31.683615536851022,
+   "side_pressure_from_bending_MPa": 0.5070553020155479,
+   "one_side_opens": true,
+   "crane_pull_over_weight": 1.7362763860719967,
+   "closed, no help": {
+    "squeeze_MPa": 0.5070553020155479,
+    "ring_mean_MPa": 64.18421544500606,
+    "ring_worst_side_MPa": 128.36843089001212,
+    "further_sinking_mm": 67.08769469367527
+   },
+   "closed, full help": {
+    "squeeze_MPa": 0.39914742692703903,
+    "ring_mean_MPa": 50.524990750258105,
+    "ring_worst_side_MPa": 101.04998150051621,
+    "further_sinking_mm": 46.06789238746218
+   }
+  },
+  {
+   "overlap_m": 15.0,
+   "friction": 0.3,
+   "squeeze_MPa": 0.11341987676453491,
+   "ring_MPa": 14.356946425890497,
+   "sinks_mm": 22.093506940342436,
+   "side_pressure_from_bending_MPa": 0.5070553020155479,
+   "one_side_opens": true,
+   "crane_pull_over_weight": 1.8161011805021536,
+   "closed, no help": {
+    "squeeze_MPa": 0.5070553020155479,
+    "ring_mean_MPa": 64.18421544500606,
+    "ring_worst_side_MPa": 128.36843089001212,
+    "further_sinking_mm": 76.67780329018385
+   },
+   "closed, full help": {
+    "squeeze_MPa": 0.34152537465750243,
+    "ring_mean_MPa": 43.23106008322816,
+    "ring_worst_side_MPa": 86.46212016645632,
+    "further_sinking_mm": 44.433573237705964
+   }
+  },
+  {
+   "overlap_m": 15.0,
+   "friction": 0.5,
+   "squeeze_MPa": 0.07065043227728189,
+   "ring_MPa": 8.943092693326822,
+   "sinks_mm": 13.762277480664668,
+   "side_pressure_from_bending_MPa": 0.5070553020155479,
+   "one_side_opens": true,
+   "crane_pull_over_weight": 1.885447494183248,
+   "closed, no help": {
+    "squeeze_MPa": 0.5070553020155479,
+    "ring_mean_MPa": 64.18421544500606,
+    "ring_worst_side_MPa": 128.36843089001212,
+    "further_sinking_mm": 85.00903274986163
+   },
+   "closed, full help": {
+    "squeeze_MPa": 0.2650101453581486,
+    "ring_mean_MPa": 33.54558802001881,
+    "ring_worst_side_MPa": 67.09117604003762,
+    "further_sinking_mm": 37.860098180055566
+   }
+  }
+ ]
+}

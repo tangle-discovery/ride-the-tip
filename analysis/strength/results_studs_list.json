@@ -1,0 +1,423 @@
+{
+ "head_t": 1550.0,
+ "seas": {
+  "(10.1, 16.3)": 4,
+  "(16.5, 14.4)": 4,
+  "(16.5, 18.5)": 4
+ },
+ "walls": [
+  {
+   "z": -75.0,
+   "top": -60.0,
+   "mm": 55.3,
+   "life_mm": 8.0,
+   "design": 0.108,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.108,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -60.0,
+   "top": -54.0,
+   "mm": 55.3,
+   "life_mm": 8.0,
+   "design": 0.121,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.121,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -54.0,
+   "top": -48.0,
+   "mm": 55.3,
+   "life_mm": 10.1,
+   "design": 0.144,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.144,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -48.0,
+   "top": -45.0,
+   "mm": 55.3,
+   "life_mm": 15.4,
+   "design": 0.201,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.201,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -45.0,
+   "top": -42.0,
+   "mm": 55.3,
+   "life_mm": 23.1,
+   "design": 0.253,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.253,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -42.0,
+   "top": -39.0,
+   "mm": 56.0,
+   "life_mm": 34.9,
+   "design": 0.324,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.324,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -39.0,
+   "top": -36.0,
+   "mm": 61.0,
+   "life_mm": 50.2,
+   "design": 0.384,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.384,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -36.0,
+   "top": -33.0,
+   "mm": 67.0,
+   "life_mm": 64.9,
+   "design": 0.441,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.441,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -33.0,
+   "top": -30.0,
+   "mm": 73.0,
+   "life_mm": 72.5,
+   "design": 0.479,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.479,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -30.0,
+   "top": -26.5,
+   "mm": 73.0,
+   "life_mm": 72.4,
+   "design": 0.515,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.515,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -26.5,
+   "top": -23.5,
+   "mm": 150.0,
+   "life_mm": 69.3,
+   "design": 0.225,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.225,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -23.5,
+   "top": -20.0,
+   "mm": 72.0,
+   "life_mm": 66.5,
+   "design": 0.508,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.508,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -20.0,
+   "top": -15.0,
+   "mm": 66.0,
+   "life_mm": 63.4,
+   "design": 0.556,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.556,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -15.0,
+   "top": -10.0,
+   "mm": 60.0,
+   "life_mm": 58.9,
+   "design": 0.612,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.612,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -10.0,
+   "top": -5.0,
+   "mm": 55.0,
+   "life_mm": 54.5,
+   "design": 0.668,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.668,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": -5.0,
+   "top": 0.0,
+   "mm": 51.0,
+   "life_mm": 50.2,
+   "design": 0.719,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.719,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 0.0,
+   "top": 5.0,
+   "mm": 53.0,
+   "life_mm": 45.8,
+   "design": 0.669,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.669,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 5.0,
+   "top": 10.0,
+   "mm": 48.2,
+   "life_mm": 41.2,
+   "design": 0.739,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.739,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 10.0,
+   "top": 15.0,
+   "mm": 47.0,
+   "life_mm": 37.0,
+   "design": 0.745,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.745,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 15.0,
+   "top": 28.0,
+   "mm": 45.5,
+   "life_mm": 33.4,
+   "design": 0.759,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.759,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 28.0,
+   "top": 41.0,
+   "mm": 42.4,
+   "life_mm": 29.3,
+   "design": 0.763,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.763,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 41.0,
+   "top": 54.0,
+   "mm": 39.0,
+   "life_mm": 25.9,
+   "design": 0.789,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.789,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 54.0,
+   "top": 67.0,
+   "mm": 36.0,
+   "life_mm": 24.7,
+   "design": 0.856,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.856,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 67.0,
+   "top": 80.0,
+   "mm": 33.0,
+   "life_mm": 24.1,
+   "design": 0.952,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.952,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 80.0,
+   "top": 93.0,
+   "mm": 32.0,
+   "life_mm": 24.3,
+   "design": 0.982,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.982,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 93.0,
+   "top": 106.0,
+   "mm": 32.0,
+   "life_mm": 24.3,
+   "design": 0.979,
+   "design_case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.979,
+   "ceiling_case": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 106.0,
+   "top": 119.0,
+   "mm": 32.0,
+   "life_mm": 23.9,
+   "design": 0.962,
+   "design_case": "storm 50.0",
+   "ceiling": 0.975,
+   "ceiling_case": "storm 50.01"
+  },
+  {
+   "z": 119.0,
+   "top": 132.0,
+   "mm": 31.0,
+   "life_mm": 25.0,
+   "design": 0.959,
+   "design_case": "storm 50.0",
+   "ceiling": 0.959,
+   "ceiling_case": "storm 50.0"
+  },
+  {
+   "z": 132.0,
+   "top": 144.386,
+   "mm": 30.0,
+   "life_mm": 29.9,
+   "design": 0.953,
+   "design_case": "storm 50.0",
+   "ceiling": 0.953,
+   "ceiling_case": "storm 50.0"
+  }
+ ],
+ "studs": [
+  {
+   "z": 5.0,
+   "n": 208,
+   "d": 72,
+   "preload_kN": 2076,
+   "rb": 4850.0,
+   "ri": 4632.8,
+   "pitch": 146.5,
+   "a": 217,
+   "b": 126,
+   "fatigue": 0.53,
+   "used": 0.899,
+   "case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.899,
+   "case_ceiling": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 15.0,
+   "n": 200,
+   "d": 72,
+   "preload_kN": 2076,
+   "rb": 4845.0,
+   "ri": 4632.8,
+   "pitch": 152.2,
+   "a": 212,
+   "b": 132,
+   "fatigue": 0.51,
+   "used": 0.907,
+   "case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.907,
+   "case_ceiling": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 41.0,
+   "n": 180,
+   "d": 72,
+   "preload_kN": 2076,
+   "rb": 4825.0,
+   "ri": 4595.8,
+   "pitch": 168.4,
+   "a": 229,
+   "b": 119,
+   "fatigue": 0.446,
+   "used": 0.887,
+   "case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.887,
+   "case_ceiling": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 67.0,
+   "n": 168,
+   "d": 64,
+   "preload_kN": 1608,
+   "rb": 4290.0,
+   "ri": 4090.1,
+   "pitch": 160.4,
+   "a": 200,
+   "b": 110,
+   "fatigue": 0.496,
+   "used": 0.921,
+   "case": "gust with the grid lost (U24_loss_5.25s) x 1.1",
+   "ceiling": 0.921,
+   "case_ceiling": "gust with the grid lost (U24_loss_5.25s) x 1.1"
+  },
+  {
+   "z": 106.0,
+   "n": 144,
+   "d": 64,
+   "preload_kN": 1608,
+   "rb": 3336.0,
+   "ri": 3168.9,
+   "pitch": 145.6,
+   "a": 167,
+   "b": 103,
+   "fatigue": 0.449,
+   "used": 0.925,
+   "case": "storm 50.0",
+   "ceiling": 0.929,
+   "case_ceiling": "storm 50.01"
+  }
+ ],
+ "steel_t": 340,
+ "Hz": 0.13731705072723707,
+ "margin": 9.0,
+ "door": {
+  "ring_mm": 60.0,
+  "frame": [
+   200.0,
+   180.0,
+   120.0
+  ],
+  "weld_fine": [
+   0.95,
+   31.3
+  ],
+  "inner_edge_fine": [
+   0.974,
+   27.9
+  ],
+  "weld_coarse": [
+   0.991,
+   26.0
+  ],
+  "inner_edge_coarse": [
+   0.972,
+   28.3
+  ],
+  "static_design": 0.613,
+  "static_ceiling": 0.613
+ },
+ "lamp_hole": {
+  "z": 79.4,
+  "share_life": [
+   0.953,
+   30.7
+  ],
+  "harsher": [
+   2.233,
+   1.4
+  ]
+ },
+ "cable_hole_years": 31.9
+}

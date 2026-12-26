@@ -1,0 +1,180 @@
+{
+ "drawn bearings 1.2 m apart, published weights (repeats results_bearings.json)": {
+  "C": [
+   39.12,
+   34.54
+  ],
+  "life": [
+   4.28,
+   1.69
+  ],
+  "need": [
+   66.43,
+   77.47
+  ],
+  "pair": 1.29,
+  "one_row": 29.58
+ },
+ "drawn bearings 1.2 m apart, our old weights (compare load_path.json)": {
+  "C": [
+   39.12,
+   34.54
+  ],
+  "life": [
+   1.17,
+   0.67
+  ],
+  "need": [
+   97.99,
+   102.12
+  ],
+  "pair": 0.46,
+  "one_row": 12.13
+ },
+ "new bearings 1.87 m apart, published weights": {
+  "C": [
+   71.97,
+   75.14
+  ],
+  "life": [
+   140.04,
+   110.16
+  ],
+  "need": [
+   42.92,
+   48.16
+  ],
+  "pair": 66.54,
+  "one_row": 41.44
+ },
+ "new bearings 1.87 m apart, weights of the new head": {
+  "C": [
+   71.97,
+   75.14
+  ],
+  "life": [
+   19.86,
+   33.38
+  ],
+  "need": [
+   77.12,
+   68.9
+  ],
+  "pair": 13.39,
+  "one_row": 16.89
+ },
+ "the same, turning parts 17 t heavier": {
+  "C": [
+   71.97,
+   75.14
+  ],
+  "life": [
+   18.11,
+   30.95
+  ],
+  "need": [
+   79.28,
+   70.49
+  ],
+  "pair": 12.28,
+  "one_row": 15.26
+ },
+ "the same, 17 t lighter": {
+  "C": [
+   71.97,
+   75.14
+  ],
+  "life": [
+   21.83,
+   36.04
+  ],
+  "need": [
+   74.96,
+   67.33
+  ],
+  "pair": 14.63,
+  "one_row": 18.64
+ },
+ "new bearings 2.6 m apart (rear one 0.73 further back), weights of the new head": {
+  "C": [
+   71.97,
+   75.14
+  ],
+  "life": [
+   37.89,
+   67.72
+  ],
+  "need": [
+   63.53,
+   55.73
+  ],
+  "pair": 26.11,
+  "one_row": 38.88
+ },
+ "rollers 300 x 700 and 2 x 350 on 3.1 m, 1.87 m apart, weights of the new head": {
+  "C": [
+   85.31,
+   84.09
+  ],
+  "life": [
+   35.0,
+   48.58
+  ],
+  "need": [
+   77.12,
+   68.9
+  ],
+  "pair": 21.94,
+  "one_row": 16.89
+ },
+ "the same rollers, 2.6 m apart": {
+  "C": [
+   85.31,
+   84.09
+  ],
+  "life": [
+   66.78,
+   98.54
+  ],
+  "need": [
+   63.53,
+   55.73
+  ],
+  "pair": 42.89,
+  "one_row": 38.88
+ },
+ "weights, kg and metres behind the hub centre": {
+  "old": [
+   [
+    444187.32601043745,
+    -1.1038314840572525
+   ],
+   [
+    167359.26750659483,
+    5.212582984316445
+   ],
+   [
+    71138.78322035322,
+    5.07785913568712
+   ]
+  ],
+  "new": [
+   [
+    556891.8152977265,
+    -0.933702605293564
+   ],
+   [
+    167359.26750659483,
+    5.212582984316445
+   ],
+   [
+    131138.78322035322,
+    5.2
+   ]
+  ],
+  "old_casting": [
+   107995.51071271088,
+   0.27467237614659784
+  ]
+ }
+}

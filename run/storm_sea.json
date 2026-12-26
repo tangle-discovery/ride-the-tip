@@ -1,0 +1,183 @@
+{
+ "1 year, 30 m of water": {
+  "wind": 40,
+  "deep": [
+   9.686,
+   11.307
+  ],
+  "ways": {
+   "TMA": {
+    "Hs": 7.66,
+    "Tp": 10.15
+   },
+   "Vincent": {
+    "Hs": 6.17,
+    "Tp": 11.31
+   },
+   "ratio": {
+    "Hs": 9.69,
+    "Tp": 11.31
+   }
+  },
+  "hardest": {
+   "Hs": 9.69,
+   "Tp": 11.31,
+   "periods_to_try": [
+    11.03,
+    14.21
+   ]
+  },
+  "single_wave": {
+   "wanted_1p86_Hs": 18.02,
+   "miche": 19.0,
+   "solitary_0p78_d": 23.4,
+   "length": 163.45,
+   "height": 18.02,
+   "breaks": false
+  }
+ },
+ "1 year, 33 m of water": {
+  "wind": 40,
+  "deep": [
+   9.686,
+   11.307
+  ],
+  "ways": {
+   "TMA": {
+    "Hs": 7.88,
+    "Tp": 10.2
+   },
+   "Vincent": {
+    "Hs": 6.48,
+    "Tp": 11.31
+   },
+   "ratio": {
+    "Hs": 9.69,
+    "Tp": 11.31
+   }
+  },
+  "hardest": {
+   "Hs": 9.69,
+   "Tp": 11.31,
+   "periods_to_try": [
+    11.03,
+    14.21
+   ]
+  },
+  "single_wave": {
+   "wanted_1p86_Hs": 18.02,
+   "miche": 20.15,
+   "solitary_0p78_d": 25.74,
+   "length": 168.3,
+   "height": 18.02,
+   "breaks": false
+  }
+ },
+ "50 years, 30 m of water": {
+  "wind": 50,
+  "deep": [
+   16.654,
+   18.505
+  ],
+  "ways": {
+   "TMA": {
+    "Hs": 9.13,
+    "Tp": 16.33
+   },
+   "Vincent": {
+    "Hs": 10.1,
+    "Tp": 18.5
+   },
+   "ratio": {
+    "Hs": 16.5,
+    "Tp": 18.5
+   }
+  },
+  "hardest": {
+   "Hs": 16.5,
+   "Tp": 18.5,
+   "periods_to_try": [
+    14.4,
+    18.55
+   ]
+  },
+  "single_wave": {
+   "wanted_1p86_Hs": 30.69,
+   "miche": 23.7,
+   "solitary_0p78_d": 23.4,
+   "length": 298.73,
+   "height": 23.4,
+   "breaks": true
+  }
+ },
+ "50 years, 33 m of water": {
+  "wind": 50,
+  "deep": [
+   16.654,
+   18.505
+  ],
+  "ways": {
+   "TMA": {
+    "Hs": 9.5,
+    "Tp": 16.33
+   },
+   "Vincent": {
+    "Hs": 10.6,
+    "Tp": 18.5
+   },
+   "ratio": {
+    "Hs": 16.65,
+    "Tp": 18.5
+   }
+  },
+  "hardest": {
+   "Hs": 16.65,
+   "Tp": 18.5,
+   "periods_to_try": [
+    14.46,
+    18.63
+   ]
+  },
+  "single_wave": {
+   "wanted_1p86_Hs": 30.98,
+   "miche": 25.74,
+   "solitary_0p78_d": 25.74,
+   "length": 311.34,
+   "height": 25.74,
+   "breaks": true
+  }
+ },
+ "design": {
+  "Hs": 10.1,
+  "Tp": 16.3,
+  "wind": 50,
+  "second_line": {
+   "Hs": 16.5,
+   "Tp": [
+    14.4,
+    18.5
+   ]
+  },
+  "highest_wave": [
+   {
+    "water_added_m": 0.0,
+    "height": 18.79,
+    "period": 16.3,
+    "crest_over_still_water": 14.44,
+    "crest_over_the_usual_sea_level": 14.44,
+    "platform_top": 14.4,
+    "over_the_platform": 0.04
+   },
+   {
+    "water_added_m": 3.0,
+    "height": 18.79,
+    "period": 16.3,
+    "crest_over_still_water": 13.88,
+    "crest_over_the_usual_sea_level": 16.88,
+    "platform_top": 14.4,
+    "over_the_platform": 2.48
+   }
+  ],
+  "note": "3 m for tide and surge together: assumed. A breaking wave of 23.4 m and its slam: not calculated"
+ }
+}

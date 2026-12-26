@@ -1,0 +1,134 @@
+{
+ "claims": [
+  {
+   "id": "analysis.erosion.pressure",
+   "label": "Pressure under a rain drop hitting the tip at 95 m/s",
+   "value": 79960800.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/erosion/erosion.py",
+   "note": "water hammer against a polyurethane coat; 140 MPa against a rigid wall. Coat density and sound speed assumed"
+  },
+  {
+   "id": "analysis.erosion.field",
+   "label": "Years before a US onshore turbine needs its leading edges repaired",
+   "value": "10 to 15",
+   "unit": "years",
+   "kind": "published",
+   "source": "https://www.osti.gov/servlets/purl/1822650 slide 4",
+   "note": "opened; an assumption of that study, not a survey"
+  },
+  {
+   "id": "analysis.erosion.life",
+   "label": "Years until the tip coating starts to fail at our tip speed",
+   "value": 3.20992,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/erosion/erosion.py",
+   "note": "4.8 from the 15-year field figure; 4.4 to 3.4 if the fleet tip speed is 84 or 76 instead of 80 m/s (assumed; the slide shows it only as a plot). Hand (80/95)^6.7 gives 3.2. Same coat and same rain assumed; a modern shield lasts longer"
+  },
+  {
+   "id": "analysis.erosion.strength_25",
+   "label": "Coating strength needed for 25 years over what the field figure implies",
+   "value": 1.43349,
+   "unit": "x",
+   "kind": "computed",
+   "source": "analysis/erosion/erosion.py",
+   "note": "strength enters to the power 5.7, so a small gain in strength is a large gain in life"
+  },
+  {
+   "id": "analysis.erosion.reach",
+   "label": "Radius inside which the coat outlasts 25 years",
+   "value": 0.744242,
+   "unit": "r/R",
+   "kind": "computed",
+   "source": "analysis/erosion/erosion.py",
+   "note": "erosion is a problem of the outer third"
+  },
+  {
+   "id": "analysis.erosion.rain_mode",
+   "label": "Life gained by slowing the tip to 70 m/s in rain above 2 mm/h",
+   "value": 1.35184,
+   "unit": "x",
+   "kind": "computed",
+   "source": "analysis/erosion/erosion.py",
+   "note": "costs 0.23 % of the energy; rain statistics assumed (rain 8 % of the time, 772 mm a year), a site record would settle it. Only 1.07 x if limited to rain above 5 mm/h: in this model steady light rain does most of the damage. Tests that show big drops hurting more than the model says would raise the gain"
+  },
+  {
+   "id": "analysis.erosion.aep_published",
+   "label": "Energy lost with category 4 edges at 10 m/s mean wind",
+   "value": 1.6,
+   "unit": "%",
+   "kind": "published",
+   "source": "https://www.osti.gov/servlets/purl/1822650 slide 9",
+   "note": "1.9 at 8.5 m/s; category 3: 0.8 and 1.1; simulated for a small research turbine, not measured"
+  },
+  {
+   "id": "analysis.erosion.aep",
+   "label": "The same for this turbine, strip estimate",
+   "value": 1.41999,
+   "unit": "%",
+   "kind": "computed",
+   "source": "analysis/erosion/erosion.py",
+   "note": "1.9 at 8.5 m/s; category 3: 0.7 and 0.9. Added drag 0.012 and lift loss 10 % on the outer 30 % assumed; 1.1 GWh a year"
+  }
+ ],
+ "data": {
+  "life": {
+   "10y": {
+    "S": 4243620000.0,
+    "years": 3.20992
+   },
+   "15y": {
+    "S": 4556490000.0,
+    "years": 4.81489
+   },
+   "10y_84": {
+    "S": 4490320000.0,
+    "years": 4.42969
+   },
+   "15y_76": {
+    "S": 4294090000.0,
+    "years": 3.43369
+   }
+  },
+  "span": {
+   "1.0": 3.20992,
+   "0.9": 6.44657,
+   "0.8": 14.0225,
+   "0.7": 33.7103,
+   "0.6": 92.1746,
+   "0.5": 299.095
+  },
+  "modes": {
+   "80 m/s above 2 mm/h": {
+    "gain": 1.24115,
+    "lost": 0.131761
+   },
+   "70 m/s above 2 mm/h": {
+    "gain": 1.35184,
+    "lost": 0.230134
+   },
+   "70 m/s above 5 mm/h": {
+    "gain": 1.06743,
+    "lost": 0.0350936
+   },
+   "60 m/s above 5 mm/h": {
+    "gain": 1.07773,
+    "lost": 0.0512071
+   }
+  },
+  "aep": 77.8198,
+  "loss": {
+   "cat3_8.5": 0.933732,
+   "cat4_8.5": 1.86746,
+   "cat3_10.0": 0.709993,
+   "cat4_10.0": 1.41999
+  },
+  "cp": [
+   0.0235351,
+   0.0470702
+  ],
+  "rain_mm": 771.756
+ }
+}

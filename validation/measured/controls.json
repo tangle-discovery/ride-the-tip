@@ -1,0 +1,147 @@
+{
+ "wake": {
+  "as built": {
+   "thrust rising": {
+    "overshoot": 0.408,
+    "recovery": 0.2124
+   },
+   "flap rising": {
+    "overshoot": 0.3988,
+    "recovery": 0.221
+   },
+   "thrust falling": {
+    "overshoot": 0.6234,
+    "recovery": 0.1174
+   },
+   "flap falling": {
+    "overshoot": 0.5914,
+    "recovery": 0.117
+   }
+  },
+  "instant (times x 0.01)": {
+   "thrust rising": {
+    "overshoot": 0.01014,
+    "recovery": 0.004246
+   },
+   "flap rising": {
+    "overshoot": 0.007602,
+    "recovery": 0.002425
+   },
+   "thrust falling": {
+    "overshoot": 0.01004,
+    "recovery": -0.01498
+   },
+   "flap falling": {
+    "overshoot": 0.007657,
+    "recovery": -0.01777
+   }
+  },
+  "times x 0.5": {
+   "thrust rising": {
+    "overshoot": 0.3153,
+    "recovery": 0.1265
+   },
+   "flap rising": {
+    "overshoot": 0.3041,
+    "recovery": 0.1357
+   },
+   "thrust falling": {
+    "overshoot": 0.4401,
+    "recovery": 0.06604
+   },
+   "flap falling": {
+    "overshoot": 0.4117,
+    "recovery": 0.06699
+   }
+  },
+  "times x 2": {
+   "thrust rising": {
+    "overshoot": 0.4633,
+    "recovery": 0.3143
+   },
+   "flap rising": {
+    "overshoot": 0.4558,
+    "recovery": 0.3143
+   },
+   "thrust falling": {
+    "overshoot": 0.7708,
+    "recovery": 0.2037
+   },
+   "flap falling": {
+    "overshoot": 0.748,
+    "recovery": 0.1981
+   }
+  }
+ },
+ "phase6_same_input": [
+  {
+   "U": 7,
+   "torque_openfast": 823,
+   "torque_core": 808.8,
+   "thrust_openfast": 1285,
+   "thrust_core": 1266
+  },
+  {
+   "U": 9,
+   "torque_openfast": 1349,
+   "torque_core": 1323,
+   "thrust_openfast": 1611,
+   "thrust_core": 1584
+  },
+  {
+   "U": 11,
+   "torque_openfast": 1316,
+   "torque_core": 1282,
+   "thrust_openfast": 1746,
+   "thrust_core": 1695
+  },
+  {
+   "U": 15,
+   "torque_openfast": 1078,
+   "torque_core": 1026,
+   "thrust_openfast": 2305,
+   "thrust_core": 2196
+  },
+  {
+   "U": 20,
+   "torque_openfast": 1163,
+   "torque_core": 1078,
+   "thrust_openfast": 3055,
+   "thrust_core": 2864
+  }
+ ],
+ "second_route": {
+  "thrust rising, recon": {
+   "overshoot": 0.2736,
+   "recovery": 0.2118
+  },
+  "thrust rising, reconUA": {
+   "overshoot": 0.2313,
+   "recovery": 0.2503
+  },
+  "thrust falling, recon": {
+   "overshoot": 0.4767,
+   "recovery": 0.1158
+  },
+  "thrust falling, reconUA": {
+   "overshoot": 0.3937,
+   "recovery": 0.1394
+  },
+  "flap rising, recon": {
+   "overshoot": 0.2361,
+   "recovery": 0.2109
+  },
+  "flap rising, reconUA": {
+   "overshoot": 0.2023,
+   "recovery": 0.2464
+  },
+  "flap falling, recon": {
+   "overshoot": 0.4178,
+   "recovery": 0.1075
+  },
+  "flap falling, reconUA": {
+   "overshoot": 0.3528,
+   "recovery": 0.1272
+  }
+ }
+}

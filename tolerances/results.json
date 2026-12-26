@@ -1,0 +1,162 @@
+{
+ "air_gap": {
+  "nominal_mm": 10.0,
+  "always_lost_mm": 3.05,
+  "mean_mm": 6.95,
+  "rss_sigma_mm": 1.17,
+  "worst_case_mm": 1.44,
+  "smallest_round_the_ring_median_mm": 6.01,
+  "smallest_round_the_ring_1_in_1000_mm": 4.08,
+  "fraction_below_4mm": 0.0006225,
+  "fraction_touching": 0.0,
+  "fixed": [
+   {
+    "what": "magnetic pull shrinks the rotor rim",
+    "mm": 0.28,
+    "kind": "computed",
+    "note": "mean pressure 272 kPa at 1.17 T"
+   },
+   {
+    "what": "magnetic pull swells the stator",
+    "mm": 0.33,
+    "kind": "computed",
+    "note": "yoke at half stiffness, 45 mm drum"
+   },
+   {
+    "what": "stator grows, 40 K hotter than the rim",
+    "mm": 2.43,
+    "kind": "computed",
+    "note": "temperature difference assumed"
+   }
+  ],
+  "variable": [
+   {
+    "what": "rim bore radius after boring, IT8",
+    "half_band_mm": 0.27,
+    "shape": "norm",
+    "kind": "assumed",
+    "note": "IT8 = 25(0.004D + 2.1) um = 1.08 mm on the 10.27 m bore; the ISO 286 rule stretched beyond its 3.15 m limit"
+   },
+   {
+    "what": "magnet height and its glue line",
+    "half_band_mm": 0.2,
+    "shape": "norm",
+    "kind": "assumed",
+    "note": "sintered block ground +-0.1, bond +-0.1"
+   },
+   {
+    "what": "stator segment stack, outside radius",
+    "half_band_mm": 0.5,
+    "shape": "norm",
+    "kind": "assumed",
+    "note": "24 segments located on keys, turned drum"
+   },
+   {
+    "what": "segment-to-segment step",
+    "half_band_mm": 0.25,
+    "shape": "tri",
+    "kind": "assumed",
+    "note": "lamination stamping and key fit"
+   },
+   {
+    "what": "rotor rim ovality after welding and transport",
+    "half_band_mm": 0.96,
+    "shape": "phase",
+    "kind": "assumed",
+    "note": "bored in one setting, then moved; x1.60 by magnetic pull"
+   },
+   {
+    "what": "rotor spigot run-out to the bearing seats",
+    "half_band_mm": 0.2,
+    "shape": "phase",
+    "kind": "assumed",
+    "note": "drawing: 0.15 total at the spigot, so 0.15 at worst here; x1.35 by magnetic pull"
+   },
+   {
+    "what": "stator disc run-out to the nose seats",
+    "half_band_mm": 0.27,
+    "shape": "phase",
+    "kind": "assumed",
+    "note": "spider turned on its own bore; x1.35 by magnetic pull"
+   },
+   {
+    "what": "bearing running clearance, radial",
+    "half_band_mm": 0.47,
+    "shape": "phase",
+    "kind": "assumed",
+    "note": "half of a 0.7 mm diametral clearance; x1.35 by magnetic pull"
+   },
+   {
+    "what": "temperature difference band, 15 K",
+    "half_band_mm": 0.91,
+    "shape": "norm",
+    "kind": "assumed",
+    "note": "fan failure or a cold gust moves it further"
+   },
+   {
+    "what": "bearing deflection under 40 MN m",
+    "half_band_mm": 0.5,
+    "shape": "phase",
+    "kind": "computed",
+    "note": "Palmgren line contact; x1.35 by magnetic pull"
+   },
+   {
+    "what": "tilt of the rotor at its edge",
+    "half_band_mm": 0.98,
+    "shape": "phase",
+    "kind": "computed",
+    "note": "0.62 mrad over 1.16 m; x1.35 by magnetic pull"
+   }
+  ]
+ },
+ "root_studs": {
+  "stud": "M42 x 200, preload 670 kN",
+  "stretch_mm": 2.09,
+  "stud_stiffness_kN_per_mm": 320.04,
+  "joint_stiffness_kN_per_mm": 2277.26,
+  "load_factor": 0.074,
+  "outside_load_per_stud_kN": 514.0,
+  "clamp_needed_kN": 476.0,
+  "preload_worst_kN": 586.83,
+  "preload_1_in_1000_kN": 598.19,
+  "margin_worst": 1.23,
+  "moment_that_opens_joint_MNm": 164.72,
+  "stud_stress_swing_MPa": 8.55,
+  "swing_if_joint_open_MPa": 115.58,
+  "loss_per_0p1mm_step_kN": 32.0,
+  "items": [
+   {
+    "what": "tensioner scatter",
+    "kN": 40.2,
+    "shape": "norm",
+    "note": "assumed: hydraulic tensioner with stretch check"
+   },
+   {
+    "what": "settling of four faces and thread",
+    "kN": 7.3,
+    "shape": "tri",
+    "note": "26 um in all; assumed, VDI 2230 order of magnitude"
+   },
+   {
+    "what": "laminate creep over life",
+    "kN": 33.5,
+    "shape": "tri",
+    "note": "assumed"
+   },
+   {
+    "what": "ring held off by flatness error",
+    "kN": 2.17,
+    "shape": "phase",
+    "note": "0.3 mm in 3 waves"
+   }
+  ]
+ },
+ "loads": {
+  "hub_moment_MNm": 40.0,
+  "hub_moment_kind": "assumed",
+  "root_moment_extreme_factored_MNm": 131.1,
+  "root_moment_extreme_kind": "computed, analysis/root_joint",
+  "root_moment_range_MNm": 30.0,
+  "root_moment_range_kind": "assumed"
+ }
+}

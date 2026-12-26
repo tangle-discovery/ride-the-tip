@@ -1,0 +1,205 @@
+{
+ "claims": [
+  {
+   "id": "analysis.root_joint.extreme_moment",
+   "label": "Highest blade root moment in the runs, before load factor",
+   "value": 89923000.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "Earlier loads: 9.7e+07 (first controller), 9.34e+07 (published controller, narrow repeating wind, no blade twist). in dlc13_U12.csv.gz"
+  },
+  {
+   "id": "analysis.root_joint.stud_life_v1",
+   "label": "Stud life of our first joint (168 x M42), EN 1993-1-9 category 50",
+   "value": 2.21076,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "Earlier loads: 1.53 (first controller), 1.52 (published controller, narrow repeating wind, no blade twist). Load series: sim/turbine.js with the published controller (sim/rosco.js). One wind seed at a time: 2.14 to 2.28. Curve constants from memory. Rejected"
+  },
+  {
+   "id": "analysis.root_joint.stud_life_v1_vdi",
+   "label": "The same stud and load on VDI 2230",
+   "value": 32.3246,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "Earlier loads: 19.9 (first controller), 19.7 (published controller, narrow repeating wind, no blade twist). One wind seed at a time: 30.9 to 34. Curve constants from memory. The rule books differ by 1.8 in stress, which is tenfold in life"
+  },
+  {
+   "id": "analysis.root_joint.stud_life",
+   "label": "Stud life of the final joint (200 x M42, 36 mm waist, 250 mm sleeve), category 50",
+   "value": 138.719,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "Earlier loads: 84.8 (first controller), 84.2 (published controller, narrow repeating wind, no blade twist). Load series: sim/turbine.js with the published controller (sim/rosco.js). One wind seed at a time: 133 to 146. Curve constants from memory. 2.37e+03 if the ring takes the load at its ball rows"
+  },
+  {
+   "id": "analysis.root_joint.stud_margin",
+   "label": "Extra stress the final studs stand before life falls to 25 years",
+   "value": 1.40919,
+   "unit": "x",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "Earlier loads: 1.28 (first controller), 1.28 (published controller, narrow repeating wind, no blade twist). 2.49 held at the ball rows; covers uneven sharing and bending, which are not modelled"
+  },
+  {
+   "id": "analysis.root_joint.stud_ext",
+   "label": "Outside load on the worst stud at 1.35 x the extreme moment",
+   "value": 476063.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "preload 670 kN"
+  },
+  {
+   "id": "analysis.root_joint.stud_clamp",
+   "label": "Clamp force left under that stud",
+   "value": 227760.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "Earlier loads: 1.93e+05 (first controller), 2.11e+05 (published controller, narrow repeating wind, no blade twist). 161 kN after losing 10 % preload; at zero the joint opens"
+  },
+  {
+   "id": "analysis.root_joint.stud_util",
+   "label": "Waist stress at that load over yield",
+   "value": 0.735701,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "axial only"
+  },
+  {
+   "id": "analysis.root_joint.stud_open_life",
+   "label": "Stud life once preload is lost",
+   "value": 3.63565,
+   "unit": "days",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "why the preload is checked and the studs retightened"
+  },
+  {
+   "id": "analysis.root_joint.del_flap_m10",
+   "label": "Root flap damage-equivalent range, 25 years at 1e7 cycles, slope 10",
+   "value": 48880100.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "Earlier loads: 4.97e+07 (first controller), 4.96e+07 (published controller, narrow repeating wind, no blade twist). "
+  },
+  {
+   "id": "analysis.root_joint.del_edge_m10",
+   "label": "Root edge damage-equivalent range, 25 years at 1e7 cycles, slope 10",
+   "value": 53881500.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/root_joint/fatigue.py",
+   "note": "Earlier loads: 5.84e+07 (first controller), 5.84e+07 (published controller, narrow repeating wind, no blade twist). Mostly the blade's own weight, once a turn"
+  }
+ ],
+ "data": {
+  "v1": {
+   "phi": 0.144486,
+   "ext": 566741.0,
+   "stud": 819542.0,
+   "waist_util": 0.777809,
+   "clamp_left": 252703.0,
+   "clamp_left_loose": 178947.0,
+   "EN50": 2.21076,
+   "EN50_seeds": [
+    2.14331,
+    2.275,
+    2.21794
+   ],
+   "VDI": 32.3246,
+   "VDI_seeds": [
+    30.9065,
+    34.0457,
+    32.1743
+   ],
+   "margin": 0.58631,
+   "open": 0.00590308
+  },
+  "v1_raceway": {
+   "phi": 0.107877,
+   "ext": 566741.0,
+   "stud": 798796.0,
+   "waist_util": 0.75812,
+   "clamp_left": 231955.0,
+   "clamp_left_loose": 158199.0,
+   "EN50": 7.85399,
+   "EN50_seeds": [
+    7.51599,
+    8.23619,
+    7.84275
+   ],
+   "VDI": 139.248,
+   "VDI_seeds": [
+    133.156,
+    146.634,
+    138.608
+   ],
+   "margin": 0.785275,
+   "open": 0.00590308
+  },
+  "v2": {
+   "phi": 0.0715465,
+   "ext": 476063.0,
+   "stud": 703921.0,
+   "waist_util": 0.735701,
+   "clamp_left": 227760.0,
+   "clamp_left_loose": 160784.0,
+   "EN50": 138.719,
+   "EN50_seeds": [
+    132.65,
+    146.077,
+    138.081
+   ],
+   "VDI": 2594.75,
+   "VDI_seeds": [
+    2481.23,
+    2732.38,
+    2582.82
+   ],
+   "margin": 1.40919,
+   "open": 0.0099607
+  },
+  "v2_raceway": {
+   "phi": 0.040542,
+   "ext": 476063.0,
+   "stud": 689160.0,
+   "waist_util": 0.720274,
+   "clamp_left": 213000.0,
+   "clamp_left_loose": 146024.0,
+   "EN50": 2374.39,
+   "EN50_seeds": [
+    2270.51,
+    2500.34,
+    2363.48
+   ],
+   "VDI": 44413.2,
+   "VDI_seeds": [
+    42470.1,
+    46768.9,
+    44209.0
+   ],
+   "margin": 2.48664,
+   "open": 0.0099607
+  },
+  "DEL": {
+   "flap1_Nm": {
+    "4": 48606500.0,
+    "10": 48880100.0
+   },
+   "edge1_Nm": {
+    "4": 69142200.0,
+    "10": 53881500.0
+   }
+  },
+  "extreme": 89923000.0,
+  "Mfat": 79003000.0
+ }
+}

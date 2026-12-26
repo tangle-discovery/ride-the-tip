@@ -1,0 +1,181 @@
+{"p": "fall_rail_clamp", "in": "deck", "does": "{what}. It holds the rail on the ladder and takes the jerk of a fall."}
+{"p": "fall_runner", "in": "deck", "does": "{what}. It slides along with the climber and bites into the rail when he falls."}
+{"p": "sign_blue_plate", "in": "deck", "does": "{what}. It says what must be worn or done here."}
+{"p": "sign_plate|fire_sign_plate|stop_sign_plate|rack_sign_plate", "in": "deck", "does": "{what}. It tells what is here before one has to search."}
+{"p": "load_sign_plate", "in": "deck", "does": "{what}. It says how much may hang on the crane."}
+{"p": "volt_sign_plate", "in": "deck", "does": "{what}. It warns of voltage behind the cover."}
+{"p": "crate_sign_plate", "in": "deck", "does": "{what}. It says what is in the crate."}
+{"p": "crate_sign_letters", "in": "deck", "does": "{what}. They can be read from the next aisle."}
+{"p": "hang_sign_plate", "in": "deck", "does": "{what}. It shows from far what stands below it."}
+{"p": "hang_sign_rod", "in": "deck", "does": "{what}. It hangs the sign above the heads."}
+{"p": "portal_beam", "in": "deck", "does": "{what}. It carries the rail and the load from leg to leg."}
+{"p": "crane_rail", "in": "deck", "does": "{what}. It spreads the push of the wheels over the beam."}
+{"p": "crane_buffer", "in": "deck", "does": "{what}. It stops the trolley softly at the end."}
+{"p": "hoist_rope_turns", "in": "deck", "does": "{what}. The turns left on the drum hold the rope by friction."}
+{"p": "hoist_rope", "in": "deck", "does": "{what}. Each fall carries a quarter of the load."}
+{"p": "rope_sheave", "in": "deck", "does": "{what}. It turns the rope round with little rubbing."}
+{"p": "hook_block_stripe", "in": "deck", "does": "{what}. It makes the swinging block easy to see."}
+{"p": "hook_nut", "in": "deck", "does": "{what}. It carries the hook and lets it turn under load."}
+{"p": "hook_latch", "in": "deck", "does": "{what}. It keeps the sling in when the rope goes slack."}
+{"p": "limit_cord", "in": "deck", "does": "{what}. The rising block lifts it and so works the switch."}
+{"p": "limit_switch", "in": "deck", "does": "{what}. It stops the hoist before the block hits the drum."}
+{"p": "winch_rope_inner", "in": "deck", "does": "{what}. They are the rest of the rope, wound up while the hook is high."}
+{"p": "winch_rope_turns", "in": "deck", "does": "{what}. It is the layer that runs off first."}
+{"p": "winch_socket", "in": "deck", "does": "{what}. The pull of the load draws the wedge tighter and holds the rope end."}
+{"p": "winch_hook", "in": "deck", "does": "{what}. The load from the ship hangs on it."}
+{"p": "winch_latch", "in": "deck", "does": "{what}. It keeps the sling in the hook when the ship heaves."}
+{"p": "pendant_body", "in": "deck", "does": "{what}. One drives the crane with it and stands clear of the load."}
+{"p": "pendant_stop", "in": "deck", "does": "{what}. It stops the crane at once."}
+{"p": "hoist_chain", "in": "deck", "does": "{what}. The load of the chain hoist hangs on it, link in link."}
+{"p": "chain_hook", "in": "deck", "does": "{what}. The load is hung in it, and the latch keeps the sling in."}
+{"p": "chain_pendant", "in": "deck", "does": "{what}. It drives the small hoist up and down."}
+{"p": "hatch_hinge_lug", "in": "deck", "does": "{what}. It carries the pin on which the heavy leaf turns."}
+{"p": "gas_spring_eye", "in": "deck", "does": "{what}. It lets the spring swing while the leaf turns."}
+{"p": "hatch_bolt_*", "in": "deck", "does": "{what}. It locks the leaf, so that it bears a person."}
+{"p": "safety_chain", "in": "deck", "does": "{what}. It bars the edge while the hatch is open."}
+{"p": "chain_eye", "in": "deck", "does": "{what}. The chain hooks in here."}
+{"p": "stair_tread", "in": "deck", "does": "{what}. One steps on it, and dirt falls through."}
+{"p": "stair_nosing", "in": "deck", "does": "{what}. It shows where the step ends."}
+{"p": "landing_grating", "in": "deck", "does": "{what}. One stands on it and turns to the ladder."}
+{"p": "exit_case", "in": "deck", "does": "{what}. It shows the way out, also without the grid."}
+{"p": "exit_face", "in": "deck", "does": "{what}. It is the colour that means the way out."}
+{"p": "exit_letters", "in": "deck", "does": "{what}. They say it in words."}
+{"p": "exit_arrow", "in": "deck", "does": "{what}. It points to the side where the way goes on."}
+{"p": "spanner", "in": "deck", "does": "{what}. It turns bolts of the small sizes."}
+{"p": "screwdriver_grip_b|screwdriver_grip", "in": "deck", "does": "{what}. The hand turns it and stays away from the metal."}
+{"p": "screwdriver_blade", "in": "deck", "does": "{what}. It fits the slot of the screw."}
+{"p": "hammer_shaft", "in": "deck", "does": "{what}. It makes the way of the head long and softens the blow in the hand."}
+{"p": "hammer_head", "in": "deck", "does": "{what}. Its weight does the work."}
+{"p": "pliers", "in": "deck", "does": "{what}. They hold, bend and cut wire."}
+{"p": "pliers_grip", "in": "deck", "does": "{what}. They keep the hand from slipping and from the metal."}
+{"p": "torque_wrench", "in": "deck", "does": "{what}. It clicks when a bolt has been turned as tight as the list asks."}
+{"p": "hacksaw", "in": "deck", "does": "{what}. It cuts bolts and pipes that do not come off."}
+{"p": "hacksaw_grip", "in": "deck", "does": "{what}. The hand pushes the saw by it."}
+{"p": "socket", "in": "deck", "does": "{what}. It fits the head of the bolt on one side and the wrench on the other."}
+{"p": "bench_top", "in": "deck", "does": "{what}. It takes blows and dirt without harm to the work."}
+{"p": "drawer_case", "in": "deck", "does": "{what}. It carries the drawers under the bench."}
+{"p": "drawer", "in": "deck", "does": "{what}. It keeps small tools together."}
+{"p": "drawer_pull", "in": "deck", "does": "{what}. The fingers go in here."}
+{"p": "drawer_label", "in": "deck", "does": "{what}. It says what is in the drawer."}
+{"p": "vice_body", "in": "deck", "does": "{what}. It holds a workpiece still, so that both hands are free."}
+{"p": "vice_slide", "in": "deck", "does": "{what}. It moves up to the workpiece."}
+{"p": "vice_jaw", "in": "deck", "does": "{what}. Its hard teeth bite, and it can be changed when worn."}
+{"p": "vice_screw", "in": "deck", "does": "{what}. It presses the jaws together with the strength of one arm."}
+{"p": "grease_gun|grease_gun_b", "in": "deck", "does": "{what}. It greases by hand what no pump reaches."}
+{"p": "grease_gun_lever", "in": "deck", "does": "{what}. It makes the pressure."}
+{"p": "grease_gun_hose", "in": "deck", "does": "{what}. It reaches nipples in narrow places."}
+{"p": "folder|folder_b", "in": "deck", "does": "{what}. It holds the lists and plans of the machine."}
+{"p": "folder_paper", "in": "deck", "does": "{what}. What was done is written on them."}
+{"p": "oil_can", "in": "deck", "does": "{what}. It oils hinges and threads."}
+{"p": "parts_bin|spare_bin", "in": "deck", "does": "{what}. It keeps small parts sorted."}
+{"p": "loose_bolt", "in": "deck", "does": "{what}. They replace those that fell or stripped."}
+{"p": "toolbox", "in": "deck", "does": "{what}. It carries the tools to the work."}
+{"p": "rubber_mat", "in": "deck", "does": "{what}. One stands on it warm and without slipping."}
+{"p": "crate_board", "in": "deck", "does": "{what}. It protects the spare part on its way."}
+{"p": "crate_lid", "in": "deck", "does": "{what}. It closes the crate against drips."}
+{"p": "crate_post", "in": "deck", "does": "{what}. The boards are nailed to it."}
+{"p": "crate_foot", "in": "deck", "does": "{what}. It leaves room for the fork of a truck or a sling."}
+{"p": "crate_batten", "in": "deck", "does": "{what}. It holds the boards of the lid together."}
+{"p": "lashing_strap", "in": "deck", "does": "{what}. It keeps the load from sliding when the nacelle sways."}
+{"p": "lashing_ratchet", "in": "deck", "does": "{what}. It draws the strap tight and locks it."}
+{"p": "lashing_ring", "in": "deck", "does": "{what}. The strap hooks in here."}
+{"p": "drum_tray", "in": "deck", "does": "{what}. It takes the contents if a drum leaks."}
+{"p": "drum_grate", "in": "deck", "does": "{what}. It keeps the drums out of what has leaked."}
+{"p": "oil_drum_b|oil_drum", "in": "deck", "does": "{what}. It holds oil for topping up the gearboxes."}
+{"p": "drum_bung", "in": "deck", "does": "{what}. They close the drum, and one carries it by the handle."}
+{"p": "drum_label|box_label", "in": "deck", "does": "{what}. It says what is inside."}
+{"p": "reel_flange", "in": "deck", "does": "{what}. It keeps the turns from sliding off."}
+{"p": "reel_core", "in": "deck", "does": "{what}. The cable is wound on it, no tighter than it may bend."}
+{"p": "reel_cable", "in": "deck", "does": "{what}. It is the stock for a repair."}
+{"p": "reel_chock", "in": "deck", "does": "{what}. It keeps the reel from rolling."}
+{"p": "waste_bin", "in": "deck", "does": "{what}. It takes rags and scraps until they go ashore."}
+{"p": "waste_lid", "in": "deck", "does": "{what}. It keeps oily rags away from sparks."}
+{"p": "waste_bag", "in": "deck", "does": "{what}. It is tied up and carried down full."}
+{"p": "gauge_dot", "in": "deck", "does": "{what}. A look shows whether the extinguisher still has its pressure."}
+{"p": "stop_knob", "in": "deck", "does": "{what}. A blow with the hand is meant to stop the machine. It opens the safety chain by wire."}
+{"p": "conduit_saddle_b", "in": "deck", "does": "{what}. It holds the conduit on the wall."}
+{"p": "phone_case", "in": "deck", "does": "{what}. It keeps the telephone dry."}
+{"p": "phone_handset", "in": "deck", "does": "{what}. One speaks and hears through it."}
+{"p": "phone_cradle", "in": "deck", "does": "{what}. It holds the handset and hangs up the call."}
+{"p": "phone_key", "in": "deck", "does": "{what}. It dials."}
+{"p": "phone_cord", "in": "deck", "does": "{what}. It gives way when one steps aside with the handset."}
+{"p": "horn", "in": "deck", "does": "{what}. It brings calls and alarms over the noise."}
+{"p": "horn_bracket", "in": "deck", "does": "{what}. It points the horn along the deck."}
+{"p": "camera_arm", "in": "deck", "does": "{what}. It holds the camera where it sees the whole deck."}
+{"p": "camera", "in": "deck", "does": "{what}. It lets people ashore look before they send a boat."}
+{"p": "camera_eye", "in": "deck", "does": "{what}. The lens looks through it, dry and clean."}
+{"p": "socket_box", "in": "deck", "does": "{what}. It brings current to where one works."}
+{"p": "socket_red", "in": "deck", "does": "{what}. Strong tools with three phases are plugged in here."}
+{"p": "socket_blue", "in": "deck", "does": "{what}. Hand lamps and small tools are plugged in here."}
+{"p": "breaker_window", "in": "deck", "does": "{what}. One sees which breaker has tripped, and it stays dry behind."}
+{"p": "hook_board", "in": "deck", "does": "{what}. It holds the hooks for helmets and coats."}
+{"p": "hard_hat|hard_hat_b", "in": "deck", "does": "{what}. It guards the head from beams and falling tools."}
+{"p": "coat_hook", "in": "deck", "does": "{what}. Helmet, coat or harness hang on it."}
+{"p": "evacuation_bag", "in": "deck", "does": "{what}. It is the way out when tower or lift burn."}
+{"p": "bag_band", "in": "deck", "does": "{what}. It keeps the bag closed."}
+{"p": "bag_grip", "in": "deck", "does": "{what}. The bag is carried to the hatch by them."}
+{"p": "descent_device", "in": "deck", "does": "{what}. It lets a person down a rope at a steady speed."}
+{"p": "descent_rope", "in": "deck", "does": "{what}. It reaches from the hatch to the sea."}
+{"p": "broom_stick", "in": "deck", "does": "{what}. One sweeps standing up."}
+{"p": "broom_head", "in": "deck", "does": "{what}. It holds the bristles."}
+{"p": "anchor_plate", "in": "deck", "does": "{what}. It passes the jerk of a fall into the beam below."}
+{"p": "anchor_eye", "in": "deck", "does": "{what}. The hook of the harness goes in here."}
+{"p": "spare_coil", "in": "deck", "does": "{what}. It is ready to replace a damaged length."}
+{"p": "hand_ladder", "in": "deck", "does": "{what}. It reaches lamps and trays above the head."}
+{"p": "ladder_strap", "in": "deck", "does": "{what}. It keeps the ladder from falling over."}
+{"p": "drive_hoop_bar", "in": "deck", "does": "{what}. It joins the hoops that keep people off the yaw drives."}
+{"p": "drive_hoop_foot", "in": "deck", "does": "{what}. It bolts the hoop to the floor."}
+{"p": "rack_post", "in": "deck", "does": "{what}. It carries the shelves, at any height the slots allow."}
+{"p": "rack_foot", "in": "deck", "does": "{what}. It spreads the weight and is bolted to the floor."}
+{"p": "rack_shelf", "in": "deck", "does": "{what}. It carries the spares; its edges make it stiff."}
+{"p": "rack_brace", "in": "deck", "does": "{what}. It keeps the rack from leaning over."}
+{"p": "rack_strap", "in": "deck", "does": "{what}. It keeps boxes on the shelf when the nacelle sways."}
+{"p": "spare_box", "in": "deck", "does": "{what}. It keeps a spare part clean until it is needed."}
+{"p": "spare_nut", "in": "deck", "does": "{what}. They replace those that fell or seized."}
+{"p": "filter_cartridge", "in": "deck", "does": "{what}. It replaces a full one at the next service."}
+{"p": "detector", "in": "deck", "does": "{what}. It gives the alarm to the whole turbine."}
+{"p": "cart_body", "in": "deck", "does": "{what}. It brings the tools to the work."}
+{"p": "cart_top", "in": "deck", "does": "{what}. Small parts lie on it and do not roll off."}
+{"p": "cart_drawer", "in": "deck", "does": "{what}. It keeps the tools sorted."}
+{"p": "cart_wheel", "in": "deck", "does": "{what}. It rolls over plate and grating."}
+{"p": "cart_fork", "in": "deck", "does": "{what}. It holds the wheel and lets it turn to any side."}
+{"p": "cart_grip", "in": "deck", "does": "{what}. One pushes and steers the cart by it."}
+{"p": "big_socket", "in": "deck", "does": "{what}. It fits the nuts of the big joints and bears the blows of the wrench."}
+{"p": "cone_band", "in": "deck", "does": "{what}. It shines in the light of a helmet lamp."}
+{"p": "winch_arm", "in": "deck", "size": "Computed: box 140 x 90 with a wall of 10 mm; with 6 mm the pull of the rope over the sheave was 1.4 times too much.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py"}
+{"p": "rack_foot_bolt", "in": "deck", "does": "{what}.", "without": "The rack tips over in an emergency stop.", "size": "Computed: at 0.26 g sideways the rack pulls with about 2 kN on its back feet; two M10 a foot hold far more, so it needs no strap to a wall, and none stands behind it.", "from": "computed", "load": "computed", "calc": "analysis/strength/danger_line.py"}
+{"p": "davit_bush", "in": "deck", "does": "{what}.", "without": "The small crane cannot stand here, and a pump of 200 kg is dragged out by hand.", "size": "Computed: 1,000 kg at 1.4 m pulls with 29 kN on each of two screws; the thread of an M24 bears many times that.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "sum in {file}: 14 kN m over two screws 236 mm apart"}
+{"p": "davit_plug", "in": "deck", "does": "{what}.", "without": "Dirt fills the thread, and on the day it is needed the small crane cannot be bolted down.", "size": "Assumed.", "from": "assumed", "load": "by eye"}
+{"p": "davit_mast|davit_arm", "in": "deck", "does": "{what}. It lifts motors, pumps, chokes and modules out of their places onto the trolley.", "without": "The crane runs along the middle only: nothing lifts the heavy parts under the upper decks.", "size": "Computed: 1,000 kg at 1.4 m bend the tube 168 x 10 with 14 kN m, 75 MPa; the heaviest piece to be moved is a choke of about 740 kg, a yaw drive comes out in pieces of up to 450 kg.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "sum in {file}; without the push of the load when it swings"}
+{"p": "davit_bolt", "in": "deck", "does": "{what}.", "without": "The davit tips over with its load.", "size": "Computed: 29 kN of pull on each; an M24 10.9 bears more than 200 kN.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "14 kN m over 236 mm"}
+{"p": "davit_chain*", "in": "deck", "does": "{what}. The load hangs on it, link in link.", "without": "The small crane cannot lift, and a pump of 200 kg is dragged out by hand.", "size": "Assumed: usual size of a hand hoist for 1,000 kg.", "from": "assumed", "load": "by eye"}
+{"p": "davit_hook", "in": "deck", "without": "The small crane cannot lift, and a pump of 200 kg is dragged out by hand.", "size": "Assumed: usual size of a hand hoist for 1,000 kg.", "from": "assumed", "load": "by eye"}
+{"p": "davit_hoist", "in": "deck", "without": "The small crane cannot lift, and a pump of 200 kg is dragged out by hand.", "size": "Assumed: usual size of a hand hoist for 1,000 kg.", "from": "assumed", "load": "by eye"}
+{"p": "davit_trolley", "in": "deck", "without": "The small crane cannot lift, and a pump of 200 kg is dragged out by hand.", "size": "Assumed: usual size of a hand hoist for 1,000 kg.", "from": "assumed", "load": "by eye"}
+{"p": "load_trolley", "in": "deck", "does": "{what}.", "without": "The heavy part hangs from the small crane and cannot be brought to the hatch.", "size": "Assumed: 1,000 kg on four wheels of 150 mm; gratings carry it when it rolls along the bars.", "from": "assumed", "load": "by eye"}
+{"p": "load_trolley_wheel", "in": "deck", "without": "The heavy part hangs from the small crane and cannot be brought to the hatch.", "size": "Assumed: 1,000 kg on four wheels of 150 mm; gratings carry it when it rolls along the bars.", "from": "assumed", "load": "by eye"}
+{"p": "load_trolley_fork", "in": "deck", "without": "The heavy part hangs from the small crane and cannot be brought to the hatch.", "size": "Assumed: 1,000 kg on four wheels of 150 mm; gratings carry it when it rolls along the bars.", "from": "assumed", "load": "by eye"}
+{"p": "load_trolley_strap", "in": "deck", "without": "The load slides off when the nacelle sways.", "size": "Assumed.", "from": "assumed", "load": "by eye"}
+{"p": "floor_drain_pipe|floor_drain_screw", "in": "deck", "does": "{what}.", "without": "Oil and wash water run past the tray and stand in the belly of the cover, where they can burn.", "size": "Assumed: bore of 55 mm, so that a rag does not block it.", "from": "assumed", "load": "by eye"}
+{"p": "stay_box|stay_box_lid|stay_box_hasp", "in": "deck", "does": "{what}.", "without": "A crew that cannot be fetched sits in the cold without food.", "size": "Assumed: room for four people and three days.", "from": "assumed", "load": "by eye"}
+{"p": "stay_box_foot", "in": "deck", "without": "A crew that cannot be fetched sits in the cold without food.", "size": "Assumed: room for four people and three days.", "from": "assumed", "load": "by eye"}
+{"p": "stay_box_bolt", "in": "deck", "does": "{what}.", "without": "The box slides across the way out.", "size": "Assumed: 110 kg pushed with 0.26 g are 0.3 kN; one screw would do.", "from": "assumed", "load": "by eye"}
+{"p": "sleeping_bag|water_can|ration_box|stay_lamp|radio_battery|heat_pack|toilet_bag", "in": "deck", "does": "{what}. Part of the box for a night on the turbine.", "without": "Weather can keep a crew on the turbine; four people once waited 18 hours without provisions.", "size": "Assumed: three litres of water a day for each of four people, for three days.", "from": "assumed", "load": "by eye"}
+{"p": "coil_tie*", "in": "deck", "without": "The spare cable slides off the rail onto the walkway, and people stumble over it."}
+{"p": "drive_hoop_bar_b", "in": "deck", "without": "A load that swings bends the hoops apart and breaks the yaw motor behind them."}
+{"p": "grating_clip_deck", "in": "deck", "without": "The grating slides or tips when somebody steps on its edge."}
+{"p": "plate_screw_deck", "in": "deck", "without": "The plate rattles, lifts at a corner and trips people."}
+{"p": "hatch_hinge_lug_b|hatch_hinge_lug_*_b", "in": "deck", "does": "{what}. It carries the pin on which the heavy leaf turns."}
+{"p": "drive_hoop_bar_b", "in": "deck", "does": "{what}. It joins the hoops that keep loads and people off the yaw drives."}
+{"p": "davit_trolley", "in": "deck", "does": "{what}. It carries the hoist along the arm."}
+{"p": "davit_hoist", "in": "deck", "does": "{what}. Heavy parts are lifted by hand with it, without current."}
+{"p": "davit_hook", "in": "deck", "does": "{what}. The load is hung in here."}
+{"p": "load_trolley_fork", "in": "deck", "does": "{what}. It holds the wheel and lets it turn to any side."}
+{"p": "load_trolley_wheel", "in": "deck", "does": "{what}. Four of them carry a tonne over plates and grating."}
+{"p": "load_trolley_strap", "in": "deck", "does": "{what}. They keep the load on the trolley when the nacelle sways."}
+{"p": "stay_box_foot", "in": "deck", "does": "{what}. They lift the box off a wet floor and are screwed down."}
+{"p": "hatch_pull", "in": "deck", "without": "The heavy leaf can only be lifted with a crowbar, and it slips onto a foot."}
+{"p": "lashing_ring", "in": "deck", "without": "A crate cannot be tied down; it slides when the nacelle sways, and crushes a foot or a pipe."}
+{"p": "load_trolley_fork_b", "in": "deck", "does": "{what}.", "without": "The heavy part hangs from the small crane and cannot be brought to the hatch."}
+{"p": "load_trolley_axle_pin", "in": "deck", "does": "{what}.", "without": "The wheel falls out of its fork, and the load tips."}
+{"p": "load_trolley_axle_ring", "in": "deck", "does": "{what}.", "without": "The axle walks out of the fork while the trolley rolls, and the wheel comes off."}

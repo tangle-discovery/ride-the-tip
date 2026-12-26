@@ -1,0 +1,16 @@
+{
+ "how": "Ten headline numbers, worked out again from the inputs by somebody who did not make this machine, by another route. ours is read from file and keys when the page is built. Whoever recounts fills by (what they are, no name), route and theirs. The page sorts by the size of the miss. While theirs is empty the page says that it has not been done.",
+ "by": "",
+ "rows": [
+  {"what": "Power in a steady wind of 12 m/s", "unit": "MW", "file": "run/published.json", "keys": ["running", "what=power at 12 m/s", "ours"], "digits": 1, "route": "", "theirs": null},
+  {"what": "Energy in a year at the site, ready to run 95 % of the time (assumed)", "unit": "GWh", "file": "run/energy.json", "keys": ["GWh_a_year", "published", "site"], "digits": 1, "note": "With the published generator; at the freeze the key follows page/rating.json.", "route": "", "theirs": null},
+  {"what": "Push of the wind on the rotor at 10.66 m/s, where it is greatest", "unit": "MN", "file": "run/published.json", "keys": ["running", "what=thrust at 10.66 m/s", "ours"], "digits": 2, "route": "", "theirs": null},
+  {"what": "Bending at a blade root at 10.66 m/s", "unit": "MNm", "file": "run/published.json", "keys": ["running", "what=blade root moment at 10.66 m/s", "ours"], "digits": 1, "route": "", "theirs": null},
+  {"what": "Weight on top of the tower as drawn", "unit": "t", "file": "run/published.json", "keys": ["built", "what=rotor and nacelle together", "ours"], "digits": 0, "route": "", "theirs": null},
+  {"what": "How often the tower swings", "unit": "times a second", "file": "run/headlines.json", "keys": ["tower_Hz"], "digits": 3, "route": "", "theirs": null},
+  {"what": "Life of the rear main bearing by our strictest sum", "unit": "years", "file": "analysis/load_path.json", "keys": ["kinds", "id=rear_bearing", "numbers", "life"], "digits": 1, "route": "", "theirs": null},
+  {"what": "Load on the tower wall as drawn, as a share of what we allow, when the grid fails in a gust and the machine stops (head of 1,308 t)", "unit": "", "file": "analysis/strength/evidence/openfast_1308.json", "keys": ["share", 5], "digits": 2, "note": "Highest of the list, 80 m up. These walls are being replaced. Set anew at the freeze with the released walls and the weighed head.", "route": "", "theirs": null},
+  {"what": "Pull of the magnets, as a share of the stiffness that holds the generator round, as drawn", "unit": "", "file": "analysis/strength/results_rotor_waves.json", "keys": ["shares", "as drawn, eight loose pieces of the rim end flange counted as nothing", "two_waves"], "digits": 2, "route": "", "theirs": null},
+  {"what": "Stress in the bedplate, as a multiple of what the iron bears once", "unit": "times", "file": "analysis/load_path.json", "keys": ["kinds", "id=bedplate", "numbers", "yield_util"], "digits": 1, "route": "", "theirs": null}
+ ]
+}

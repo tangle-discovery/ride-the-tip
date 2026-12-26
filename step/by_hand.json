@@ -1,0 +1,14 @@
+{
+ "hub.spinner_rear_panel_2": {
+  "dm3": 178.14,
+  "how": "shell of radii 5190 and 5150, 59.8 degrees wide, 873 long, less two holes of 40 and an oval opening of 660 x 500"
+ },
+ "tower.lift_guide_clip": {
+  "dm3": 0.0578,
+  "how": "split ring 1,048.7 mm2 x 40 and block 494.6 mm2 x 32"
+ },
+ "cooling.pump_suction_pipe": {
+  "dm3": 2.542,
+  "how": "full round bar of 89 (thin pipes are drawn full): legs 79.4 and 361.8 to the corner, bend of radius 76, 408.6 long in the middle"
+ }
+}

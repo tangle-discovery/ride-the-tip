@@ -1,0 +1,11 @@
+// What share of the root bending is left at the repair? Runs the core at three winds and fits the moments at 10, 15 and 20 m from the root against those at the root,
+// both in the rotor's own directions (out of the plane, in the plane). usage: node frontier/joints_blade_moments.mjs   -> frontier/joints_blade_moments.json
+import fs from 'node:fs'; import { createTurbine, prepare, windClass } from '../sim/turbine.js'
+const ref = JSON.parse(fs.readFileSync(new URL('../data/reference.json', import.meta.url))), P = prepare(ref), T0 = 40, T = 100, r3 = x => +x.toFixed(4)
+const at = [10, 15, 20].map(R => P.r.reduce((b, x, i) => Math.abs(x - R) < Math.abs(P.r[b] - R) ? i : b, 0)), out = { r_m: at.map(i => r3(P.r[i])), twist_rad: at.map(i => r3(P.twist[i])), winds: [] }
+for (const U of [8, 12, 18]) { const t = createTurbine(ref, { prepared: P, dt: 0.02, U, TI: windClass(U), Hs: 0, Tp: 7, seed: 100 + U, sections: at }), s = at.map(() => ({ oo: 0, ii: 0, ro: 0, ri: 0, eo: 0, ei: 0, so: 0, si: 0 })); let n = 0, mo = at.map(() => 0), mi = at.map(() => 0); const rows = []
+  while (t.state.time < T0 + T) { t.step(.05); if (t.state.broken || t.state.stopped) throw new Error(`${U} m/s: ${t.log.map(e => e.text)}`); const S = t.state; if (S.time < T0) continue; rows.push([S.rootFlap[0], S.rootEdge[0], ...at.flatMap((_, k) => { const w = P.twist[at[k]] + S.pitch[0], c = Math.cos(w), q = Math.sin(w), F = S.sec[2 * k], E = S.sec[2 * k + 1]; return [c * F - q * E, q * F + c * E] })]) }
+  const fit = (a, b) => { const k = rows.reduce((u, r) => u + r[a] * r[b], 0) / rows.reduce((u, r) => u + r[a] * r[a], 0), e = Math.sqrt(rows.reduce((u, r) => u + (r[b] - k * r[a]) ** 2, 0) / rows.reduce((u, r) => u + r[b] ** 2, 0)); return { share: r3(k), leftOver: r3(e) } }
+  out.winds.push({ U, outOfPlane: at.map((_, k) => fit(0, 2 + 2 * k)), inPlane: at.map((_, k) => fit(1, 3 + 2 * k)) }) }
+const avg = k => at.map((_, j) => r3(out.winds.reduce((u, w) => u + w[k][j].share, 0) / out.winds.length)); out.outOfPlane = avg('outOfPlane'); out.inPlane = avg('inPlane')
+fs.writeFileSync(new URL('joints_blade_moments.json', import.meta.url), JSON.stringify(out, null, 1) + '\n'); console.log(JSON.stringify(out))

@@ -1,0 +1,48 @@
+{
+ "published": {
+  "blades": 203.76,
+  "hub": 69.01,
+  "bearings": 77.30000000000001,
+  "castings": 53.150000000000006,
+  "generator": 393.13,
+  "yaw": 28.19,
+  "electrical": 42.620000000000005,
+  "cooling": 9.38,
+  "floors": 48.67,
+  "cover": 20.56
+ },
+ "drawn": {
+  "blades": 218.5738314738058,
+  "hub_rest": 117.00434378489629,
+  "bearings": 84.5875431455485,
+  "generator": 495.4445638640783,
+  "yaw": 73.2382827489134,
+  "floors": 42.52672638900685,
+  "electrical": 41.019122932038236,
+  "cooling": 19.552914205788863,
+  "cover": 38.30958428796568,
+  "hub_casting": 107.99551071271088,
+  "nose_bedplate": 69.5350778731164
+ },
+ "sum": {
+  "published": 945.77,
+  "drawn": 1307.7875014178692
+ },
+ "limit": 1250.0,
+ "aim": 1200.0,
+ "target": {
+  "blades": 210.0,
+  "hub_rest": 103.0,
+  "bearings": 120.0,
+  "generator": 404.0,
+  "yaw": 55.0,
+  "floors": 42.0,
+  "electrical": 41.0,
+  "cooling": 14.0,
+  "cover": 28.0
+ },
+ "left_for_castings": {
+  "as_drawn": 119.74308716795804,
+  "targets_met": 233.0
+ }
+}

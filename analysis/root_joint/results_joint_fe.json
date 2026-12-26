@@ -1,0 +1,283 @@
+{
+ "claims": [
+  {
+   "id": "analysis.root_joint.share_v1",
+   "label": "Share of an outside load felt by the stud, first joint",
+   "value": 0.144486,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/root_joint/joint_fe.py",
+   "note": "0.108 with the ring held at its two ball rows instead of its hub face"
+  },
+  {
+   "id": "analysis.root_joint.share_v2",
+   "label": "Share of an outside load felt by the stud, final joint",
+   "value": 0.0715465,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/root_joint/joint_fe.py",
+   "note": "0.041 held at the ball rows; finer mesh 0.0720; springs-in-series hand value 0.217 assumes the load enters at the very ends of the clamped stack, FE shows most enters beside the joint face"
+  },
+  {
+   "id": "analysis.root_joint.preload",
+   "label": "Stud preload, final joint, 70 % of yield in the 36 mm waist",
+   "value": 669762.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/root_joint/joint_fe.py",
+   "note": "200 x M42 grade 10.9"
+  },
+  {
+   "id": "analysis.root_joint.laminate_bearing",
+   "label": "Laminate pressure at the root face under preload",
+   "value": 38650800.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/root_joint/joint_fe.py",
+   "note": "published compressive strength of the triax is 449 MPa along the blade"
+  },
+  {
+   "id": "analysis.root_joint.bond_peak",
+   "label": "Bond shear beside the insert, peak in the FE",
+   "value": 16261400.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/root_joint/joint_fe.py",
+   "note": "from preload, linear bond, no plasticity"
+  },
+  {
+   "id": "analysis.root_joint.joint",
+   "label": "Blade root joint",
+   "value": "200 x M42 10.9",
+   "unit": "-",
+   "kind": "assumed",
+   "source": "analysis/root_joint/joint_fe.py V2",
+   "note": "our design, the reference gives none; a root element test would settle it"
+  }
+ ],
+ "data": {
+  "cases": {
+   "v1_back": {
+    "stud": [
+     737678.0,
+     752127.0,
+     781014.0,
+     809901.0,
+     824346.0
+    ],
+    "bond": [
+     18.2442,
+     17.918,
+     17.2657,
+     16.6135,
+     16.2874
+    ],
+    "laminate": [
+     -43.5647,
+     -38.4481,
+     -28.234,
+     -18.0183,
+     -12.9099
+    ],
+    "phi": 0.144486,
+    "ne": 1838,
+    "loads": [
+     0,
+     100000.0,
+     300000.0,
+     500000.0,
+     600000.0
+    ]
+   },
+   "v1_raceway": {
+    "stud": [
+     737678.0,
+     748466.0,
+     770031.0,
+     791599.0,
+     802382.0
+    ],
+    "bond": [
+     18.2441,
+     17.8274,
+     16.9941,
+     16.1608,
+     15.7442
+    ],
+    "laminate": [
+     -43.5584,
+     -38.2264,
+     -27.5817,
+     -16.9353,
+     -11.6113
+    ],
+    "phi": 0.107877,
+    "ne": 1838,
+    "loads": [
+     0,
+     100000.0,
+     300000.0,
+     500000.0,
+     600000.0
+    ]
+   },
+   "v2_back": {
+    "stud": [
+     669871.0,
+     677026.0,
+     691329.0,
+     705633.0,
+     712786.0
+    ],
+    "bond": [
+     16.2614,
+     15.6697,
+     14.4897,
+     13.3094,
+     12.7191
+    ],
+    "laminate": [
+     -38.6508,
+     -32.6462,
+     -20.662,
+     -8.67495,
+     -2.6801
+    ],
+    "phi": 0.0715465,
+    "ne": 1879,
+    "loads": [
+     0,
+     100000.0,
+     300000.0,
+     500000.0,
+     600000.0
+    ]
+   },
+   "v2_raceway": {
+    "stud": [
+     669871.0,
+     673926.0,
+     682027.0,
+     690130.0,
+     694194.0
+    ],
+    "bond": [
+     16.2607,
+     15.5938,
+     14.2635,
+     12.9329,
+     12.2847
+    ],
+    "laminate": [
+     -38.6428,
+     -32.4606,
+     -20.1211,
+     -7.77839,
+     -1.22967
+    ],
+    "phi": 0.040542,
+    "ne": 1879,
+    "loads": [
+     0,
+     100000.0,
+     300000.0,
+     500000.0,
+     600000.0
+    ]
+   },
+   "v2_loose": {
+    "stud": [
+     602885.0,
+     610039.0,
+     624343.0,
+     638647.0,
+     645893.0
+    ],
+    "bond": [
+     14.6355,
+     14.044,
+     12.8639,
+     11.6833,
+     11.2145
+    ],
+    "laminate": [
+     -34.7873,
+     -28.7845,
+     -16.7989,
+     -4.81029,
+     0.16043
+    ],
+    "phi": 0.0715363,
+    "ne": 1879,
+    "loads": [
+     0,
+     100000.0,
+     300000.0,
+     500000.0,
+     600000.0
+    ]
+   },
+   "v2_fine": {
+    "stud": [
+     669871.0,
+     677070.0
+    ],
+    "bond": [
+     15.0857,
+     14.5525
+    ],
+    "laminate": [
+     -41.9732,
+     -35.7502
+    ],
+    "phi": 0.0719842,
+    "ne": 4459,
+    "loads": [
+     0,
+     100000.0,
+     300000.0,
+     500000.0,
+     600000.0
+    ]
+   }
+  },
+  "v1": {
+   "n": 168,
+   "d": 42.0,
+   "shank": 38.0,
+   "setback": 120.0,
+   "engage": 140.0,
+   "sleeve": 0.0,
+   "insert_od": 68.0,
+   "insert_len": 620.0
+  },
+  "v2": {
+   "n": 200,
+   "d": 42.0,
+   "shank": 36.0,
+   "setback": 40.0,
+   "engage": 120.0,
+   "sleeve": 250.0,
+   "insert_od": 68.0,
+   "insert_len": 620.0
+  },
+  "props": {
+   "v1": {
+    "As": 1120.91,
+    "Aw": 1134.11,
+    "Fp": 737558.0,
+    "pitch": 95.3698,
+    "RC": 55.0973,
+    "ligament": 27.3698
+   },
+   "v2": {
+    "As": 1120.91,
+    "Aw": 1017.88,
+    "Fp": 669762.0,
+    "pitch": 80.1106,
+    "RC": 50.4975,
+    "ligament": 12.1106
+   }
+  }
+ }
+}

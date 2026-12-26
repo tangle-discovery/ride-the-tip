@@ -1,0 +1,23 @@
+{
+ "how": "node validation/wind_rise.mjs 1.5 11 15.5 10 20 and .3 11 25 10 15: ten winds each, the machine of the page",
+ "quick": {
+  "rate": 1.5,
+  "from": 11,
+  "to": 15.5,
+  "seconds": 3,
+  "tries": 10,
+  "broke": 8,
+  "why": {
+   "The tower wall buckled 119 m up": 8
+  }
+ },
+ "slow": {
+  "rate": 0.3,
+  "from": 11,
+  "to": 25,
+  "seconds": 46.7,
+  "tries": 10,
+  "broke": 0,
+  "why": {}
+ }
+}

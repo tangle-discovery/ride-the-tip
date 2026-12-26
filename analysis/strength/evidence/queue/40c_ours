@@ -1,0 +1,2 @@
+B="analysis/reference_bedplate/bedplate.py run shape=ours n=64"; J=("$B t=100 tn=250" "$B t=100 tn=250 webs=.3,.6"); for r in 1600 1900; do for w in 100 150 200; do J+=("$B t=80 tn=$w r0=$r" "$B t=80 tn=$w r0=$r webs=.3,.6"); done; J+=("$B t=120 tn=150 r0=$r"); done
+CP=32 fe strength-ours-1 "${J[@]}"

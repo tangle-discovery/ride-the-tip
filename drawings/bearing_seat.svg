@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420"><rect x="0" y="0" width="594" height="420" fill="#fff"/><rect x="10" y="10" width="574" height="400" fill="none" stroke="#000" stroke-width=".7"/>
+<rect x="404" y="358" width="180" height="52" fill="#fff" stroke="#000" stroke-width=".7"/>
+<path d="M404 372H584" stroke="#000" stroke-width=".35"/>
+<path d="M404 386H584" stroke="#000" stroke-width=".35"/>
+<path d="M404 398H584" stroke="#000" stroke-width=".35"/>
+<path d="M504 372V410" stroke="#000" stroke-width=".35"/>
+<text x="408.00" y="367.50" font-size="5.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Locating bearing seat (spherical roller)</text>
+<text x="408.00" y="376.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Material</text>
+<text x="408.00" y="381.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Nose EN-GJS-400-18-LT; shaft 42CrMo4</text>
+<text x="508.00" y="376.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Scale</text>
+<text x="508.00" y="381.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">1:4</text>
+<text x="408.00" y="390.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Untoleranced</text>
+<text x="408.00" y="395.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">ISO 2768-mK</text>
+<text x="508.00" y="390.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Surfaces unless marked</text>
+<text x="508.00" y="395.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Ra 3.2</text>
+<text x="408.00" y="402.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Machine</text>
+<text x="408.00" y="407.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">IEA-15-240-RWT open rebuild</text>
+<text x="508.00" y="402.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Drawing</text>
+<text x="508.00" y="407.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">RWT-202</text>
+<text x="16.00" y="379.50" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">1. This bearing takes all thrust. Under rated thrust the downwind row carries nearly everything and the upwind row can skid.</text>
+<text x="16.00" y="384.40" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">2. Inner ring stands still, so its load zone never moves: turn it 90 degrees at the first big overhaul if the nose is out.</text>
+<text x="16.00" y="389.30" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">3. Heat the inner ring with an induction coil to 60 K above the nose, never with a flame, then let it cool against the backing ring.</text>
+<text x="16.00" y="394.20" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">4. Clearance is measured with a feeler between roller and ring at the bottom, before and after mounting. Write both down.</text>
+<text x="16.00" y="399.10" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">5. Order both bearings with 1.05 mm more clearance than they run with: this fit shrinks the raceway by that much (ring -76 MPa, shaft +35 MPa, thick-ring formula).</text>
+<text x="16.00" y="404.00" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">6. Creep: scribe one line across outer ring and shaft end face at each cover window. Look at every service. The driving key is a stop, not a cure: it must not carry the creep.</text>
+<text x="16.00" y="373.60" font-size="3.6" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Notes</text>
+<defs><pattern id="h26" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V3" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M77.500 240.000L327.438 240.000L327.438 215.000L77.500 215.000Z" fill="url(#h26)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h27" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0V3" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M77.500 140.000L263.750 140.000L263.750 90.000L77.500 90.000Z" fill="url(#h27)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h28" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0V1.8" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M77.500 215.000L110.000 215.000L110.000 198.750L77.500 198.750Z" fill="url(#h28)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h29" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0V1.8" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M260.000 215.000L312.438 215.000L312.438 195.000L260.000 195.000Z" fill="url(#h29)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h30" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V1.8" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M77.500 151.250L110.000 151.250L110.000 140.000L77.500 140.000Z" fill="url(#h30)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h31" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V1.8" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M264.500 191.250L264.500 153.750L260.000 153.750L260.000 140.250L264.500 140.250L264.500 90.000L296.500 90.000L296.500 191.250Z" fill="url(#h31)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h32" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V1.8" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M312.438 215.000L327.438 215.000L327.438 157.500L312.438 157.500Z" fill="url(#h32)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h33" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V2.2" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M110.000 140.000L110.000 168.279L116.250 166.885L122.500 165.617L128.750 164.474L135.000 163.455L141.250 162.558L147.500 161.783L153.750 161.129L160.000 160.594L166.250 160.179L172.500 159.883L178.750 159.705L185.000 159.646L191.250 159.705L197.500 159.883L203.750 160.179L210.000 160.594L216.250 161.129L222.500 161.783L228.750 162.558L235.000 163.455L241.250 164.474L247.500 165.617L253.750 166.885L260.000 168.279L260.000 140.000Z" fill="url(#h33)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h34" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V2.2" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M110.000 215.000L110.000 202.998L116.250 201.896L122.500 200.793L128.750 199.691L135.000 198.589L141.250 197.487L147.500 196.385L153.750 195.283L160.000 194.181L166.250 193.079L172.500 191.977L178.750 190.875L185.000 190.655L191.250 190.875L197.500 191.977L203.750 193.079L210.000 194.181L216.250 195.283L222.500 196.385L228.750 197.487L235.000 198.589L241.250 199.691L247.500 200.793L253.750 201.896L260.000 202.998L260.000 215.000Z" fill="url(#h34)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<path d="M193.103 190.952L246.036 200.285L251.897 167.048L198.964 157.715Z" fill="#fff" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M190.740 173.400L254.260 184.600" fill="none" stroke="#000" stroke-width="0.2" stroke-linejoin="round" stroke-dasharray='6 1.5 1.5 1.5'/>
+<path d="M123.964 200.285L176.897 190.952L171.036 157.715L118.103 167.048Z" fill="#fff" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M115.740 184.600L179.260 173.400" fill="none" stroke="#000" stroke-width="0.2" stroke-linejoin="round" stroke-dasharray='6 1.5 1.5 1.5'/>
+<path d="M110.000 216.000L110.000 253.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M260.000 216.000L260.000 253.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M110.000 252.000L260.000 252.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M110.000 252.000L112.957 252.508L112.957 251.492Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M260.000 252.000L257.043 251.492L257.043 252.508Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="185.00" y="250.90" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">600 (0/-1.0)</text>
+<path d="M147.500 178.000L147.500 79.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M222.500 178.000L222.500 79.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M147.500 81.000L222.500 81.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M147.500 81.000L150.457 81.508L150.457 80.492Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M222.500 81.000L219.543 80.492L219.543 81.508Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="185.00" y="79.90" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">row centres 300</text>
+<path d="M76.500 140.000L64.000 140.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M76.500 215.000L64.000 215.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M65.500 140.000L65.500 215.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M65.500 140.000L64.992 142.957L66.008 142.957Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M65.500 215.000L66.008 212.043L64.992 212.043Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="64.40" y="177.50" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6" transform="rotate(-90 64.40 177.50)">section 300</text>
+<path d="M95.000 215.000L55.500 245.000L50.500 245.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M95.000 215.000L92.338 216.384L92.952 217.193Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="49.50" y="246.10" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Nose seat Ø2200 g6</text>
+<text x="49.50" y="250.40" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">(-0.034/-0.144)</text>
+<text x="49.50" y="254.70" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">inner ring stands still:</text>
+<text x="49.50" y="259.00" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">slide fit, clamped axially</text>
+<path d="M102.500 140.000L55.500 74.000L50.500 74.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M102.500 140.000L101.198 137.297L100.371 137.886Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="49.50" y="75.10" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Shaft bore Ø2800</text>
+<text x="49.50" y="79.40" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">1.5 tight (1.3 to 1.7)</text>
+<text x="49.50" y="83.70" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">to the measured ring;</text>
+<text x="49.50" y="88.00" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">and clamped, see cover</text>
+<g transform="translate(277.50 215.00) rotate(180)"><path d="M-1.8 -3.1L0 0L3.6 -6.2H13M-1.8 -3.1H1.8" fill="none" stroke="#000" stroke-width=".3"/><text x="4" y="-2.6" font-size="2.7" font-family="Arimo, Liberation Sans, Arial, sans-serif">Ra 0.8</text></g>
+<path d="M269.250 187.500L343.438 167.500L348.438 167.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M269.250 187.500L272.237 187.220L271.973 186.240Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="349.44" y="168.60" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">End cover clamps the ring: 72 M24, 247 kN each.</text>
+<text x="349.44" y="172.90" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Gap to the shaft face 1.0 before tightening;</text>
+<text x="349.44" y="177.20" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">it must still be open after. Labyrinth, V-ring</text>
+<path d="M275.000 205.000L343.438 210.000L348.438 210.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M275.000 205.000L277.912 205.722L277.986 204.709Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="349.44" y="211.10" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Backing ring: parallel 0.03</text>
+<text x="349.44" y="215.40" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">sets the roller row on the thrust side</text>
+<path d="M222.500 165.625L343.438 80.000L348.438 80.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M222.500 165.625L225.206 164.331L224.620 163.502Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="349.44" y="81.10" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">2 x 49 barrel rollers Ø135 x 215</text>
+<text x="349.44" y="85.40" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">contact angle 10°</text>
+<text x="349.44" y="89.70" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">crowned; edge radius blended</text>
+<path d="M252.500 163.750L266.750 163.750L266.750 155.000L252.500 155.000Z" fill="#fff" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M265.250 160.250L343.438 144.000L348.438 144.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M265.250 160.250L268.248 160.145L268.042 159.151Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="349.44" y="145.10" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Creep stop: 2 keys in the end cover, 35 wide,</text>
+<text x="349.44" y="149.40" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">in slots 30 deep in the ring side, 0.5 clearance</text>
+<text x="436.00" y="150.00" font-size="4.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Seat geometry</text>
+<rect x="436.00" y="155.00" width="8.00" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<path d="M2 3a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0M1 5.2L2.6 1M4.9 5.2L6.5 1" transform="translate(436.00 155.00)" fill="none" stroke="#000" stroke-width=".35"/>
+<rect x="444.00" y="155.00" width="12.85" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="450.43" y="159.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">0.025</text>
+<text x="478.00" y="159.20" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">nose seat</text>
+<rect x="436.00" y="164.00" width="8.00" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<path d="M1 5L4 1.4M4 1.4L3.3 3.1M4 1.4L2.3 2.1M3.4 5L6.4 1.4M6.4 1.4L5.7 3.1M6.4 1.4L4.7 2.1M1 5H3.4" transform="translate(436.00 164.00)" fill="none" stroke="#000" stroke-width=".35"/>
+<rect x="444.00" y="164.00" width="10.80" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="449.40" y="168.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">0.04</text>
+<rect x="454.80" y="164.00" width="8.75" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="459.18" y="168.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">A-B</text>
+<text x="478.00" y="168.20" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">nose seats to each other</text>
+<rect x="436.00" y="173.00" width="8.00" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<path d="M1.4 4.8H6.2M3.8 4.8V1.2" transform="translate(436.00 173.00)" fill="none" stroke="#000" stroke-width=".35"/>
+<rect x="444.00" y="173.00" width="10.80" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="449.40" y="177.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">0.05</text>
+<rect x="454.80" y="173.00" width="4.65" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="457.12" y="177.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">A</text>
+<text x="478.00" y="177.20" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">backing face of stator disc</text>
+<rect x="436.00" y="182.00" width="8.00" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<path d="M2 5L4 1M4 5L6 1" transform="translate(436.00 182.00)" fill="none" stroke="#000" stroke-width=".35"/>
+<rect x="444.00" y="182.00" width="10.80" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="449.40" y="186.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">0.03</text>
+<text x="478.00" y="186.20" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">spacer and backing ring faces</text>
+<text x="436.00" y="199.00" font-size="4.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Grease</text>
+<text x="436.00" y="205.00" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Lithium-complex, base oil about 460 mm²/s at 40 °C (assumed)</text>
+<text x="436.00" y="209.80" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">At 7.56 rpm the oil film is thin:</text>
+<text x="436.00" y="214.60" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">see analysis/bearings for the film ratio.</text>
+<text x="436.00" y="219.40" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Sample the purge grease for iron, every service.</text></svg>

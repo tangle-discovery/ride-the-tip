@@ -1,0 +1,81 @@
+{
+ "what": "published rotor, 7 m/s, 0.84 million cells: once started from the solution on the 0.33 million mesh, once from uniform wind; torque and thrust must agree within 0.3 %",
+ "carried": {
+  "cells": 841926,
+  "iterations": 1000,
+  "torque": 760.43,
+  "thrust": 1173.3,
+  "root_flap_moment": 1714.1,
+  "sections": {
+   "0.30": {
+    "cn": 0.802,
+    "ct": 0.08659,
+    "stagnation_pressure": 112.9,
+    "wind_and_spin_pressure": 111.1
+   },
+   "0.47": {
+    "cn": 0.9115,
+    "ct": 0.1147,
+    "stagnation_pressure": 231.3,
+    "wind_and_spin_pressure": 228.7
+   },
+   "0.63": {
+    "cn": 0.85,
+    "ct": 0.09759,
+    "stagnation_pressure": 391.3,
+    "wind_and_spin_pressure": 386.2
+   },
+   "0.80": {
+    "cn": 0.7462,
+    "ct": 0.07174,
+    "stagnation_pressure": 611.8,
+    "wind_and_spin_pressure": 603.8
+   },
+   "0.95": {
+    "cn": 0.5443,
+    "ct": 0.03956,
+    "stagnation_pressure": 847.9,
+    "wind_and_spin_pressure": 838.9
+   }
+  }
+ },
+ "plain": {
+  "cells": 841926,
+  "iterations": 1000,
+  "torque": 760.77,
+  "thrust": 1173.6,
+  "root_flap_moment": 1713.6,
+  "sections": {
+   "0.30": {
+    "cn": 0.7963,
+    "ct": 0.08561,
+    "stagnation_pressure": 112.9,
+    "wind_and_spin_pressure": 111.1
+   },
+   "0.47": {
+    "cn": 0.9106,
+    "ct": 0.1143,
+    "stagnation_pressure": 231.4,
+    "wind_and_spin_pressure": 228.7
+   },
+   "0.63": {
+    "cn": 0.8496,
+    "ct": 0.09746,
+    "stagnation_pressure": 391.3,
+    "wind_and_spin_pressure": 386.2
+   },
+   "0.80": {
+    "cn": 0.746,
+    "ct": 0.07169,
+    "stagnation_pressure": 611.9,
+    "wind_and_spin_pressure": 603.8
+   },
+   "0.95": {
+    "cn": 0.5442,
+    "ct": 0.03954,
+    "stagnation_pressure": 847.9,
+    "wind_and_spin_pressure": 838.9
+   }
+  }
+ }
+}

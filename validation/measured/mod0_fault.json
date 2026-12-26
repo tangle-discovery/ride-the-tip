@@ -1,0 +1,7 @@
+{
+ "what": "largest flatwise moment at the gauge, kN m, in seconds 0-2, 2-4, 4-6, 6-8, 8-10",
+ "before the fix": [ 705.36, 5708.8, 24668, 31725, 31921
+ ],
+ "committed core": [ 111.68, 57.785, 53.92, 50.492, 52.373
+ ]
+}

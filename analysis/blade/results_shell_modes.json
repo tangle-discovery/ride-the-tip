@@ -1,0 +1,157 @@
+{
+ "claims": [
+  {
+   "id": "analysis.blade.freq_flap_shell",
+   "label": "Blade first flap frequency, CalculiX shell model of the layup",
+   "value": 0.5115,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/blade/shell_modes.py",
+   "note": "published 0.508 Hz; gap +0.6 %"
+  },
+  {
+   "id": "analysis.blade.freq_edge_shell",
+   "label": "Blade first edge frequency, CalculiX shell model of the layup",
+   "value": 0.6909,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/blade/shell_modes.py",
+   "note": "published 0.695 Hz; gap -0.5 %"
+  },
+  {
+   "id": "analysis.blade.freq_torsion_shell",
+   "label": "Blade first torsion frequency, CalculiX shell model of the layup",
+   "value": 3.9051,
+   "unit": "Hz",
+   "kind": "computed",
+   "source": "analysis/blade/shell_modes.py",
+   "note": "published 4.085 Hz; gap -4.4 %"
+  }
+ ],
+ "data": {
+  "meshes": {
+   "708": {
+    "modes": [
+     [
+      0.5122,
+      "flap"
+     ],
+     [
+      0.6918,
+      "edge"
+     ],
+     [
+      1.5025,
+      "flap"
+     ],
+     [
+      2.1341,
+      "edge"
+     ],
+     [
+      2.9209,
+      "flap"
+     ],
+     [
+      3.9285,
+      "torsion"
+     ],
+     [
+      4.3136,
+      "edge"
+     ],
+     [
+      4.677,
+      "flap"
+     ],
+     [
+      6.4687,
+      "flap"
+     ],
+     [
+      6.7464,
+      "torsion"
+     ],
+     [
+      7.2161,
+      "torsion"
+     ],
+     [
+      7.9348,
+      "flap"
+     ],
+     [
+      8.1417,
+      "torsion"
+     ],
+     [
+      9.1045,
+      "torsion"
+     ]
+    ],
+    "mass": 66327.1
+   },
+   "2344": {
+    "modes": [
+     [
+      0.5115,
+      "flap"
+     ],
+     [
+      0.6909,
+      "edge"
+     ],
+     [
+      1.5022,
+      "flap"
+     ],
+     [
+      2.1435,
+      "edge"
+     ],
+     [
+      2.9098,
+      "flap"
+     ],
+     [
+      3.9051,
+      "torsion"
+     ],
+     [
+      4.3094,
+      "edge"
+     ],
+     [
+      4.6561,
+      "flap"
+     ],
+     [
+      6.3852,
+      "flap"
+     ],
+     [
+      6.6724,
+      "torsion"
+     ],
+     [
+      7.1645,
+      "torsion"
+     ],
+     [
+      7.7693,
+      "torsion"
+     ],
+     [
+      8.0829,
+      "torsion"
+     ],
+     [
+      8.7267,
+      "torsion"
+     ]
+    ],
+    "mass": 66889.6
+   }
+  }
+ }
+}

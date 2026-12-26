@@ -1,0 +1,351 @@
+{"p": "transition_piece_can_*", "in": "transition", "way": "weldment", "does": "{what}. It carries the tower and holds everything that would not survive hammering.", "without": "The tower stands straight on the pile, without door or platform for people.", "made": "Heavy plate, cut by flame, edges bevelled, rolled to a can, welded to its neighbours on turning rollers; blasted, painted, fitted with ladder and platform on the quay. Every seam is searched with ultrasound.", "size": "Computed: the wall, thicker than the pile published at this height, for the buckling and the ring welds; the outside diameter is the published one. That the upper end is a piece of its own, bolted on, and how it is cut into cans is ours, {file}.", "from": "computed", "src": "PILE_T in cad/params.py; analysis/strength/walls_list.py", "load": "computed", "calc": "analysis/strength/walls_list.py", "note": "calculated with a head of 1,550 t and a slower emergency stop; the walls hold only with that stop, and a second program finds the tower a little over its limit in the gust with the grid lost, which is not settled; brackets and door loads are not in it", "stale": true}
+{"p": "pile_can_*", "in": "transition", "way": "weldment", "does": "{what}. It holds the machine up and upright.", "without": "The turbine lies in the sea.", "made": "Heavy plate, cut by flame, edges bevelled, rolled to a can, three long seams, cans welded to one pile on turning rollers; painted from the top down to 3 m below the sea bed. Every seam is searched with ultrasound, and the finished pile is hammered in upright.", "size": "Computed from 42 m below the water upwards: thickest round the holes of the cables, thicker than published at the sea bed, because the published ring welds did not last; the wall grows inwards. Below that the published wall. The outside diameter is the published one. How it is cut into cans is ours, {file}.", "from": "computed", "src": "PILE_T in cad/params.py; analysis/strength/walls_list.py", "load": "computed", "calc": "analysis/strength/walls_list.py", "note": "calculated with a head of 1,550 t and a slower emergency stop; the walls hold only with that stop, and a second program finds the tower a little over its limit in the gust with the grid lost, which is not settled; rust pits and damage from driving are not in it", "stale": true}
+{"p": "tp_flange_foot|pile_flange", "in": "transition", "way": "forged_ring", "does": "{what}.", "without": "Pile and transition piece cannot be joined, and the tower has nothing to stand on.", "made": "Steel block, pierced and rolled to a ring, hardened, turned, drilled, welded to its can, face turned again. Ultrasound searches ring and weld; flatness is measured with a laser.", "size": "Assumed: width, height and 208 holes chosen in {file}; the diameter follows the published pile.", "load": "computed", "calc": "analysis/support/strength.py", "note": "only a like joint at the tower base with 200 studs; it opens from 672 kN a stud", "stale": true}
+{"p": "tp_flange_head", "in": "transition", "way": "forged_ring", "does": "{what}.", "without": "The tower cannot be bolted on, and it falls.", "made": "Steel block, pierced and rolled to a ring, hardened, turned, drilled, welded to the last can, face turned again. Ultrasound searches ring and weld; flatness is measured with a laser.", "size": "Assumed: width, height and holes chosen in {file}; the diameter follows the published tower.", "load": "computed", "calc": "analysis/support/strength.py", "note": "only the opening of the bolted joint, which begins at 672 kN a stud", "stale": true}
+{"p": "girth_weld_*|seam_weld_*", "in": "transition", "way": "weld", "does": "{what}.", "without": "The rings of the pile stand loose on each other, and the first wave throws them down.", "made": "Edges bevelled, rust ground off, joint filled bead on bead by a machine under powder while the pipe turns. Looked over, then searched with ultrasound over its full length. From the water line to 45 m down the rings are ground flush with the plate, because the pile bends most there and a crack starts at the edge of a bead.", "size": "Assumed: height of the bead drawn in {file} so that it can be seen.", "load": "computed", "calc": "analysis/support/strength.py", "note": "with the published wall and the weld as laid the worst ring weld, at the sea bed, lasted 3.0 years with a safety factor of 3; wall and grinding were then chosen for 25 years; the sum on the new shapes is not run yet; the long seams were not checked", "stale": true}
+{"p": "tp_stud", "in": "transition", "way": "bolt_hv", "does": "{what}. Each one pulls about 245 tonnes before any wind blows.", "without": "The joint opens with every wave, and the studs beside it break first, then the next ones; in the end the tower falls.", "made": "Bar of alloy steel, hardened and tempered, thread rolled, zinc flakes baked on; pulled by a hydraulic tool, nut run down. Hardness and pull are tested on samples, some studs are measured with ultrasound for their stretch.", "size": "Assumed: size and number chosen in {file}.", "load": "computed", "calc": "analysis/support/strength.py", "note": "for a like joint at the tower base with 200 studs: it opens from 672 kN of outside pull a stud; fatigue gives 814 years with full preload", "stale": true}
+{"p": "nut_cap", "in": "transition", "way": "plastic", "does": "{what}.", "without": "Salt settles in the thread; the nut cannot be turned again, and a slack stud cannot be pulled tight."}
+{"p": "flange_seal_outer", "in": "transition", "way": "rubber_profile", "does": "{what}.", "without": "Spray gets between the flanges and rusts the studs that hold the tower."}
+{"p": "seal_band|seal_buckle", "in": "transition", "way": "stainless_small", "does": "{what}.", "without": "The seal slips off, and spray rusts the studs that hold the tower."}
+{"p": "bonding_strap", "in": "transition", "way": "copper_braid"}
+{"p": "guide_pin", "in": "transition", "way": "pin", "does": "{what}.", "without": "208 holes must be found by eye with a ring of ten metres on the hook, and people reach in with their hands.", "load": "none"}
+{"p": "platform_beam|platform_chord_beam", "in": "transition", "way": "weldment", "does": "{what}.", "without": "The platform outside the door gives way under people.", "size": "Assumed: section chosen in {file}; its bending was not calculated."}
+{"p": "drip_edge", "in": "transition", "way": "weldment", "does": "{what}.", "without": "Rain runs back along the underside and down the wall, and rusts it.", "load": "none"}
+{"p": "toe_plate|rest_toe_plate|well_toe", "in": "transition", "way": "yellow_plate", "does": "{what}.", "without": "A spanner rolls over the edge onto the people in the boat.", "load": "none"}
+{"p": "rail_foot", "in": "transition", "way": "galv"}
+{"p": "rail_sleeve|rail_end_ball", "in": "transition", "way": "yellow_tube"}
+{"p": "gate_chain_link|well_chain", "in": "transition", "way": "chain", "does": "{what}.", "without": "When the gate is open there is a gap, and a person steps back into the sea."}
+{"p": "fender_tube_*|fender_top_bend", "in": "transition", "way": "weldment", "does": "{what}.", "without": "The boat pushes against ladder and wall and crushes them, or the person between.", "made": "Steel pipe, sawn, ends bent hot over a form, welded to its stubs; blasted, painted yellow. Welds are searched with magnetic powder; the paint is looked over after each winter.", "size": "Assumed: 450 x 20 mm chosen in {file}; the push of a vessel was not calculated."}
+{"p": "fender_girth_weld|stub_weld|sleeve_weld|rung_weld", "in": "transition", "way": "weld", "does": "{what}.", "without": "The weld is all that joins the two pieces; the boat landing breaks off at the next push."}
+{"p": "stub_flange", "in": "transition", "way": "weldment"}
+{"p": "landing_ladder_rung|upper_ladder_rung", "in": "transition", "way": "galv", "does": "{what}.", "without": "Climbers have no foothold above a moving boat."}
+{"p": "davit_rope|davit_rope_fall|davit_rope_turn", "in": "transition", "way": "wire_rope"}
+{"p": "fall_wire|upper_fall_wire|inner_ladder_wire", "in": "transition", "way": "wire_rope", "does": "{what}.", "without": "Whoever slips falls into the sea or onto the deck below."}
+{"p": "inner_anode_eye", "in": "transition", "way": "weldment", "does": "{what}.", "without": "The anodes inside the pile cannot be hung up, and its wall rusts."}
+{"p": "fall_wire_anchor|srl_eye", "in": "transition", "way": "forged_eye", "does": "{what}.", "without": "The line that should catch a climber is tied to nothing, and a slip is a fall."}
+{"p": "d_ring|tie_down_eye", "in": "transition", "way": "forged_eye", "does": "{what}.", "without": "Rope or load is tied to a rail that was not made for it, and it breaks."}
+{"p": "fall_wire_tensioner", "in": "transition", "way": "spring", "does": "{what}.", "without": "The wire hangs slack and catches a falling climber too late."}
+{"p": "fall_wire_guide", "in": "transition", "way": "plastic"}
+{"p": "srl_block", "in": "transition", "way": "bought", "does": "{what}.", "without": "Whoever slips while stepping over from the boat falls between boat and tower.", "made": "Bought in with its papers: a spring drum with a brake that is thrown out by speed, in a sealed housing. Tried by a jerk on the line before each climb, sent in for its yearly test.", "load": "by eye"}
+{"p": "srl_line", "in": "transition", "way": "webbing", "load": "by eye"}
+{"p": "srl_snap_hook", "in": "transition", "way": "forged_eye"}
+{"p": "rest_grating_*|deck3_grating*|grating_tubes|grating_inner|grating_hatch|grating_outer|grating_davit", "in": "transition", "way": "grating", "does": "{what}.", "without": "A person or a tool falls through the hole in the floor."}
+{"p": "rest_rail_*|rest_gate|rest_baluster", "in": "transition", "way": "yellow_tube"}
+{"p": "hatch_lid", "in": "transition", "way": "tread_alu"}
+{"p": "hatch_stay", "in": "transition", "way": "bought", "does": "{what}.", "without": "The lid falls on the head of whoever climbs through."}
+{"p": "hangoff_gasket", "in": "transition", "way": "gasket"}
+{"p": "*_reflector|reflector|life_ring_band", "in": "transition", "way": "label", "does": "{what}.", "without": "The search light of a boat finds nothing to shine back, and in bad weather the skipper misses ladder or person.", "made": "Film with tiny glass beads, cut, pressed on clean dry paint with a roller. A corner is pulled to try the glue."}
+{"p": "slew_ring_fixed|slew_ring_teeth", "in": "transition", "way": "forged_ring", "does": "{what}.", "without": "The crane points in one direction only, and loads cannot be swung in from the boat."}
+{"p": "slew_seal", "in": "transition", "way": "rubber_profile"}
+{"p": "davit_column|davit_boom", "in": "transition", "way": "weldment", "does": "{what}.", "without": "Loads cannot be lifted from the boat, and heavy tools and spares stay on it.", "size": "Assumed: section chosen in {file}; one tonne at three metres is our assumption, and the bending was not calculated."}
+{"p": "davit_slew_drive|davit_winch_gear|davit_winch_motor|davit_power_pack", "in": "transition", "way": "bought_machine"}
+{"p": "davit_boom_pin|davit_winch_shaft", "in": "transition", "way": "ground"}
+{"p": "davit_sheave_pin|davit_ram_pin|davit_rod_pin|boom_rest_pin", "in": "transition", "way": "pin_ss"}
+{"p": "davit_sheave_spacer|davit_cylinder_gland", "in": "transition", "way": "stainless_small"}
+{"p": "davit_sheave", "in": "transition", "way": "machined"}
+{"p": "davit_cylinder", "in": "transition", "way": "machined", "does": "{what}.", "without": "The crane's arm cannot be raised over the rail, and loads stay on the boat.", "made": "Thick steel tube, honed inside, ends welded or screwed on, painted. Filled with oil under more than its pressure and watched for drops.", "size": "Assumed: chosen in {file}; its force was not calculated."}
+{"p": "davit_piston_rod", "in": "transition", "way": "ground"}
+{"p": "davit_hose|davit_hose_return", "in": "transition", "way": "hose"}
+{"p": "davit_drip_tray", "in": "transition", "way": "stainless_small", "does": "{what}.", "without": "Oil drips through the grating into the sea."}
+{"p": "davit_rope_roller", "in": "transition", "way": "plastic"}
+{"p": "davit_hook_ball", "in": "transition", "way": "cast_small"}
+{"p": "davit_hook|hoist_hook", "in": "transition", "way": "forged_eye", "does": "{what}.", "without": "No load can be hung on, and heavy tools and spares stay where they are."}
+{"p": "davit_tie_strap", "in": "transition", "way": "webbing"}
+{"p": "davit_limit_switch", "in": "transition", "way": "bought", "does": "{what}.", "without": "The hook is pulled into the head of the crane, the rope tears, and the load falls."}
+{"p": "davit_data_plate|load_sign_text", "in": "transition", "way": "label"}
+{"p": "davit_text_load|davit_text_reach", "in": "transition", "way": "label", "does": "{what}.", "without": "Somebody hangs two tonnes on a crane for one, and it breaks."}
+{"p": "landing_sign_bar|landing_sign|wall_sign", "in": "transition", "way": "label", "does": "{what}.", "without": "Somebody who does not know the rule gets hurt at the landing or in the pile."}
+{"p": "davit_cable|davit_feed_cable|lantern_cable|cable_loop|anode_cable", "in": "transition", "way": "cable"}
+{"p": "davit_control_box|davit_pendant", "in": "transition", "way": "bought"}
+{"p": "boom_rest_pad", "in": "transition", "way": "rubber_moulded"}
+{"p": "lantern_body", "in": "transition", "way": "lamp"}
+{"p": "lantern_lens", "in": "transition", "way": "lens"}
+{"p": "lantern_cap", "in": "transition", "way": "plastic"}
+{"p": "lantern_spike", "in": "transition", "way": "stainless_small", "does": "{what}.", "without": "Gulls sit on the lantern and dirty its glass, and ships see the light too late."}
+{"p": "lantern_box|power_box", "in": "transition", "way": "bought"}
+{"p": "fog_horn|fog_driver|fog_detector", "in": "transition", "way": "bought", "does": "{what}.", "without": "In fog ships do not see the light, and nothing else warns them."}
+{"p": "loudspeaker", "in": "transition", "way": "bought", "does": "{what}.", "without": "A person on the ladder cannot be warned of a wave or of a boat that moves off."}
+{"p": "name_board", "in": "transition", "way": "alu_sheet"}
+{"p": "name_board_rib", "in": "transition", "way": "galv_small"}
+{"p": "flood_lamp", "in": "transition", "way": "lamp"}
+{"p": "flood_lens", "in": "transition", "way": "lens"}
+{"p": "under_lamp|inside_lamp", "in": "transition", "way": "lamp"}
+{"p": "inside_lamp_lens", "in": "transition", "way": "lens", "does": "{what}.", "without": "Damp gets into the lamp, and people climb in a dark pipe."}
+{"p": "conduit", "in": "transition", "way": "pipe_steel", "does": "{what}.", "without": "Cables of lights, horn and crane hang in the spray and rot, and ships lose their warning."}
+{"p": "conduit_gland", "in": "transition", "way": "fitting_brass"}
+{"p": "laydown_plate|laydown_tread", "in": "transition", "way": "tread_plate", "does": "{what}.", "without": "The foot of a crate goes through the grating, and the crate tips on somebody."}
+{"p": "laydown_edge", "in": "transition", "way": "paint_mark", "does": "{what}.", "without": "Somebody stands where the load comes down."}
+{"p": "laydown_timber", "in": "transition", "way": "wood", "does": "{what}.", "without": "The slings are squeezed under the load, and people reach under it to free them."}
+{"p": "spare_stud_crate", "in": "transition", "way": "wood", "does": "{what}.", "without": "Studs as long as an arm roll about on the floor, and people fall over them."}
+{"p": "load_crate|load_crate_lid|tool_chest|tool_chest_grip", "in": "transition", "way": "tool", "does": "{what}.", "without": "Tools are carried loose, fall into the sea or on people, and the work waits."}
+{"p": "load_sling|power_box_lashing", "in": "transition", "way": "webbing"}
+{"p": "power_box_louvre|wall_cabinet_louvre|dehumidifier_louvre", "in": "transition", "way": "galv_sheet"}
+{"p": "life_ring_rope", "in": "transition", "way": "fibre_rope", "does": "{what}.", "without": "A person in the water cannot hold a smooth ring with cold hands."}
+{"p": "rope_coil", "in": "transition", "way": "fibre_rope", "does": "{what}.", "without": "Bags have to be carried up the ladder, and the climber has no hand free."}
+{"p": "trunnion|trunnion_rib|trunnion_keeper", "in": "transition", "way": "weldment", "does": "{what}.", "without": "The crane's slings slip on the round wall, and the whole piece falls while it is set down.", "size": "Assumed: chosen in {file}; the pull of the slings was not calculated."}
+{"p": "air_vent", "in": "transition", "way": "weldment", "does": "{what}.", "without": "The closed room breathes through its seals and draws in spray, and the studs rust.", "load": "none"}
+{"p": "drain_nozzle", "in": "transition", "way": "pipe_ss", "does": "{what}.", "without": "Rain and drips stand on the flange and rust the studs."}
+{"p": "corrosion_coupon", "in": "transition", "way": "machined_plain", "does": "{what}.", "without": "Nobody knows how fast the pile rusts, and a wall that grows too thin is not noticed.", "made": "Cut from plate, edges ground, weighed to a hundredth of a gram, bolted on with plastic washers so that nothing protects it. Every few years one is cleaned and weighed again."}
+{"p": "airtight_deck_plate", "in": "transition", "way": "weldment", "does": "{what}.", "without": "Fresh air reaches the wet wall. By our sum, free rust of half a millimetre a year takes it from 55 to 43 mm in 25 years."}
+{"p": "deck_hanger|hanger_pad", "in": "transition", "way": "galv"}
+{"p": "deck_seal|manhole_seal|deck_collar_boot", "in": "transition", "way": "rubber_moulded", "does": "{what}.", "without": "Fresh air reaches the wet wall below, and it rusts."}
+{"p": "deck_seal_bar|deck_collar_band|air_duct_band|hose_clip_boot", "in": "transition", "way": "stainless_small"}
+{"p": "manhole_dog|manhole_hinge", "in": "transition", "way": "stainless_small"}
+{"p": "deck2_plate", "in": "transition", "way": "tread_plate"}
+{"p": "inner_tube", "in": "transition", "way": "tube_bent", "does": "{what}.", "without": "The sea cable swings free in the pile with the tide until its cover is worn through; the turbine is then cut off from the grid.", "load": "by eye"}
+{"p": "inner_tube_flange|inner_tube_bell", "in": "transition", "way": "weldment"}
+{"p": "hangoff_body|hangoff_rib", "in": "transition", "way": "weldment", "does": "{what}.", "without": "The copper cores carry the weight of the sea cable and tear, and the power stays on the turbine."}
+{"p": "hangoff_resin", "in": "transition", "way": "epoxy_cast", "does": "{what}.", "without": "The steel wires slip out of their clamp; the sea cable hangs by its copper cores, and they tear."}
+{"p": "armour_wire", "in": "transition", "way": "wire_rope", "does": "{what}.", "without": "The copper cores carry the weight of the sea cable and tear, and the power stays on the turbine.", "made": "Steel rod drawn to wire, zinc coated, wound round the cable in the factory; here cut, fanned out by hand, clamped. A length is pulled until it breaks.", "size": "Assumed: number and diameter drawn in {file} after common sea cables."}
+{"p": "sea_cable|cable_inner_sheath|riser_cable_*", "in": "transition", "way": "cable_hv", "does": "{what}.", "without": "The power stays on the turbine, and it stands still."}
+{"p": "phase_core_*", "in": "transition", "way": "cable_hv"}
+{"p": "trefoil_boot", "in": "transition", "way": "rubber_moulded", "does": "{what}.", "without": "Water creeps down into the sea cable, until it shorts and the turbine is cut off.", "made": "Plastic tube with three fingers, stretched warm, coated with glue inside; slid on and heated until it shrinks. Looked over for a bead of glue at each edge."}
+{"p": "earth_braid", "in": "transition", "way": "copper_braid"}
+{"p": "joint_earth_lug", "in": "transition", "way": "copper_lug"}
+{"p": "joint_earth_boss", "in": "transition", "way": "stainless_small"}
+{"p": "hangoff_tag", "in": "transition", "way": "label"}
+{"p": "phase_mark_*", "in": "transition", "way": "plastic", "does": "{what}.", "without": "Two phases are swapped, and at the first switching a short circuit burns."}
+{"p": "core_clamp|riser_clamp", "in": "transition", "way": "plastic", "does": "{what}.", "without": "In a short circuit cables throw each other apart; a loose one breaks its neighbours."}
+{"p": "core_clamp_plate|riser_clamp_plate", "in": "transition", "way": "stainless_small"}
+{"p": "fibre_cable_*", "in": "transition", "way": "cable", "does": "{what}.", "without": "The shore does not hear from the machine and cannot steer it; it must stop.", "made": "Glass drawn to a thread, coated, laid in a tube with jelly; ends melted together under a lens and laid in a flat box. The light lost on the way is measured."}
+{"p": "splice_arm", "in": "transition", "way": "galv_small"}
+{"p": "earth_bar", "in": "transition", "way": "copper_bar"}
+{"p": "earth_bar_post", "in": "transition", "way": "weldment", "load": "none"}
+{"p": "earth_bar_insulator", "in": "transition", "way": "epoxy_cast", "load": "none"}
+{"p": "coupling_bay|coupling_panel", "in": "transition", "way": "sheet_cabinet", "does": "{what}.", "without": "The turbine cannot be cut off from the sea cable, and nobody can work safely behind it.", "made": "Bought in and finished: sealed steel vessel with the switch, filled with insulating gas, in a sheet steel case. The maker tries it with high voltage and for leaks; here the plugs are fitted and the lever is worked by hand."}
+{"p": "coupling_window", "in": "transition", "way": "glass"}
+{"p": "coupling_window_ring", "in": "transition", "way": "stainless_small"}
+{"p": "coupling_lever", "in": "transition", "way": "machined_plain", "does": "{what}.", "without": "When motor or supply has failed, nobody can switch the turbine off the sea cable."}
+{"p": "coupling_gauge", "in": "transition", "way": "bought", "does": "{what}.", "without": "Gas leaks away, and the switch opens without its strength."}
+{"p": "wall_cabinet_switch", "in": "transition", "way": "bought", "does": "{what}.", "without": "Nobody can cut the supply before opening the door, and people work on live parts."}
+{"p": "cable_plug", "in": "transition", "way": "rubber_moulded", "does": "{what}.", "without": "The cable ends in bare metal at 66,000 volts; it sparks to the nearest steel, and the turbine is cut off.", "made": "Bought in: silicone rubber shot into a mould with its conducting layers, baked. Each one is tried with high voltage while an instrument listens for tiny sparks."}
+{"p": "wall_cable_*|tray_cable_*", "in": "transition", "way": "cable", "does": "{what}.", "without": "What it feeds or listens to is dead: lamps, pumps or crane at the foot."}
+{"p": "wall_socket|wall_socket_cover", "in": "transition", "way": "bought", "does": "{what}.", "without": "Lamps and tools run on batteries only, and work stops when they are empty."}
+{"p": "dehumidifier", "in": "transition", "way": "bought_machine"}
+{"p": "dehumidifier_panel", "in": "transition", "way": "electronics"}
+{"p": "air_duct|air_duct_nozzle", "in": "transition", "way": "duct"}
+{"p": "tensioner", "in": "transition", "way": "bought_machine", "does": "{what}.", "without": "The studs that hold the tower cannot be pulled tight, and a slack one breaks.", "made": "Bought in: a short thick ring cylinder of hard steel with seals and a gauge. Its force is compared with a measured one, and the date stands on its tag.", "load": "by eye"}
+{"p": "tensioner_pump", "in": "transition", "way": "bought_machine"}
+{"p": "tensioner_hose_*", "in": "transition", "way": "hose", "does": "{what}.", "without": "The tool gets no oil pressure, and a slack stud cannot be pulled tight."}
+{"p": "hoist_beam", "in": "transition", "way": "yellow_plate", "does": "{what}.", "without": "The hoist has nothing to run on, and the heavy tool for the studs must be carried down by hand."}
+{"p": "hoist_trolley|hoist_body|hoist_end_cap", "in": "transition", "way": "bought_machine"}
+{"p": "hoist_wheel", "in": "transition", "way": "machined"}
+{"p": "hoist_chain", "in": "transition", "way": "chain", "does": "{what}.", "without": "The load falls, or cannot be lifted at all.", "load": "by eye"}
+{"p": "hoist_chain_bag", "in": "transition", "way": "webbing"}
+{"p": "hoist_bag_arm", "in": "transition", "way": "galv_small"}
+{"p": "first_aid_cross", "in": "transition", "way": "label"}
+{"p": "spare_stud", "in": "transition", "way": "bolt_hv", "does": "{what}.", "without": "A broken stud waits for the next boat, and its neighbours carry its share.", "load": "none"}
+{"p": "inner_anode", "in": "transition", "way": "anode", "does": "{what}. It is eaten so that the pile is not.", "without": "Bare steel in salt water is eaten instead, at the welds first."}
+{"p": "anode_bar", "in": "transition", "way": "anode", "does": "{what}. It is eaten so that the pile is not.", "without": "Wherever the paint is scratched or worn, salt water eats the steel instead, at the welds first.", "size": "Computed: 70 bars of about 100 kg feed a painted pile for 25 years; a bare pile would take 156. Big piles today are painted under water too, because that many bars weigh a lot and catch the waves.", "from": "computed", "src": "analysis/strength/outside_line.py", "load": "none"}
+{"p": "inner_anode_rope", "in": "transition", "way": "wire_rope", "does": "{what}.", "without": "The bars lie in the mud far from the wall, and the pile rusts."}
+{"p": "scour_stone_*", "in": "transition", "way": "stone", "does": "{what}.", "without": "The current digs a hole round the pile; such holes grow 0.8 to 2.5 pile widths deep, for ours 8 to 25 metres.", "size": "Stones 0.4 to 1.4 m long, 1050 t in all, out to r 20 m. Laid loose that is 0.56 m on average, one to three stones deep. Published for Horns Rev 1: about 1 m of armour, stones 0.55 m. Ours is therefore thinner than the model and would need roughly 800 t more in a real design; the current of this place is not known.", "from": "assumed"}
+{"p": "camera_post", "in": "transition", "way": "galv", "does": "{what}.", "without": "The camera sees only the platform, and nobody on shore sees who is on the ladder."}
+{"p": "camera_body", "in": "transition", "way": "bought", "does": "{what}.", "without": "Whoever steers from the shore does not see whether someone is on the ladder."}
+{"p": "under_lamp_bracket", "in": "transition", "way": "galv_small"}
+{"p": "mooring_bollard", "in": "transition", "way": "weldment", "does": "{what}.", "without": "A small boat has nothing to make fast to and drifts while people are at work."}
+{"p": "boat_hook", "in": "transition", "way": "tool", "does": "{what}.", "without": "A line or a thing in the water cannot be fetched without leaning out over the sea."}
+{"p": "rescue_box", "in": "transition", "way": "safety_gear"}
+{"p": "tp_nut_foot", "in": "transition", "way": "nut", "does": "{what}. It holds the stretch of the stud from below.", "without": "The stud pulls nothing together, and the joint between pile and tower opens at this place."}
+{"p": "cage_rivet", "in": "transition", "way": "bolt_ss", "does": "{what}.", "without": "The bars of the cage come loose one by one, and it no longer stops a falling climber.", "load": "none"}
+{"p": "inner_ladder_strut", "in": "transition", "way": "galv"}
+{"p": "coupling_plate|wall_cabinet_plate", "in": "transition", "way": "label", "does": "{what}.", "without": "The wrong spare is ordered, and the turbine stands longer."}
+{"p": "coupling_diagram", "in": "transition", "way": "label", "does": "{what}.", "without": "One must know by heart which lever belongs to which cable, and the wrong one kills."}
+{"p": "coupling_lamp|wall_cabinet_lamp", "in": "transition", "way": "lens", "does": "{what}.", "without": "Nobody sees whether the device is live, and somebody opens it."}
+{"p": "tensioner_nut", "in": "transition", "way": "machined", "does": "{what}. The tool screws it onto the free end of the stud and pulls there.", "without": "The tool has nothing to pull on, and a slack stud cannot be pulled tight.", "load": "by eye"}
+{"p": "vent_pipe_in|vent_pipe_out", "in": "transition", "way": "pipe_ss", "does": "{what}. Two pipes, so that air can come in by one and go out by the other; they use two of the four vents that were there, so the wall gets no new hole.", "without": "Hydrogen from the inner anodes gathers under the deck; four per cent of it in air burns at a spark.", "size": "114.3 x 3 mm. Worst case: all 1535 kg of the inner anodes turn to hydrogen in 25 years, 9.5 litres an hour. To stay at a quarter of the burning limit (1 per cent) 0.27 litres of air a second must pass. The lightness of that air alone, over 10.4 m of height, drives 3.7 litres a second through both pipes (loss factor 12): fourteen times enough, without wind and without a fan.", "from": "computed"}
+{"p": "vent_adapter|vent_deck_collar|vent_deck_collar_2", "in": "transition", "way": "machined_plain", "does": "{what}.", "without": "Gas from the pile leaks into the room where people work."}
+{"p": "vent_label|gas_sign", "in": "transition", "way": "label", "does": "{what}.", "without": "Someone welds or smokes beside the pipe, or opens the lid without a test."}
+{"p": "gas_sample_pipe|gas_detector_post", "in": "transition", "way": "tube_small", "does": "{what}.", "without": "The only way to know the air below is to open the lid and stand over it."}
+{"p": "gas_sample_valve|gas_sample_cap", "in": "transition", "way": "valve_body", "does": "{what}.", "without": "The sampling pipe stands open and lets dangerous gas into the room where people work."}
+{"p": "gas_detector_head|gas_detector_box", "in": "transition", "way": "bought_machine", "does": "{what}. It measures all the time and warns before anybody opens the lid.", "without": "Hydrogen sulphide numbs the nose before it kills; nobody smells the danger in time."}
+{"p": "gas_beacon|relay_lamp|remote_lamp", "in": "transition", "way": "lens", "does": "{what}.", "without": "Nobody sees whether there is gas or voltage, and people go in."}
+{"p": "gas_detector_gland|monitor_gland|monitor_gland_top|relay_gland_*|remote_gland", "in": "transition", "way": "plastic", "does": "{what}. It holds the cable and keeps damp out.", "without": "Damp creeps along the cable into the box, and the warnings fail."}
+{"p": "electrode_gland|electrode_gland_deck", "in": "transition", "way": "fitting_brass", "does": "{what}.", "without": "Gas from below comes up beside the cable into the room."}
+{"p": "electrode|electrode_inner", "in": "transition", "way": "bought", "does": "{what}.", "without": "Nobody knows whether the anodes still protect the pile; bare steel rusts unseen where fatigue is worst.", "size": "40 and 48 mm across, usual size of such electrodes; two outside at -28 m, the place farthest from the anodes, two inside at -2.5 and -11 m. Published practice was six at three heights; we have none outside near the surface, because its cable would need clamps in the waves.", "from": "assumed"}
+{"p": "electrode_holder|monitor_tie", "in": "transition", "way": "plastic", "does": "{what}.", "without": "The part swings in the current, its cable breaks, and nobody knows whether the pile rusts."}
+{"p": "electrode_sinker", "in": "transition", "way": "machined_plain", "does": "{what}.", "without": "The string of sensors drifts against the wall, and rust elsewhere in the pile is not noticed."}
+{"p": "electrode_cable_*|electrode_lead_*|gas_detector_lead|monitor_cable", "in": "transition", "way": "cable", "does": "{what}.", "without": "The measured value never arrives, and gas or rust in the pile is not noticed."}
+{"p": "monitor_box", "in": "transition", "way": "bought", "does": "{what}.", "without": "The sensors hang in the water and nobody can read them; rust in the pile is not noticed."}
+{"p": "coupling_drive", "in": "transition", "way": "bought_machine", "does": "{what}.", "without": "People must stand in front of 66 kV to switch, and nobody can switch from land."}
+{"p": "coupling_tank", "in": "transition", "way": "tank_sheet", "does": "{what}.", "without": "Bare parts at 66,000 volts stand open in the room, and coming near them kills."}
+{"p": "breaker_pole", "in": "transition", "way": "bought", "does": "{what}. The relay trips it on overcurrent, earth fault, low gas or by a stop from outside.", "without": "A fault in the riser cable is cleared only by the platform at sea, and the whole string goes dark."}
+{"p": "current_transformer", "in": "transition", "way": "epoxy_cast", "does": "{what}.", "without": "The breaker never opens by itself, and in a fault the cable burns."}
+{"p": "protection_relay", "in": "transition", "way": "electronics", "does": "{what}. It compares the three currents and opens the breaker within a few hundredths of a second.", "without": "The breaker opens only when a person tells it to; by then the cable burns."}
+{"p": "relay_battery", "in": "transition", "way": "bought", "does": "{what}.", "without": "In a short circuit the voltage is gone, and just then the trip coil needs power."}
+{"p": "relay_cabinet|relay_plinth|relay_door", "in": "transition", "way": "sheet_cabinet", "does": "{what}.", "without": "Relay, battery and controls lie open in salt air, and in a fault the breaker does not open."}
+{"p": "relay_hinge|relay_latch", "in": "transition", "way": "stainless_small", "does": "{what}.", "without": "The door of the cabinet stands open; salt air gets in, and the protection fails."}
+{"p": "relay_key|remote_key", "in": "transition", "way": "bought", "does": "{what}.", "without": "Someone far away closes a switch while hands are in the cabinet."}
+{"p": "drive_duct", "in": "transition", "way": "plastic", "does": "{what}.", "without": "The leads hang across windows and levers and are torn off, and the switch cannot be worked from afar."}
+{"p": "drive_lead|relay_lead|trip_lead|remote_cable", "in": "transition", "way": "cable", "does": "{what}.", "without": "The order to open does not reach the switch, and in a fault the cable burns."}
+{"p": "remote_box|remote_button", "in": "transition", "way": "bought", "does": "{what}.", "without": "Whoever switches stands where the gas of a failing switch comes out."}
+{"p": "scour_filter", "in": "transition", "way": "stone", "does": "{what}. It lies under the big stones, half a metre thick.", "without": "The current sucks the sand out between the big stones; they sink, and the pile loses its hold.", "size": "0.5 m thick to r 20 m, that is four pile diameters across. Published for Horns Rev 1: 0.5 m of filter under two layers of stone; the extent is given there between about 4 and 6 diameters, depending on the source. Read only as search extracts: thickness fairly sure, extent at the low end. The seabed current of this place is not known, so a real design needs its own test.", "from": "published", "src": "Horns Rev 1 scour protection, https://icce-ojs-tamu.tdl.org/icce/article/download/7700/pdf_865/31357 ; https://www.researchgate.net/publication/276303336 (search extracts)"}
+{"p": "sleeve_stop", "in": "transition", "does": "{what}.", "without": "The sleeve slides through the hole, and the cable rubs on bare steel.", "load": "by eye"}
+{"p": "vent_pipe_in_*", "in": "transition", "way": "pipe_ss", "does": "{what}.", "without": "No fresh air comes down into the pile; gas from the anodes and from rotting growth gathers there."}
+{"p": "vent_pipe_out_*", "in": "transition", "way": "pipe_ss", "does": "{what}.", "without": "Gas that is lighter than air stays under the deck, and one spark is enough."}
+{"p": "vent_pipe_sleeve", "in": "transition", "way": "rubber_moulded", "does": "{what}.", "without": "The two lengths of the pipe gape, and the gas from the pile comes out where people stand."}
+{"p": "slew_ball", "in": "transition", "way": "bearing_part", "does": "{what}.", "without": "The jib grinds steel on steel and cannot be turned by hand."}
+{"p": "slew_ring_turning", "in": "transition", "way": "bearing_part", "does": "{what}.", "without": "The jib has nothing to turn on, and tips off its post."}
+{"p": "boom_rest_plate|lantern_post_plate", "in": "transition", "way": "galv", "does": "{what}.", "without": "The bolts pull through the grating."}
+{"p": "name_board_ubolt", "in": "transition", "way": "bolt_ss", "does": "{what}.", "without": "The board turns round the post in the wind and falls into the sea."}
+{"p": "deck2_beam_heavy", "in": "transition", "does": "{what}.", "without": "The frame that pulls in the sea cables bends the floor, just when the winch pulls hardest."}
+{"p": "deck2_trimmer", "in": "transition", "does": "{what}.", "without": "The floor beside the hatch has a free edge and bends under a boot."}
+{"p": "deck2_hatch_lid", "in": "transition", "way": "tread_alu", "does": "{what}.", "without": "People step into the hole over the pile."}
+{"p": "deck2_hatch_lock", "in": "transition", "way": "stainless_small", "does": "{what}.", "without": "The lid lifts when somebody treads on its edge, and slides into the hole."}
+{"p": "deck2_hatch_socket", "in": "transition", "does": "{what}.", "without": "The guard rail has nowhere to stand while the hatch is open."}
+{"p": "deck2_hatch_guard", "in": "transition", "way": "yellow_tube", "does": "{what}.", "without": "Whoever works at the open hatch can step backwards into it."}
+{"p": "deck2_hatch_strap", "in": "transition", "way": "webbing", "does": "{what}.", "without": "The parked rail slides about on the floor and trips people."}
+{"p": "inner_tube_lower|inner_tube_joint", "in": "transition", "way": "pipe_steel", "does": "{what}.", "without": "The sea cable hangs free in the water of the pile, swings and rubs on the wall.", "load": "by eye"}
+{"p": "inner_tube_spacer|inner_tube_spacer_arm|inner_tube_spacer_cap", "in": "transition", "way": "weldment", "does": "{what}.", "without": "The long tubes swing in the pile and beat against its wall, or need a weld on a wall that has been hammered.", "load": "by eye", "note": "the push of the water inside the pile was not calculated"}
+{"p": "inner_tube_spacer_liner", "in": "transition", "way": "rubber_profile", "does": "{what}.", "without": "Steel rubs on the paint of the tube, and there it rusts."}
+{"p": "inner_tube_spacer_pin", "in": "transition", "way": "pin_ss", "does": "{what}.", "without": "The arm cannot fold, and the tubes do not pass the flange of the pile.", "load": "by eye"}
+{"p": "inner_tube_spacer_pad", "in": "transition", "way": "rubber_moulded", "does": "{what}.", "without": "The arm scrapes the wall of the pile at every wave."}
+{"p": "cable_sleeve", "in": "transition", "way": "plastic", "does": "{what}.", "without": "The sea cable bends sharply over the edge of the hole at each wave, until its wires break.", "load": "by eye"}
+{"p": "sleeve_latch", "in": "transition", "way": "stainless_small", "does": "{what}.", "without": "The sleeve slides back out into the sea, and the cable lies on the bare edge of the hole.", "load": "by eye"}
+{"p": "sea_cable_tail", "in": "transition", "way": "cable", "does": "{what}.", "without": "The power stays on the turbine: this is its only way to land.", "load": "computed", "calc": "analysis/strength/hand_sums.py", "note": "by hand: IT DOES NOT HOLD in a storm. The free length is bent to a radius of 0.2 to 1.9 m, where about 2.4 m is the least allowed, a rule from memory; its stiffness is assumed. A hose with a stiffener and rock over the cable are usual there and not designed here"}
+{"p": "remote_magnet", "in": "transition", "does": "{what}.", "without": "The box of the remote control hangs on its wire and beats against the wall.", "made": "Bought in: a disc of magnet in a steel cup, a stud pressed in, painted against rust. Its pull is tried on a painted plate.", "size": "Assumed: 40 mm across, a common size. Its pull of 510 N, and about 100 N sideways, are from a shop's listing, read only as a search extract; paint of 0.4 mm and the weights of the boxes are assumed.", "load": "computed", "calc": "analysis/strength/hand_sums.py", "note": "by hand, for boxes only: the heaviest, 5 kg, uses 0.39 of what two magnets hold and 0.77 of what one holds alone, the sway of the tower counted; no box over 6 kg"}
+{"p": "remote_wire", "in": "transition", "way": "wire_rope", "does": "{what}. It is the second hold of the box.", "without": "When a magnet lets go the box falls on whoever is below.", "load": "by eye"}
+{"p": "remote_anchor|remote_anchor_plate", "in": "transition", "way": "stainless_loaded", "does": "{what}. The wire of the box ends here.", "without": "The wire has nothing to hold on to, and the box hangs on its magnets alone.", "load": "by eye"}
+{"p": "slew_ring_plug", "in": "transition", "way": "bearing_part", "does": "{what}.", "without": "The balls roll out of the hole one after the other, and the jib drops from its post.", "load": "by eye"}
+{"p": "slew_ring_plug_pin", "in": "transition", "way": "pin", "does": "{what}.", "without": "The plug works loose and stands in the way of the balls; the jib jams or loses them.", "load": "by eye"}
+{"p": "stub_wall_half", "in": "transition", "without": "The boat landing has nothing on the wall to be bolted to."}
+{"p": "stub_fender_half", "in": "transition", "without": "The fender tube has nothing that reaches back to the wall."}
+{"p": "stub_sleeve", "in": "transition", "without": "The push of the boat goes into the thin fender tube at one place. Whether the tube would dent there was not calculated."}
+{"p": "stub_flange", "in": "transition", "without": "The landing is welded to the wall in one piece. A bent one has to be cut off at sea."}
+{"p": "stub_pad", "in": "transition", "without": "The push of the boat enters the wall over the narrow edge of the stub. What that does to the wall was not calculated."}
+{"p": "stub_rib", "in": "transition", "without": "The stub has to take the push of the boat without a stiffener. Whether it would hold was not calculated."}
+{"p": "fender_foot_cone", "in": "transition", "without": "The fender tube is open at its foot, and a mooring line can catch on the edge."}
+{"p": "landing_ladder_stile", "in": "transition", "without": "The rungs have nothing to sit in: there is no way up from the boat."}
+{"p": "ladder_bracket", "in": "transition", "without": "The landing ladder is not held to the wall."}
+{"p": "ladder_bracket_pad", "in": "transition", "without": "The bracket of the landing ladder is welded straight to the wall that carries the turbine. What that does to the wall was not calculated."}
+{"p": "upper_ladder_stile", "in": "transition", "without": "The rungs have nothing to sit in: the climb ends on the rest platform."}
+{"p": "upper_ladder_bracket", "in": "transition", "without": "The upper ladder is not held to the wall."}
+{"p": "cage_hoop", "in": "transition", "without": "The upright flats have nothing to hold them, and there is no cage behind the climber."}
+{"p": "cage_flat", "in": "transition", "without": "Between two hoops the back of the climber finds nothing."}
+{"p": "rest_frame", "in": "transition", "without": "The grating of the rest platform has no edge to lie on."}
+{"p": "rest_brace", "in": "transition", "without": "The rest platform sticks out from the wall with nothing under it. Whether it would hold like that was not calculated."}
+{"p": "rest_gate", "in": "transition", "without": "The rail of the rest platform stays open just where the ladder comes up."}
+{"p": "rest_rail_post", "in": "transition", "without": "The rails of the rest platform have nothing to stand on."}
+{"p": "rest_rail_top", "in": "transition", "without": "There is nothing to hold on to at the edge of the rest platform."}
+{"p": "rest_rail_mid", "in": "transition", "without": "Under the top rail of the rest platform there is a gap a person can slide through."}
+{"p": "rest_baluster", "in": "transition", "without": "Between the rails of the rest platform there are gaps a foot or a bag can slip through."}
+{"p": "rest_pad", "in": "transition", "without": "The knee brace of the rest platform is welded straight to the wall that carries the turbine. What that does to the wall was not calculated."}
+{"p": "rest_beam_pad", "in": "transition", "without": "The beam of the rest platform is welded straight to the wall that carries the turbine. What that does to the wall was not calculated."}
+{"p": "srl_arm", "in": "transition", "without": "The fall-arrest block has no place above the climber's head."}
+{"p": "srl_line", "in": "transition", "without": "A person on deck cannot reach the hook of the fall-arrest block and has to climb to it without one."}
+{"p": "srl_snap_hook", "in": "transition", "without": "The line of the fall-arrest block cannot be joined to a harness."}
+{"p": "fall_wire_guide", "in": "transition", "without": "The fall-arrest wire hangs free, beats on the rungs and wears there."}
+{"p": "hatch_frame", "in": "transition", "without": "The hatch in the platform has no raised edge, and its lid has nothing to be hinged to."}
+{"p": "hatch_lid", "in": "transition", "without": "The opening over the ladder cannot be shut, and there is a hole in the platform where people walk."}
+{"p": "rail_post", "in": "transition", "without": "The rails round the platform have nothing to stand on."}
+{"p": "rail_foot", "in": "transition", "without": "The post of the railing has nothing to be bolted down with."}
+{"p": "rail_post_gusset", "in": "transition", "without": "A push on the railing bends the post right at its foot plate. Whether it would hold was not calculated."}
+{"p": "rail_top", "in": "transition", "without": "There is nothing at the height of the hands at the edge of the platform."}
+{"p": "rail_mid", "in": "transition", "without": "Under the top rail there is a gap a person can slide through."}
+{"p": "rail_sleeve", "in": "transition", "without": "Two lengths of the top rail end beside each other with nothing between them."}
+{"p": "rail_end_ball", "in": "transition", "without": "The tube of the rail is open and sharp at the gate, just where hands go, and rain runs in."}
+{"p": "load_gate", "in": "transition", "without": "The railing stays open where the davit sets down its loads."}
+{"p": "well_post", "in": "transition", "without": "The rail round the goods opening has nothing to stand on."}
+{"p": "well_rail", "in": "transition", "without": "The goods opening in the floor has an open edge."}
+{"p": "platform_rim", "in": "transition", "without": "The outer ends of the platform beams are not tied, and grating and railing have no edge to be fixed to."}
+{"p": "rim_splice", "in": "transition", "without": "Two lengths of the rim end beside each other with nothing between them."}
+{"p": "beam_end_plate", "in": "transition", "without": "The radial beam has nothing at its end to be bolted to the wall with."}
+{"p": "beam_wall_pad", "in": "transition", "without": "The radial beam has nothing on the wall to be bolted to."}
+{"p": "beam_stiffener", "in": "transition", "without": "The web of the radial beam takes the push of the brace alone. Whether it would hold was not calculated."}
+{"p": "brace_gusset_beam", "in": "transition", "without": "The brace has nothing to be joined to under the beam."}
+{"p": "brace_gusset_wall", "in": "transition", "without": "The brace has nothing to stand on at the wall."}
+{"p": "brace_pad", "in": "transition", "without": "The brace of the platform is welded straight to the wall that carries the turbine. What that does to the wall was not calculated."}
+{"p": "chord_cleat", "in": "transition", "without": "The cross beams have nothing to be bolted to between two radial beams."}
+{"p": "davit_bracket_web", "in": "transition", "without": "The crane has nothing that reaches out from the wall to carry its column."}
+{"p": "davit_bracket_flange", "in": "transition", "without": "The bracket of the crane is only two upright plates, which are not tied at top and bottom."}
+{"p": "davit_bracket_pad", "in": "transition", "without": "The bracket of the crane is welded straight to the wall that carries the turbine. What that does to the wall was not calculated."}
+{"p": "davit_column_flange", "in": "transition", "without": "The crane has nothing to be bolted down on."}
+{"p": "davit_column_foot", "in": "transition", "without": "The column of the crane is open at its foot, and spray rusts it from inside."}
+{"p": "davit_column_ring", "in": "transition", "without": "The pull of the crane enters its column at one height without a stiffener. Whether it would hold was not calculated."}
+{"p": "davit_flange_rib", "in": "transition", "without": "The bolting flange of the crane bends without a rib under it. Whether it would hold was not calculated."}
+{"p": "davit_kick_ring", "in": "transition", "without": "A tool can roll through the gap between grating and column and fall on the boat."}
+{"p": "davit_turntable", "in": "transition", "without": "The crane stands on its column and cannot turn from the boat to the platform."}
+{"p": "davit_cheek", "in": "transition", "without": "The post of the crane has no sides: boom and cylinder have nothing to be pinned to."}
+{"p": "davit_post_web", "in": "transition", "without": "The two side plates of the crane's post are not tied to each other."}
+{"p": "davit_boom_boss", "in": "transition", "without": "The pivot pin of the boom sits in thin plate only and wears its hole."}
+{"p": "davit_boom_head", "in": "transition", "without": "The sheave at the end of the boom has nothing to sit in."}
+{"p": "davit_boom_pin", "in": "transition", "without": "The boom is not joined to the post of the crane."}
+{"p": "davit_ram_pin", "in": "transition", "without": "The cylinder that lifts the boom has no foot to push from."}
+{"p": "davit_rod_pin", "in": "transition", "without": "The cylinder is not joined to the boom, and the boom comes down."}
+{"p": "davit_rod_eye", "in": "transition", "without": "The cylinder has nothing to push on under the boom."}
+{"p": "davit_piston_rod", "in": "transition", "without": "The cylinder cannot push the boom up."}
+{"p": "davit_sheave", "in": "transition", "without": "The rope runs over an edge at the end of the boom and is cut there."}
+{"p": "davit_sheave_pin", "in": "transition", "without": "The sheave drops out of the head of the boom, and the rope with it."}
+{"p": "davit_rope", "in": "transition", "without": "The winch turns, and nothing goes up the boom."}
+{"p": "davit_rope_fall", "in": "transition", "without": "The hook does not hang on the crane."}
+{"p": "davit_rope_turn", "in": "transition", "without": "The rope has no turns round the drum that hold it by friction, and all of the load hangs on its end clamp."}
+{"p": "davit_rope_roller", "in": "transition", "without": "The rope leaves its line on the way along the boom and rubs on the steel."}
+{"p": "davit_hook_ball", "in": "transition", "without": "The empty hook is too light to pull its rope off the drum, and slack turns lie over each other."}
+{"p": "davit_winch_drum", "in": "transition", "without": "The rope has nothing to wind on."}
+{"p": "davit_winch_frame", "in": "transition", "without": "Drum and motor have nothing to sit on."}
+{"p": "davit_winch_shaft", "in": "transition", "without": "The drum has nothing to turn on."}
+{"p": "davit_winch_motor", "in": "transition", "without": "The hook does not move, and with the motor the brake is missing that holds a hanging load."}
+{"p": "davit_slew_bracket", "in": "transition", "without": "The motor that turns the crane has no hold and turns itself in place of the crane."}
+{"p": "boom_rest_post", "in": "transition", "without": "The parked boom hangs on its cylinder alone and swings in the wind."}
+{"p": "boom_rest_cradle", "in": "transition", "without": "The parked boom lies on the bare top of its post and can slide off."}
+{"p": "boom_rest_pin", "in": "transition", "without": "Nothing locks the parked boom, and wind can lift it from its rest or turn it."}
+{"p": "deck[0-9]_beam", "in": "transition", "without": "The floor of the working deck has nothing to lie on."}
+{"p": "deck[0-9]_plate", "in": "transition", "without": "Between the beams the working deck is open down into the foundation."}
+{"p": "deck[0-9]_cross", "in": "transition", "without": "The beams of the working deck are not tied to each other, and the floor plates are not carried between them."}
+{"p": "deck[0-9]_cross_outer", "in": "transition", "without": "The outermost beams of the working deck are not tied to the next ones."}
+{"p": "deck[0-9]_edge", "in": "transition", "without": "The rim of the floor plates hangs free along the wall and bends under a foot."}
+{"p": "deck[0-9]_seat", "in": "transition", "without": "The beams of the working deck have nothing to lie on at the wall."}
+{"p": "deck[0-9]_seat_wide", "in": "transition", "without": "Two beams side by side have no common seat at the wall."}
+{"p": "deck[0-9]_bracket", "in": "transition", "without": "The ring platform under the tower flange has nothing to lie on, and nobody can stand at the studs."}
+{"p": "deck_beam", "in": "transition", "without": "The air-tight deck has nothing under its plates between its edges."}
+{"p": "deck_ring", "in": "transition", "without": "The air-tight deck has no edge to be hung from and sealed at."}
+{"p": "deck_hanger", "in": "transition", "without": "The air-tight deck has nothing to hang on: it would have to be welded to the driven pile."}
+{"p": "hanger_pad", "in": "transition", "without": "The hanger of the air-tight deck lies steel on steel on the flange, and the paint there is rubbed off."}
+{"p": "deck_collar", "in": "transition", "without": "There is a gap between deck and cable tube, and the air above the deck is no longer kept apart from the pile below."}
+{"p": "deck_seal_bolt", "in": "transition", "without": "Nothing presses the clamp bar on the seal, and air passes at the edge of the deck."}
+{"p": "inner_tube_flange", "in": "transition", "without": "The sea cable has no place to hang from."}
+{"p": "inner_tube_bell", "in": "transition", "without": "The sea cable bends over the bare edge of its tube, where it leaves it."}
+{"p": "hangoff_base", "in": "transition", "without": "The clamp of the armour wires has nothing to stand on, and the sea cable is not held."}
+{"p": "armour_ring_lower", "in": "transition", "without": "The armour wires of the sea cable have nothing to lie on in the clamp, and the clamp cannot hold them."}
+{"p": "armour_ring_upper", "in": "transition", "without": "Nothing presses the armour wires down in the clamp, and the cable slides out of it by its own weight."}
+{"p": "anode_ring_upper", "in": "transition", "without": "The upper ends of the anodes have nothing to be welded to."}
+{"p": "anode_ring_lower", "in": "transition", "without": "The lower ends of the anodes have nothing to be welded to."}
+{"p": "anode_core", "in": "transition", "without": "The anode has no steel in it to hold it and to lead its current: when it is eaten, it drops off its ring."}
+{"p": "anode_standoff", "in": "transition", "without": "The cage of the anodes is not held off the pile, and has no steel way to it for the current."}
+{"p": "earth_bar_bolt", "in": "transition", "without": "A cable lies loose at the earth bar, and what it should earth is not earthed."}
+{"p": "earth_bar_nut", "in": "transition", "without": "The bolt at the earth bar pulls nothing together, and the cable on it works loose."}
+{"p": "bonding_bolt", "in": "transition", "without": "The strap over the joint has no firm contact, and lightning looks for another way through the joint."}
+{"p": "inner_ladder_rail", "in": "transition", "without": "The rungs of the ladder inside have nothing to sit in."}
+{"p": "inner_ladder_rung", "in": "transition", "without": "There is nothing to step on between the side rails of the ladder inside."}
+{"p": "inner_ladder_splice", "in": "transition", "without": "Two lengths of the ladder inside only stand on each other, and nothing keeps their side rails in line."}
+{"p": "inner_ladder_strut", "in": "transition", "without": "The ladder inside is not held to the wall and bends under a climber."}
+{"p": "hoist_hanger", "in": "transition", "without": "The beam of the chain hoist has nothing to hang on."}
+{"p": "hoist_wheel", "in": "transition", "without": "The chain hoist cannot run along its beam, and a load can be lifted at one place only."}
+{"p": "hoist_bag_arm", "in": "transition", "without": "The bag for the slack chain has no hold, and the slack chain hangs down on the people below."}
+{"p": "cable_rack_post", "in": "transition", "without": "The cross bars of the cable rack have nothing to sit on."}
+{"p": "cable_rack_bar", "in": "transition", "without": "The cables have nothing to be clamped to between the posts of the rack."}
+{"p": "cable_rack_foot", "in": "transition", "without": "The posts of the cable rack stand on the floor without a hold."}
+{"p": "riser_post", "in": "transition", "without": "The cross bars of the riser have nothing to sit on between deck and flange."}
+{"p": "riser_bar", "in": "transition", "without": "The cables have nothing to be clamped to on their way from the deck to the flange."}
+{"p": "riser_foot", "in": "transition", "without": "The posts of the riser stand on the deck without a hold."}
+{"p": "riser_strut", "in": "transition", "without": "The riser is held at its ends only and can sway with its cables."}
+{"p": "ring_tray", "in": "transition", "without": "The cables round the wall have nothing to lie in."}
+{"p": "ring_tray_arm", "in": "transition", "without": "The cable tray round the wall has nothing to lie on."}
+{"p": "splice_arm", "in": "transition", "without": "The box with the joints of the cables hangs on its cables."}
+{"p": "air_duct_arm", "in": "transition", "without": "The duct for dry air is not held to the wall and hangs on its joints."}
+{"p": "coupling_tank_bolt", "in": "transition", "without": "The front cover does not press on its seal, and the dry air leaves the tank of the switch."}
+{"p": "conduit_rail", "in": "transition", "without": "The pipes for the cables have nothing to be clamped to."}
+{"p": "cable_loop", "in": "transition", "without": "The lamps and signals on the platform get no current from below the grating."}
+{"p": "lantern_post", "in": "transition", "without": "The navigation light has no height and is hidden behind the railing."}
+{"p": "lantern_table", "in": "transition", "without": "The navigation light has no level seat on its post."}
+{"p": "lantern_cage", "in": "transition", "without": "A swinging load or a rope can hit the glass of the navigation light."}
+{"p": "fog_post", "in": "transition", "without": "The horns of the fog signal have nothing to sit on above the railing."}
+{"p": "flood_post", "in": "transition", "without": "The lamps that light ladder and platform have nothing to sit on."}
+{"p": "flood_foot", "in": "transition", "without": "The lamp post has nothing to be bolted down with."}
+{"p": "name_board", "in": "transition", "without": "The name of the turbine has nothing to stand on at the rail."}
+{"p": "name_board_rib", "in": "transition", "without": "The thin board bends in the wind between its edges."}
+{"p": "first_aid", "in": "transition", "without": "A cut or a burn on the platform cannot be dressed until somebody has fetched the box from elsewhere."}
+{"p": "first_aid_cross", "in": "transition", "without": "The box looks like any other, and somebody in a hurry passes it."}
+{"p": "tide_bar_landing", "in": "transition", "without": "The scale beside the ladder has no lines at the whole metres to read the water by."}
+{"p": "tide_digit_landing", "in": "transition", "without": "The scale beside the ladder has lines, but nobody can tell which metre they mean."}
+{"p": "tide_tick_landing", "in": "transition", "without": "The scale beside the ladder can be read to whole metres only."}
+{"p": "joint_earth_lead", "in": "transition", "does": "Earth lead over the flange joint."}

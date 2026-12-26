@@ -1,0 +1,8 @@
+-a generator 720 480 64 without=('cover','cooling','deck','electrical') cam=on_shaft(7.4,6.5,62) look=on_shaft(5.9,4.75,80) focus=on_shaft(6.2,4.9,80) lens=38.
+-b generator 720 480 64 without=('cover','cooling','deck','electrical') cam=on_shaft(4.0,6.6,62) look=on_shaft(5.6,4.75,82) focus=on_shaft(5.3,4.9,82) lens=38.
+-c generator 720 480 64 without=('cover','cooling','deck','electrical') cam=on_shaft(11.0,8.0,50) look=on_shaft(5.8,2.4,85) focus=on_shaft(6.2,4.9,85) lens=30.
+-d generator 720 480 64 without=('cover','cooling','deck','electrical') cam=(-6.1,2.6,154.3) look=(-6.1,-.1,154.35) focus=(-6.1,-.1,154.3) lens=50.
+-a flange 720 480 64 cam=(-1.5,-3.3,6.0) look=(-.3,-4.85,5.3) focus=(-.4,-4.8,5.3) lens=35. flash=60.
+-a yaw 720 480 64 flash=120. ev=1.
+-b yaw 720 480 64 open='all' cam=(3.6,3.2,147.0) look=(1.8,1.0,145.2) focus=(2.2,1.6,145) lens=26. flash=160.
+- heli 960 640 96

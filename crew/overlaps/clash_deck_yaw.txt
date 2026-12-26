@@ -1,0 +1,55 @@
+clash.py 08:00 UTC. 19459 pieces tested, 58786 pairs. Overlaps deeper than 5 mm, floating pieces, open solids. Frame nacelle (tower, transition: world), mm. Time was up: 19557 pairs and 9443 loose pieces are left for the next run.
+
+yaw: 11932 pieces, 488 kinds (its own file); 93 overlaps by kind, 785 pieces floating
+    190 mm   bedplate in foot_gusset, 16 places of 16 tried (38 such pairs), deepest at (1615, 2663, 520)
+  floating   288 x caliper_piston_cover at (2011, -1564, -134); nearest is yaw.caliper_lower, 9 mm away
+     64 mm   foot_gusset in lifting_trunnion, 2 places, deepest at (-117, 3107, 836)
+  floating   39 x hpu_gauge at (-3500, 3169, 2104); nearest is yaw.hpu_gauge_rail, 31 mm away
+     59 mm   bedplate in nose_flange_gusset, 16 places of 16 tried (28 such pairs), deepest at (-4943, -137, 6190)
+  floating   36 x caliper_piston_cover_lifted at (2424, -782, -134); nearest is yaw.caliper_lower_lifted, 9 mm away
+     48 mm   hpu_accumulator in deck.portal_post, 1 place, deepest at (-3000, 3670, 2204)
+  floating   27 x motor_terminal_box at (3076, -2156, 1512); nearest is yaw.motor_frame, 28 mm away
+     36 mm   belly_rib in flank_rib, 3 places, deepest at (-4158, 0, 3171)
+  floating   25 x ylube_pump_motor at (-3640, -3287, 1728); nothing within 60 mm
+     34 mm   flank_rib in nose_flange_gusset, 2 places, deepest at (-4935, -1271, 4429)
+  floating   23 x hpu_motor at (-4032, 3450, 2298); nothing within 60 mm
+     34 mm   lifting_trunnion in parting_line, 4 places, deepest at (-311, 3078, 762)
+  floating   18 x pad_bracket at (-3963, 1481, 5324); nearest is yaw.cast_pad, 12 mm away
+     32 mm   belly_rib in nose_ladder_bracket, 2 places, deepest at (-2785, -236, 1420)
+  floating   16 x nose_nut_cap at (-5154, 0, 3454); nearest is yaw.bedplate, 39 mm away
+     32 mm   flank_end_box_6 in flank_rib, 1 place, deepest at (-2000, 2033, 3038)
+  floating   16 x caliper_dust_brush at (2252, -1299, 82); nearest is yaw.yaw_brake_disc, 14 mm away
+     32 mm   flank_end_box_7 in flank_rib, 1 place, deepest at (-2031, -2020, 3069)
+  floating   14 x ylube_pump_gauge at (-3350, -3101, 2554); nothing within 60 mm
+     31 mm   bedplate in lifting_trunnion, 4 places, deepest at (-3941, -1509, 4448)
+  floating   13 x flank_end_box_9 at (-114, 1938, 3980); nearest is yaw.window_edge_rubber, 29 mm away
+     31 mm   bedplate in nose_walkway_post, 4 places, deepest at (-4479, -336, 3428)
+  floating   6 x socket_lid with 1 pieces that hold to it at (905, 3061, 921); nearest is yaw.socket_box, 22 mm away
+     30 mm   bedplate in top_platform_leg, 6 places, deepest at (-2525, 1010, 5731)
+
+deck: 8076 pieces, 492 kinds (its own file); 157 overlaps by kind, 1333 pieces floating
+     82 mm   winch_gearbox in winch_motor, 1 place, deepest at (-2878, -1038, 8690)
+  floating   150 x lamp at (-3110, 4499, 5154); nearest is deck.lamp_guard, 8 mm away
+     76 mm   winch_cable in winch_control, 1 place, deepest at (-2872, -2526, 9010)
+  floating   106 x lamp_guard at (-2750, -4580, 5092); nearest is deck.lamp_lens, 14 mm away
+     65 mm   tensioner_hose in tensioner_tank, 2 places, deepest at (5803, -2989, 1524)
+  floating   2 x light_cable_b with 42 pieces that hold to it at (545, 4741, 5152); nearest is deck.tray_hanger, 5 mm away
+     64 mm   chain_hoist_body in chain_hoist_motor, 1 place, deepest at (3307, -2024, 8838)
+  floating   2 x hatch_leaf with 33 pieces that hold to it at (4900, 979, 1805); nearest is deck.hatch_bolt_, 6 mm away
+     58 mm   descent_rope in evacuation_bag, 1 place, deepest at (4892, 3813, 1445)
+  floating   58 x winch_gearbox at (-3038, -922, 8680); nearest is deck.winch_side, 18 mm away
+     52 mm   travel_gearbox in travel_motor, 1 place, deepest at (2528, 263, 8564)
+  floating   58 x hoist_gearbox at (3021, -152, 8120); nearest is deck.hoist_end_plate, 20 mm away
+     50 mm   exit_case in first_aid_box, 1 place, deepest at (3200, 3910, 2910)
+  floating   57 x travel_gearbox at (2461, 179, 8570); nearest is deck.trolley_plate, 23 mm away
+     48 mm   portal_post in yaw.hpu_accumulator, 1 place, deepest at (-3000, 3670, 2204)
+  floating   54 x lamp_box at (-3228, 4629, 5147); nearest is deck.lamp_guard, 4 mm away
+     45 mm   winch_drum in winch_tie, 2 places, deepest at (-2790, -764, 8554)
+  floating   8 x stop_box with 5 pieces that hold to it at (-2745, -3750, 2600); nearest is deck.stop_box, 18 mm away
+     44 mm   hoist_drum in hoist_sheave_strap, 2 places, deepest at (2814, -1, 8010)
+  floating   48 x tie_box at (-1400, 3864, 9330); nearest is deck.tie_lead, 13 mm away
+     39 mm   camera in portal_brace, 1 place, deepest at (-2589, -3717, 8739)
+  floating   36 x socket_box at (-1251, 3843, 2401); nothing within 60 mm
+     32 mm   phone_case in stop_conduit, 1 place, deepest at (3300, -3618, 3143)
+  floating   32 x air_filter at (-1001, 3895, 2550); nearest is deck.deck_column, 46 mm away
+     28 mm   grease_gun_b in grease_gun_lever, 1 place, deepest at (5103, 4599, 2242)

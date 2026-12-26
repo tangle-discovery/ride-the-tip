@@ -1,0 +1,15 @@
+{"p": "*", "in": "cover", "does": "{what}."}
+{"p": "panel_*|joint_*", "in": "cover", "way": "laminate_small", "does": "{what}. Part of the cover, the shell that keeps the sea out of the machine.", "without": "Rain and salt reach bearings, cabinets and people.", "load": "by eye"}
+{"p": "rear_*", "in": "cover", "way": "weldment", "does": "{what}. Part of the rear wall of the nacelle.", "without": "The nacelle is open at the back."}
+{"p": "hoist_*|deck_hatch*|trunk_*|grating_clip|stowage_*", "in": "cover", "way": "galv", "does": "{what}. Part of the deck on which a helicopter sets people and loads down. Our own design, not in the load calculation.", "without": "In weather that keeps ships in harbour, nobody gets here and nobody gets away."}
+{"p": "mast_*", "in": "cover", "way": "galv", "does": "{what}. Part of the masts that hold wind sensors above the coolers.", "without": "The wind sensors have no mast. The turbine does not know whether to start or where to turn, and stands still."}
+{"p": "service_door*", "in": "cover", "way": "stainless_small", "does": "{what}. Part of the door in the rear wall.", "without": "Rain blows in at the door, and big parts and people on a rope have no good way out."}
+{"p": "belly_*", "in": "cover", "way": "stainless_small", "does": "{what}. Part of the hatch under the crane.", "without": "The opening in the belly has no firm edge: its lid does not shut, and rain and salt come in."}
+{"p": "front_*", "in": "cover", "does": "{what}. Part of the edge where the still cover meets the turning generator.", "without": "Spray blows into the slit."}
+{"p": "tower_*", "in": "cover", "does": "{what}. Part of the edge where the turning cover meets the still tower.", "without": "Spray and birds come in round the tower, and the yaw gear below rusts."}
+{"p": "mount_*", "in": "cover", "way": "galv", "does": "{what}. Part of the soft mounts between cover and frame.", "without": "The hum of the generator goes into the big shell, and it sounds like a drum."}
+{"p": "intake_*|exhaust_*|salt_filter_*|roof_vent*", "in": "cover", "way": "alu_sheet", "does": "{what}. Part of the openings for air.", "without": "The heat stays in and the machine must run slower, or rain and salt come in with the air."}
+{"p": "lifting_*", "in": "cover", "does": "{what}. Part of the lifting points of the cover.", "without": "The lug tears out when the crane lifts the half shell, and the shell falls."}
+{"p": "roof_*|walkway_*|anchor_*|rope_point_*", "in": "cover", "does": "{what}. Part of what makes the roof a place where one can work.", "without": "Rain runs in round the hatch onto the machines below."}
+{"p": "radome*", "in": "cover", "does": "{what}. Part of the radio link by satellite.", "without": "The satellite dish has nothing to stand on; when the cable to the shore fails, nobody can reach the turbine."}
+{"p": "oil_tray*|drain_*", "in": "cover", "does": "{what}. Part of what catches oil and lets water go.", "without": "Oil that leaks above drips into the sea."}

@@ -1,0 +1,98 @@
+{
+ "what": "regular waves, no wind, no air, rotor parked with blades at 90 degrees. amplitude = half the swing at the wave period",
+ "code": "OpenFAST 4.2.1, ElastoDyn, SubDyn, HydroDyn, SeaState",
+ "wave_theory": "first-order (Airy) wave, WaveMod 1, no stretching above still water, no second-order kinematics; 30 m of water, 1025 kg/m3",
+ "coefficients": "strip theory (Morison) on one 10 m cylinder: SimplCd 1.0, SimplCa 1.0 (so inertia 2.0), drag and added mass at the ends of the cylinder 0; MacCamy-Fuchs diffraction off (MCFD 0); pile clamped at the sea bed; damping of the pile none",
+ "window": "free to move: last 96 of 160 s, harmonics 1 to 3 of the wave and the free ringing of the tower fitted together; held still: last 24 of 60 s",
+ "hand": "inertia force only, for the held case",
+ "rows": [
+  {
+   "height_m": 2.0,
+   "period_s": 8.0,
+   "hand": {
+    "wave_number": 0.0654130642720328,
+    "force_MN": 1.5183049608952213,
+    "moment_about_sea_bed_MNm": 28.057703262515084
+   },
+   "held still": {
+    "wave_force_MN": {
+     "amplitude": 1.5182000457601308,
+     "second_harmonic": 4.081579843510303e-16,
+     "left_over_sd": 0.0005429549383984538,
+     "ahead_of_crest_deg": 89.07042376165924
+    },
+    "sea_bed_MNm": {
+     "amplitude": 28.05295632409008,
+     "second_harmonic": 5.4930801582266845e-15,
+     "left_over_sd": 0.011725156954920045,
+     "ahead_of_crest_deg": 88.9123102200515
+    }
+   },
+   "crest_m": 0.9999823668872426,
+   "free to move": {
+    "sea_bed_MNm": {
+     "amplitude": 32.50149550294863,
+     "second_harmonic": 0.05576369046700307,
+     "left_over_sd": 3.1594010511006,
+     "ring_amplitude": 139.79805202578228,
+     "ring_Hz": 0.1732767503503597,
+     "ring_damping": 0.0012812661930043927,
+     "ahead_of_crest_deg": 88.95632102422991
+    },
+    "tower_base_MNm": {
+     "amplitude": 3.1842630016107587,
+     "second_harmonic": 0.023425906903334785,
+     "left_over_sd": 1.2431503993460267,
+     "ring_amplitude": 102.81994516308909,
+     "ring_Hz": 0.1732776233205795,
+     "ring_damping": 0.0012890840980668713,
+     "ahead_of_crest_deg": 89.02849014221738
+    }
+   }
+  },
+  {
+   "height_m": 6.0,
+   "period_s": 12.0,
+   "hand": {
+    "wave_number": 0.03548977881662992,
+    "force_MN": 3.731289526288324,
+    "moment_about_sea_bed_MNm": 60.71878360640153
+   },
+   "held still": {
+    "wave_force_MN": {
+     "amplitude": 3.742375870827971,
+     "second_harmonic": 9.31019617146206e-07,
+     "left_over_sd": 0.006284669293877853,
+     "ahead_of_crest_deg": 85.54577259350378
+    },
+    "sea_bed_MNm": {
+     "amplitude": 60.92600239667717,
+     "second_harmonic": 2.7606066315567322e-05,
+     "left_over_sd": 0.11047201050735896,
+     "ahead_of_crest_deg": 85.18986283548679
+    }
+   },
+   "crest_m": 2.999992263000144,
+   "free to move": {
+    "sea_bed_MNm": {
+     "amplitude": 63.807281444604214,
+     "second_harmonic": 0.23114711303014385,
+     "left_over_sd": 3.1783763327819328,
+     "ring_amplitude": 138.75765598588336,
+     "ring_Hz": 0.17328093742693562,
+     "ring_damping": 0.0012561163346847745,
+     "ahead_of_crest_deg": 85.14785072144741
+    },
+    "tower_base_MNm": {
+     "amplitude": 2.0159008009902744,
+     "second_harmonic": 0.09103358296484769,
+     "left_over_sd": 1.2505854960138807,
+     "ring_amplitude": 102.17283993658316,
+     "ring_Hz": 0.1732798649557327,
+     "ring_damping": 0.001282725324213417,
+     "ahead_of_crest_deg": 84.6342398013258
+    }
+   }
+  }
+ ]
+}

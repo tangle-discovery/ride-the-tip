@@ -1,0 +1,74 @@
+{
+ "claims": [
+  {
+   "id": "analysis.generator.winding_T",
+   "label": "Hottest winding point with 50 W/m2K of air cooling, 40 C air",
+   "value": 188.688,
+   "unit": "C",
+   "kind": "computed",
+   "source": "analysis/generator/thermal.py",
+   "note": "hand 183; 254 at 30 and 131 at 120 W/m2K; finer mesh 188.7. Class F insulation allows 155 C. The cooling is not in the reference: film coefficient assumed"
+  },
+  {
+   "id": "analysis.generator.film_needed",
+   "label": "Air-side film coefficient that keeps the winding at 130 C",
+   "value": 125.325,
+   "unit": "W/m2K",
+   "kind": "computed",
+   "source": "analysis/generator/thermal.py",
+   "note": "still air gives about 5 to 10, so fans or ducts are not optional"
+  },
+  {
+   "id": "analysis.generator.winding_T_small",
+   "label": "The same winding if the slot held only the copper of the published optimiser",
+   "value": 506.603,
+   "unit": "C",
+   "kind": "computed",
+   "source": "analysis/generator/thermal.py",
+   "note": "1.19 MW of copper loss at 6 A/mm2, spread over the same slot; so more copper in the slot means less heat. It does not show that this machine stays cool: crowding of the current in the slot and the coolers as drawn are not in this sum, and with them the machine as drawn overheats (crew/checks/heat_road.py, slot_eddy.py)"
+  }
+ ],
+ "data": {
+  "out": {
+   "30": {
+    "hot": 254.408,
+    "mean": 240.017,
+    "hand": 246.107,
+    "small_copper": 686.546
+   },
+   "50": {
+    "hot": 188.688,
+    "mean": 174.285,
+    "hand": 182.589,
+    "small_copper": 506.603
+   },
+   "80": {
+    "hot": 151.68,
+    "mean": 137.256,
+    "hand": 146.861,
+    "small_copper": 405.131
+   },
+   "120": {
+    "hot": 131.098,
+    "mean": 116.646,
+    "hand": 127.012,
+    "small_copper": 348.59
+   },
+   "200": {
+    "hot": 114.598,
+    "mean": 100.118,
+    "hand": 111.132,
+    "small_copper": 303.228
+   }
+  },
+  "mesh": [
+   335,
+   3220
+  ],
+  "q": [
+   13198.1,
+   22443.1,
+   6315.89
+  ]
+ }
+}

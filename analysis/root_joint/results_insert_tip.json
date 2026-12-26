@@ -1,0 +1,82 @@
+{
+ "claims": [
+  {
+   "id": "analysis.root_joint.glue_tip_old",
+   "label": "Shear in the glue at the deep tip of our first root insert, design load",
+   "value": 60153900.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/root_joint/insert_tip.py",
+   "note": "at 476 kN of pull. A second model, written separately, gives the same (frontier/joints_insert.py). It would crack there. Linear sum: mean over 5 mm, the very corner has no finite answer. Such glues bear some 20 to 30 MPa (from memory)"
+  },
+  {
+   "id": "analysis.root_joint.glue_tip",
+   "label": "The same with a hollow, thinning tail and thicker, softer glue at its end",
+   "value": 16708500.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/root_joint/insert_tip.py",
+   "note": "finer mesh 17 MPa; 29 without the soft glue. Pulled apart by 14 MPa at the same place. KNOWN WEAKNESS: whether a crack that starts there stops was not computed. Linear sum: mean over 5 mm, the very corner has no finite answer. Such glues bear some 20 to 30 MPa (from memory)"
+  },
+  {
+   "id": "analysis.root_joint.glue_tip_swing",
+   "label": "Swing of that shear in daily work, 25 years as 10 million equal swings",
+   "value": 6727660.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/root_joint/insert_tip.py",
+   "note": "flapwise bending, slope 10; no fatigue data for the glue in hand, a pull test of one insert would settle it"
+  }
+ ],
+ "data": {
+  "out": {
+   "old": {
+    "peak": 0.000126357,
+    "at": 617.25,
+    "deep": 0.000126357,
+    "front": 7.36132e-06,
+    "peel": 3.28704e-05,
+    "steel": 0.000417582,
+    "ne": 2709
+   },
+   "new": {
+    "peak": 3.50972e-05,
+    "at": 615.55,
+    "deep": 3.50972e-05,
+    "front": 7.58202e-06,
+    "peel": 2.84219e-05,
+    "steel": 0.000499532,
+    "ne": 5086
+   },
+   "new_fine": {
+    "peak": 3.52096e-05,
+    "at": 615.65,
+    "deep": 3.52096e-05,
+    "front": 7.59347e-06,
+    "peel": 2.87842e-05,
+    "steel": 0.000502126,
+    "ne": 11084
+   },
+   "stiff_glue": {
+    "peak": 6.1029e-05,
+    "at": 615.65,
+    "deep": 6.1029e-05,
+    "front": 7.58213e-06,
+    "peel": 2.87017e-05,
+    "steel": 0.000697039,
+    "ne": 5096
+   },
+   "edge_only": {
+    "peak": 0.000100105,
+    "at": 617.35,
+    "deep": 0.000100105,
+    "front": 7.59447e-06,
+    "peel": 2.53651e-05,
+    "steel": 0.000893942,
+    "ne": 4792
+   }
+  },
+  "F": 476063.0,
+  "swing": 191687.0
+ }
+}

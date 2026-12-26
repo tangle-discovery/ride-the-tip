@@ -1,0 +1,295 @@
+{"p": "conv_frame|ctrl_frame|gis_frame|dist_frame", "in": "electrical", "does": "{what}. It carries plates, doors and roof and keeps the cabinet square."}
+{"p": "conv_side|ctrl_side|gis_side|dist_side", "in": "electrical", "does": "{what}. They close the cabinet to the side and hold an arc in."}
+{"p": "conv_roof|ctrl_roof|gis_roof|dist_roof", "in": "electrical", "does": "{what}. It keeps drips out and lets cables in."}
+{"p": "conv_roof_seal", "in": "electrical", "does": "{what}. It keeps dust and damp out where the cable goes in."}
+{"p": "ctrl_roof_seal|gis_roof_seal|dist_roof_seal", "in": "electrical", "does": "{what}. It keeps dust and damp out until a cable needs the hole."}
+{"p": "conv_floor|ctrl_floor|gis_floor|dist_floor", "in": "electrical", "does": "{what}. The cables come in through it and are gripped there."}
+{"p": "conv_back|ctrl_back|gis_back|dist_back", "in": "electrical", "does": "{what}. It closes the cabinet behind."}
+{"p": "conv_door|ctrl_door|gis_door|dist_door", "in": "electrical", "does": "{what}. It keeps hands off the voltage and opens for service."}
+{"p": "conv_number", "in": "electrical", "does": "{what}. It tells which cabinet of the row this is."}
+{"p": "conv_panel", "in": "electrical", "does": "{what}. One reads and sets the converter on it."}
+{"p": "conv_panel_glass|hmi_glass", "in": "electrical", "does": "{what}. It keeps dust and fingers off the screen."}
+{"p": "conv_screen", "in": "electrical", "does": "{what}. It shows voltages, currents and faults."}
+{"p": "conv_isolator", "in": "electrical", "does": "{what}. It cuts the converter off before anybody opens it."}
+{"p": "conv_isolator_plate", "in": "electrical", "does": "{what}. It makes the main switch easy to find."}
+{"p": "conv_socket", "in": "electrical", "does": "{what}. A measuring device or lamp is plugged in here."}
+{"p": "conv_folder", "in": "electrical", "does": "{what}. The plans stay with the cabinet they describe."}
+{"p": "module_runner", "in": "electrical", "does": "{what}. The heavy power drawer slides out on them."}
+{"p": "cold_plate", "in": "electrical", "does": "{what}. It takes the heat of the switches into the water."}
+{"p": "cold_plate_foot", "in": "electrical", "does": "{what}. It holds the plate in the drawer."}
+{"p": "module_terminal", "in": "electrical", "does": "{what}. The busbars are screwed on here."}
+{"p": "pcb", "in": "electrical", "does": "{what}. It turns the light orders of the control into pulses that switch the power."}
+{"p": "driver_chips", "in": "electrical", "does": "{what}. They make and time the pulses."}
+{"p": "driver_standoff", "in": "electrical", "does": "{what}. They hold the board off the live parts below."}
+{"p": "snubber", "in": "electrical", "does": "{what}. They swallow the short voltage peak at each switching."}
+{"p": "water_port", "in": "electrical", "does": "{what}. The hoses come off without water running into the cabinet."}
+{"p": "module_hose_cold|module_hose_cold_r", "in": "electrical", "does": "{what}. It brings cold water to the plate."}
+{"p": "module_hose_warm|module_hose_warm_r", "in": "electrical", "does": "{what}. It takes the warmed water away."}
+{"p": "module_loom", "in": "electrical", "does": "{what}. They carry the orders to switch and bring back the faults."}
+{"p": "dc_capacitor", "in": "electrical", "does": "{what}. It evens out the voltage between the two halves of the converter."}
+{"p": "bank_bus_minus|bank_bus_plus", "in": "electrical", "does": "{what}. It joins all capacitors; plus and minus lie close together, so that the current can change fast."}
+{"p": "bank_bus_insulation", "in": "electrical", "does": "{what}. It keeps plus and minus apart, a millimetre or so from each other."}
+{"p": "choke_core", "in": "electrical", "does": "{what}. It guides the magnetic field of the coils."}
+{"p": "choke_gap", "in": "electrical", "does": "{what}. They leave gaps in the iron, so that the choke does not saturate."}
+{"p": "choke_clamp", "in": "electrical", "does": "{what}. They press the sheets together, so that they do not hum apart."}
+{"p": "choke_lead", "in": "electrical", "does": "{what}. It joins the coils."}
+{"p": "choke_lead_top", "in": "electrical", "does": "{what}. It brings the smoothed current to the breaker."}
+{"p": "choke_fan", "in": "electrical", "does": "{what}. They blow the heat out of coils and core."}
+{"p": "mount_plate|ctrl_mount_plate|gis_mount_plate", "in": "electrical", "does": "{what}. The devices are screwed on it outside the cabinet and go in with it."}
+{"p": "breaker_body", "in": "electrical", "does": "{what}. It joins the converter to the transformer and cuts it off in a fault."}
+{"p": "phase_bar", "in": "electrical", "does": "{what}. They carry the current of one phase; two thin bars cool better than one thick one."}
+{"p": "bar_support", "in": "electrical", "does": "{what}. They hold the bars apart when a short circuit pushes them."}
+{"p": "support_post|rear_post", "in": "electrical", "does": "{what}. They carry the live bars and keep them from the steel."}
+{"p": "current_transformer", "in": "electrical", "does": "{what}. They make a small copy of the big current for meter and protection."}
+{"p": "fuse_base", "in": "electrical", "does": "{what}. They hold the fuses and join them to the bars."}
+{"p": "fuse_link", "in": "electrical", "does": "{what}. They melt in a short circuit before the cable does."}
+{"p": "fuse_blade", "in": "electrical", "does": "{what}. They bring the current into the fuse and can be pulled out with a handle."}
+{"p": "contactor_screw|terminal_screw", "in": "electrical", "does": "{what}. They press the wires in their terminals."}
+{"p": "subrack", "in": "electrical", "does": "{what}. It holds the cards of the control in a row."}
+{"p": "rack_bracket", "in": "electrical", "does": "{what}. They carry the rack."}
+{"p": "card_front", "in": "electrical", "does": "{what}. They close the row and tell what each card does."}
+{"p": "pcb_card", "in": "electrical", "does": "{what}. They hold the programs that run the turbine, and its inputs and outputs."}
+{"p": "card_connector", "in": "electrical", "does": "{what}. They bring the wires to a card and come off with one pull."}
+{"p": "card_led", "in": "electrical", "does": "{what}. They show that a card lives."}
+{"p": "card_led_red", "in": "electrical", "does": "{what}. They show which card has a fault."}
+{"p": "hmi_panel", "in": "electrical", "does": "{what}. One reads and orders the turbine on it."}
+{"p": "hmi_screen", "in": "electrical", "does": "{what}. It shows the state of the turbine."}
+{"p": "hmi_lines", "in": "electrical", "does": "{what}. It stands for the curves and values one would read there."}
+{"p": "panel_lamp", "in": "electrical", "does": "{what}. They show the state without opening the door."}
+{"p": "panel_switch", "in": "electrical", "does": "{what}. They choose between automatic, service and off."}
+{"p": "din_rail", "in": "electrical", "does": "{what}. Small devices snap onto it."}
+{"p": "terminal_block", "in": "electrical", "does": "{what}. Here every wire from outside meets one of the cabinet."}
+{"p": "relay", "in": "electrical", "does": "{what}. They let a weak signal switch a stronger circuit."}
+{"p": "relay_lamp", "in": "electrical", "does": "{what}. They show which relay has pulled."}
+{"p": "small_breaker", "in": "electrical", "does": "{what}. Each guards one circuit and is switched on again by hand."}
+{"p": "wire_up|wire_dark|wire_down", "in": "electrical", "does": "{what}. They join the devices to each other."}
+{"p": "wire_duct", "in": "electrical", "does": "{what}. It keeps hundreds of wires in order and lets each out where it is needed."}
+{"p": "duct_lid", "in": "electrical", "does": "{what}. It keeps the wires in and comes off for a change."}
+{"p": "tail_sleeve", "in": "electrical", "does": "{what}. It seals the cut end of the sheath."}
+{"p": "battery_rack", "in": "electrical", "does": "{what}. It carries the batteries, which are heavy."}
+{"p": "battery_shelf", "in": "electrical", "does": "{what}. The blocks stand on it, and the edge keeps them on."}
+{"p": "battery", "in": "electrical", "does": "{what}. It keeps control, lamps and radio alive when the grid fails."}
+{"p": "battery_link", "in": "electrical", "does": "{what}. They add the voltage of the blocks."}
+{"p": "padlock", "in": "electrical", "does": "{what}. One's own lock keeps others from switching on while one works."}
+{"p": "insulating_mat", "in": "electrical", "does": "{what}. One stands on it apart from the earth while working on the cabinets."}
+{"p": "tank", "in": "electrical", "does": "{what}. It holds windings, core and oil."}
+{"p": "tank_stiffener", "in": "electrical", "does": "{what}. They keep the flat walls from bulging under the oil."}
+{"p": "tank_cover", "in": "electrical", "does": "{what}. It closes the tank and carries the bushings."}
+{"p": "tank_skid", "in": "electrical", "does": "{what}. They carry the transformer and spread its weight over the deck."}
+{"p": "skid_mount|aux_mount", "in": "electrical", "does": "{what}. They keep the hum of the core out of the deck."}
+{"p": "skid_mount_plate", "in": "electrical", "does": "{what}. They spread the weight over the rubber."}
+{"p": "lv_winding", "in": "electrical", "does": "{what}. It takes the current from the converter."}
+{"p": "pressboard_cylinder", "in": "electrical", "does": "{what}. They stop a spark from running straight through the oil."}
+{"p": "hv_disc", "in": "electrical", "does": "{what}. In them the high voltage for the cable to the shore is made."}
+{"p": "end_ring", "in": "electrical", "does": "{what}. They carry the push of the windings evenly."}
+{"p": "pressure_block", "in": "electrical", "does": "{what}. They press the windings down, for a short circuit tries to lift them."}
+{"p": "lead_support", "in": "electrical", "does": "{what}. They hold the leads apart in the oil."}
+{"p": "tap_head", "in": "electrical", "does": "{what}. It turns the switch that adds or takes away turns, so that the voltage stays right."}
+{"p": "hv_socket", "in": "electrical", "does": "{what}. The plug of the cable is pushed in here, with no live part open."}
+{"p": "bushing_ring", "in": "electrical", "does": "{what}. It presses the socket on its seal."}
+{"p": "connector_arrester", "in": "electrical", "does": "{what}. It leads a voltage peak to earth before it reaches the winding."}
+{"p": "connector_earth", "in": "electrical", "does": "{what}. It keeps the outside of the plug at earth, so that it can be touched."}
+{"p": "lv_bushing", "in": "electrical", "does": "{what}. They bring the current through the wall of the tank without oil getting out."}
+{"p": "lv_flag", "in": "electrical", "does": "{what}. The bars from the converter are bolted on here."}
+{"p": "oil_level_gauge", "in": "electrical", "does": "{what}. It shows how much oil is in the expansion tank."}
+{"p": "gauge_bezel", "in": "electrical", "does": "{what}. It holds the glass of the gauge."}
+{"p": "relay_window", "in": "electrical", "does": "{what}. One sees through it how much gas has gathered, the first sign of a fault inside."}
+{"p": "silica_gel", "in": "electrical", "does": "{what}. They take the damp out of the air that the oil draws in."}
+{"p": "breather_glass", "in": "electrical", "does": "{what}. One sees by the colour of the beads when they are full."}
+{"p": "breather_cap", "in": "electrical", "does": "{what}. They hold the glass and let the air through."}
+{"p": "thermometer", "in": "electrical", "does": "{what}. They measure the oil and give an alarm when it is too hot."}
+{"p": "thermometer_face", "in": "electrical", "does": "{what}. One reads the heat, and the mark shows the highest that was reached."}
+{"p": "pressure_relief", "in": "electrical", "does": "{what}. It opens in a fault inside, before the tank bursts."}
+{"p": "oil_valve", "in": "electrical", "does": "{what}. Oil is filled, drained and tested through them."}
+{"p": "oil_cooler", "in": "electrical", "does": "{what}. It gives the heat of the oil to the cooling water."}
+{"p": "water_flange_cold|water_flange_warm|header_flange_cold|header_flange_warm", "in": "electrical", "does": "{what}. Here the pipes of the cooling system take over."}
+{"p": "box_conduit", "in": "electrical", "does": "{what}. They guard the wires of thermometers and relay."}
+{"p": "gis_drive", "in": "electrical", "does": "{what}. A wound spring throws the contacts apart faster than any motor."}
+{"p": "drive_flag", "in": "electrical", "does": "{what}. It shows whether the spring is wound."}
+{"p": "isolator_drive", "in": "electrical", "does": "{what}. It opens the gap that can be trusted and then earths the cable."}
+{"p": "vessel_number", "in": "electrical", "does": "{what}. It tells which bay in the plan this is."}
+{"p": "bus_conductor", "in": "electrical", "does": "{what}. They join the bays inside the dry air."}
+{"p": "epoxy_barrier", "in": "electrical", "does": "{what}. It holds the conductor and keeps the dry air of one room from the next."}
+{"p": "voltage_transformer", "in": "electrical", "does": "{what}. It makes a small copy of the high voltage for meter and protection."}
+{"p": "surge_arrester", "in": "electrical", "does": "{what}. They lead lightning and switching peaks to earth."}
+{"p": "arrester_counter", "in": "electrical", "does": "{what}. They count how often an arrester has worked."}
+{"p": "branch_blind", "in": "electrical", "does": "{what}. It keeps the dry air in where no cable is joined."}
+{"p": "cable_end", "in": "electrical", "does": "{what}. They join the cable to the switchgear with their insulation closed all round."}
+{"p": "plug_ring", "in": "electrical", "does": "{what}. It presses the plug into its socket."}
+{"p": "plug_sleeve", "in": "electrical", "does": "{what}. It tells by its colour which phase this is."}
+{"p": "density_monitor", "in": "electrical", "does": "{what}. They give an alarm when dry air is lost, for it is the insulation."}
+{"p": "density_face", "in": "electrical", "does": "{what}. One reads the state of the dry air on them."}
+{"p": "gas_line", "in": "electrical", "does": "{what}. It joins the vessel to its monitor."}
+{"p": "burst_disc", "in": "electrical", "does": "{what}. It tears before the vessel does and lets the hot air out to a safe side."}
+{"p": "mimic_line", "in": "electrical", "does": "{what}. It shows by lines how bays, breaker and cables hang together."}
+{"p": "gis_lamp|gis_lamp_red", "in": "electrical", "does": "{what}. They show whether a switch is open or closed."}
+{"p": "door_notice", "in": "electrical", "does": "{what}. It says which fuse belongs to which circuit."}
+{"p": "door_earth", "in": "electrical", "does": "{what}. It keeps the door at earth, for hinges conduct badly."}
+{"p": "door_strut", "in": "electrical", "does": "{what}. It keeps the leaf from bending."}
+{"p": "phase_sleeve|lug_sleeve", "in": "electrical", "does": "{what}. It tells which phase the cable carries."}
+{"p": "rear_bar", "in": "electrical", "does": "{what}. They share the current out to the devices in front."}
+{"p": "rear_rail", "in": "electrical", "does": "{what}. They carry the insulators."}
+{"p": "aux_cable", "in": "electrical", "does": "{what}. It feeds pumps and lamps and carries the messages."}
+{"p": "aux_cleat", "in": "electrical", "does": "{what}. They hold the cables on their way."}
+{"p": "hub_cable", "in": "electrical", "does": "{what}. It joins the control to blade drives and sensors in front."}
+{"p": "hub_plug_ring", "in": "electrical", "does": "{what}. A quarter turn locks the plug."}
+{"p": "trunk_plug", "in": "electrical", "does": "{what}. It lets the trunk be parted for repair."}
+{"p": "hub_out_clip", "in": "electrical", "does": "{what}. They hold the cables in a short circuit."}
+{"p": "walkway_block", "in": "electrical", "does": "{what}. They lift the second row off the first, so that both stay cool."}
+{"p": "control_bundle", "in": "electrical", "does": "{what}. They carry orders and messages between the cabinets."}
+{"p": "earth_bar", "in": "electrical", "does": "{what}. All earth leads of the cabinets come together on it."}
+{"p": "earth_bar_post", "in": "electrical", "does": "{what}. They hold the bar off the wall."}
+{"p": "braid|bus_braid", "in": "electrical", "does": "{what}. It gives the fault current a sure way over a place that can move."}
+{"p": "branch_valve", "in": "electrical", "does": "{what}. They shut off one cabinet, while the others go on."}
+{"p": "header_gauge", "in": "electrical", "does": "{what}. They show whether the water has pressure."}
+{"p": "header_gauge_face", "in": "electrical", "does": "{what}. One reads the pressure on them."}
+{"p": "aux_core", "in": "electrical", "does": "{what}. It leads the magnetic field from coil to coil."}
+{"p": "aux_coil|aux_coil_side", "in": "electrical", "does": "{what}. It makes the low voltage for pumps, lamps and control."}
+{"p": "aux_terminal", "in": "electrical", "does": "{what}. The cables are screwed on here."}
+{"p": "deck_rail_aux", "in": "electrical", "does": "{what}. They carry its weight to the beams."}
+{"p": "hub_plug", "in": "electrical", "does": "{what}. They pass power and signals to the slip ring and can be parted for a change."}
+{"p": "conv_lamp_strip|cabinet_lamp", "in": "electrical", "does": "{what}. It lights the devices while one works."}
+{"p": "base_bolt_64|base_bolt_104", "in": "electrical", "without": "The cabinets slide in an emergency stop and tear at their cables.", "way": "bolt", "does": "{what}.", "size": "Computed: four M16 of class 8.8 for each machine. In an emergency stop the heaviest one is pushed with 2.8 kN, and friction alone does not hold it.", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "sliding and tipping in an emergency stop", "from": "computed"}
+{"p": "base_washer", "in": "electrical", "way": "washer", "does": "{what}.", "without": "The nut digs into the floor plate and loosens, and the cabinet slides in an emergency stop.", "size": "Assumed: 60 x 60 x 8 mm, so that the pull spreads over the floor plate."}
+{"p": "base_nut", "in": "electrical", "way": "nut", "without": "The bolt lifts out of the floor, and the cabinet slides in an emergency stop."}
+{"p": "dist_packer", "in": "electrical", "does": "{what}.", "without": "The base stands hollow, its bolt bends, and the cabinet can slide in an emergency stop."}
+{"p": "conv_base|gis_base|ctrl_base|dist_base", "in": "electrical", "size": "Computed: four M16 to the floor hold each cabinet in an emergency stop; the section of the base is assumed.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "only sliding and tipping on the floor"}
+{"p": "generator_cable_*", "in": "electrical", "size": "Assumed: diameter and number chosen in {file}; the heat was not calculated. Bends of 540 mm, six diameters, the least that makers commonly allow for this kind."}
+{"p": "lv_cable_*", "in": "electrical", "size": "Assumed: diameter and number chosen in {file}; the heat was not calculated. Bends of 420 mm, six diameters, the least that makers commonly allow for this kind."}
+{"p": "hv_cable_*", "in": "electrical", "size": "Assumed: 62 mm thick with 185 mm2 of copper; at 66,000 volts the full power is only about 140 amperes in each core. The heat was not calculated. Bends of 372 mm, six diameters, for a flexible type with rubber insulation."}
+{"p": "export_cable_*", "in": "electrical", "size": "Assumed: 62 mm thick with 185 mm2 of copper; at 66,000 volts the full power is only about 140 amperes in each core. The heat was not calculated. Bends of 480 mm, more than seven diameters: a flexible type with rubber insulation, because this cable also twists as the nacelle turns. It runs in one length, without a joint, down through the hanging part to the end of the loop in the tower. Bends that stay still: assumed six diameters or more. The twist of about 49 degrees a metre is assumed to be allowed: search extracts give 80 to 100 for similar cables of 20,000 to 35,000 volts, none for 66,000; no maker's sheet was read."}
+{"p": "cabinet_side_rail", "in": "electrical", "does": "{what}.", "without": "The shelf hangs by its back edge, and what stands on it falls onto live parts."}
+{"p": "oil_tray|oil_tray_bar", "in": "electrical", "does": "{what}.", "without": "Oil from a crack runs over the floor and drips down the tower into the sea.", "way": "galv", "size": "Assumed: 4 mm plate with a rim of 124 mm; it only has to lead the oil to the drains."}
+{"p": "oil_tray_seal|oil_sleeve|oil_link", "in": "electrical", "does": "{what}.", "without": "Oil runs out where the tray and the tanks move against each other.", "way": "rubber_moulded", "size": "Assumed: 6 to 24 mm of oil-proof rubber, soft enough for the movement of the floor."}
+{"p": "oil_drain_grid", "in": "electrical", "does": "{what}.", "without": "A flame follows the burning oil down into the tanks.", "way": "galv", "size": "Assumed: 12 mm thick with holes of 10 mm, two drains of 160 mm."}
+{"p": "oil_catch_west|oil_catch_middle|oil_catch_east", "in": "electrical", "does": "{what}.", "without": "The oil that the tray cannot hold leaves the machine and falls into the sea.", "way": "galv", "size": "Computed: the three tanks hold 9.5 m3 and the transformer 9.0 m3 of ester, so all its oil fits even without the 0.8 m3 of the tray. The 3 mm wall is assumed.", "from": "computed"}
+{"p": "oil_catch_frame_west|oil_catch_frame_middle|oil_catch_frame_east", "in": "electrical", "without": "The thin walls bulge when the tank is full, until it leaks and the oil goes into the sea.", "way": "galv", "size": "Assumed: 6 mm plate, 52 mm deep, two in each tank."}
+{"p": "oil_bearer_a|oil_bearer_b", "in": "electrical", "does": "{what}.", "without": "The full tank falls off the outriggers, with its oil.", "way": "galv", "size": "Computed: angle 120 x 120 x 10 mm. The heaviest full tank presses with 20 kN on each side, which bends the angle to 61 of the allowed 235 N/mm2.", "load": "computed", "calc": "analysis/strength/oil_tanks.py", "note": "tanks full of ester", "from": "computed"}
+{"p": "oil_bearer_stud_a|oil_bearer_stud_b", "in": "electrical", "does": "{what}.", "without": "The full tank slips out of its bearers and falls, with its oil.", "way": "bolt", "size": "Computed: four M16 a side; each carries 5 kN of the full tank, a tenth of what it bears.", "load": "computed", "calc": "analysis/strength/oil_tanks.py", "note": "tanks full of ester", "from": "computed"}
+{"p": "oil_catch_valve", "in": "electrical", "does": "{what}.", "without": "Oil leaks at the joint into the sea, or the tanks cannot be pumped out.", "way": "bought", "size": "Assumed: catalogue size for the pipe it sits on."}
+{"p": "oil_catch_cap", "in": "electrical", "without": "Oil leaks at the joint into the sea, or the tanks cannot be pumped out.", "way": "bought", "size": "Assumed: catalogue size for the pipe it sits on."}
+{"p": "oil_band", "in": "electrical", "without": "Oil leaks at the joint into the sea, or the tanks cannot be pumped out.", "way": "bought", "size": "Assumed: catalogue size for the pipe it sits on."}
+{"p": "oil_level_switch", "in": "electrical", "does": "{what}.", "without": "Nobody learns that the transformer loses oil until it runs hot.", "way": "electronics", "size": "Assumed: catalogue size; the float hangs near the bottom."}
+{"p": "gen_disconnector|gen_disconnector_window", "in": "electrical", "does": "{what}.", "without": "The generator keeps its cables live whenever the rotor creeps, and nobody can work in the cabinet.", "way": "bought", "size": "Assumed: the gap of 120 mm in the bar is wide for 690 V and can be seen through the window."}
+{"p": "earth_switch_blade|earth_switch_jaw", "in": "electrical", "does": "{what}.", "without": "A creeping rotor puts voltage on bars that somebody holds.", "way": "copper_bar", "size": "Assumed: bars of 30 x 6 to 30 x 8 mm: enough for the current of a creeping rotor, not for one at speed. It is not made to close on a turning rotor: the rotor is locked first."}
+{"p": "earth_switch_bar", "in": "electrical", "without": "A creeping rotor puts voltage on bars that somebody holds.", "way": "copper_bar", "size": "Assumed: bars of 30 x 6 to 30 x 8 mm: enough for the current of a creeping rotor, not for one at speed. It is not made to close on a turning rotor: the rotor is locked first."}
+{"p": "earth_switch_link_pin", "in": "electrical", "without": "The blade falls off or does not close, and a creeping rotor puts voltage on bars that somebody holds.", "way": "pin", "size": "Assumed: 10 and 12 mm; it only carries the blade."}
+{"p": "earth_switch_pin", "in": "electrical", "without": "The blade falls off or does not close, and a creeping rotor puts voltage on bars that somebody holds.", "way": "pin", "size": "Assumed: 10 and 12 mm; it only carries the blade."}
+{"p": "earth_switch_link", "in": "electrical", "does": "{what}.", "without": "One phase stays without earth, and a creeping rotor puts voltage on it while somebody works there.", "way": "laminate_small", "size": "Assumed: 16 x 6 mm glass laminate, because it joins three phases."}
+{"p": "earth_switch_drive", "in": "electrical", "does": "{what}.", "without": "Somebody has to reach between the bars to earth them.", "way": "bought_machine", "size": "Assumed: catalogue size of a small switch drive."}
+{"p": "earthing_ball", "in": "electrical", "does": "{what}.", "without": "The clamp of the portable earth slips off, and people work on bars that can come alive.", "way": "bolt", "size": "Assumed: ball of 25 mm, the usual size for earthing clamps."}
+{"p": "key_exchange|key_lock|key", "in": "electrical", "does": "{what}.", "without": "Somebody opens a cabinet while the generator still gives voltage.", "way": "bought", "size": "Assumed: catalogue size; one key of each kind, so that the order cannot be changed."}
+{"p": "key_label", "in": "electrical", "without": "Somebody opens a cabinet while the generator still gives voltage.", "way": "bought", "size": "Assumed: catalogue size; one key of each kind, so that the order cannot be changed."}
+{"p": "surge_flag", "in": "electrical", "does": "{what}.", "without": "The first lightning burns the control electronics, and the turbine stands still until they are changed.", "way": "electronics", "size": "Assumed: one place of 18 mm on the rail for each pole."}
+{"p": "insulation_monitor", "in": "electrical", "does": "{what}.", "without": "A first earth fault stays unseen and the second one starts a fire.", "way": "electronics", "size": "Assumed: three places of 18 mm on the rail."}
+{"p": "conv_isolator_generator", "in": "electrical", "does": "{what}.", "without": "Nobody can lock this side of the converter dead, and people work beside live bars.", "size": "Assumed: handle for one hand and a padlock."}
+{"p": "burst_duct_0|burst_duct_1|burst_duct_2", "in": "electrical", "does": "{what}.", "without": "When a breaker vessel bursts, glowing gas blows at the people on the deck.", "way": "galv_sheet", "size": "Assumed: 180 x 180 mm, 3 mm sheet, as wide as the bursting disc, so that it does not throttle the gas. The pressure in it when a vessel bursts is neither computed nor tested."}
+{"p": "air_sensor|air_alarm", "in": "electrical", "does": "{what}.", "without": "Somebody walks into gas that has pushed the air away and faints.", "way": "electronics", "size": "Assumed: catalogue size; the sensor hangs 0.2 m over the floor, because the gas is heavier than air."}
+{"p": "air_alarm_lamp", "in": "electrical", "without": "Somebody walks into gas that has pushed the air away and faints.", "way": "electronics", "size": "Assumed: catalogue size; the sensor hangs 0.2 m over the floor, because the gas is heavier than air."}
+{"p": "safety_loom", "in": "electrical", "does": "{what}.", "without": "The alarm or the order to stop does not arrive, and people or machine are not warned.", "way": "cable", "size": "Assumed: 12 to 40 mm outside, one pair of wires for every signal."}
+{"p": "safety_cable", "in": "electrical", "without": "The alarm or the order to stop does not arrive, and people or machine are not warned.", "way": "cable", "size": "Assumed: 12 to 40 mm outside, one pair of wires for every signal."}
+{"p": "safety_wire", "in": "electrical", "without": "The alarm or the order to stop does not arrive, and people or machine are not warned.", "way": "cable", "size": "Assumed: 12 to 40 mm outside, one pair of wires for every signal."}
+{"p": "air_sensor_cable", "in": "electrical", "without": "The alarm or the order to stop does not arrive, and people or machine are not warned.", "way": "cable", "size": "Assumed: 12 to 40 mm outside, one pair of wires for every signal."}
+{"p": "conv_front_gland", "in": "electrical", "does": "{what}. It seals and pads the hole through which the cables pass the sheet.", "without": "Water gets into the live cabinet, or the sheet cuts the cable that passes through it.", "way": "rubber_moulded", "size": "Assumed: fits the hole of 48 mm in the roof or the opening in the deck."}
+{"p": "safety_gland", "in": "electrical", "without": "Water gets into the live cabinet, or the sheet cuts the cable that passes through it.", "way": "rubber_moulded", "size": "Assumed: fits the hole of 48 mm in the roof or the opening in the deck."}
+{"p": "safety_grommet|chopper_cable_grommet", "in": "electrical", "without": "Water gets into the live cabinet, or the sheet cuts the cable that passes through it.", "way": "rubber_moulded", "size": "Assumed: fits the hole of 48 mm in the roof or the opening in the deck."}
+{"p": "conv_roof_plug", "in": "electrical", "without": "Water gets into the live cabinet, or the sheet cuts the cable that passes through it.", "way": "rubber_moulded", "size": "Assumed: fits the hole of 48 mm in the roof or the opening in the deck."}
+{"p": "conv_roof_ring", "in": "electrical", "without": "Water gets into the live cabinet, or the sheet cuts the cable that passes through it.", "way": "rubber_moulded", "size": "Assumed: fits the hole of 48 mm in the roof or the opening in the deck."}
+{"p": "brake_resistor_roof", "in": "electrical", "does": "{what}.", "without": "The glowing grids fall into the switches below and start a fire.", "way": "galv", "size": "Assumed: tubes of 40 mm; they carry about 300 kg."}
+{"p": "chopper_foot", "in": "electrical", "without": "The glowing grids fall into the switches below and start a fire.", "way": "galv", "size": "Assumed: tubes of 40 mm; they carry about 300 kg."}
+{"p": "brake_resistor_rail", "in": "electrical", "without": "The glowing grids fall into the switches below and start a fire.", "way": "galv", "size": "Assumed: tubes of 40 mm; they carry about 300 kg."}
+{"p": "brake_resistor_shelf", "in": "electrical", "without": "The glowing grids fall into the switches below and start a fire.", "way": "galv", "size": "Assumed: tubes of 40 mm; they carry about 300 kg."}
+{"p": "brake_resistor_frame", "in": "electrical", "without": "The glowing grids fall into the switches below and start a fire.", "way": "galv", "size": "Assumed: tubes of 40 mm; they carry about 300 kg."}
+{"p": "brake_resistor_front", "in": "electrical", "does": "{what}.", "without": "Somebody touches the grids, which are 600 degrees hot after a grid fault.", "way": "galv_sheet", "size": "Assumed: 3 mm sheet with slots for the air."}
+{"p": "brake_resistor_door", "in": "electrical", "without": "Somebody touches the grids, which are 600 degrees hot after a grid fault.", "way": "galv_sheet", "size": "Assumed: 3 mm sheet with slots for the air."}
+{"p": "brake_resistor_side", "in": "electrical", "without": "Somebody touches the grids, which are 600 degrees hot after a grid fault.", "way": "galv_sheet", "size": "Assumed: 3 mm sheet with slots for the air."}
+{"p": "grating_bolt_brake|grating_bolt_safety", "in": "electrical", "without": "The cabinet moves over the deck when the nacelle shakes, and tears its cables.", "way": "bolt", "size": "Assumed: M12, four for each cabinet."}
+{"p": "brake_resistor_stud", "in": "electrical", "without": "The cabinet moves over the deck when the nacelle shakes, and tears its cables.", "way": "bolt", "size": "Assumed: M12, four for each cabinet."}
+{"p": "brake_resistor_insulator", "in": "electrical", "does": "{what}.", "without": "The glowing grids touch each other, and the short circuit burns the switches that feed them.", "way": "porcelain", "size": "Assumed: comb with a slot every 32 mm."}
+{"p": "brake_resistor_grid", "in": "electrical", "does": "{what}.", "without": "When the grid fails, the power of the generator has nowhere to go and the voltage in the converter rises until it trips.", "way": "stainless_loaded", "size": "Computed: 15 MW for 3 s are 45 MJ. They heat the 140 kg of the twelve grids by about 600 degrees, which this steel bears. How long a grid fault lasts is assumed.", "from": "computed"}
+{"p": "brake_resistor_link", "in": "electrical", "without": "When the grid fails, the power of the generator has nowhere to go and the voltage in the converter rises until it trips.", "way": "stainless_loaded", "size": "Computed: 15 MW for 3 s are 45 MJ. They heat the 140 kg of the twelve grids by about 600 degrees, which this steel bears. How long a grid fault lasts is assumed.", "from": "computed"}
+{"p": "chopper_module", "in": "electrical", "does": "{what}.", "without": "The resistor is not switched on, the voltage rises within a blink, and the converter trips.", "way": "electronics", "size": "Assumed: six modules share about 14 kA; they carry it only for three seconds."}
+{"p": "chopper_plate", "in": "electrical", "without": "The switches overheat within the first second, and the converter trips when the grid fails.", "way": "alu_profile", "size": "Assumed: 420 x 440 x 30 mm of aluminium, which takes up the heat of one fault."}
+{"p": "chopper_lead", "in": "electrical", "does": "{what}.", "without": "The current does not reach the resistor, and the converter trips whenever the grid fails for a moment.", "way": "copper_bar", "size": "Assumed: thin for a steady current, enough for three seconds."}
+{"p": "chopper_bus", "in": "electrical", "without": "The current does not reach the resistor, and the converter trips whenever the grid fails for a moment.", "way": "copper_bar", "size": "Assumed: thin for a steady current, enough for three seconds."}
+{"p": "chopper_cable_0|chopper_cable_1", "in": "electrical", "does": "{what}.", "without": "The current does not reach the resistor, and the converter trips whenever the grid fails for a moment.", "way": "cable", "size": "Computed: 14 kA for 3 s heat 300 mm2 of copper by about 40 degrees.", "from": "computed"}
+{"p": "chopper_cable_lug", "in": "electrical", "without": "The cable cannot be bolted on, and the converter trips whenever the grid fails for a moment.", "way": "copper_lug", "size": "Assumed: for 300 mm2 and one M16."}
+{"p": "chopper_cable_hanger", "in": "electrical", "does": "{what}.", "without": "The cables jump apart when the current starts, and tear off their ends.", "way": "galv_small", "size": "Assumed: one at each cross beam."}
+{"p": "chopper_cable_cleat", "in": "electrical", "without": "The cables jump apart when the current starts, and tear off their ends.", "way": "galv_small", "size": "Assumed: one at each cross beam."}
+{"p": "safety_rail", "in": "electrical", "without": "The units that stop a rotor that runs too fast have no hold and shake off their wires.", "way": "galv_small", "size": "Assumed: sheet and tubes of 2 to 3 mm; the cabinet weighs about 90 kg."}
+{"p": "safety_plate", "in": "electrical", "without": "The units that stop a rotor that runs too fast have no hold and shake off their wires.", "way": "galv_small", "size": "Assumed: sheet and tubes of 2 to 3 mm; the cabinet weighs about 90 kg."}
+{"p": "safety_stand", "in": "electrical", "without": "The units that stop a rotor that runs too fast have no hold and shake off their wires.", "way": "galv_small", "size": "Assumed: sheet and tubes of 2 to 3 mm; the cabinet weighs about 90 kg."}
+{"p": "safety_case", "in": "electrical", "does": "{what}.", "without": "Dust and drips get at the units that must stop the rotor when all else has failed.", "way": "sheet_cabinet", "size": "Assumed: 420 x 250 x 1200 mm, 2 mm sheet."}
+{"p": "safety_hinge", "in": "electrical", "without": "Dust and drips get at the units that must stop the rotor when all else has failed.", "way": "sheet_cabinet", "size": "Assumed: 420 x 250 x 1200 mm, 2 mm sheet."}
+{"p": "safety_door", "in": "electrical", "without": "Dust and drips get at the units that must stop the rotor when all else has failed.", "way": "sheet_cabinet", "size": "Assumed: 420 x 250 x 1200 mm, 2 mm sheet."}
+{"p": "safety_controller|safety_monitor|safety_display|safety_relay|safety_reset|safety_lamp", "in": "electrical", "does": "{what}.", "without": "When the control computer hangs, nothing stops a rotor that runs too fast.", "way": "electronics", "size": "Assumed: catalogue sizes on a 35 mm rail."}
+{"p": "safety_label", "in": "electrical", "without": "When the control computer hangs, nothing stops a rotor that runs too fast.", "way": "electronics", "size": "Assumed: catalogue sizes on a 35 mm rail."}
+{"p": "safety_terminal", "in": "electrical", "without": "When the control computer hangs, nothing stops a rotor that runs too fast.", "way": "electronics", "size": "Assumed: catalogue sizes on a 35 mm rail."}
+{"p": "vibration_switch", "in": "electrical", "does": "{what}.", "without": "A broken blade shakes the machine until more breaks.", "way": "bought", "size": "Assumed: 80 mm cube, a mechanical switch."}
+{"p": "vibration_switch_foot", "in": "electrical", "does": "{what}.", "without": "The switch shakes on its loose foot and stops a sound machine, or misses a broken blade.", "way": "weldment", "size": "Assumed: 80 x 80 mm, stiff against the switch of about 2 kg."}
+{"p": "hub_cable_comb_0|hub_cable_comb_1|hub_cable_comb_2", "in": "electrical", "does": "{what}.", "without": "The cables hang into the crawl way and somebody pulls at them.", "way": "plastic", "size": "Assumed: 320 mm long with a hole for each of the seven cables."}
+{"p": "grating_plate_brake|grating_plate_safety", "in": "electrical", "does": "{what}.", "without": "The bolt pulls through the grating, and the cabinet moves over the deck.", "way": "galv_small", "size": "Assumed: 50 x 50 x 5 mm, so that it reaches over two bars, which stand 41 mm apart."}
+{"p": "conv_roof_ring", "in": "electrical", "does": "{what}. It closes the gap round the pipe and lets no drops in."}
+{"p": "conv_roof_plug", "in": "electrical", "does": "{what}. It keeps drops and dust out until a cable needs the hole."}
+{"p": "oil_catch_frame_west|oil_catch_frame_middle|oil_catch_frame_east", "in": "electrical", "does": "{what}. It keeps the flat walls from bulging when the tank is full."}
+{"p": "oil_band", "in": "electrical", "does": "{what}. It presses the hose on its pipe, so that no oil gets out."}
+{"p": "oil_catch_cap", "in": "electrical", "does": "{what}. It keeps the valve tight, even if somebody has left it open."}
+{"p": "air_alarm_lamp", "in": "electrical", "does": "{what}. It warns people who do not hear the horn."}
+{"p": "air_sensor_cable", "in": "electrical", "does": "{what}. It carries the alarm from the sensor to horn and lamp."}
+{"p": "brake_resistor_frame", "in": "electrical", "does": "{what}. It carries the glowing grids above the chopper."}
+{"p": "brake_resistor_stud", "in": "electrical", "does": "{what}. It holds the frame down on the deck."}
+{"p": "grating_bolt_brake|grating_bolt_safety", "in": "electrical", "does": "{what}. It holds the foot of the cabinet down on the grating."}
+{"p": "brake_resistor_side", "in": "electrical", "does": "{what}. Air comes in to the hot grids, and hands stay out."}
+{"p": "brake_resistor_door", "in": "electrical", "does": "{what}. It keeps hands off bars under voltage and opens for service."}
+{"p": "brake_resistor_shelf", "in": "electrical", "does": "{what}. It keeps the heat of the grids away from the switches below."}
+{"p": "brake_resistor_rail", "in": "electrical", "does": "{what}. The grids stand on it."}
+{"p": "brake_resistor_link", "in": "electrical", "does": "{what}. It leads the current from one grid into the next."}
+{"p": "chopper_plate", "in": "electrical", "does": "{what}. It takes up the heat of the switches during the short time they work."}
+{"p": "chopper_foot", "in": "electrical", "does": "{what}. It holds heat sink and switches in the cabinet."}
+{"p": "chopper_bus", "in": "electrical", "does": "{what}. It leads the current from the capacitors to the switches."}
+{"p": "chopper_cable_lug", "in": "electrical", "does": "{what}. It gives the cable a flat end to be bolted by."}
+{"p": "chopper_cable_grommet|safety_grommet", "in": "electrical", "does": "{what}. It keeps the steel edge from cutting into the cable."}
+{"p": "chopper_cable_cleat", "in": "electrical", "does": "{what}. It holds the cables together when a large current pushes them apart."}
+{"p": "safety_stand", "in": "electrical", "does": "{what}. They lift the cabinet off the deck and are bolted to it."}
+{"p": "safety_door", "in": "electrical", "does": "{what}. It keeps dust off the units, and nobody touches them in passing."}
+{"p": "safety_hinge", "in": "electrical", "does": "{what}. The door turns on it."}
+{"p": "safety_plate", "in": "electrical", "does": "{what}. The units are fixed on it."}
+{"p": "safety_rail", "in": "electrical", "does": "{what}. The units snap onto it."}
+{"p": "safety_terminal", "in": "electrical", "does": "{what}. Here the wires of the speed switch and the vibration switch arrive."}
+{"p": "safety_label", "in": "electrical", "does": "{what}. It says that this cabinet stops the rotor when all else has failed."}
+{"p": "safety_wire", "in": "electrical", "does": "{what}. They join the units into one chain; if any part of it opens, the machine stops."}
+{"p": "safety_gland", "in": "electrical", "does": "{what}. It grips the cable and keeps damp out."}
+{"p": "safety_cable", "in": "electrical", "does": "{what}. It carries the order to cut the turbine off from the sea cable."}
+{"p": "earth_switch_bar", "in": "electrical", "does": "{what}. It leads what is still in the cables to earth."}
+{"p": "earth_switch_pin", "in": "electrical", "does": "{what}. The blade swings on it."}
+{"p": "earth_switch_link_pin", "in": "electrical", "does": "{what}. It joins the link to the blade, so that all three move together."}
+{"p": "key_label", "in": "electrical", "does": "{what}. It says in which order the keys are turned."}
+{"p": "base_nut", "in": "electrical", "does": "{what}. It holds the pull of the bolt that keeps the cabinet in its place."}
+{"p": "hub_out_clip|walkway_block", "in": "electrical", "without": "The cables to the hub lie loose and on each other; they grow hot or rub through, and the blades lose their supply."}
+{"p": "surge_protector", "in": "electrical", "does": "It leads the wave that lightning sends down the wires to earth. There is one for each pole, first on the rail.", "without": "The first lightning burns the control electronics, and the turbine stands still until they are changed.", "way": "electronics", "size": "Assumed: one place of 18 mm on the rail for each pole."}
+{"p": "safety_cable_speed", "in": "electrical", "does": "{what}.", "without": "The rotor runs too fast and only the computer could notice.", "way": "cable", "size": "Assumed: ordinary cable of 14 mm outside, laid by hand along what stands there; not computed."}
+{"p": "safety_cable_pitch", "in": "electrical", "does": "{what}.", "without": "The blades stay in the wind although the chain has opened.", "way": "cable", "size": "Assumed: ordinary cable of 14 mm outside, laid by hand along what stands there; not computed."}
+{"p": "safety_cable_vibration", "in": "electrical", "does": "{what}.", "without": "The nacelle shakes itself loose and only the computer could notice.", "way": "cable", "size": "Assumed: ordinary cable of 12 mm outside, laid by hand along what stands there; not computed."}
+{"p": "safety_cable_brake", "in": "electrical", "does": "{what}.", "without": "The chain opens and the rotor brake does not hear of it.", "way": "cable", "size": "Assumed: ordinary cable of 14 mm outside, laid by hand along what stands there; not computed."}
+{"p": "safety_cable_breaker_0|safety_cable_breaker_5", "in": "electrical", "does": "{what}.", "without": "The chain opens and the converter goes on pushing power.", "way": "cable", "size": "Assumed: ordinary cable of 14 mm outside, laid by hand along what stands there; not computed."}
+{"p": "key_cable_0|key_cable_1", "in": "electrical", "does": "{what}.", "without": "The motor of the earthing switch has no power, and nobody can earth the generator without opening a cabinet.", "way": "cable", "size": "Assumed: ordinary cable of 12 mm outside, laid by hand along what stands there; not computed."}
+{"p": "oil_level_cable", "in": "electrical", "does": "{what}.", "without": "The catch tanks fill with oil and nobody hears of it.", "way": "cable", "size": "Assumed: ordinary cable of 12 mm outside, laid by hand along what stands there; not computed."}
+{"p": "flap_cable_*|flap_line_*", "in": "electrical", "does": "{what}.", "without": "The flap does not know of the fire signal, stays open and lets fresh air in to feed the fire.", "way": "cable", "size": "Assumed: ordinary cable of 12 mm outside, laid by hand along what stands there; not computed."}
+{"p": "wire_clip_*", "in": "electrical", "does": "{what}.", "without": "The cable swings and rubs through on an edge.", "way": "galv_small", "size": "Assumed: ring and arm of 3 to 10 mm; it carries only a thin cable."}
+{"p": "wire_tube_12|wire_tube_14", "in": "electrical", "does": "{what}.", "without": "The cable hangs in a long bow where nothing stands near to hold it.", "way": "galv_small", "size": "Assumed: wall of 2.7 mm. Its longest stretch is not checked for swinging."}
+{"p": "safety_box", "in": "electrical", "does": "{what}.", "without": "The wires of the safety chain must share a box with the control, and one fault there can take both.", "way": "sheet_cabinet", "size": "Assumed: 300 x 200 x 110 mm, room for one row of terminals."}
+{"p": "safety_box_bar", "in": "electrical", "does": "{what}. It carries the box clear of the cables.", "without": "The box lies loose on the cables.", "way": "galv_small", "size": "Assumed: flat bar of 40 x 15 mm."}
+{"p": "safety_box_gland|safety_loom_gland|wire_gland|conv_small_gland", "in": "electrical", "does": "{what}. It seals the way in and takes the pull off the wires.", "without": "Water and dust creep in, and a pull on the cable tears the wires from their terminals.", "way": "plastic", "size": "Assumed: catalogue size for the cable."}
+{"p": "safety_plug", "in": "electrical", "does": "{what}.", "without": "Whoever changes the slip ring or the speed switch must cut the cable of the safety chain.", "way": "plastic", "size": "Assumed: catalogue size."}
+{"p": "oil_cable_grommet", "in": "electrical", "does": "{what}.", "without": "The floor plate cuts into the cable.", "way": "rubber_moulded", "size": "Assumed: made to the cable and the hole."}
+{"p": "flap_tee", "in": "electrical", "does": "{what}.", "without": "The branch to a flap lies open, and damp stops the fire signal.", "way": "plastic", "size": "Assumed: catalogue size, 30 x 50 x 60 mm."}
+{"p": "stop_mushroom", "in": "electrical", "does": "{what}. One blow with the palm is meant to stop the machine; it stays pressed until somebody turns it out again. It opens the safety chain by wire."}
+{"p": "stop_cable_*", "in": "electrical", "does": "{what}.", "without": "Somebody hits the emergency stop and only the computer hears it, or nobody.", "way": "cable", "size": "Assumed: ordinary cable of 12 mm outside, two pairs of wires; not computed."}
+{"p": "stop_tee", "in": "electrical", "does": "{what}.", "without": "The cable of the emergency stop hangs open, and the chain breaks or takes in water.", "way": "plastic", "size": "Assumed: catalogue size, 44 x 45 x 43 mm."}
+{"p": "ctrl_door_plug", "in": "electrical", "does": "{what}.", "without": "Damp and salt get into the control cabinet.", "way": "plastic", "size": "Assumed: fits the hole of 14 mm."}
+{"p": "core_yoke_?|aux_core_yoke", "in": "electrical", "does": "{what}. It closes the way of the magnetic field over the tops of the limbs.", "without": "The windings cannot be put on, or the field spreads into the steel round about and heats it.", "way": "lam_core", "size": "Assumed: as wide and as thick as the limb below it."}
+{"p": "core_frame_top|aux_clamp_top", "in": "electrical", "does": "{what}. It presses the sheets together.", "without": "The sheets hum loudly and the upper yoke works loose.", "way": "weldment", "size": "Assumed: the same section as the clamps on the lower yoke."}
+{"p": "oil_catch_end_*", "in": "electrical", "does": "{what}.", "without": "The frames could not be put in, and the tank would stand open at one end.", "way": "galv", "size": "Assumed: 3 mm sheet like the walls of the tank."}
+{"p": "main_earth_lug", "in": "electrical", "does": "{what}. The fault current passes here from the cabinets to the steel frame.", "without": "The cabinets are not tied to earth, and a fault puts their doors under voltage."}
+{"p": "hanger_weld|oil_bearer_weld_a|oil_bearer_weld_b|brake_resistor_weld", "in": "electrical", "does": "{what}. It ties the stud to its steel, so the nut can pull against it.", "without": "The stud comes off with the first pull of its nut."}
+{"p": "aux_grip", "in": "electrical", "way": "wire_rope", "does": "{what}.", "without": "The cable hangs by its last clamp, which cuts into it until it shorts.", "made": "Stainless wires woven to a sleeve that tightens when it is pulled. A length is pulled with more than the weight of the cable."}

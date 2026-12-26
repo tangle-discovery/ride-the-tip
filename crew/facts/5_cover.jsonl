@@ -1,0 +1,75 @@
+{"p": "panel_inner_skin", "in": "cover", "does": "{what}. Together with the outer skin and the foam between them it makes a stiff panel."}
+{"p": "panel_washer|main_joint_washer", "in": "cover", "does": "{what}. The laminate is far softer than the bolt."}
+{"p": "roof_hatch_lid", "in": "cover", "does": "{what}. It closes the way to the roof, and one can step on it."}
+{"p": "roof_hatch_spring", "in": "cover", "does": "{what}. They lift most of the weight of the lid and hold it open."}
+{"p": "roof_hatch_rod", "in": "cover", "does": "{what}. They slide out as the lid rises."}
+{"p": "walkway_strip", "in": "cover", "does": "{what}. They give boots a hold on wet gelcoat."}
+{"p": "roof_rail_post", "in": "cover", "does": "{what}. They carry the rails and lead a push into the ribs."}
+{"p": "roof_rail_foot", "in": "cover", "does": "{what}. They spread the push over the shell and keep the holes tight."}
+{"p": "roof_rail", "in": "cover", "does": "{what}. They stop a person before the slope of the roof begins."}
+{"p": "anchor_plate", "in": "cover", "does": "{what}. They spread the jerk of a fall over the shell."}
+{"p": "anchor_ring", "in": "cover", "does": "{what}. The hook of the harness goes in here."}
+{"p": "lifting_lug", "in": "cover", "does": "{what}. The slings of the crane pull on them when the half shell is set on."}
+{"p": "lifting_shackle", "in": "cover", "does": "{what}. They join sling and lug and are ready for the day the cover comes off again."}
+{"p": "hoist_beam_long", "in": "cover", "does": "{what}. They carry the grating between the main beams."}
+{"p": "hoist_beam_cleat", "in": "cover", "does": "{what}. They bolt the short beams to the cross beams."}
+{"p": "hoist_edge", "in": "cover", "does": "{what}. They close the ends of the grating and carry the skirt."}
+{"p": "hoist_skirt_joint", "in": "cover", "does": "{what}. They hold two lengths of the skirt in line."}
+{"p": "hoist_rail_lamp", "in": "cover", "does": "{what}. They light the floor without shining into the eyes of the pilot."}
+{"p": "hoist_rail_lamp_lens|hatch_lamp_lens|hoist_floodlight_lens", "in": "cover", "does": "{what}. They let the light out and keep the water away."}
+{"p": "hoist_rail_foot", "in": "cover", "does": "{what}. They pass a push on the rail into the beams."}
+{"p": "hoist_rail", "in": "cover", "does": "{what}. They stop a person who is pushed by the wind of the rotor above."}
+{"p": "hoist_kick_plate", "in": "cover", "does": "{what}. They stop tools and feet at the edge."}
+{"p": "hoist_disc", "in": "cover", "does": "{what}. It shows the pilot the middle of the place where people are set down."}
+{"p": "hoist_marking_white|hoist_marking_red", "in": "cover", "does": "{what}. Red and white by turns show the edge from above."}
+{"p": "hoist_light_body", "in": "cover", "does": "{what}. They tell the pilot whether the deck is ready and the rotor locked."}
+{"p": "hoist_floodlight", "in": "cover", "does": "{what}. They light the deck at dusk."}
+{"p": "deck_hatch_plate", "in": "cover", "does": "{what}. It gives a firm step round the opening."}
+{"p": "trunk_ladder", "in": "cover", "does": "{what}. It leads from the nacelle up to the hoist deck."}
+{"p": "stowage_box", "in": "cover", "does": "{what}. It keeps dry what is needed on the deck at once."}
+{"p": "lightning_rod", "in": "cover", "does": "{what}. They take the lightning in place of the sensors below them."}
+{"p": "cup_sensor", "in": "cover", "does": "{what}. It tells the control how strong the wind is, as a check on the other sensor."}
+{"p": "wind_vane", "in": "cover", "does": "{what}. It tells the control from where the wind comes, so that the nacelle turns to it."}
+{"p": "ultrasonic_sensor", "in": "cover", "does": "{what}. It has no moving part that ice could stop."}
+{"p": "aviation_light_body", "in": "cover", "does": "{what}. They show aircraft the highest fixed point."}
+{"p": "aviation_light_lens", "in": "cover", "does": "{what}. It lets out only the colour that pilots know as an obstacle."}
+{"p": "mast_cable", "in": "cover", "does": "{what}. They bring readings down and current up."}
+{"p": "mast_cable_clip", "in": "cover", "does": "{what}. They tie the cables to the mast, so that the wind does not beat them."}
+{"p": "bird_spike", "in": "cover", "does": "{what}. They keep birds from sitting where their dirt would spoil the reading."}
+{"p": "camera", "in": "cover", "does": "{what}. It shows ice, damage and people without a trip out."}
+{"p": "mast_junction_box", "in": "cover", "does": "{what}. Here the cables of the mast are joined."}
+{"p": "radio_aerial", "in": "cover", "does": "{what}. They carry the voices of ship and crew."}
+{"p": "rear_outer_skin", "in": "cover", "does": "{what}. It takes wind and rain."}
+{"p": "rear_core", "in": "cover", "does": "{what}. It holds the two skins apart and so makes the wall stiff."}
+{"p": "rear_inner_skin", "in": "cover", "does": "{what}. It ties the wall together from inside."}
+{"p": "rear_flange", "in": "cover", "does": "{what}. The panels are bolted together through them."}
+{"p": "rear_rim", "in": "cover", "does": "{what}. They join the flat wall to the round shell and close the corner."}
+{"p": "service_door_grab", "in": "cover", "does": "{what}. One holds on to them in front of an open door high above the sea."}
+{"p": "rear_frame_post", "in": "cover", "does": "{what}. They carry the push of the wind on the wall down to the frame."}
+{"p": "rear_frame_girt", "in": "cover", "does": "{what}. They carry the push from the panels to the posts."}
+{"p": "rear_frame_cleat", "in": "cover", "does": "{what}. They bolt girts and posts together."}
+{"p": "exhaust_mesh|intake_mesh|roof_vent_mesh", "in": "cover", "does": "{what}. It lets the air through and keeps birds out."}
+{"p": "front_ring", "in": "cover", "does": "{what}. It holds the open end of the shell round and carries the seal."}
+{"p": "front_lip", "in": "cover", "does": "{what}. It leads rain over the gap instead of into it."}
+{"p": "tower_collar_rib", "in": "cover", "does": "{what}. They keep the thin plates from flapping."}
+{"p": "drain_grate", "in": "cover", "does": "{what}. They hold the drain in the shell and keep rags out of it."}
+{"p": "intake_frame", "in": "cover", "does": "{what}. They stiffen the edge of the hole and carry mesh and filter."}
+{"p": "intake_gutter", "in": "cover", "does": "{what}. They lead rain that runs down the wall past the intake."}
+{"p": "salt_filter_mat", "in": "cover", "does": "{what}. They hold back salt and drops; the pleats give much surface in a small frame."}
+{"p": "safety_wire_end", "in": "cover", "does": "{what}. They hold the wire in its anchors and keep it tight."}
+{"p": "roof_conduit", "in": "cover", "does": "{what}. It keeps sun and boots off the cables."}
+{"p": "smoke_pipe_cap", "in": "cover", "does": "{what}. Here the air to be tested is drawn in."}
+{"p": "grab_handle", "in": "cover", "does": "{what}. One holds on to them where there is no rail."}
+{"p": "tag", "in": "cover", "does": "{what}. They tell which cable is which."}
+{"p": "radome", "in": "cover", "does": "{what}. It keeps rain and salt off the aerial and lets the radio waves through."}
+{"p": "rope_point_plate", "in": "cover", "does": "{what}. They spread the pull of a rope over the shell."}
+{"p": "rope_point_eye", "in": "cover", "does": "{what}. The rope of a person who works outside is tied to it."}
+{"p": "lifting_doubler", "in": "cover", "does": "{what}. It spreads the pull of the crane over more of the shell."}
+{"p": "rear_insulation_mat", "in": "cover", "does": "{what}. It swallows part of the noise before it reaches the wall."}
+{"p": "hatch_lamp", "in": "cover", "does": "{what}. They light the rim that one climbs over."}
+{"p": "rear_spacer", "in": "cover", "does": "{what}. They stop the bolt from squeezing the seal flat."}
+{"p": "exhaust_damper_screw", "in": "cover", "does": "{what}. They hold the dampers on the wall behind the louvres."}
+{"p": "relief_flap_rod", "in": "cover", "does": "{what}. The gas of an arc pushes the flap up, and it swings on this rod."}
+{"p": "relief_mesh", "in": "cover", "does": "{what}. It keeps birds out of the duct through which hot gas must get out."}
+{"p": "wall_cable", "in": "cover", "without": "Lamps and motors of the fire dampers at its end are dead."}
+{"p": "aviation_light_cage", "in": "cover", "does": "Bars round the lamp. Lightning hits them and not the lamp."}

@@ -1,0 +1,5 @@
+shipped-xy -0.2256
+shipped-xz -0.2381
+mended-xz -0.2256
+mended-xy -0.2256
+mended-xz-4proc -0.2256

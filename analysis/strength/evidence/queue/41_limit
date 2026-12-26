@@ -1,0 +1,3 @@
+. ~/scratch/strength/lib.sh
+B="analysis/reference_bedplate/bedplate.py"; L="load=1188000,0,-8363000,30020000,-90740000,30070000 limit=3300"
+CP=16 fe strength-ref-8 "$B limit n=48 rings=none foot=clamped small=1 $L" "$B limit n=48 webs=.25,.5,.75 small=1 $L" "$B limit n=48 t=75 small=1 $L" "$B limit n=48 t=100 small=1 $L"

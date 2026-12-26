@@ -1,0 +1,122 @@
+{
+ "as drawn": {
+  "volt_between_phases_no_load": 859,
+  "volt_at_rated": 1045,
+  "MVA": 25.3,
+  "kA_a_phase": 6.98,
+  "ring_bar": {
+   "size": "40 x 10",
+   "kA": 3.49,
+   "A_per_mm2": 8.7,
+   "heat_W_per_m": 731,
+   "copper_C": 564
+  },
+  "box_bar": {
+   "kA": 6.98,
+   "A_per_mm2": 21.8,
+   "heat_W_per_m": 3655,
+   "copper_C": 2748
+  },
+  "cable_A_per_mm2": 5.8
+ },
+ "bigger, 20 thick": {
+  "volt_between_phases_no_load": 859,
+  "volt_at_rated": 1045,
+  "MVA": 25.3,
+  "kA_a_phase": 6.98,
+  "ring_bar": {
+   "size": "40 x 20",
+   "kA": 3.49,
+   "A_per_mm2": 4.4,
+   "heat_W_per_m": 365,
+   "copper_C": 266
+  },
+  "box_bar": {
+   "kA": 6.98,
+   "A_per_mm2": 21.8,
+   "heat_W_per_m": 3655,
+   "copper_C": 2748
+  },
+  "cable_A_per_mm2": 5.8
+ },
+ "bigger, 30 thick": {
+  "volt_between_phases_no_load": 859,
+  "volt_at_rated": 1045,
+  "MVA": 25.3,
+  "kA_a_phase": 6.98,
+  "ring_bar": {
+   "size": "40 x 30",
+   "kA": 3.49,
+   "A_per_mm2": 2.9,
+   "heat_W_per_m": 244,
+   "copper_C": 172
+  },
+  "box_bar": {
+   "kA": 6.98,
+   "A_per_mm2": 21.8,
+   "heat_W_per_m": 3655,
+   "copper_C": 2748
+  },
+  "cable_A_per_mm2": 5.8
+ },
+ "bigger, 40 thick": {
+  "volt_between_phases_no_load": 859,
+  "volt_at_rated": 1045,
+  "MVA": 25.3,
+  "kA_a_phase": 6.98,
+  "ring_bar": {
+   "size": "40 x 40",
+   "kA": 3.49,
+   "A_per_mm2": 2.2,
+   "heat_W_per_m": 183,
+   "copper_C": 128
+  },
+  "box_bar": {
+   "kA": 6.98,
+   "A_per_mm2": 21.8,
+   "heat_W_per_m": 3655,
+   "copper_C": 2748
+  },
+  "cable_A_per_mm2": 5.8
+ },
+ "2 pairs in series": {
+  "volt_between_phases_no_load": 1718,
+  "volt_at_rated": 2089,
+  "MVA": 25.3,
+  "kA_a_phase": 3.49,
+  "ring_bar": {
+   "size": "40 x 10",
+   "kA": 1.74,
+   "A_per_mm2": 4.4,
+   "heat_W_per_m": 183,
+   "copper_C": 171
+  },
+  "box_bar": {
+   "kA": 3.49,
+   "A_per_mm2": 10.9,
+   "heat_W_per_m": 914,
+   "copper_C": 717
+  },
+  "cable_A_per_mm2": 2.9
+ },
+ "4 pairs in series": {
+  "volt_between_phases_no_load": 3436,
+  "volt_at_rated": 4179,
+  "MVA": 25.3,
+  "kA_a_phase": 1.74,
+  "ring_bar": {
+   "size": "40 x 10",
+   "kA": 0.87,
+   "A_per_mm2": 2.2,
+   "heat_W_per_m": 46,
+   "copper_C": 73
+  },
+  "box_bar": {
+   "kA": 1.74,
+   "A_per_mm2": 5.5,
+   "heat_W_per_m": 228,
+   "copper_C": 209
+  },
+  "cable_A_per_mm2": 1.5
+ }
+}

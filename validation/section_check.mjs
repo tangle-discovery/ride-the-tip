@@ -1,0 +1,8 @@
+// Section moments must agree with the root reactions, turned by twist and pitch; and on the real blade turning slowly without air, with pure weight by hand.
+import { createTurbine } from '../sim/turbine.js'; import { ref, model, NOAIR, swing, byAngle } from './probe.mjs'; import { weightSwing } from './hand.mjs'
+let bad = 0; const say = (name, a, b, tol, unit) => { const ok = Math.abs(a - b) <= tol * Math.abs(b); if (!ok) bad++; console.log(ok ? 'ok   ' : 'FAIL ', name.padEnd(62), a.toFixed(4), 'against', b.toFixed(4), unit, `(allowed ${tol * 100} %)`) }
+const { P } = model(), t = createTurbine(ref, { prepared: P, U: 12, TI: 0, shear: 0, dt: .02, sections: [0, 10, 25] }), root = (S, k, w) => { const c = Math.cos(w), s = Math.sin(w), a = S.sec[2 * k], b = S.sec[2 * k + 1]; return [c * a - s * b, s * a + c * b] }; while (t.state.time < 20) t.step(.04)
+{ const S = t.state, [f, e] = root(S, 0, P.twist[0] + S.pitch[0]); say('12 m/s: root flap from the sections, against the reactions', f / 1e6, S.rootFlap[0] / 1e6, 1e-3, 'MNm'); say('12 m/s: root edge from the sections, against the reactions', e / 1e6, S.rootEdge[0] / 1e6, 2e-3, 'MNm') }
+{ const m = model(NOAIR), at = [0, 10, 25], u = createTurbine(m.ref, { prepared: m.P, U: .5, TI: 0, shear: 0, Hs: 0, dt: .02, fixed: true, rigid: true, omega0: .6, mode: 'manual', pitchCmd: 0, pitch0: 0, Utower: false, sections: at }), az = [], y = at.map(() => []); while (u.state.time < 2 * Math.PI / .6) { u.step(.02); az.push(u.state.azimuth); at.forEach((i, k) => y[k].push(root(u.state, k, P.twist[i])[1] / 1e6)) }
+  at.forEach((i, k) => say(`weight alone: edgewise swing ${P.r[i].toFixed(0)} m from the root`, swing(byAngle(az, y[k])), weightSwing(ref, P.g, P.r[i]) / 1e6, .02, 'MNm')) }
+process.exit(bad ? 1 : 0)

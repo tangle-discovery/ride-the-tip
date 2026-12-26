@@ -1,0 +1,5 @@
+-s cutaway 1200 750 128
+-s generator 1200 800 160
+-s pumps 960 640 128
+-s yaw 960 640 128
+-s evening 1280 720 128

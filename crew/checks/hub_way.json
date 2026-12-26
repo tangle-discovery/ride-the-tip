@@ -1,0 +1,103 @@
+{
+ "steps": {
+  "sea-13": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 90.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=90 swing=46 to=2100"
+  },
+  "sea-14": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 90.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=90 swing=46 to=2100"
+  },
+  "sea-15": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 153.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=153 swing=46 to=2100"
+  },
+  "sea-16": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 153.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=153 swing=46 to=2100"
+  },
+  "sea-17": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 27.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=27 swing=46 to=2100"
+  },
+  "sea-18": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 27.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=27 swing=46 to=2100"
+  },
+  "out-1": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 27.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=27 swing=46 to=2100"
+  },
+  "out-2": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 27.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=27 swing=46 to=2100"
+  },
+  "out-3": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 27.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=27 swing=46 to=2100"
+  },
+  "out-4": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 27.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=27 swing=46 to=2100"
+  },
+  "out-5": {
+   "gap_mm": 31.1,
+   "verdict": "free",
+   "nearest": "bearing.walkway_rear_frame",
+   "turn": 27.0,
+   "swing": 46.0,
+   "to": 2100.0,
+   "command": "python crew/checks/passage.py turn=27 swing=46 to=2100"
+  }
+ }
+}

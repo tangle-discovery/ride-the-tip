@@ -1,0 +1,68 @@
+{
+ "claims": [
+  {
+   "id": "analysis.generator.wedge_field",
+   "label": "Air-gap field with our open slots and magnetic wedges, fundamental",
+   "value": 1.15212,
+   "unit": "T",
+   "kind": "computed",
+   "source": "analysis/generator/wedges.py",
+   "note": "-1.9 % against the published tooth tips; -4.8 % with plain glass wedges. Wedge permeability 3 assumed; a maker's sheet would settle it"
+  },
+  {
+   "id": "analysis.generator.wedge_torque",
+   "label": "Torque at the same current with these wedges",
+   "value": 19063100.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/generator/wedges.py",
+   "note": "-3.2 % against the published tooth tips; -6.6 % at permeability 6, -1.2 % with plain glass wedges. By proportion: 3 % more current and 7 % more copper heat for the same torque. One code"
+  },
+  {
+   "id": "analysis.generator.wedge_cogging",
+   "label": "Cogging torque with these wedges, peak to peak",
+   "value": 183449.0,
+   "unit": "N m",
+   "kind": "computed",
+   "source": "analysis/generator/wedges.py",
+   "note": "0.53 MN m with the published tooth tips, 0.27 with plain glass wedges. Coarse mesh, four rotor positions in one period: good for the order, not for the digits"
+  }
+ ],
+ "data": {
+  "out": {
+   "published": {
+    "B1": 1.17414,
+    "linkage": 17.7185,
+    "torque": 19689300.0,
+    "pf": 0.601466,
+    "ne": 12643
+   },
+   "plain": {
+    "B1": 1.11726,
+    "linkage": 17.4072,
+    "torque": 19452800.0,
+    "pf": 0.616818,
+    "ne": 12997
+   },
+   "mu3": {
+    "B1": 1.15212,
+    "linkage": 17.4914,
+    "torque": 19063100.0,
+    "pf": 0.592251,
+    "ne": 12997
+   },
+   "mu6": {
+    "B1": 1.1685,
+    "linkage": 17.4099,
+    "torque": 18388400.0,
+    "pf": 0.558607,
+    "ne": 12997
+   }
+  },
+  "cogging": {
+   "published": 529227.0,
+   "plain": 268436.0,
+   "mu3": 183449.0
+  }
+ }
+}

@@ -1,0 +1,261 @@
+{"p": "tower_shell", "in": "tower", "way": "weldment", "does": "{what}.", "without": "There is nothing that holds the rotor up.", "made": "Heavy plate, cut by flame, edges bevelled, rolled to a can, long seam welded, cans welded to a tube on turning rollers; blasted, sprayed with zinc, painted. Every seam is searched with ultrasound, roundness is measured.", "size": "Computed: the wall of each of the ten zones, thicker than published everywhere, because the published walls buckled when the grid was lost in a gust and their ring welds at the foot did not last. It grows inwards; the outside diameter is the published one. How the wall is cut into cans and four sections is ours, {file}.", "from": "computed", "src": "TOWER_OD and TOWER_T in cad/params.py; analysis/strength/walls_list.py", "load": "computed", "calc": "analysis/strength/walls_list.py", "note": "calculated with a head of 1,550 t and a slower emergency stop; the walls hold only with that stop, and a second program finds the tower a little over its limit in the gust with the grid lost, which is not settled", "stale": true}
+{"p": "tower_weld_outside|tower_weld_inside|tower_weld_long*", "in": "tower", "way": "weld", "does": "{what}.", "without": "The rings of the tower stand loose on each other, and the first wind throws them down.", "made": "Edges bevelled, rust ground off, joint filled bead on bead by a machine while the tube turns. Looked over, then searched with ultrasound over its full length; the bead is ground where something must fit.", "size": "Assumed: 5 mm proud, drawn so that it can be seen.", "load": "computed", "calc": "analysis/support/strength.py", "note": "the ring weld at the base lasts 22 years with a safety factor of 3; the long seams were not checked", "stale": true, "not": "tower_weld_long*"}
+{"p": "tower_flange_*_upper|tower_flange_*_lower", "in": "tower", "way": "forged_ring", "does": "{what}.", "without": "The sections of the tower cannot be joined, and nothing holds the rotor up.", "made": "Steel block, pierced and rolled to a ring, hardened, turned, drilled, welded to the last can, faces turned again. Ultrasound searches ring and weld; flatness is measured with a laser.", "size": "Assumed: width, height and holes chosen in {file}; the diameter follows the published wall."}
+{"p": "tower_flange_0_upper", "in": "tower", "way": "forged_ring", "does": "{what}.", "without": "The tower cannot be bolted to its foundation, and it falls.", "made": "Steel block, pierced and rolled to a ring, hardened, turned, drilled, welded to the first can, faces turned again. Ultrasound searches ring and weld; flatness is measured with a laser.", "size": "Assumed: width, height and 200 holes chosen in {file}; the diameter follows the published wall.", "load": "computed", "calc": "analysis/support/strength.py", "note": "only the opening of the bolted joint, which begins at 672 kN a stud", "stale": true}
+{"p": "tower_top_flange", "in": "tower", "way": "forged_ring", "does": "{what}.", "without": "The nacelle has no level seat; it cannot turn, and it is not held.", "size": "Assumed: height and threads chosen in {file}; the diameter of 6.5 m follows the published tower top."}
+{"p": "tower_stud_0", "in": "tower", "way": "bolt_hv", "does": "{what}.", "without": "The joint opens in the wind, and the studs beside it break first, then the next ones; in the end the tower falls.", "made": "Bar of alloy steel, hardened and tempered, thread rolled, zinc flakes baked on; pulled by a hydraulic tool, nut run down. Hardness and pull are tested on samples, some studs are measured with ultrasound for their stretch.", "size": "Assumed: number and thread of the studs are our choice.", "load": "computed", "calc": "analysis/support/strength.py", "note": "the joint opens from 672 kN of outside pull a stud; fatigue gives 814 years with full preload", "stale": true}
+{"p": "tower_stud_1|tower_stud_2|tower_stud_3", "in": "tower", "way": "bolt_hv", "does": "{what}.", "without": "The joint opens in every gust, and the studs beside it break first, then the next ones; in the end the tower falls.", "size": "Computed: size, number and circle of the studs of each joint, table 1 at the head of analysis/CHANGES.md.", "from": "computed", "src": "FLANGES in cad/params.py; analysis/CHANGES.md, table 1", "load": "computed", "calc": "analysis/strength/results_studs_list.json", "note": "calculated with a head of 1,550 t: at most 0.93 of the strength is used, and at most 0.50 of the life in 25 years; the scatter of tightening is not in it"}
+{"p": "tower_washer_*", "in": "tower", "way": "washer", "does": "{what}. It spreads the pressure of the nut and gives it a hard, flat face to turn on.", "without": "The nut digs into the flange, the stud loses pull, and the joint of the tower starts to work loose."}
+{"p": "tower_nut_*", "in": "tower", "way": "nut", "does": "{what}. It holds the stretch of the stud and hands it to the flange.", "without": "The stud pulls nothing together, and the joint of the tower opens at this place."}
+{"p": "tower_torque_mark_*", "in": "tower", "way": "paint_pen", "does": "{what}.", "without": "A nut that has turned is not seen in passing, and a loose stud in the tower is found late."}
+{"p": "tower_bolt_number_*", "in": "tower", "way": "label", "does": "{what}.", "without": "Nobody finds the measured stud again, and one that loses its pull is not noticed."}
+{"p": "tower_flange_sealant_*", "in": "tower", "way": "sealant"}
+{"p": "tower_joint_coat_*", "in": "tower", "way": "paint_mark", "does": "{what}.", "without": "The bare edge at the joint rusts first, just beside the studs.", "made": "Edge sanded and wiped, two coats rolled on by hand on a dry day. Thickness is measured and the band looked over for pores.", "size": "Assumed: width chosen in {file}."}
+{"p": "tower_flange_shim_*", "in": "tower", "way": "stainless_small", "does": "{what}.", "without": "The studs pull a gap shut instead of pressing the joint; they feel each gust and break sooner.", "load": "by eye"}
+{"p": "tower_bond_strap_*|tower_band_outside_*|yaw_strap", "in": "tower", "way": "copper_braid"}
+{"p": "tower_bond_boss_*|tower_band_boss_*|earth_boss", "in": "tower", "way": "stainless_small"}
+{"p": "yaw_strap_boss|bonding_bar", "in": "tower", "way": "copper_bar"}
+{"p": "grease_streak_*", "in": "tower", "way": "spill", "does": "{what}. It is a trace of use, not a part.", "without": "The tower loses nothing: it is a trace. It tells that grease comes down from above."}
+{"p": "rust_run_*", "in": "tower", "way": "spill", "does": "{what}. It is a trace of use, not a part.", "without": "The tower loses nothing: it is a trace. A run that grows says that water stands in the joint."}
+{"p": "base_scuff_*", "in": "tower", "way": "spill", "does": "{what}. It is a trace of use, not a part.", "without": "The tower loses nothing: it is a trace. Left bare, steel beside the sea rusts within days."}
+{"p": "id_letter_*", "in": "tower", "way": "plastic", "does": "{what}.", "without": "Boats and helicopters cannot tell which of a hundred like towers this is, and help goes to the wrong one.", "made": "Plastic plate sawn to letters, painted, glued and screwed on.", "size": "Assumed: 1.1 m high; the number is invented.", "load": "none"}
+{"p": "condensation_gutter_*", "in": "tower", "way": "stainless_small", "does": "{what}.", "without": "Water runs down the wall onto the studs, stands there and rusts them."}
+{"p": "aviation_bracket|aviation_lens", "in": "tower", "does": "{what}.", "without": "An aircraft sees the tower at night when it is too late."}
+{"p": "aviation_base", "in": "tower", "way": "lamp", "does": "{what}.", "without": "An aircraft sees the tower at night when it is too late."}
+{"p": "camera", "in": "tower", "way": "bought", "does": "{what}.", "without": "Nobody on shore sees who or what stands at the door."}
+{"p": "camera_arm", "in": "tower", "way": "galv_small", "does": "{what}.", "without": "The camera sees only the wall, and nobody on shore sees who stands at the door."}
+{"p": "stair_landing|stair_tread", "in": "tower", "way": "grating", "does": "{what}.", "without": "People step into the air."}
+{"p": "tower_floor_beam", "in": "tower", "way": "galv", "size": "Computed: I 220 where the beam spans more than 7.5 m, I 160 elsewhere, for 3 kN on every square metre of floor.", "src": "analysis/strength/outside_line.py", "load": "computed", "calc": "analysis/strength/outside_line.py", "note": "with I 160 the span of 9.7 m bent 1.6 times too much; the sum with I 220 is not run yet", "from": "computed"}
+{"p": "tower_tread_plate", "in": "tower", "way": "tread_plate"}
+{"p": "tower_tread_plate_top", "in": "tower", "way": "tread_alu"}
+{"p": "tower_opening_frame", "in": "tower", "way": "yellow_plate", "load": "none"}
+{"p": "tower_kick_plate", "in": "tower", "way": "galv", "load": "none"}
+{"p": "tower_ladder_stringer*|tower_ladder_rung*|tower_ladder_splice", "in": "tower", "way": "alu_profile"}
+{"p": "tower_rest_step", "in": "tower", "way": "alu_profile", "does": "{what}.", "without": "Climbers cannot rest halfway and hang tired in their harness."}
+{"p": "fall_arrest_slider", "in": "tower", "way": "bought", "does": "{what}.", "without": "The harness is joined to nothing, and a slip on the ladder is a fall.", "load": "by eye"}
+{"p": "lift_post|lift_frame_*|lift_hoist_frame|lift_guide_plate", "in": "tower", "way": "weldment"}
+{"p": "lift_floor|lift_roof|lift_door_rail", "in": "tower", "way": "alu_sheet", "load": "by eye"}
+{"p": "lift_door_window", "in": "tower", "way": "glass"}
+{"p": "lift_door_roller", "in": "tower", "way": "plastic"}
+{"p": "lift_shoe", "in": "tower", "way": "plastic", "does": "{what}.", "without": "The cabin turns on its rope and hits ladder and lamps, with people in it."}
+{"p": "lift_control_box|lift_supply_box", "in": "tower", "way": "sheet_cabinet"}
+{"p": "lift_button", "in": "tower", "way": "bought"}
+{"p": "lift_hoist_gear|lift_hoist_motor", "in": "tower", "way": "bought_machine", "does": "{what}.", "without": "The lift stands still, and people climb a hundred and thirty metres.", "load": "by eye"}
+{"p": "lift_catch", "in": "tower", "way": "bought", "does": "{what}.", "without": "If the lifting rope breaks, the cabin falls.", "made": "Bought in with its papers: steel jaws that close on the safety rope when it runs too fast. Tripped on purpose at each yearly test.", "load": "by eye"}
+{"p": "lift_beacon", "in": "tower", "way": "lens", "does": "{what}.", "without": "Somebody on a platform is surprised by the cabin."}
+{"p": "lift_beacon_base", "in": "tower", "way": "plastic"}
+{"p": "lift_supply_cable|lift_cable_coil", "in": "tower", "way": "cable"}
+{"p": "lift_rope", "in": "tower", "way": "wire_rope", "does": "{what}.", "without": "The lift cannot move, or has no second rope to catch it."}
+{"p": "lift_guide_wire", "in": "tower", "way": "wire_rope", "does": "{what}.", "without": "The cabin turns on its rope and hits ladder and lamps, with people in it."}
+{"p": "lift_wire_spring", "in": "tower", "way": "spring", "does": "{what}.", "without": "The wire goes slack in summer; the cabin swings and hits ladder and lamps."}
+{"p": "lift_wire_end|lift_rope_eye", "in": "tower", "way": "forged_eye", "does": "{what}.", "without": "The end of the rope is held by nothing, and the cabin can fall.", "load": "by eye"}
+{"p": "lift_head_beam|lift_head_shoe", "in": "tower", "way": "yellow_plate", "does": "{what}.", "without": "The ropes of the lift are tied to nothing, and the cabin cannot hang."}
+{"p": "lift_cable_bucket", "in": "tower", "way": "plastic", "does": "{what}.", "without": "The lift's cable lies on the floor, gets under the cabin and is cut; people are stuck halfway."}
+{"p": "gate_post|gate_header|gate_leaf", "in": "tower", "way": "yellow_tube"}
+{"p": "gate_interlock", "in": "tower", "way": "bought"}
+{"p": "gate_call_stop", "in": "tower", "way": "bought"}
+{"p": "gate_call_box|gate_call_button", "in": "tower", "way": "bought", "does": "{what}.", "without": "People cannot call the lift to their platform and have to climb."}
+{"p": "gate_conduit|lamp_conduit*", "in": "tower", "way": "plastic_tube"}
+{"p": "export_cable", "in": "tower", "way": "cable_hv", "does": "{what}.", "without": "The power does not leave the nacelle, and the turbine stands still.", "size": "Assumed: 62 mm, one core of 185 mm2 with thick insulation, chosen in {file} to match the cable in the nacelle; each core carries about 131 amperes. The type is not from a maker's sheet, and the twisting is not tested."}
+{"p": "export_cable_loop", "in": "tower", "way": "cable_hv", "does": "{what}.", "without": "The power does not leave the nacelle, and the turbine stands still.", "size": "Assumed: 62 mm, one core of 185 mm2 in fine copper strands, rubber insulated, in one length with the cable in the nacelle. Tightest bend 11 times its thickness, twist 49 degrees a metre at the stop. Search extracts of cables for 20 to 35 kV allow 10 times and 80 to 100 degrees a metre; for 66 kV we could read no figure. How often it can twist in 25 years is assumed, not shown."}
+{"p": "aux_cable_loop|aux_cable_*|fibre_cable", "in": "tower", "way": "cable", "does": "{what}.", "without": "The nacelle gets no supply or no orders from the foot, and the machine stops."}
+{"p": "export_clamp|cable_riser_clamp|loop_spreader_0|loop_spreader_1|loop_spreader_last_*", "in": "tower", "way": "plastic"}
+{"p": "export_clamp_strap|cable_riser_strap|loop_spreader_plate|cable_joint_band", "in": "tower", "way": "stainless_small"}
+{"p": "loop_basket_*", "in": "tower", "way": "yellow_tube", "load": "none"}
+{"p": "cable_fire_seal_*", "in": "tower", "way": "rubber_moulded", "does": "{what}.", "without": "A fire at the foot climbs the tower along the cables."}
+{"p": "cable_joint", "in": "tower", "way": "rubber_moulded", "does": "{what}.", "without": "The power cable ends halfway down the tower, and the turbine stands still.", "made": "Conductors pressed in a sleeve, layers built up again one by one, a rubber body slid over. Tried with high voltage before power goes on."}
+{"p": "earth_cable|bonding_lead", "in": "tower", "way": "cable", "does": "{what}.", "without": "A fault puts tower and cabinets at different voltages, and whoever touches both gets the shock."}
+{"p": "tower_lamp", "in": "tower", "way": "lamp"}
+{"p": "emergency_light", "in": "tower", "way": "lamp", "does": "{what}.", "without": "In a power cut people hang on a ladder in the dark."}
+{"p": "emergency_light_lens", "in": "tower", "way": "lens", "does": "{what}.", "without": "In a power cut people hang on a ladder in the dark."}
+{"p": "lamp_junction_box", "in": "tower", "way": "bought"}
+{"p": "smoke_pipe|smoke_pipe_piece_*|smoke_pipe_step_*|smoke_pipe_sleeve", "in": "tower", "way": "plastic_tube", "does": "{what}.", "without": "Smoke at the foot is noticed only at the top, where people have no way down through it."}
+{"p": "antenna_cable|antenna_cable_piece_*|antenna_cable_step_*", "in": "tower", "way": "cable", "does": "{what}.", "without": "Radio does not work inside the steel tower, and a person who falls cannot call for help."}
+{"p": "antenna_cable_sleeve", "in": "tower", "way": "plastic"}
+{"p": "socket_box|socket_blue|socket_red", "in": "tower", "way": "bought", "does": "{what}.", "without": "Lamps and tools need a long cable from the foot, and people stumble over it on the ladder."}
+{"p": "phone_box|speaker", "in": "tower", "way": "bought", "does": "{what}.", "without": "People cannot speak with each other from foot to nacelle, and a hurt one cannot call."}
+{"p": "platform_sign", "in": "tower", "way": "label"}
+{"p": "door_frame", "in": "tower", "way": "weldment", "does": "{what}.", "without": "The tower is weakest just where the bending is greatest, and it buckles at the hole.", "made": "Thick plate or forging, bent to an oval, ends welded, set into the cut wall and welded through its full depth, ground smooth. The weld is searched with ultrasound and magnetic powder.", "size": "Computed: a section of 200 x 128 mm, as much steel as the hole takes out of the wall; the first frame gave back only part of it and cracked early in the sum.", "src": "analysis/strength/standing_line.py", "load": "computed", "calc": "analysis/strength/standing_line.py", "note": "the factor for the peak at the frame's edge is assumed, no finite elements of the door; the sum with this frame is not run yet", "from": "computed"}
+{"p": "door_leaf", "in": "tower", "way": "weldment", "does": "{what}.", "without": "The sea and strangers walk in; cabinets rust, and people are hurt.", "load": "none"}
+{"p": "door_weld", "in": "tower", "way": "weld", "does": "{what}.", "without": "The frame stands loose in its hole, and the tower is weak just where it bends most.", "size": "Assumed: bead chosen in {file}; stresses round the door were not calculated."}
+{"p": "door_lock", "in": "tower", "way": "bought"}
+{"p": "door_louvre|cabinet_louvre|dehumidifier_louvre|ups_louvre", "in": "tower", "way": "galv_sheet"}
+{"p": "door_sign|cabinet_sign|ups_sign", "in": "tower", "way": "label"}
+{"p": "weather_hood", "in": "tower", "way": "sheet_painted", "does": "{what}.", "without": "Rain runs in over the door's seal onto cabinets, and people stand in it while they look for the key."}
+{"p": "stair_landing_frame|stair_leg|stair_stringer", "in": "tower", "way": "yellow_plate"}
+{"p": "stair_rail|tower_rail_*", "in": "tower", "way": "yellow_tube", "does": "{what}.", "without": "One step back, and a person falls."}
+{"p": "cabinet_switch", "in": "tower", "way": "bought", "does": "{what}.", "without": "Nobody can cut the supply before opening the door, and people work on live parts."}
+{"p": "cabinet_screen|ups_display|dehumidifier_panel", "in": "tower", "way": "electronics", "does": "{what}.", "without": "Nobody can read here what is wrong, and the machine stands until somebody brings a computer."}
+{"p": "cabinet_eye", "in": "tower", "way": "forged_eye"}
+{"p": "cabinet_gland_plate|lv_plate|lv_rail|foot_ring_tray*", "in": "tower", "way": "galv_small", "load": "none"}
+{"p": "cabinet_cable|foot_ring_cable|lv_wire|ups_cable|flange_sensor_lead_*", "in": "tower", "way": "cable"}
+{"p": "dehumidifier", "in": "tower", "way": "bought_machine"}
+{"p": "dehumidifier_fan", "in": "tower", "way": "bought_machine"}
+{"p": "dehumidifier_duct", "in": "tower", "way": "duct"}
+{"p": "air_duct|air_duct_collar|air_duct_grille", "in": "tower", "way": "duct"}
+{"p": "extinguisher_sign", "in": "tower", "way": "label"}
+{"p": "rescue_hook|rope_hook", "in": "tower", "way": "stainless_small"}
+{"p": "tool_bag", "in": "tower", "way": "webbing"}
+{"p": "rescue_bag", "in": "tower", "way": "safety_gear", "does": "{what}.", "without": "A hurt person cannot be let down the ladder.", "load": "by eye"}
+{"p": "stretcher|stretcher_strap", "in": "tower", "way": "safety_gear", "does": "{what}.", "without": "A hurt person has to be carried by arms and legs, down a hundred and thirty metres."}
+{"p": "bonding_bar_insulator", "in": "tower", "way": "plastic"}
+{"p": "hatch_lid", "in": "tower", "way": "tread_alu", "does": "{what}.", "without": "The hole in the floor stays open behind the climber, and the next person falls through."}
+{"p": "hatch_hinge|hatch_spring_pin", "in": "tower", "way": "stainless_loaded"}
+{"p": "hatch_spring|hatch_spring_shut", "in": "tower", "way": "bought", "does": "{what}.", "without": "The lid falls on the head of whoever climbs through."}
+{"p": "hatch_spring_rod|hatch_spring_shut_rod", "in": "tower", "way": "ground", "does": "{what}.", "without": "The lid falls on the head of whoever climbs through."}
+{"p": "flange_sensor_box_*", "in": "tower", "way": "bought", "does": "{what}. Two magnets hold it, and a wire to a stud as well."}
+{"p": "can_tag", "in": "tower", "way": "label", "does": "{what}.", "without": "A crack in the tower cannot be traced to its plate, and others from the same melt are not checked."}
+{"p": "smoke_detector", "in": "tower", "way": "bought", "does": "{what}.", "without": "A smouldering cable is noticed only when it burns."}
+{"p": "rope_coil", "in": "tower", "way": "fibre_rope"}
+{"p": "tensioner_hose", "in": "tower", "way": "hose"}
+{"p": "tensioner_pump", "in": "tower", "way": "bought_machine"}
+{"p": "yaw_ladder_cap", "in": "tower", "way": "plastic"}
+{"p": "yaw_ladder_hook", "in": "tower", "way": "galv"}
+{"p": "lv_duct|lv_breaker_lever", "in": "tower", "way": "plastic"}
+{"p": "lv_breaker|lv_contactor", "in": "tower", "way": "bought", "does": "{what}.", "without": "Its circuit cannot be switched on, or not off."}
+{"p": "lv_module", "in": "tower", "way": "electronics", "does": "{what}.", "without": "The control neither hears nor steers what is wired to it, and the machine stops."}
+{"p": "ups_body|ups_door", "in": "tower", "way": "sheet_cabinet", "does": "{what}.", "without": "When the grid fails, the light goes too, and the lift stops between two platforms."}
+{"p": "vibration_sensor", "in": "tower", "way": "electronics", "does": "{what}.", "without": "The control does not notice that the tower rocks more each minute, and does not stop in time."}
+{"p": "splash_coat", "in": "tower", "way": "paint_mark", "does": "{what}.", "without": "In the spray, bare steel rusts faster than anywhere else, and the wall of the tower grows thin.", "made": "Steel blasted to bright metal, two thick coats of epoxy sprayed on, a yellow coat over them. Thickness is measured, and a brush with high voltage looks for pores.", "size": "Assumed: edge and thickness drawn in {file}."}
+{"p": "yaw_ladder_rail|yaw_ladder_rung", "in": "tower", "way": "alu_profile"}
+{"p": "lv_terminal", "in": "tower", "way": "plastic", "does": "{what}.", "without": "Wires have to be twisted together; they come loose, and lamps or lift go dead."}
+{"p": "tower_rail_post_bolt", "in": "tower", "way": "bolt"}
+{"p": "loop_spreader_bolt", "in": "tower", "way": "bolt_ss"}
+{"p": "loop_spreader_bolt_nut", "in": "tower", "way": "nut_ss"}
+{"p": "lamp_conduit_clip", "in": "tower", "way": "galv_small"}
+{"p": "tower_ladder_strut_bolt_nut|tower_shoe_bolt_nut|tower_tab_bolt_nut", "in": "tower", "way": "nut"}
+{"p": "tower_fall_rail_clamp|tower_fall_rail_clamp_end", "in": "tower", "way": "stainless_loaded", "does": "{what}.", "without": "The rail pulls off the ladder just when it has to catch."}
+{"p": "lift_load_plate", "in": "tower", "way": "label", "does": "{what}.", "without": "Four people with bags get in, and the lift is overloaded."}
+{"p": "lift_safety_edge", "in": "tower", "way": "bought", "does": "{what}.", "without": "The cabin presses on whatever is under it, a bag or a head."}
+{"p": "lift_door_frame|lift_door_mesh|lift_side_panel|lift_back_panel", "in": "tower", "way": "galv_sheet", "does": "{what}.", "without": "A hand sticks out of the moving cabin and is crushed."}
+{"p": "lift_rope_weight", "in": "tower", "way": "cast_small", "does": "{what}.", "without": "The rope swings and beats on lamps and cables until it catches somewhere."}
+{"p": "cabinet_plate", "in": "tower", "way": "label", "does": "{what}.", "without": "The wrong cabinet is switched off, and somebody works on live parts."}
+{"p": "cabinet_lamp", "in": "tower", "way": "lens", "does": "{what}.", "without": "Nobody sees whether the cabinet is live, and somebody opens it."}
+{"p": "wall_pass", "in": "tower", "way": "rubber_moulded", "does": "{what}. One round hole of 17 mm with smoothed edges takes the place of 61 cable tubes with 128 welded feet on the outside.", "without": "Rain runs along the cable into the tower and onto the cabinets."}
+{"p": "wall_pass_box", "in": "tower", "way": "bought", "does": "{what}.", "without": "To change a lamp its cable must be cut, and the lights outside stay dark for longer."}
+{"p": "aviation_cable|camera_cable|wall_ring_cable", "in": "tower", "way": "cable", "does": "{what}.", "without": "The lights outside stay dark, and aircraft do not see the tower."}
+{"p": "wall_ring_clip", "in": "tower", "way": "plastic", "does": "{what}.", "without": "The cable hangs loose and wears through; a welded clip instead would be a start for a crack."}
+{"p": "loop_guide", "in": "tower", "way": "yellow_tube", "does": "{what}. It lets the cables rise and sink, but not turn.", "without": "The slack loop twists up into a knot, and the cables break."}
+{"p": "loop_saddle", "in": "tower", "way": "galv", "does": "{what}. The loop gives way when the turning nacelle draws the cables up.", "without": "After about two turns of the nacelle the cables are taut and tear out of their clamps.", "size": "Assumed: 2.5 turns each way and a stop at 2.75. At the stop the thin cables rise by 1.4 m and the thick ones by 0.5 m, worked out from the drawn lengths. The bending radius follows search extracts of cable makers' sheets; the strength was not calculated.", "load": "by eye"}
+{"p": "loop_saddle_bar|loop_saddle_beam_?|loop_saddle_rod", "in": "tower", "way": "galv", "does": "{what}.", "without": "The saddle or its cables fall down the tower.", "load": "by eye"}
+{"p": "loop_saddle_pad", "in": "tower", "way": "rubber_mount", "does": "{what}.", "without": "The thin cables lie loose under the bar and chafe through."}
+{"p": "aviation_band_lock", "in": "tower", "does": "{what}.", "without": "The band opens in a storm, and the light on the tower falls."}
+{"p": "aviation_saddle", "in": "tower", "does": "{what}.", "without": "The band alone cannot hold the light, and it turns away from the ships and aircraft that have to see it."}
+{"p": "aviation_saddle_bar", "in": "tower", "does": "{what}.", "without": "The band slides down the paint, and the light with it."}
+{"p": "wall_pass_cable", "in": "tower", "does": "{what}.", "without": "The light outside gets no current."}
+{"p": "floor_rod_fork", "in": "tower", "does": "{what}.", "without": "A rod cannot be set to its length: some rods carry the whole floor and others nothing.", "load": "by eye"}
+{"p": "floor_rod_pin", "in": "tower", "does": "{what}.", "without": "The rod drops out of its lug, and its neighbours take its load.", "load": "by eye"}
+{"p": "floor_rod_coupler", "in": "tower", "does": "{what}.", "without": "The two lengths of the rod come apart, and that corner of the floor hangs on the rods beside it.", "load": "by eye"}
+{"p": "floor_buffer_plate", "in": "tower", "does": "{what}.", "without": "The rubber stands crooked on the wall, and the floor knocks when the tower sways."}
+{"p": "floor_buffer_wire", "in": "tower", "does": "{what}.", "without": "When its spindle breaks the block falls down the tower."}
+{"p": "yaw_opening_cover", "in": "tower", "does": "{what}.", "without": "Somebody steps into the open hole, or a tool falls through it."}
+{"p": "aviation_band", "in": "tower", "way": "stainless_loaded", "does": "{what}.", "without": "The lights would have to hang on welded lugs, and a weld on the outside of the wall is where a crack starts."}
+{"p": "aviation_band_rubber", "in": "tower", "does": "{what}.", "without": "Steel rubs on paint, water stands behind the band, and the wall rusts in a ring round the tower."}
+{"p": "aviation_ring_cable", "in": "tower", "way": "cable", "does": "{what}.", "without": "Only the light beside the hole in the wall burns; from the other sides the tower is dark."}
+{"p": "tower_cross_beam", "in": "tower", "way": "galv", "does": "{what}.", "without": "Where the floor is cut open for lift and cables its beams end in the air, and the floor sags at the edge of the hole.", "load": "by eye", "note": "the load on the floor is assumed"}
+{"p": "floor_post", "in": "tower", "way": "galv", "does": "{what}.", "without": "The lowest floors would have to be welded to the wall, just where the tower is bent most and a crack would start.", "load": "by eye", "note": "about 16 kN on a post against 66 kN at which it buckles, by hand and checked by nobody; the load on the floor (2.5 kN/m2 of people and gear, factor 1.5) is assumed"}
+{"p": "floor_hanger", "in": "tower", "way": "galv", "does": "{what}.", "without": "The floor has nothing to hang on but welds on the wall, and there cracks start.", "load": "by eye", "note": "the load on the floor is assumed"}
+{"p": "floor_rod", "in": "tower", "way": "galv", "does": "{what}.", "without": "The floor that lies far from any flange comes down with everybody on it.", "load": "by eye", "note": "28 kN in a rod if only four of the eight carry, 50 MPa, by hand and checked by nobody; the load on the floor (2.5 kN/m2 of people and gear, factor 1.5) is assumed"}
+{"p": "floor_rod_eye", "in": "tower", "way": "galv", "does": "{what}.", "without": "The rods have nothing to hold on to, at the floor or at the flange above it.", "load": "by eye", "note": "the load on the floor is assumed"}
+{"p": "floor_buffer_arm", "in": "tower", "way": "galv", "does": "{what}.", "without": "The rubber block has no hold, and the floor swings on its rods like a tray.", "load": "by eye", "note": "the push of the swinging floor is assumed"}
+{"p": "floor_buffer_pad", "in": "tower", "does": "{what}.", "without": "The floor swings in the beat of the tower and knocks on the wall, cables and ladder with it."}
+{"p": "tower_ladder_strut_bolt_upper", "in": "tower", "way": "bolt", "does": "{what}.", "without": "The strut lets go of the ladder, and its side rail bends under a climber."}
+{"p": "tower_ladder_foot", "in": "tower", "way": "galv_small", "does": "{what}.", "without": "The ladder swings against the wall under each step and rubs the paint off.", "load": "by eye", "note": "it only keeps the distance and slides at about 290 N sideways"}
+{"p": "tower_ladder_spacer", "in": "tower", "way": "alu_profile", "does": "{what}. It lets the bolt be pulled tight without crushing the hollow rail.", "without": "The bolt squeezes the side rail flat, and there the ladder folds."}
+{"p": "tower_ladder_hanger", "in": "tower", "way": "galv", "does": "{what}.", "without": "The whole ladder stands on its lowest rung and buckles, or needs lugs welded to the wall.", "load": "by eye", "note": "the weight of climbers on it is assumed"}
+{"p": "lift_head_post", "in": "tower", "way": "yellow_plate", "does": "{what}.", "without": "The beam that the lift hangs on would have to be welded to the wall.", "load": "by eye", "note": "the load of the lift is assumed"}
+{"p": "lift_head_yoke", "in": "tower", "way": "yellow_plate", "does": "{what}.", "without": "The two beams that carry the ropes of the lift have nothing to lie on.", "load": "by eye", "note": "the load of the lift is assumed"}
+{"p": "lift_head_step", "in": "tower", "does": "{what}.", "without": "Nobody reaches the eyes of the ropes to look at them."}
+{"p": "cable_rack_splice", "in": "tower", "way": "galv_small", "does": "{what}.", "without": "The lengths of the cable ladder part when the tower bends, and the cables carry the ladder."}
+{"p": "cable_rack_hanger|aux_tray_hanger", "in": "tower", "way": "galv", "does": "{what}.", "without": "The cable ladder has no hold but magnets, and slides down with its cables.", "load": "by eye", "note": "the weight of the cables is worked out from the drawing, the shaking of the tower is not in it"}
+{"p": "cable_bridge_post", "in": "tower", "way": "galv", "does": "{what}.", "without": "The cables hang free between wall and cabinets, over the heads of people at the door."}
+{"p": "lamp_rail_splice", "in": "tower", "way": "galv_small", "does": "{what}.", "without": "The rail gapes at its joint, and boxes slide out of its end.", "load": "by eye"}
+{"p": "lamp_conduit_magnet|smoke_pipe_magnet|antenna_cable_magnet", "in": "tower", "does": "{what}. It holds without a weld or a hole.", "without": "The pipe hangs loose and beats against the wall.", "made": "Bought in: a disc of magnet in a steel cup, a stud pressed in, painted against rust. Its pull is tried on a painted plate.", "size": "Assumed: a common size of maker's lists; the pull on painted, damp steel was not measured.", "load": "by eye"}
+{"p": "lamp_conduit_split_sleeve|smoke_pipe_split_sleeve|antenna_cable_split_sleeve", "in": "tower", "way": "plastic", "does": "{what}.", "without": "A gap stays at the joint of the tower sections, and damp and dirt get into the line."}
+{"p": "weather_hood_frame", "in": "tower", "way": "yellow_tube", "does": "{what}.", "without": "Hood, lamp and camera would have to be welded to the outside of the wall, close to the hole of the door."}
+{"p": "camera_cable_plug", "in": "tower", "way": "rubber_moulded", "does": "{what}.", "without": "Spray runs in along the cable of the camera, and its edge rubs the cable through."}
+{"p": "foot_ring_tray_hanger", "in": "tower", "way": "galv_small", "does": "{what}.", "without": "The ring of cables over the cabinets sags between its brackets."}
+{"p": "air_duct_band|air_duct_hanger_band", "in": "tower", "way": "galv_small", "does": "{what}.", "without": "The duct lies loose in its half clamp and is shaken out."}
+{"p": "air_duct_hanger", "in": "tower", "way": "galv_small", "does": "{what}.", "without": "The duct slides down, and the dry air never gets to the top of the tower."}
+{"p": "gear_board", "in": "tower", "way": "galv_sheet", "does": "{what}.", "without": "Rescue gear and fire extinguisher have no place on a wall in which nobody may drill."}
+{"p": "kick_hold_tube_*", "in": "tower", "way": "tube_small", "does": "{what}. It keeps the plate at its distance when the bolt is pulled tight.", "without": "The bolt bends the kick plate, and a gap opens at the edge through which a spanner falls.", "made": "Steel tube, cut square, edges broken, zinc coated."}
+{"p": "kick_hold_bolt_*", "in": "tower", "way": "bolt", "does": "{what}.", "without": "The kick plate hangs loose, and a spanner pushed by a boot falls through the hole."}
+{"p": "wall_magnet", "in": "tower", "does": "{what}.", "without": "A cable or lamp swings from its other hold and beats against the wall.", "made": "Bought in: a disc of magnet in a steel cup, a stud pressed in, painted against rust. Its pull is tried on a painted plate.", "size": "Assumed: 40 mm across, a common size. Its pull of 510 N, and about 100 N sideways, are from a shop's listing, read only as a search extract; paint of 0.4 mm and the weights of the boxes are assumed.", "load": "computed", "calc": "analysis/strength/hand_sums.py", "note": "by hand, for boxes only: the heaviest, 5 kg, uses 0.39 of what two magnets hold and 0.77 of what one holds alone, the sway of the tower counted; no box over 6 kg"}
+{"p": "wall_magnet_wire", "in": "tower", "way": "wire_rope", "does": "{what}.", "without": "When a magnet lets go the box falls down the tower onto somebody.", "load": "computed", "calc": "analysis/strength/hand_sums.py", "note": "by hand: 0.03 of its strength when both magnets let go; the eyes at its ends are sized by eye"}
+{"p": "flange_sensor_wire_*", "in": "tower", "way": "wire_rope", "does": "{what}. It is the second hold of the box.", "without": "When a magnet lets go the box falls down the tower onto somebody.", "load": "by eye"}
+{"p": "tower_floor_beam", "in": "tower", "without": "The tread plates have nothing to lie on: there is no floor at this height, and nobody can stand at the studs beside it."}
+{"p": "tower_tread_plate", "in": "tower", "without": "Between the floor beams the floor is open down to the next one."}
+{"p": "tower_tread_plate_top", "in": "tower", "without": "The top floor is open between its beams, just where people climb over to the ladder into the nacelle."}
+{"p": "tower_beam_end_plate", "in": "tower", "without": "The two lengths of a beam end beside each other with nothing between them to bolt. In one piece the beam would not pass the flange."}
+{"p": "tower_beam_stiffener", "in": "tower", "without": "The thin web of the beam takes the load of a hanger or post alone. Whether it would hold was not calculated."}
+{"p": "tower_beam_stiffener_big", "in": "tower", "without": "The web of the large beam takes the load of a hanger or post alone. Whether it would hold was not calculated."}
+{"p": "tower_ladder_stringer", "in": "tower", "without": "The rungs have nothing to sit in: there is no ladder."}
+{"p": "tower_ladder_rung", "in": "tower", "without": "There is nothing to step on between the two side rails."}
+{"p": "tower_ladder_splice", "in": "tower", "without": "Two lengths of ladder only stand on each other, and nothing keeps their side rails in line."}
+{"p": "tower_ladder_strut", "in": "tower", "without": "Between its hangers the ladder is not held off the wall and bends under a climber."}
+{"p": "tower_ladder_cross", "in": "tower", "without": "The two struts of a pair are joined only through the ladder, each works for itself."}
+{"p": "tower_fall_rail", "in": "tower", "without": "The climber's slider has nothing to run on, and nothing stops a fall before the next floor."}
+{"p": "tower_rest_step_brace", "in": "tower", "without": "The rest step sticks out from the ladder held at one edge only. Whether it would hold a person like that was not calculated."}
+{"p": "lift_floor", "in": "tower", "without": "There is nothing to stand on in the cabin."}
+{"p": "lift_roof", "in": "tower", "without": "Whatever drops down the tower falls on the people in the cabin."}
+{"p": "lift_post", "in": "tower", "without": "Floor and roof of the cabin are not joined, and the hoist on the roof lifts the roof alone."}
+{"p": "lift_frame_long", "in": "tower", "without": "The posts of the cabin are not tied along its long sides, and floor and roof have no edge to lie on."}
+{"p": "lift_frame_short", "in": "tower", "without": "The posts of the cabin are not tied along its short sides, and the frame can lean over."}
+{"p": "lift_hoist_frame", "in": "tower", "without": "The hoist has no seat on the cabin, and the cabin hangs on nothing."}
+{"p": "lift_guide_arm", "in": "tower", "without": "The guide wires are held only at their ends, and the cabin can swing sideways with them towards the edges of the floors."}
+{"p": "lift_wire_anchor", "in": "tower", "without": "The guide wire has no fixed lower end; it hangs slack and guides nothing."}
+{"p": "lift_door_rail", "in": "tower", "without": "The door leaves have nothing to hang on, and the cabin stays open at the front."}
+{"p": "lift_door_roller", "in": "tower", "without": "The door leaf drags on its rail and is hard to open or shut."}
+{"p": "lift_door", "in": "tower", "without": "The cabin has no closed front, and an arm or a tool can reach out of it while it moves."}
+{"p": "lift_control_box", "in": "tower", "without": "Nobody in the cabin can start or stop it."}
+{"p": "lift_button", "in": "tower", "without": "The control box in the cabin has nothing to press: people inside cannot say where to go."}
+{"p": "lift_supply_box", "in": "tower", "without": "The supply cable has no socket, and the hoist gets no current."}
+{"p": "lift_supply_cable", "in": "tower", "without": "The hoist gets no current, and the cabin stays where it is."}
+{"p": "lift_beacon_base", "in": "tower", "without": "The warning light of the cabin has no hold and no current."}
+{"p": "gate_header", "in": "tower", "without": "The two posts of the gate stand free at the top, and nothing ties them."}
+{"p": "gate_leaf", "in": "tower", "without": "The gate has nothing that opens and shuts: the edge of the shaft is open."}
+{"p": "gate_mesh", "in": "tower", "without": "The gate is only a frame, and an arm or a head fits through it into the way of the cabin."}
+{"p": "gate_post", "in": "tower", "without": "Gate and lock have nothing to hang on, and the edge of the shaft is open."}
+{"p": "gate_interlock", "in": "tower", "without": "The gate can be opened while the cabin is somewhere else, and there is only the shaft behind it."}
+{"p": "gate_conduit", "in": "tower", "without": "The wires of the call box hang open at the gate, where people pass with tools."}
+{"p": "hatch_spring_foot", "in": "tower", "without": "The gas spring pushes against nothing, and the open lid is held by nobody."}
+{"p": "hatch_spring_pin", "in": "tower", "without": "The gas spring comes off the lid, and the open lid is held by nobody."}
+{"p": "cable_rack_rail", "in": "tower", "without": "The rungs have nothing to sit in, and the power cables lose the rack they are clamped to."}
+{"p": "cable_rack_rung", "in": "tower", "without": "The clamps of the power cables have nothing to be bolted to."}
+{"p": "cable_bridge", "in": "tower", "without": "The power cables cross from the wall to the riser without a support under them."}
+{"p": "cable_riser_bar", "in": "tower", "without": "The clamps of the cables have nothing to sit on between the two posts of the riser."}
+{"p": "cable_riser_post", "in": "tower", "without": "The cross bars of the riser have no hold, and the cables on them neither."}
+{"p": "cable_riser_post_upper", "in": "tower", "without": "On the upper floor the cross bars have no hold, and the cables there are not guided."}
+{"p": "aux_tray", "in": "tower", "without": "The thin cables for control, fibre and low voltage have nothing to lie in on their way up the wall."}
+{"p": "aux_tray_bracket", "in": "tower", "without": "The tray of the thin cables lies loose along the wall and hangs only from the flanges."}
+{"p": "loop_guide_wire", "in": "tower", "without": "The ring round the hanging cables has nothing to hang on and nothing that keeps it in the middle."}
+{"p": "loop_guide_ring", "in": "tower", "without": "The hanging cables swing by themselves about 0.36 times a second. At full speed the three blades pass the tower 0.38 times a second, so close that each pass could push the cables a little farther. With the ring they swing 0.68 times a second.", "proof": "analysis/strength/hanging_cables.py: the cables as a hanging string at the drawn heights, once with the ring and once without; their stiffness and the play in the guides are left out, and nothing was measured", "checked": true}
+{"p": "loop_guide_stop", "in": "tower", "without": "The ring slides down its wires and no longer sits half way between the two floors."}
+{"p": "loop_guide_end", "in": "tower", "without": "The guide wires cannot be fixed or pulled tight."}
+{"p": "lamp_rail", "in": "tower", "without": "Lamps, boxes and sockets have nothing to be screwed to, because nobody may drill the wall of the tower."}
+{"p": "lamp_bracket", "in": "tower", "without": "The lamp has no hold on its rail."}
+{"p": "lamp_conduit_step", "in": "tower", "without": "The cables of lamps and sockets lie open where they step over the flange, just where people work on the studs."}
+{"p": "air_duct_strut", "in": "tower", "without": "Between two flanges the duct for dry air is not held to the wall and can swing."}
+{"p": "dehumidifier_duct_ring", "in": "tower", "without": "The dry air blows out at the first joint of the duct."}
+{"p": "lv_rail", "in": "tower", "without": "Fuses and switches in the cabinet have nothing to clip on to."}
+{"p": "lv_wire", "in": "tower", "without": "The rails in the cabinet are not connected, and there is no supply behind the first one."}
+{"p": "rescue_hook", "in": "tower", "without": "The rescue bag stands on the floor in the way, or somewhere else on the day it is needed."}
+{"p": "rope_hook", "in": "tower", "without": "The rope lies on the floor, where people step."}
+{"p": "rope_coil", "in": "tower", "without": "There is no rope at hand to steady a load or to tie something down."}
+{"p": "stair_stringer", "in": "tower", "without": "The steps have nothing to sit on at their sides: there is no stair."}
+{"p": "stair_leg", "in": "tower", "without": "The landing hangs on the door side only. Whether it would hold like that was not calculated."}
+{"p": "stair_landing_frame", "in": "tower", "without": "There is no level place in front of the door: the stair ends in the air."}
+{"p": "yaw_ladder_hook", "in": "tower", "without": "The ladder into the bedplate has nothing to hang on."}
+{"p": "yaw_ladder_rail", "in": "tower", "without": "The rungs of the ladder into the bedplate have nothing to sit in."}
+{"p": "yaw_ladder_rung", "in": "tower", "without": "There is nothing to step on between the last floor and the bedplate."}
+{"p": "yaw_ladder_cap", "in": "tower", "without": "The cut end of the hollow rail stays open and sharp beside hands and cables."}
+{"p": "tower_bond_bolt", "in": "tower", "without": "The strap over the joint of the tower has no firm contact, and lightning looks for another way through the joint."}
+{"p": "bonding_bar_bolt", "in": "tower", "without": "A cable lies loose at the earth bar, and what it should earth is not earthed."}
+{"p": "yaw_strap_boss", "in": "tower", "without": "The braid from the yaw brushes has nothing to be bolted to on the tower."}
+{"p": "yaw_strap_bolt", "in": "tower", "without": "The copper block has no firm contact with the flange, and lightning from the nacelle looks for another way."}
+{"p": "yaw_braid_bolt", "in": "tower", "without": "The braid from the yaw brushes ends in the air, and lightning from the nacelle looks for another way."}
+{"p": "cable_rack_bracket", "in": "tower", "without": "Between two flanges the rack of the power cables is not held off the wall."}
+{"p": "tower_ladder_stringer_end", "in": "tower", "without": "The last length of the ladder has no side rails."}
+{"p": "tower_ladder_rung_end", "in": "tower", "without": "The last length of the ladder has nothing to step on."}
+{"p": "tower_fall_rail_end", "in": "tower", "without": "On the last length of the ladder the slider has nothing to run on."}
+{"p": "lift_cable_coil", "in": "tower", "without": "The supply cable has no spare length to follow the cabin up the tower."}

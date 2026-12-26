@@ -1,0 +1,2 @@
+-H hero 1920 2896 160 without=('blade','bearing','cover','cooling','deck','electrical','genrotor','stator','hub','yaw','tower','base') far=False boat=None sea=(1.4,4.4,-.6,1.8) deep=((.0018,.0050,.0098),(.0042,.0125,.023)) caps=.0003 ripple=.14
+-I hero 1920 2896 160 without=('blade','bearing','cover','cooling','deck','electrical','genrotor','stator','hub','yaw','tower','base') far=False boat=None sea=(1.4,4.4,-.6,1.8) deep=((.0018,.0050,.0098),(.0042,.0125,.023)) caps=.0003 ripple=.3

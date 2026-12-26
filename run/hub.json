@@ -1,0 +1,14 @@
+{
+ "what": "the hub group weighed alone by python run/mass.py hub, kg",
+ "built": "2026-12-24 13:15",
+ "kg": 221720.02045282724,
+ "groups": {
+  "pitch bearings: rings and balls": 61235.652567812096,
+  "pitch drives, brakes, locks, bolts, cabinets": 13516.237299489641,
+  "stiffening plates of the pitch bearings": 19444.572994797774,
+  "casting with its ribs and lugs": 113063.83647786774,
+  "ladders, cabinets, studs, cover in the hub": 4581.955267148432,
+  "spinner": 9877.765845711541
+ },
+ "open_meshes": {}
+}

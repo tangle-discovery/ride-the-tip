@@ -1,0 +1,17 @@
+{"p": "closing_edge_angle", "in": "blade", "does": "{what}. It is the ledge on which the closing plate lies."}
+{"p": "wall_clamp", "in": "blade", "does": "{what}. It holds the cable flat on the wall against the pull of the turning blade."}
+{"p": "receptor_lead", "in": "blade", "does": "{what}. It carries the lightning from the skin to the cable inside."}
+{"p": "sign_mark", "in": "blade", "does": "{what}. It is seen before the words are read."}
+{"p": "sign_line", "in": "blade", "does": "{what}. It says what must be done before one goes in."}
+{"p": "strike_card_clip", "in": "blade", "does": "The clip of that card. It holds the card near the lightning cable."}
+{"p": "walkway_grate", "in": "blade", "does": "{what}. One walks on it instead of on the round wall; it does not rust and does not conduct."}
+{"p": "walkway_foot_pad", "in": "blade", "does": "{what}. It spreads the weight of a person over the laminate."}
+{"p": "walkway_foot_plate", "in": "blade", "does": "{what}. It tilts until it lies flat on the curved wall."}
+{"p": "line_eye", "in": "blade", "does": "{what}. The safety line is tied to it."}
+{"p": "strain_cover", "in": "blade", "does": "{what}. It keeps damp and boots off the sensor."}
+{"p": "strain_lead", "in": "blade", "does": "{what}. It carries the light of the sensor to the box in the root."}
+{"p": "balance_nut", "in": "blade", "does": "{what}. It clamps the balance plates, so that they cannot slide at every turn."}
+{"p": "lightning_cable", "in": "blade", "does": "Copper cable from the tip to the root. It takes most of the lightning; the carbon is tied to it."}
+{"p": "receptor", "in": "blade", "does": "A metal disc level with the skin. Lightning is meant to hit here and nowhere else."}
+{"p": "drain_grommet", "in": "blade", "does": "A small hole that lets out the water that gathers inside, before it freezes or lightning turns it to steam."}
+{"p": "strike_card", "in": "blade", "does": "A card whose magnetic strip keeps the trace of the largest lightning current."}

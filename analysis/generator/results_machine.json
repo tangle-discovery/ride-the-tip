@@ -1,0 +1,153 @@
+{
+ "claims": [
+  {
+   "id": "analysis.generator.power_factor",
+   "label": "Terminal power factor with all current on the torque axis",
+   "value": 0.601466,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": "reference assumes 0.85. The 447 mm deep slot leaks: a passive rectifier could not run this machine, the converter must supply the reactive current"
+  },
+  {
+   "id": "analysis.generator.efficiency",
+   "label": "Generator efficiency at rated load, copper filling the CAD slot",
+   "value": 0.96008,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": "published 0.957 (constant in the ontology, may include the converter); iron and magnet loss coefficients are the reference optimiser's"
+  },
+  {
+   "id": "analysis.generator.efficiency_published",
+   "label": "Generator efficiency in the ontology",
+   "value": 0.957,
+   "unit": "-",
+   "kind": "published",
+   "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT (commit 28ae083f) WT_Ontology drivetrain.generator.rpm_efficiency",
+   "note": ""
+  },
+  {
+   "id": "analysis.generator.copper_loss",
+   "label": "Copper loss at rated load",
+   "value": 168911.0,
+   "unit": "W",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": "1.19 MW if only the copper of the optimiser (6 A/mm2) were in the slot"
+  },
+  {
+   "id": "analysis.generator.iron_loss",
+   "label": "Iron loss at rated load",
+   "value": 341815.0,
+   "unit": "W",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": ""
+  },
+  {
+   "id": "analysis.generator.short_circuit",
+   "label": "Steady short-circuit current over rated current",
+   "value": 0.658967,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": "low because the machine reactance is high"
+  },
+  {
+   "id": "analysis.generator.demag_sc",
+   "label": "Magnet flux density exceeded in 98 % of the magnet, first short-circuit peak at 80 C",
+   "value": 0.718839,
+   "unit": "T",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": "demagnetisation knee -0.09 T for an assumed 45SH-class grade (Hcj 1592 kA/m at 20 C); the reference names no grade"
+  },
+  {
+   "id": "analysis.generator.cogging",
+   "label": "Cogging torque, peak to peak, perfect geometry",
+   "value": 2.56212,
+   "unit": "% rated",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": "1200 pulses a turn; real cogging comes from tolerances and is larger"
+  },
+  {
+   "id": "analysis.generator.pull_mean",
+   "label": "Mean radial magnetic traction in the gap",
+   "value": 275437.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": "19 MN total, balanced only while the gap is even"
+  },
+  {
+   "id": "analysis.generator.neg_stiffness",
+   "label": "Negative magnetic stiffness for a sideways rotor",
+   "value": 420089000.0,
+   "unit": "N/m",
+   "kind": "computed",
+   "source": "analysis/generator/machine.py",
+   "note": "hand B^2/(mu0 g) gives 301 MN/m; uses magnets and gap as the reluctance path"
+  }
+ ],
+ "data": {
+  "pf": 0.601466,
+  "Ld": 0.00274784,
+  "Lq": 0.00175697,
+  "losses": {
+   "copper": 168911.0,
+   "iron": 341815.0,
+   "magnets": 16615.8,
+   "stray": 68363.1,
+   "bearing_and_seal": 30000.0
+  },
+  "eff": 0.96008,
+  "demag": {
+   "rated": {
+    "B2pct": 0.788454,
+    "share_below_knee": 0.0
+   },
+   "short_circuit": {
+    "B2pct": 0.801269,
+    "share_below_knee": 0.0
+   },
+   "short_circuit_peak": {
+    "B2pct": 0.718839,
+    "share_below_knee": 0.0
+   }
+  },
+  "knee": -0.0918099,
+  "cogging": {
+   "pos": [
+    0.0,
+    0.0375,
+    0.075,
+    0.1125,
+    0.15,
+    0.1875,
+    0.225,
+    0.2625
+   ],
+   "T": [
+    47775.2,
+    218859.0,
+    251072.0,
+    141921.0,
+    -43037.0,
+    -204238.0,
+    -256185.0,
+    -155114.0
+   ]
+  },
+  "pull": [
+   275437.0,
+   287597.0,
+   300346.0
+  ],
+  "kA": 12159800.0,
+  "k_hand": 8709480.0,
+  "k_rotor": 420089000.0,
+  "Pcu_min": 1191990.0
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ride-the-tip-page",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "esbuild": "0.25.5",
+    "meshoptimizer": "0.22.0",
+    "three": "0.170.0"
+  }
+}

@@ -1,0 +1,3 @@
+-q hero 1280 1930 128
+-q landing 1200 800 128
+-q heli 1200 800 128 cam=(36,44,178) look=(1.5,0,151) focus=(5,0,155) sky=bank

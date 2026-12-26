@@ -1,0 +1,31 @@
+            n = d['omega_rad_s'] / 2 / np.pi * r['hours'] * 3600 / len(F1)
+            for i, P in enumerate((F1, B.Peq(B.SRB, F2, Fa))): D[i] += float(np.sum(n * (P / C[i])**(10 / 3))) / 1e6
+        q = [B.hertz(b, B.rollers(b, h * GF, a)[0])[0] for b, h, a in ((B.CARB, hi[0], 0), (B.SRB, hi[1], 2.7e6 * GF))]; return dict(C=C, D=D, hi=hi, p=[float(x) for x in q])
+front 4.970000026650888 rear 6.1699998354429475
+spacing 1.20 largest F MN [70.4 63.9] relative life [1. 1.] rating needed x [1. 1.] bedplate end moment 115 MNm
+spacing 1.60 largest F MN [54.5 47.9] relative life [2.  1.9] rating needed x [0.81 0.82] bedplate end moment 119 MNm
+spacing 2.00 largest F MN [44.9 38.3] relative life [3.4 3. ] rating needed x [0.69 0.72] bedplate end moment 123 MNm
+spacing 2.60 largest F MN [36.1 29.5] relative life [5.9 4.6] rating needed x [0.59 0.63] bedplate end moment 130 MNm
+spacing 3.20 largest F MN [30.6 24. ] relative life [8.7 5.9] rating needed x [0.52 0.59] bedplate end moment 136 MNm
+spacing 4.00 largest F MN [25.9 19.2] relative life [12.7  7.3] rating needed x [0.47 0.55] bedplate end moment 145 MNm
+HOME/scratch/strength/queue:
+40b_limit
+40c0_loads
+40c2_ours
+40e_mesh
+41_limit
+43_tower
+
+HOME/scratch/strength/ran:
+30_bed
+40_tower
+40a_limit
+40a_ref
+40b_limit
+40c_ours
+40d_limit
+41_ref
+43_tower
+16:49:07
+
+[exited with code 0]

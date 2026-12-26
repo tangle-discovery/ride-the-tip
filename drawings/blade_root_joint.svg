@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420"><rect x="0" y="0" width="594" height="420" fill="#fff"/><rect x="10" y="10" width="574" height="400" fill="none" stroke="#000" stroke-width=".7"/>
+<rect x="404" y="358" width="180" height="52" fill="#fff" stroke="#000" stroke-width=".7"/>
+<path d="M404 372H584" stroke="#000" stroke-width=".35"/>
+<path d="M404 386H584" stroke="#000" stroke-width=".35"/>
+<path d="M404 398H584" stroke="#000" stroke-width=".35"/>
+<path d="M504 372V410" stroke="#000" stroke-width=".35"/>
+<text x="408.00" y="367.50" font-size="5.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Blade root joint</text>
+<text x="408.00" y="376.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Material</text>
+<text x="408.00" y="381.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Stud 10.9; insert 42CrMo4+QT; glass triax/epoxy</text>
+<text x="508.00" y="376.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Scale</text>
+<text x="508.00" y="381.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">1:4</text>
+<text x="408.00" y="390.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Untoleranced</text>
+<text x="408.00" y="395.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">ISO 2768-mK</text>
+<text x="508.00" y="390.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Surfaces unless marked</text>
+<text x="508.00" y="395.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Ra 6.3</text>
+<text x="408.00" y="402.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Machine</text>
+<text x="408.00" y="407.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">IEA-15-240-RWT open rebuild</text>
+<text x="508.00" y="402.00" font-size="2.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#555">Drawing</text>
+<text x="508.00" y="407.20" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">RWT-101</text>
+<text x="16.00" y="384.40" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">1. 200 studs on PCD 5100. The tensioner only fits on every second stud: two passes round the ring at 50 % and two at 100 %, then check every stud.</text>
+<text x="16.00" y="389.30" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">2. Preload at assembly 670 kN each (70 % of yield in the waist): stretch 2.09 mm. Read the stretch, not only the pump. See tolerances/README.md.</text>
+<text x="16.00" y="394.20" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">3. Mill the root face after post-cure. Measure flatness round the full circle with the blade supported at two points, not hanging.</text>
+<text x="16.00" y="399.10" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">4. Grit-blast inserts to Sa 2.5 and bond within 4 h. Tap test all inserts; no debond longer than 40 mm at the open end.</text>
+<text x="16.00" y="404.00" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">5. The 250 mm sleeve keeps the stud long and soft. This joint puts about 7 % of the outside load into the stud; the first one, 168 studs without sleeves, put in 14 %.</text>
+<text x="16.00" y="378.50" font-size="3.6" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Notes</text>
+<defs><pattern id="h25" width="2.6" height="2.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V2.6" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M135.000 172.500L215.000 172.500L215.000 140.750L135.000 140.750Z" fill="url(#h25)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h26" width="2.6" height="2.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V2.6" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M135.000 129.250L215.000 129.250L215.000 93.750L135.000 93.750Z" fill="url(#h26)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h27" width="1.7" height="1.7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0V1.7" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M215.000 122.500L405.000 122.500L405.000 147.500L215.000 147.500L215.000 143.750L370.000 143.750L370.000 126.250L215.000 126.250Z" fill="url(#h27)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h28" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V1.2" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M215.000 126.500L332.500 126.500L370.000 127.250L370.000 127.500L260.000 129.750L215.000 129.750Z" fill="url(#h28)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h29" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V1.2" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M215.000 143.500L332.500 143.500L370.000 142.750L370.000 142.500L260.000 140.250L215.000 140.250Z" fill="url(#h29)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<path d="M260.000 129.750L260.000 140.250" fill="none" stroke="#000" stroke-width="0.35" stroke-linejoin="round"/>
+<path d="M370.000 127.500L370.000 142.500" fill="none" stroke="#000" stroke-width="0.25" stroke-linejoin="round"/>
+<path d="M345.000 126.250L345.000 127.000" fill="none" stroke="#000" stroke-width="0.35" stroke-linejoin="round"/>
+<path d="M345.000 143.750L345.000 143.000" fill="none" stroke="#000" stroke-width="0.35" stroke-linejoin="round"/>
+<path d="M57.500 129.750L77.500 129.750L78.500 130.500L224.000 130.500L225.000 129.750L255.000 129.750L255.000 140.250L225.000 140.250L224.000 139.500L78.500 139.500L77.500 140.250L57.500 140.250Z" fill="#fff" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M64.000 143.125L72.500 143.125L72.500 126.875L64.000 126.875Z" fill="#fff" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M64.000 131.000L72.500 131.000" fill="none" stroke="#000" stroke-width="0.25" stroke-linejoin="round"/>
+<path d="M64.000 139.000L72.500 139.000" fill="none" stroke="#000" stroke-width="0.25" stroke-linejoin="round"/>
+<path d="M225.000 130.350L255.000 130.350" fill="none" stroke="#000" stroke-width="0.2" stroke-linejoin="round"/>
+<path d="M57.500 130.350L77.500 130.350" fill="none" stroke="#000" stroke-width="0.2" stroke-linejoin="round"/>
+<path d="M225.000 139.650L255.000 139.650" fill="none" stroke="#000" stroke-width="0.2" stroke-linejoin="round"/>
+<path d="M57.500 139.650L77.500 139.650" fill="none" stroke="#000" stroke-width="0.2" stroke-linejoin="round"/>
+<path d="M53.750 135.000L410.000 135.000" fill="none" stroke="#000" stroke-width="0.2" stroke-linejoin="round" stroke-dasharray='8 1.5 1.5 1.5'/>
+<path d="M405.000 119.500L407.000 130.000L403.000 140.000L405.000 150.500" fill="none" stroke="#000" stroke-width="0.3" stroke-linejoin="round"/>
+<text x="245.00" y="24.00" font-size="4.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Section through one stud</text>
+<path d="M135.000 173.500L135.000 184.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M215.000 173.500L215.000 184.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M135.000 182.500L215.000 182.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M135.000 182.500L137.957 183.008L137.957 181.992Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M215.000 182.500L212.043 181.992L212.043 183.008Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="175.00" y="181.40" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">320 ±0.1</text>
+<path d="M215.000 148.500L215.000 184.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M225.000 141.250L225.000 184.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M215.000 182.500L225.000 182.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M215.000 182.500L217.957 183.008L217.957 181.992Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M225.000 182.500L222.043 181.992L222.043 183.008Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M225.000 182.500L229.000 182.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<text x="229.00" y="181.40" font-size="3.3" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">40 min</text>
+<path d="M215.000 148.500L215.000 193.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M255.000 141.250L255.000 193.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M215.000 191.500L255.000 191.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M215.000 191.500L217.957 192.008L217.957 190.992Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M255.000 191.500L252.043 190.992L252.043 192.008Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="235.00" y="190.40" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">160</text>
+<path d="M215.000 148.500L215.000 202.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M370.000 144.750L370.000 202.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M215.000 200.500L370.000 200.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M215.000 200.500L217.957 201.008L217.957 199.992Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M370.000 200.500L367.043 199.992L367.043 201.008Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="292.50" y="199.40" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">620 ±2</text>
+<path d="M391.000 122.500L418.500 122.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M391.000 147.500L418.500 147.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M417.000 122.500L417.000 147.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M417.000 122.500L416.492 125.457L417.508 125.457Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M417.000 147.500L417.508 144.543L416.492 144.543Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="415.90" y="135.00" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6" transform="rotate(-90 415.90 135.00)">100 +3/0</text>
+<path d="M299.000 126.500L298.500 126.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M299.000 143.500L298.500 143.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M300.000 126.500L300.000 143.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M300.000 126.500L299.492 129.457L300.508 129.457Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M300.000 143.500L300.508 140.543L299.492 140.543Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M300.000 143.500L300.000 167.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<text x="298.90" y="167.50" font-size="3.3" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6" transform="rotate(-90 298.90 167.50)">Ø68 h11</text>
+<path d="M237.500 130.500L230.000 83.750L235.000 83.750" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M237.500 130.500L237.533 127.500L236.531 127.661Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="236.00" y="84.85" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Stud M42 x 4.5, waist Ø36, thread rolled after heat treatment</text>
+<path d="M252.500 129.750L267.500 108.500L272.500 108.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M252.500 129.750L254.620 127.627L253.790 127.042Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="273.50" y="109.60" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Tapped M42 x 4.5 - 6H, 120 mm engaged</text>
+<path d="M357.500 126.500L340.000 93.500L345.000 93.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M357.500 126.500L356.563 123.650L355.666 124.126Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="346.00" y="94.60" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Tail hollow, Ø42 at 180 to Ø60 at the end; outside Ø68 to Ø62</text>
+<text x="346.00" y="98.90" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">from 470: wall 1 at the tip. Straight pocket Ø70 H11.</text>
+<text x="346.00" y="103.20" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Flexible glue, E about 1000 MPa, on the last 100</text>
+<path d="M325.000 137.000L335.000 157.500L340.000 157.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M325.000 137.000L325.840 139.880L326.752 139.435Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="341.00" y="158.60" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Closed-cell foam plug</text>
+<path d="M68.250 143.000L77.500 164.500L82.500 164.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M68.250 143.000L68.952 145.917L69.885 145.515Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="83.50" y="165.60" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Nut, spherical washer;</text>
+<text x="83.50" y="169.90" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">tensioner on every second stud</text>
+<path d="M95.000 127.500L82.500 107.750L87.500 107.750" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M95.000 127.500L93.848 124.730L92.990 125.273Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="88.50" y="108.85" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Sleeve Ø72 x Ø46</text>
+<text x="88.50" y="113.15" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">ends parallel 0.02</text>
+<path d="M150.000 103.750L125.000 87.750L120.000 87.750" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M150.000 103.750L147.783 101.729L147.236 102.584Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="119.00" y="88.85" font-size="3.2" text-anchor="end" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">Pitch bearing inner ring</text>
+<g transform="translate(308.00 167.50) rotate(0)"><path d="M-1.8 -3.1L0 0L3.6 -6.2H13M-1.8 -3.1H1.8" fill="none" stroke="#000" stroke-width=".3"/><text x="4" y="-2.6" font-size="2.7" font-family="Arimo, Liberation Sans, Arial, sans-serif">Ra 3.2</text></g>
+<rect x="212.0" y="85.75" width="6" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="215.00" y="89.95" font-size="3.4" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">A</text>
+<rect x="224.00" y="161.50" width="8.00" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<path d="M1.5 4.6L2.9 1.6H6.3L4.9 4.6Z" transform="translate(224.00 161.50)" fill="none" stroke="#000" stroke-width=".35"/>
+<rect x="232.00" y="161.50" width="23.10" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="243.55" y="165.70" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">0.3 / 360°</text>
+<rect x="262.00" y="161.50" width="8.00" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<path d="M1.5 4.6L2.9 1.6H6.3L4.9 4.6Z" transform="translate(262.00 161.50)" fill="none" stroke="#000" stroke-width=".35"/>
+<rect x="270.00" y="161.50" width="21.05" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="280.52" y="165.70" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">0.1 / 30°</text>
+<path d="M224.000 164.500L215.000 164.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M215.000 164.500L217.957 165.008L217.957 163.992Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<defs><pattern id="h121" width="1.4" height="1.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V1.4" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M72.500 129.250L135.000 129.250L135.000 126.000L72.500 126.000Z" fill="url(#h121)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<defs><pattern id="h122" width="1.4" height="1.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V1.4" stroke="#000" stroke-width=".3"/></pattern></defs><path d="M72.500 140.750L135.000 140.750L135.000 144.000L72.500 144.000Z" fill="url(#h122)" fill-rule="evenodd" stroke="#000" stroke-width=".5"/>
+<path d="M72.500 173.500L72.500 184.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M135.000 173.500L135.000 184.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M72.500 182.500L135.000 182.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M72.500 182.500L75.457 183.008L75.457 181.992Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M135.000 182.500L132.043 181.992L132.043 183.008Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="103.75" y="181.40" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">250</text>
+<circle cx="350.218" cy="268.279" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="350.218" cy="268.279" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="366.080" cy="266.022" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="366.080" cy="266.022" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="382.005" cy="264.263" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="382.005" cy="264.263" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="397.977" cy="263.006" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="397.977" cy="263.006" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="413.981" cy="262.252" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="413.981" cy="262.252" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="430.000" cy="262.000" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="430.000" cy="262.000" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="446.019" cy="262.252" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="446.019" cy="262.252" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="462.023" cy="263.006" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="462.023" cy="263.006" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="477.995" cy="264.263" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="477.995" cy="264.263" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="493.920" cy="266.022" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="493.920" cy="266.022" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<circle cx="509.782" cy="268.279" r="7.000" fill="none" stroke="#000" stroke-width="0.5"/>
+<circle cx="509.782" cy="268.279" r="4.200" fill="none" stroke="#000" stroke-width="0.35"/>
+<path d="M317.524 284.815L319.651 284.329L321.780 283.852L323.911 283.384L326.044 282.926L328.179 282.477L330.316 282.038L332.455 281.607L334.596 281.186L336.738 280.775L338.882 280.373L341.028 279.980L343.176 279.596L345.325 279.222L347.476 278.857L349.629 278.502L351.783 278.156L353.938 277.819L356.095 277.492L358.254 277.174L360.413 276.866L362.575 276.567L364.737 276.278L366.901 275.998L369.065 275.727L371.231 275.466L373.398 275.214L375.567 274.972L377.736 274.739L379.906 274.516L382.077 274.302L384.249 274.098L386.422 273.903L388.596 273.717L390.770 273.541L392.946 273.375L395.122 273.218L397.298 273.071L399.476 272.933L401.654 272.804L403.832 272.685L406.011 272.576L408.190 272.476L410.370 272.385L412.550 272.305L414.731 272.233L416.912 272.171L419.093 272.119L421.274 272.076L423.455 272.043L425.637 272.019L427.818 272.005L430.000 272.000L432.182 272.005L434.363 272.019L436.545 272.043L438.726 272.076L440.907 272.119L443.088 272.171L445.269 272.233L447.450 272.305L449.630 272.385L451.810 272.476L453.989 272.576L456.168 272.685L458.346 272.804L460.524 272.933L462.702 273.071L464.878 273.218L467.054 273.375L469.230 273.541L471.404 273.717L473.578 273.903L475.751 274.098L477.923 274.302L480.094 274.516L482.264 274.739L484.433 274.972L486.602 275.214L488.769 275.466L490.935 275.727L493.099 275.998L495.263 276.278L497.425 276.567L499.587 276.866L501.746 277.174L503.905 277.492L506.062 277.819L508.217 278.156L510.371 278.502L512.524 278.857L514.675 279.222L516.824 279.596L518.972 279.980L521.118 280.373L523.262 280.775L525.404 281.186L527.545 281.607L529.684 282.038L531.821 282.477L533.956 282.926L536.089 283.384L538.220 283.852L540.349 284.329L542.476 284.815" fill="none" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M313.025 265.328L315.237 264.822L317.451 264.326L319.668 263.840L321.886 263.363L324.106 262.896L326.329 262.439L328.553 261.992L330.779 261.554L333.008 261.126L335.238 260.707L337.469 260.299L339.703 259.900L341.938 259.511L344.175 259.131L346.414 258.762L348.654 258.402L350.896 258.052L353.139 257.712L355.384 257.381L357.630 257.061L359.878 256.750L362.126 256.449L364.377 256.157L366.628 255.876L368.881 255.604L371.134 255.343L373.389 255.091L375.645 254.849L377.902 254.616L380.160 254.394L382.419 254.181L384.679 253.979L386.940 253.786L389.201 253.603L391.464 253.430L393.727 253.267L395.990 253.113L398.255 252.970L400.520 252.836L402.785 252.713L405.051 252.599L407.318 252.495L409.585 252.401L411.852 252.317L414.120 252.243L416.388 252.178L418.656 252.124L420.925 252.079L423.193 252.045L425.462 252.020L427.731 252.005L430.000 252.000L432.269 252.005L434.538 252.020L436.807 252.045L439.075 252.079L441.344 252.124L443.612 252.178L445.880 252.243L448.148 252.317L450.415 252.401L452.682 252.495L454.949 252.599L457.215 252.713L459.480 252.836L461.745 252.970L464.010 253.113L466.273 253.267L468.536 253.430L470.799 253.603L473.060 253.786L475.321 253.979L477.581 254.181L479.840 254.394L482.098 254.616L484.355 254.849L486.611 255.091L488.866 255.343L491.119 255.604L493.372 255.876L495.623 256.157L497.874 256.449L500.122 256.750L502.370 257.061L504.616 257.381L506.861 257.712L509.104 258.052L511.346 258.402L513.586 258.762L515.825 259.131L518.062 259.511L520.297 259.900L522.531 260.299L524.762 260.707L526.992 261.126L529.221 261.554L531.447 261.992L533.671 262.439L535.894 262.896L538.114 263.363L540.332 263.840L542.549 264.326L544.763 264.822L546.975 265.328" fill="none" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M315.275 275.071L317.444 274.575L319.616 274.089L321.789 273.612L323.965 273.145L326.143 272.687L328.322 272.238L330.504 271.800L332.687 271.370L334.873 270.950L337.060 270.540L339.249 270.139L341.439 269.748L343.632 269.366L345.826 268.994L348.021 268.632L350.218 268.279L352.417 267.936L354.617 267.602L356.819 267.278L359.022 266.963L361.226 266.658L363.432 266.363L365.639 266.077L367.847 265.801L370.056 265.535L372.266 265.278L374.478 265.031L376.690 264.794L378.904 264.566L381.119 264.348L383.334 264.139L385.551 263.941L387.768 263.752L389.986 263.572L392.205 263.402L394.424 263.242L396.644 263.092L398.865 262.951L401.087 262.820L403.309 262.699L405.531 262.587L407.754 262.485L409.977 262.393L412.201 262.311L414.425 262.238L416.650 262.175L418.874 262.121L421.099 262.078L423.324 262.044L425.549 262.019L427.775 262.005L430.000 262.000L432.225 262.005L434.451 262.019L436.676 262.044L438.901 262.078L441.126 262.121L443.350 262.175L445.575 262.238L447.799 262.311L450.023 262.393L452.246 262.485L454.469 262.587L456.691 262.699L458.913 262.820L461.135 262.951L463.356 263.092L465.576 263.242L467.795 263.402L470.014 263.572L472.232 263.752L474.449 263.941L476.666 264.139L478.881 264.348L481.096 264.566L483.310 264.794L485.522 265.031L487.734 265.278L489.944 265.535L492.153 265.801L494.361 266.077L496.568 266.363L498.774 266.658L500.978 266.963L503.181 267.278L505.383 267.602L507.583 267.936L509.782 268.279L511.979 268.632L514.174 268.994L516.368 269.366L518.561 269.748L520.751 270.139L522.940 270.540L525.127 270.950L527.313 271.370L529.496 271.800L531.678 272.238L533.857 272.687L536.035 273.145L538.211 273.612L540.384 274.089L542.556 274.575L544.725 275.071" fill="none" stroke="#000" stroke-width="0.2" stroke-linejoin="round" stroke-dasharray='6 1.5 1.5 1.5'/>
+<path d="M397.961 261.252L397.961 238.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M413.981 261.252L413.981 238.500" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M397.961 240.000L413.981 240.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M397.961 240.000L400.918 240.508L400.918 239.492Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<path d="M413.981 240.000L411.024 239.492L411.024 240.508Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="405.97" y="238.90" font-size="3.3" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">80.1 pitch</text>
+<text x="430.00" y="226.00" font-size="4.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Root face, part view 1:5</text>
+<path d="M477.995 258.263L482.000 242.000L487.000 242.000" fill="none" stroke="#000" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M477.995 258.263L479.195 255.514L478.209 255.271Z" fill="#000" stroke="#000" stroke-width="0.1" stroke-linejoin="round"/>
+<text x="488.00" y="243.10" font-size="3.2" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000" paint-order="stroke" stroke="#fff" stroke-width="1.6">200 pockets Ø70 on PCD 5100</text>
+<rect x="488.00" y="248.00" width="8.00" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<path d="M1 3H7M4 .4V5.6M2.2 3a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0" transform="translate(488.00 248.00)" fill="none" stroke="#000" stroke-width=".35"/>
+<rect x="496.00" y="248.00" width="10.80" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="501.40" y="252.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Ø0.8</text>
+<rect x="506.80" y="248.00" width="4.65" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="509.12" y="252.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">A</text>
+<rect x="511.45" y="248.00" width="4.65" height="6" fill="#fff" stroke="#000" stroke-width=".3"/>
+<text x="513.77" y="252.20" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">B</text>
+<text x="430.00" y="296.00" font-size="3.2" text-anchor="middle" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">B = axis of root circle Ø5200</text>
+<rect x="20" y="245" width="40" height="5" fill="#eee" stroke="#000" stroke-width=".25"/>
+<text x="21.30" y="248.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Item</text>
+<rect x="60" y="245" width="42" height="5" fill="#eee" stroke="#000" stroke-width=".25"/>
+<text x="61.30" y="248.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Fit or limit</text>
+<rect x="102" y="245" width="74" height="5" fill="#eee" stroke="#000" stroke-width=".25"/>
+<text x="103.30" y="248.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" font-weight='700' fill="#000">Why</text>
+<rect x="20" y="250" width="40" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="21.30" y="253.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Ring hole</text>
+<rect x="60" y="250" width="42" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="61.30" y="253.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Ø46 H13</text>
+<rect x="102" y="250" width="74" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="103.30" y="253.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">position error of 200 studs at once</text>
+<rect x="20" y="255" width="40" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="21.30" y="258.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Spigot ring to blade</text>
+<rect x="60" y="255" width="42" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="61.30" y="258.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">none</text>
+<rect x="102" y="255" width="74" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="103.30" y="258.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">studs clamp; friction carries shear</text>
+<rect x="20" y="260" width="40" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="21.30" y="263.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Thread</text>
+<rect x="60" y="260" width="42" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="61.30" y="263.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">6H / 6g</text>
+<rect x="102" y="260" width="74" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="103.30" y="263.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">lubricated with MoS2 paste, one batch</text>
+<rect x="20" y="265" width="40" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="21.30" y="268.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">Bond line</text>
+<rect x="60" y="265" width="42" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="61.30" y="268.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">1 mm, 4 mm at the tip</text>
+<rect x="102" y="265" width="74" height="5" fill="#fff" stroke="#000" stroke-width=".25"/>
+<text x="103.30" y="268.50" font-size="2.9" text-anchor="start" font-family="Arimo, Liberation Sans, Arial, sans-serif" fill="#000">shear in the glue tip 17 MPa; a solid tail gave 63</text></svg>

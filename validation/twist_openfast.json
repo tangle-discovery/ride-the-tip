@@ -1,0 +1,71 @@
+{
+ "what": "steady wind, no shear, still water, ROSCO; mean over whole turns; elastodyn = the same machine with blades that cannot twist (steady_comparison.json)",
+ "signs": "tip twist nose down positive; tip bend out of the rotor plane; thrust without the rotor weight along the tilted shaft; turns_before = the same mean over the turns before, to show how settled it is",
+ "settings": {
+  "code": "OpenFAST 4.2.1, ElastoDyn + BeamDyn, AeroDyn, SubDyn, ROSCO",
+  "deck_changes": "steady wind 10 m/s without shear, still water, DBEMT_Mod 0 (published: 2), one BeamDyn element of order 7 with refine 1 (published: 10 and 2), step 0.0025 s, 50 s from a start near the settled state",
+  "mesh_check": "BeamDyn driver, given steady load of 10 m/s: this mesh 14.29 m and 3.61 deg at the tip, the published one 14.35 m and 3.54 deg",
+  "why_no_dynamic_wake": "with it on and a coarser blade (order 5) the wake drifted away from the load on the blade and the run gave 6.8 MW; it only delays the wake, so a settled mean should not need it. Not tried with order 7. Cause not found",
+  "settled": "rotor speed still rises 0.02 rpm a turn at the end, power 0.6 %, thrust 0.2 %, root moment 0.1 %",
+  "not_run": "8 and 12 m/s: stopped before they started, the processor was needed elsewhere",
+  "blade_files": "the BeamDyn blade is 2 % lighter, its flap stiffness is 0.85 to 1.01 of the ElastoDyn blade over 20 to 90 % of the span (mean 0.94), edge 0.85 to 1.43 (mean 1.01); only the BeamDyn blade can twist"
+ },
+ "blade_files": {
+  "mass_t": [
+   68.51605316925298,
+   66.91166224985675
+  ],
+  "mass_moment_t_m": [
+   1889.564462141503,
+   1828.9249892380415
+  ],
+  "flap_stiffness_BeamDyn_over_ElastoDyn_20_to_90_percent_span": [
+   0.8527448698779957,
+   0.9390101925015255,
+   1.0148161866266365
+  ],
+  "edge_stiffness_BeamDyn_over_ElastoDyn_20_to_90_percent_span": [
+   0.8460813917980518,
+   1.012386335157107,
+   1.4324423998000027
+  ]
+ },
+ "rows": [
+  {
+   "U": 10.0,
+   "seconds": 50.0,
+   "turns": 1,
+   "beamdyn": {
+    "power_MW": 12.345163345336914,
+    "thrust_MN": 1.9689344367761412,
+    "air_thrust_MN": 1.9562195539474487,
+    "root_flap_MNm": 51.098594665527344,
+    "tip_bend_m": 13.666027069091797,
+    "tip_twist_deg": 3.0404115802199625,
+    "tower_base_MNm": 204.7939910888672,
+    "pitch_deg": 0.0,
+    "rpm": 7.057588577270508
+   },
+   "turns_before": {
+    "power_MW": 12.265547752380371,
+    "thrust_MN": 1.965477979886094,
+    "air_thrust_MN": 1.9538443088531494,
+    "root_flap_MNm": 51.04621505737305,
+    "tip_bend_m": 13.649224281311035,
+    "tip_twist_deg": 3.0385310023074408,
+    "tower_base_MNm": 203.92486572265625,
+    "pitch_deg": 0.0,
+    "rpm": 7.039949893951416
+   },
+   "elastodyn": {
+    "power_MW": 12.836,
+    "thrust_MN": 2.2491,
+    "rootflap_MNm": 59.44,
+    "tip_oop_m": 14.674,
+    "towerbase_MNm": 241.09,
+    "pitch_deg": 0,
+    "rpm": 7.1278
+   }
+  }
+ ]
+}

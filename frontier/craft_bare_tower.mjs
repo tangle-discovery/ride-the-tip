@@ -1,0 +1,35 @@
+// Row bare-tower-in-a-quiet-wind: in what wind does our tower swing in step with its own whirls before the nacelle is on, how far, and what does the nacelle change?
+// usage: node frontier/craft_bare_tower.mjs   writes frontier/craft_bare_tower.json
+// Method: Livanos, TU Delft 2018, eq. 3.10 (sideways push over a length that grows with the swing, table 3.1; table 3.2 for still winter nights), Strouhal number 0.18, push coefficient from his fig. 3.6, damping 1.2 % log decrement (p. 50).
+// Tower and pile: published sections as in sim/turbine.js, clamped at the sea bed; on the quay clamped at the tower foot. Weld curve D in air as analysis/support/strength.py has it (constants from memory).
+import fs from 'node:fs'
+import { createHash } from 'node:crypto'
+import { towerFE, modes, mul, dot } from '../sim/beam.js'
+const core = Object.fromEntries(['turbine.js', 'beam.js', 'wind.js'].map(n => [n, createHash('sha256').update(fs.readFileSync(new URL('../sim/' + n, import.meta.url))).digest('hex').slice(0, 12)])) // which core this was run on
+const ref = JSON.parse(fs.readFileSync(new URL('../data/reference.json', import.meta.url))), G = 9.81, RHO = 1.235, ST = 0.18, NU = 1.4e-5, SEA = 1025, TOP = 144.386, RNA = { m: 945.8e3, off: 4.6, I: 1.9e8 }
+const lerp = (X, Y, x) => { if (x <= X[0]) return Y[0]; for (let i = 1; i < X.length; i++) if (x <= X[i]) return Y[i - 1] + (Y[i] - Y[i - 1]) * (x - X[i - 1]) / (X[i] - X[i - 1]); return Y[Y.length - 1] }
+const clat = Re => lerp([3e5, 5e5, 5e6, 1e7].map(Math.log), [0.7, 0.2, 0.2, 0.3], Math.log(Re))
+const Lj = { ordinary: a => a < 0.1 ? 6 : a < 0.6 ? 4.8 + 12 * a : 12, still_night: a => lerp([0.05, 0.2], [12, 30], a) }
+function build(from, top, rows = ref.support.rows) { const S = rows.filter(q => q[0] >= from - 5e-4), z = [], m = [], EI = [], D = [], W = []
+  for (let i = 0; i < S.length - 1; i++) { const a = S[i], b = S[i + 1], l = b[0] - a[0]; if (l < 0.01) continue; for (let j = 0; j < 4; j++) { const f = (j + 0.5) / 4, d = a[1] + f * (b[1] - a[1]), t = (a[2] + f * (b[2] - a[2])) / 1e3; z.push(a[0] + l * j / 4); D.push(d); W.push(Math.PI / 32 * (d ** 4 - (d - 2 * t) ** 4) / d); m.push(a[3] + f * (b[3] - a[3]) + (a[0] + l * f < 0 ? 2 * SEA * Math.PI * d * d / 4 : 0)); EI.push(a[4] + f * (b[4] - a[4])) } }
+  z.push(Math.min(TOP, S[S.length - 1][0])); const M = top ? RNA.m : 0, ax = []; let N = -M * G; for (let e = m.length - 1; e >= 0; e--) { ax[e] = N; N -= m[e] * G * (z[e + 1] - z[e]) }
+  return { z, m, EI, D, W, M, fe: towerFE(z, m, EI, { ...(top ? { topMass: RNA.m, topOffset: RNA.off, topInertia: RNA.I } : {}), axial: ax }) } }
+function mode(b, k = 0) { const q = modes(b.fe.K, b.fe.M, b.fe.n, 2)[k], T = b.fe.n - 2, s = q.v[T], phi = b.z.map((_, i) => i ? q.v[2 * i - 2] / s : 0), v = q.v.map(x => x / s); let big = 0; for (const p of phi) big = Math.max(big, Math.abs(p)); return { f: q.w / 2 / Math.PI, w: q.w, phi, Mq: dot(v, mul(b.fe.M, b.fe.n, v)), big } }
+function swing(b, mo, law, delta, foot) { const n = b.m.length, De = b.D[n - 1], U = mo.f * De / ST; let a = 0.02, L = 0
+  for (let it = 0; it < 200; it++) { L = Lj[law](a) * De; let F = 0; for (let e = 0; e < n; e++) { const zm = 0.5 * (b.z[e] + b.z[e + 1]); if (zm < b.z[n] - L || zm < foot) continue; const V = mo.f * b.D[e] / ST; F += 0.5 * RHO * clat(V * b.D[e] / NU) * b.D[e] * V * V * Math.abs(0.5 * (mo.phi[e] + mo.phi[e + 1])) * (b.z[e + 1] - b.z[e]) } a += 0.3 * (Math.PI / delta * F / (mo.w ** 2 * mo.Mq) / De - a) }
+  return { U, y: a * De, yD: a, L_D: L / De } }
+const damageD = (S, t) => { const s = S / 1e6 * Math.max(t / 0.025, 1) ** 0.2, N1 = 10 ** (12.164 - 3 * Math.log10(s)); return 1 / (N1 <= 1e7 ? N1 : 10 ** (15.606 - 5 * Math.log10(s))) }
+function report(name, b, foot, delta = 0.012) { const mo = mode(b), r = { case: name, hertz: +mo.f.toFixed(3), windAtTop_ms: +(mo.f * b.D.at(-1) / ST).toFixed(1), movingMass_t: +(mo.Mq / 1e3).toFixed(0) }
+  // bending at the tower foot per metre at the top: inertia of all that moves above it
+  let M1 = 0; const n = b.m.length; for (let e = 0; e < n; e++) { const zm = 0.5 * (b.z[e] + b.z[e + 1]); if (zm > foot) M1 += mo.w ** 2 * b.m[e] * 0.5 * (mo.phi[e] + mo.phi[e + 1]) * (b.z[e + 1] - b.z[e]) * (zm - foot) } M1 += mo.w ** 2 * b.M * (TOP - foot)
+  const ef = b.z.findIndex(z => z >= foot - 1e-6), t = lerp(ref.support.rows.map(q => q[0]), ref.support.rows.map(q => q[2] / 1e3), foot + 0.1)
+  for (const law of ['ordinary', 'still_night']) { const s = swing(b, mo, law, delta, foot), S = 2 * M1 * s.y / b.W[ef], per = damageD(S, t); r[law] = { swing_m: +s.y.toFixed(2), widths: +s.yD.toFixed(3), pushedLength_D: +s.L_D.toFixed(1), footMoment_MNm: +(M1 * s.y / 1e6).toFixed(0), footStressRange_MPa: +(S / 1e6).toFixed(0), weldLife_hours: +(1 / per / mo.f / 3600).toPrecision(2), lifePerTenHourNight_pct: +(100 * per * mo.f * 36000).toPrecision(2) } }
+  // where the push comes from: all levels in step, share of the top third of the tower
+  let hi = 0, all = 0; for (let e = 0; e < n; e++) { const zm = 0.5 * (b.z[e] + b.z[e + 1]); if (zm < foot) continue; const g = b.D[e] ** 3 * Math.abs(mo.phi[e] + mo.phi[e + 1]) * (b.z[e + 1] - b.z[e]); all += g; if (zm > TOP - (TOP - foot) / 3) hi += g } r.pushFromTopThird_pct = +(100 * hi / all).toFixed(0); const m2 = mode(b, 1); r.second = { hertz: +m2.f.toFixed(2), windAtTop_ms: +(m2.f * b.D.at(-1) / ST).toFixed(0) }; return r }
+const out = { core, cases: [], checks: {} }
+out.cases.push(report('bare tower on its pile', build(-30, false), 15), report('bare tower standing on the quay, foot held', build(15.0005, false), 15), report('nacelle and rotor on, not turning, same damping', build(-30, true), 15), report('bare on its pile, damping 1 % of critical as the published deck', build(-30, false), 15, 2 * Math.PI * 0.01))
+// checks: a plain pipe against the pocket formula 0.56 sqrt(EI/m)/L^2 and against the codified short form y/D = clat K Kw / (St^2 Sc), K and Kw from his eq. 3.4, 3.5
+{ const L = 130, d = 6.5, t = 0.03, A = Math.PI * d * t, I = A * d * d / 8, m = 7850 * A, EI = 2.1e11 * I, rows = Array.from({ length: 11 }, (_, i) => [i * L / 10 + 14.386, d, t * 1e3, m, EI]), b = build(14, false, rows), n = b.m.length; b.fe = towerFE(b.z, b.m, b.EI, {}); const mo = mode(b), s = swing(b, mo, 'ordinary', 0.012, 0), f = 1.8751 ** 2 / (2 * Math.PI) * Math.sqrt(EI / m) / L ** 2
+  let a1 = 0, a2 = 0, aj = 0; for (let e = 0; e < n; e++) { const p = 0.5 * (mo.phi[e] + mo.phi[e + 1]), l = b.z[e + 1] - b.z[e]; a1 += p * l; a2 += p * p * l; if (0.5 * (b.z[e] + b.z[e + 1]) > b.z[n] - s.L_D * d) aj += p * l }
+  const K = a1 / (4 * Math.PI * a2), Kw = aj / a1, Sc = 2 * 0.012 * m / (RHO * d * d); out.checks = { pipe_hertz: +mo.f.toFixed(4), hand_hertz: +f.toFixed(4), pipe_widths: +s.yD.toFixed(4), hand_widths: +(clat(s.U * d / NU) * K * Kw / ST ** 2 / Sc).toFixed(4), K: +K.toFixed(3), K_in_source: 0.13 } }
+fs.writeFileSync(new URL('craft_bare_tower.json', import.meta.url), JSON.stringify(out, null, 1)); console.log(JSON.stringify(out, null, 1))

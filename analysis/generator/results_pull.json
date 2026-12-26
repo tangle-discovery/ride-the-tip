@@ -1,0 +1,67 @@
+{
+ "claims": [
+  {
+   "id": "analysis.generator.pull_gradient",
+   "label": "Growth of magnetic pull with gap closure",
+   "value": 12159800.0,
+   "unit": "N/m3",
+   "kind": "computed",
+   "source": "analysis/generator/pull.py",
+   "note": "travelling-wave formula 2 p k coth(k h) gives 1.24e+07; the one-dimensional B^2/(mu0 g) gives 8.71e+06, 28 % low because leakage between neighbouring poles changes too"
+  },
+  {
+   "id": "analysis.generator.drum_ratio",
+   "label": "Magnetic over structural stiffness of the rotor drum, worst pattern",
+   "value": 2.79336,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/generator/pull.py",
+   "note": "pattern n = 2; 1 means the drum snaps onto the stator; finer mesh changes the n=2 stiffness by -0.2 %; stator, bearings and shaft held rigid"
+  },
+  {
+   "id": "analysis.generator.drum_open_ring",
+   "label": "Same ratio for the rim without its end disc, oval pattern, hand formula",
+   "value": 25.5279,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/generator/pull.py",
+   "note": "above 1: the magnetised rim cannot stand round the stator without the disc or a brace"
+  }
+ ],
+ "data": {
+  "patterns": {
+   "0": {
+    "k": 1013950000.0,
+    "ratio": 0.0119925,
+    "gain": 1.01214,
+    "end_mm": 0.298762
+   },
+   "1": {
+    "k": 5698610.0,
+    "ratio": 2.13382,
+    "gain": null,
+    "end_mm": 72.2088
+   },
+   "2": {
+    "k": 4353100.0,
+    "ratio": 2.79336,
+    "gain": null,
+    "end_mm": 95.0379
+   },
+   "3": {
+    "k": 14340100.0,
+    "ratio": 0.847959,
+    "gain": 6.57717,
+    "end_mm": 28.8655
+   },
+   "4": {
+    "k": 32393600.0,
+    "ratio": 0.375377,
+    "gain": 1.60097,
+    "end_mm": 12.7667
+   }
+  },
+  "hand_gradient": 12421500.0,
+  "k_open_ring": 476334.0
+ }
+}

@@ -1,0 +1,131 @@
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_100_tn_250.log
+ours_t100to250_n64 29568 nodes 14592 tets 104.2 t
+86016 unknowns, 6 million entries, 3 s
+factored, 9 s
+reactions against loads: 1.5e-11 of the forces, 1.0e-11 of the moments missing at worst
+done 12 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_100_tn_250_webs_.3,.6.log
+ours_t100to250_webs2x100h900_n64 33408 nodes 16512 tets 123.1 t
+97536 unknowns, 7 million entries, 3 s
+factored, 11 s
+reactions against loads: 7.0e-12 of the forces, 4.4e-12 of the moments missing at worst
+done 14 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_120_tn_150_r0_1600.log
+ours_t120to150_r1600_n64 29568 nodes 14592 tets 107.8 t
+86016 unknowns, 6 million entries, 3 s
+factored, 9 s
+reactions against loads: 1.0e-11 of the forces, 7.4e-12 of the moments missing at worst
+done 12 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_120_tn_150_r0_1900.log
+ours_t120to150_r1900_n64 29568 nodes 14592 tets 116.1 t
+86016 unknowns, 6 million entries, 3 s
+factored, 10 s
+reactions against loads: 1.3e-11 of the forces, 9.7e-12 of the moments missing at worst
+done 13 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1600.log
+ours_t80to100_r1600_n64 29568 nodes 14592 tets 76.5 t
+86016 unknowns, 6 million entries, 2 s
+factored, 9 s
+reactions against loads: 2.3e-11 of the forces, 1.7e-11 of the moments missing at worst
+done 12 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1600_webs_.3,.6.log
+ours_t80to100_r1600_webs2x100h900_n64 33408 nodes 16512 tets 99.1 t
+97536 unknowns, 7 million entries, 3 s
+factored, 10 s
+reactions against loads: 1.7e-11 of the forces, 1.3e-11 of the moments missing at worst
+done 14 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1900.log
+ours_t80to100_r1900_n64 29568 nodes 14592 tets 82.3 t
+86016 unknowns, 6 million entries, 2 s
+factored, 8 s
+reactions against loads: 3.0e-11 of the forces, 1.6e-11 of the moments missing at worst
+done 14 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1900_webs_.3,.6.log
+ours_t80to100_r1900_webs2x100h900_n64 33408 nodes 16512 tets 108.1 t
+97536 unknowns, 7 million entries, 3 s
+factored, 12 s
+reactions against loads: 1.4e-11 of the forces, 1.1e-11 of the moments missing at worst
+done 15 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1600.log
+ours_t80to150_r1600_n64 29568 nodes 14592 tets 85.8 t
+86016 unknowns, 6 million entries, 2 s
+factored, 8 s
+reactions against loads: 2.0e-11 of the forces, 1.5e-11 of the moments missing at worst
+done 12 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1600_webs_.3,.6.log
+ours_t80to150_r1600_webs2x100h900_n64 33408 nodes 16512 tets 108.2 t
+97536 unknowns, 7 million entries, 2 s
+factored, 8 s
+reactions against loads: 1.2e-11 of the forces, 1.1e-11 of the moments missing at worst
+done 13 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1900.log
+ours_t80to150_r1900_n64 29568 nodes 14592 tets 93.0 t
+86016 unknowns, 6 million entries, 2 s
+factored, 10 s
+reactions against loads: 1.9e-11 of the forces, 1.5e-11 of the moments missing at worst
+done 13 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1900_webs_.3,.6.log
+ours_t80to150_r1900_webs2x100h900_n64 33408 nodes 16512 tets 118.6 t
+97536 unknowns, 7 million entries, 2 s
+factored, 7 s
+reactions against loads: 1.4e-11 of the forces, 1.0e-11 of the moments missing at worst
+done 10 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1600.log
+ours_t80to200_r1600_n64 29568 nodes 14592 tets 94.8 t
+86016 unknowns, 6 million entries, 2 s
+factored, 6 s
+reactions against loads: 2.1e-11 of the forces, 1.6e-11 of the moments missing at worst
+done 8 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1600_webs_.3,.6.log
+ours_t80to200_r1600_webs2x100h900_n64 33408 nodes 16512 tets 117.1 t
+97536 unknowns, 7 million entries, 3 s
+factored, 9 s
+reactions against loads: 1.3e-11 of the forces, 7.3e-12 of the moments missing at worst
+done 13 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1900.log
+ours_t80to200_r1900_n64 29568 nodes 14592 tets 103.4 t
+86016 unknowns, 6 million entries, 3 s
+factored, 8 s
+reactions against loads: 1.9e-11 of the forces, 1.4e-11 of the moments missing at worst
+done 11 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1900_webs_.3,.6.log
+ours_t80to200_r1900_webs2x100h900_n64 33408 nodes 16512 tets 128.9 t
+97536 unknowns, 7 million entries, 2 s
+factored, 11 s
+reactions against loads: 1.2e-11 of the forces, 8.2e-12 of the moments missing at worst
+done 14 s
+total 58204
+drwxr-xr-x  2 root   root      4096 Dec 24 15:25 .
+drwxr-xr-x 10 ubuntu ubuntu    4096 Dec 24 15:25 ..
+-rw-r--r--  1 root   root       201 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_100_tn_250.log
+-rw-r--r--  1 root   root       216 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_100_tn_250_webs_.3,.6.log
+-rw-r--r--  1 root   root       207 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_120_tn_150_r0_1600.log
+-rw-r--r--  1 root   root       208 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_120_tn_150_r0_1900.log
+-rw-r--r--  1 root   root       205 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1600.log
+-rw-r--r--  1 root   root       220 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1600_webs_.3,.6.log
+-rw-r--r--  1 root   root       205 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1900.log
+-rw-r--r--  1 root   root       221 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_100_r0_1900_webs_.3,.6.log
+-rw-r--r--  1 root   root       205 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1600.log
+-rw-r--r--  1 root   root       220 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1600_webs_.3,.6.log
+-rw-r--r--  1 root   root       206 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1900.log
+-rw-r--r--  1 root   root       220 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_150_r0_1900_webs_.3,.6.log
+-rw-r--r--  1 root   root       204 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1600.log
+-rw-r--r--  1 root   root       220 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1600_webs_.3,.6.log
+-rw-r--r--  1 root   root       206 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1900.log
+-rw-r--r--  1 root   root       221 Dec 24 15:25 analysis_reference_bedplate_bedplate.py_run_shape_ours_n_64_t_80_tn_200_r0_1900_webs_.3,.6.log
+-rw-r--r--  1 root   root   3670278 Dec 24 15:25 bed_ours_t100to250_n64.npz
+-rw-r--r--  1 root   root   3774663 Dec 24 15:25 bed_ours_t100to250_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3672612 Dec 24 15:25 bed_ours_t120to150_r1600_n64.npz
+-rw-r--r--  1 root   root   3673873 Dec 24 15:25 bed_ours_t120to150_r1900_n64.npz
+-rw-r--r--  1 root   root   3673273 Dec 24 15:25 bed_ours_t80to100_r1600_n64.npz
+-rw-r--r--  1 root   root   3776540 Dec 24 15:25 bed_ours_t80to100_r1600_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3673680 Dec 24 15:25 bed_ours_t80to100_r1900_n64.npz
+-rw-r--r--  1 root   root   3777448 Dec 24 15:25 bed_ours_t80to100_r1900_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3672785 Dec 24 15:25 bed_ours_t80to150_r1600_n64.npz
+-rw-r--r--  1 root   root   3776538 Dec 24 15:25 bed_ours_t80to150_r1600_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3673493 Dec 24 15:25 bed_ours_t80to150_r1900_n64.npz
+-rw-r--r--  1 root   root   3777425 Dec 24 15:25 bed_ours_t80to150_r1900_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3671943 Dec 24 15:25 bed_ours_t80to200_r1600_n64.npz
+-rw-r--r--  1 root   root   3776677 Dec 24 15:25 bed_ours_t80to200_r1600_webs2x100h900_n64.npz
+-rw-r--r--  1 root   root   3673432 Dec 24 15:25 bed_ours_t80to200_r1900_n64.npz
+-rw-r--r--  1 root   root   3777850 Dec 24 15:25 bed_ours_t80to200_r1900_webs2x100h900_n64.npz

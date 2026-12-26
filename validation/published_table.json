@@ -1,0 +1,226 @@
+[
+ {
+  "U": 6,
+  "published": {
+   "power_MW": 2.609,
+   "thrust_MN": 0.794,
+   "pitch_deg": 1.626,
+   "rpm": 5,
+   "root_MNm": 21.311
+  },
+  "core": {
+   "power_MW": 2.722,
+   "thrust_MN": 0.771,
+   "pitch_deg": 1.471,
+   "rpm": 5.002,
+   "root_MNm": 22.954,
+   "tip_m": 5.516,
+   "twist_deg": -1.739
+  },
+  "core_stiff_in_twist": {
+   "power_MW": 2.769,
+   "thrust_MN": 0.831,
+   "pitch_deg": 1.417,
+   "rpm": 4.999,
+   "root_MNm": 24.857,
+   "tip_m": 5.989,
+   "twist_deg": 0
+  }
+ },
+ {
+  "U": 8,
+  "published": {
+   "power_MW": 6.339,
+   "thrust_MN": 1.396,
+   "pitch_deg": 0,
+   "rpm": 5.698,
+   "root_MNm": 37.216
+  },
+  "core": {
+   "power_MW": 6.536,
+   "thrust_MN": 1.335,
+   "pitch_deg": 0,
+   "rpm": 5.693,
+   "root_MNm": 36.902,
+   "tip_m": 8.931,
+   "twist_deg": -2.26
+  },
+  "core_stiff_in_twist": {
+   "power_MW": 6.659,
+   "thrust_MN": 1.442,
+   "pitch_deg": 0,
+   "rpm": 5.728,
+   "root_MNm": 40.239,
+   "tip_m": 9.851,
+   "twist_deg": 0
+  }
+ },
+ {
+  "U": 10,
+  "published": {
+   "power_MW": 12.395,
+   "thrust_MN": 2.182,
+   "pitch_deg": 0,
+   "rpm": 7.122,
+   "root_MNm": 58.172
+  },
+  "core": {
+   "power_MW": 12.445,
+   "thrust_MN": 1.969,
+   "pitch_deg": 0,
+   "rpm": 7.052,
+   "root_MNm": 52.175,
+   "tip_m": 12.285,
+   "twist_deg": -3.643
+  },
+  "core_stiff_in_twist": {
+   "power_MW": 13.016,
+   "thrust_MN": 2.256,
+   "pitch_deg": 0,
+   "rpm": 7.156,
+   "root_MNm": 60.894,
+   "tip_m": 14.907,
+   "twist_deg": 0
+  }
+ },
+ {
+  "U": 10.66,
+  "published": {
+   "power_MW": 15,
+   "thrust_MN": 2.454,
+   "pitch_deg": 0.024,
+   "rpm": 7.518,
+   "root_MNm": 65.364
+  },
+  "core": {
+   "power_MW": 14.886,
+   "thrust_MN": 2.188,
+   "pitch_deg": 0.015,
+   "rpm": 7.524,
+   "root_MNm": 57.262,
+   "tip_m": 13.282,
+   "twist_deg": -4.199
+  },
+  "core_stiff_in_twist": {
+   "power_MW": 15.008,
+   "thrust_MN": 2.197,
+   "pitch_deg": 2.079,
+   "rpm": 7.564,
+   "root_MNm": 58.993,
+   "tip_m": 14.118,
+   "twist_deg": 0
+  }
+ },
+ {
+  "U": 12,
+  "published": {
+   "power_MW": 15,
+   "thrust_MN": 1.696,
+   "pitch_deg": 6.135,
+   "rpm": 7.518,
+   "root_MNm": 42.964
+  },
+  "core": {
+   "power_MW": 14.932,
+   "thrust_MN": 1.726,
+   "pitch_deg": 4.251,
+   "rpm": 7.526,
+   "root_MNm": 44.436,
+   "tip_m": 9.406,
+   "twist_deg": -4.096
+  },
+  "core_stiff_in_twist": {
+   "power_MW": 15.003,
+   "thrust_MN": 1.67,
+   "pitch_deg": 6.54,
+   "rpm": 7.561,
+   "root_MNm": 44.763,
+   "tip_m": 9.935,
+   "twist_deg": 0
+  }
+ },
+ {
+  "U": 16,
+  "published": {
+   "power_MW": 15,
+   "thrust_MN": 1.162,
+   "pitch_deg": 12.906,
+   "rpm": 7.518,
+   "root_MNm": 24.977
+  },
+  "core": {
+   "power_MW": 15.002,
+   "thrust_MN": 1.191,
+   "pitch_deg": 10.945,
+   "rpm": 7.561,
+   "root_MNm": 27.987,
+   "tip_m": 4.072,
+   "twist_deg": -4.277
+  },
+  "core_stiff_in_twist": {
+   "power_MW": 15.002,
+   "thrust_MN": 1.167,
+   "pitch_deg": 13.052,
+   "rpm": 7.561,
+   "root_MNm": 29.52,
+   "tip_m": 5.003,
+   "twist_deg": 0
+  }
+ },
+ {
+  "U": 20,
+  "published": {
+   "power_MW": 15,
+   "thrust_MN": 0.931,
+   "pitch_deg": 17.734,
+   "rpm": 7.518,
+   "root_MNm": 15.74
+  },
+  "core": {
+   "power_MW": 15.002,
+   "thrust_MN": 0.971,
+   "pitch_deg": 15.653,
+   "rpm": 7.561,
+   "root_MNm": 20.017,
+   "tip_m": 1.154,
+   "twist_deg": -4.342
+  },
+  "core_stiff_in_twist": {
+   "power_MW": 15.001,
+   "thrust_MN": 0.945,
+   "pitch_deg": 17.815,
+   "rpm": 7.561,
+   "root_MNm": 21.579,
+   "tip_m": 2.144,
+   "twist_deg": 0
+  }
+ },
+ {
+  "U": 25,
+  "published": {
+   "power_MW": 15,
+   "thrust_MN": 0.774,
+   "pitch_deg": 22.829,
+   "rpm": 7.518,
+   "root_MNm": 8.103
+  },
+  "core": {
+   "power_MW": 15.001,
+   "thrust_MN": 0.821,
+   "pitch_deg": 20.75,
+   "rpm": 7.561,
+   "root_MNm": 13.526,
+   "tip_m": -1.411,
+   "twist_deg": -4.257
+  },
+  "core_stiff_in_twist": {
+   "power_MW": 15.001,
+   "thrust_MN": 0.793,
+   "pitch_deg": 22.876,
+   "rpm": 7.561,
+   "root_MNm": 15.077,
+   "tip_m": -0.403,
+   "twist_deg": 0
+  }
+ }
+]

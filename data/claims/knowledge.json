@@ -1,0 +1,101 @@
+[
+ {
+  "id": "knowledge.blade_flap_beamdyn",
+  "label": "Blade first flap frequency, BeamDyn file v1.1.18",
+  "value": 0.5065,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/issues/326",
+  "note": "A user's run, not a publication. A user ran the BeamDyn driver of OpenFAST v5.0 on the project's v1.1.18 file: root clamped, at rest, no gravity. A project contributor answered 'yes' to it as the expected value. The project's own FAQ uses 0.508 Hz"
+ },
+ {
+  "id": "knowledge.blade_edge_beamdyn",
+  "label": "Blade first edge frequency, BeamDyn file v1.1.18",
+  "value": 0.6935,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/issues/326",
+  "note": "A user's run, not a publication. As above; the project's own FAQ uses 0.695 Hz"
+ },
+ {
+  "id": "knowledge.blade_flap_elastodyn",
+  "label": "Blade first flap frequency, ElastoDyn file",
+  "value": 0.54,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/issues/278",
+  "note": "A user's run, not a publication. A user's own beam-element script (Matlab) on the project's ElastoDyn blade file, reported as 0.540; a project collaborator answered 'Our calculation of natural frequency values matches yours'. A different blade from the BeamDyn file; do not mix"
+ },
+ {
+  "id": "knowledge.blade_edge_elastodyn",
+  "label": "Blade first edge frequency, ElastoDyn file",
+  "value": 0.732,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/issues/278",
+  "note": "A user's run, not a publication. As above. A different blade from the BeamDyn file; do not mix"
+ },
+ {
+  "id": "knowledge.tower_fa",
+  "label": "Tower on monopile, first fore-aft frequency",
+  "value": 0.1814,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/issues/247",
+  "note": "A user's run, not a publication. A user ran WISDEM on the project's file. A project collaborator called 0.18 Hz more accurate than the 2020 report's 0.17, within the likely margin of error. Our own core gives 0.172 Hz"
+ },
+ {
+  "id": "knowledge.tower_ss",
+  "label": "Tower on monopile, first side-side frequency",
+  "value": 0.1805,
+  "unit": "Hz",
+  "kind": "computed",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/issues/247",
+  "note": "A user's run, not a publication. As above"
+ },
+ {
+  "id": "knowledge.rated_thrust",
+  "label": "Rated thrust, corrected by the project",
+  "value": 2.483,
+  "unit": "MN",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/wiki/Frequently-Asked-Questions-(FAQ) Report errata",
+  "note": "The report's ~2.8 MN curve is called an error there"
+ },
+ {
+  "id": "knowledge.tip_steady",
+  "label": "Largest steady tip distance out of the rotor plane",
+  "value": 13.6,
+  "unit": "m",
+  "kind": "published",
+  "source": "https://pure.tudelft.nl/ws/portalfiles/portal/248792274/wes-10-1303-2025.pdf p. 12-13",
+  "note": "Computed by the paper's authors with HAWCStab2, steady wind: the largest value of the reference strategy. Distance of the tip from the rotor plane, so it includes cone and prebend, not elastic bending alone"
+ },
+ {
+  "id": "knowledge.rotor_diameter_precise",
+  "label": "Rotor diameter, precise",
+  "value": 242.24,
+  "unit": "m",
+  "kind": "published",
+  "source": "https://github.com/IEAWindSystems/IEA-15-240-RWT/wiki/Frequently-Asked-Questions-(FAQ) What is the precise rotor diameter?",
+  "note": ""
+ },
+ {
+  "id": "knowledge.sway_period",
+  "label": "Sway period of the stopped tower",
+  "value": 5.51,
+  "unit": "s",
+  "kind": "computed",
+  "source": "knowledge/history.md",
+  "note": "Our own division, 1 / 0.1814 Hz, on a user's run of WISDEM. Our own core gives 0.172 Hz, 5.8 s"
+ },
+ {
+  "id": "knowledge.turbine_ship_hours",
+  "label": "Ship hours to put up tower, nacelle and blades, without lifts and weather",
+  "value": 34.5,
+  "unit": "h",
+  "kind": "computed",
+  "source": "build.json",
+  "note": "Sum of ORBIT default times"
+ }
+]

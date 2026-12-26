@@ -1,0 +1,16 @@
+{"p": "carb_*", "in": "bearing", "way": "bearing_part", "does": "{what}. Part of the front bearing, which carries most of the weight of the rotor.", "without": "The cage of the front bearing falls apart, the rollers run together, and the rotor jams."}
+{"p": "srb_*", "in": "bearing", "way": "bearing_part", "does": "{what}. Part of the rear bearing, which holds the shaft lengthways.", "without": "The cage of the rear bearing falls apart, the rollers run together, and the rotor jams."}
+{"p": "end_cover_*", "in": "bearing", "does": "{what}. Part of the cover that squeezes the whole stack of rings together.", "without": "The stack goes slack, and the outer rings creep round in the shaft."}
+{"p": "end_*", "in": "bearing", "way": "machined", "does": "{what}. Part of the seal at the rear end of the bearings.", "without": "Grease leaves at the back and dust comes in; the main bearing wears out years early."}
+{"p": "front_*", "in": "bearing", "way": "machined", "does": "{what}. Part of the seal at the hub end of the bearings.", "without": "Grease leaves at the hub and rain comes in; the main bearing rusts and wears out years early."}
+{"p": "mid_*", "in": "bearing", "way": "machined", "does": "{what}. Part of the inner seals that keep the grease beside the rollers.", "without": "The grease wanders into the empty space between the bearings, and the rollers run dry."}
+{"p": "slip_*", "in": "bearing", "does": "{what}. Part of the slip ring: it joins cables that stand still to cables that turn.", "without": "The wrong slip ring is ordered, and without it the blades cannot be steered."}
+{"p": "signal_*", "in": "bearing", "does": "{what}. It belongs to the signal side of the slip ring.", "without": "The hub is deaf and dumb; the control must shut the machine down."}
+{"p": "station_*", "in": "bearing", "way": "weldment", "does": "{what}. It belongs to the grease station that feeds both main bearings day and night.", "without": "The grease pumps have no stand. Somebody must climb up every few days with a grease gun, or the main bearings run dry."}
+{"p": "catch_pan*|waste_*", "in": "bearing", "way": "stainless_small", "does": "{what}. It catches the old grease that the seals let go.", "without": "Old grease drips on the way through the nose, and people slip on it."}
+{"p": "extinguisher*", "in": "bearing", "way": "safety_gear"}
+{"p": "nose_*", "in": "bearing", "does": "{what}. Part of the fittings inside the hollow nose, the way to the hub."}
+{"p": "grease_line*", "in": "bearing", "way": "tube_small", "does": "{what}. Eight lines, one after the other in use, bring fresh grease to the rollers.", "without": "The rollers run on old grease until they are worn, and the rotor has to come off to change them."}
+{"p": "controller_*", "in": "bearing", "way": "bought", "does": "{what}. Part of the box that starts the pumps and watches the lines.", "without": "A blocked line goes unnoticed."}
+{"p": "pump_*", "in": "bearing", "way": "bought_machine", "does": "{what}. Part of the pumps that press grease through a long thin line.", "without": "Grease stays in its tank."}
+{"p": "*_grease", "in": "bearing", "way": "grease", "does": "{what}."}

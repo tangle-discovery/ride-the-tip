@@ -1,0 +1,284 @@
+{
+ "40": {
+  "size": 40.0,
+  "through": true,
+  "nodes": 55873,
+  "move": 7.44,
+  "give_mm_per_MN": 1.776,
+  "push_MN": {
+   "4 pins": 1.84,
+   "4 pins, housing taken as rigid": 2.29,
+   "3 pins": 2.38,
+   "3 pins, housing taken as rigid": 2.78,
+   "2 pins": 3.46,
+   "2 pins, housing taken as rigid": 3.76
+  },
+  "housing behind the disc, S690": {
+   "allowed": 627,
+   "highest": 1791,
+   "at": [
+    6.854,
+    0.059,
+    4.963
+   ],
+   "cm3_10": 1416,
+   "cm3_50": 1164,
+   "cm3_200": 928,
+   "cm3_1000": 678,
+   "over_cm3": 1448,
+   "share, 4 pins": {
+    "cm3_10": 1.1,
+    "cm3_50": 0.91,
+    "cm3_200": 0.72,
+    "cm3_1000": 0.53,
+    "over_cm3": 29
+   },
+   "share, 4 pins, housing taken as rigid": {
+    "cm3_10": 1.37,
+    "cm3_50": 1.13,
+    "cm3_200": 0.9,
+    "cm3_1000": 0.66,
+    "over_cm3": 92
+   },
+   "share, 3 pins": {
+    "cm3_10": 1.43,
+    "cm3_50": 1.17,
+    "cm3_200": 0.94,
+    "cm3_1000": 0.68,
+    "over_cm3": 135
+   },
+   "share, 3 pins, housing taken as rigid": {
+    "cm3_10": 1.67,
+    "cm3_50": 1.37,
+    "cm3_200": 1.09,
+    "cm3_1000": 0.8,
+    "over_cm3": 318
+   }
+  },
+  "ribs and tongues, S690 above 50 mm": {
+   "allowed": 591,
+   "highest": 358,
+   "at": [
+    6.76,
+    0.116,
+    4.504
+   ],
+   "cm3_10": 339,
+   "cm3_50": 231,
+   "cm3_200": 103,
+   "cm3_1000": 67,
+   "over_cm3": 0,
+   "share, 4 pins": {
+    "cm3_10": 0.28,
+    "cm3_50": 0.19,
+    "cm3_200": 0.09,
+    "cm3_1000": 0.05,
+    "over_cm3": 0
+   },
+   "share, 4 pins, housing taken as rigid": {
+    "cm3_10": 0.35,
+    "cm3_50": 0.24,
+    "cm3_200": 0.11,
+    "cm3_1000": 0.07,
+    "over_cm3": 0
+   },
+   "share, 3 pins": {
+    "cm3_10": 0.36,
+    "cm3_50": 0.25,
+    "cm3_200": 0.11,
+    "cm3_1000": 0.07,
+    "over_cm3": 0
+   },
+   "share, 3 pins, housing taken as rigid": {
+    "cm3_10": 0.42,
+    "cm3_50": 0.29,
+    "cm3_200": 0.13,
+    "cm3_1000": 0.08,
+    "over_cm3": 0
+   }
+  },
+  "stator disc, S355": {
+   "allowed": 295,
+   "highest": 750,
+   "at": [
+    6.76,
+    -0.312,
+    4.529
+   ],
+   "cm3_10": 313,
+   "cm3_50": 191,
+   "cm3_200": 150,
+   "cm3_1000": 84,
+   "over_cm3": 11,
+   "share, 4 pins": {
+    "cm3_10": 0.52,
+    "cm3_50": 0.32,
+    "cm3_200": 0.25,
+    "cm3_1000": 0.14,
+    "over_cm3": 0
+   },
+   "share, 4 pins, housing taken as rigid": {
+    "cm3_10": 0.64,
+    "cm3_50": 0.39,
+    "cm3_200": 0.31,
+    "cm3_1000": 0.17,
+    "over_cm3": 0
+   },
+   "share, 3 pins": {
+    "cm3_10": 0.67,
+    "cm3_50": 0.41,
+    "cm3_200": 0.32,
+    "cm3_1000": 0.18,
+    "over_cm3": 0
+   },
+   "share, 3 pins, housing taken as rigid": {
+    "cm3_10": 0.78,
+    "cm3_50": 0.48,
+    "cm3_200": 0.37,
+    "cm3_1000": 0.21,
+    "over_cm3": 0
+   }
+  }
+ },
+ "28": {
+  "size": 28.0,
+  "through": true,
+  "nodes": 114236,
+  "move": 9.45,
+  "give_mm_per_MN": 2.209,
+  "push_MN": {
+   "4 pins": 1.81,
+   "4 pins, housing taken as rigid": 2.29,
+   "3 pins": 2.36,
+   "3 pins, housing taken as rigid": 2.78,
+   "2 pins": 3.45,
+   "2 pins, housing taken as rigid": 3.76
+  },
+  "housing behind the disc, S690": {
+   "allowed": 627,
+   "highest": 1909,
+   "at": [
+    6.814,
+    -0.376,
+    4.535
+   ],
+   "cm3_10": 1566,
+   "cm3_50": 1201,
+   "cm3_200": 934,
+   "cm3_1000": 698,
+   "over_cm3": 1791,
+   "share, 4 pins": {
+    "cm3_10": 1.2,
+    "cm3_50": 0.92,
+    "cm3_200": 0.72,
+    "cm3_1000": 0.54,
+    "over_cm3": 37
+   },
+   "share, 4 pins, housing taken as rigid": {
+    "cm3_10": 1.52,
+    "cm3_50": 1.17,
+    "cm3_200": 0.91,
+    "cm3_1000": 0.68,
+    "over_cm3": 125
+   },
+   "share, 3 pins": {
+    "cm3_10": 1.57,
+    "cm3_50": 1.2,
+    "cm3_200": 0.93,
+    "cm3_1000": 0.7,
+    "over_cm3": 142
+   },
+   "share, 3 pins, housing taken as rigid": {
+    "cm3_10": 1.85,
+    "cm3_50": 1.42,
+    "cm3_200": 1.1,
+    "cm3_1000": 0.82,
+    "over_cm3": 366
+   }
+  },
+  "ribs and tongues, S690 above 50 mm": {
+   "allowed": 591,
+   "highest": 598,
+   "at": [
+    6.759,
+    -0.329,
+    4.369
+   ],
+   "cm3_10": 450,
+   "cm3_50": 387,
+   "cm3_200": 298,
+   "cm3_1000": 175,
+   "over_cm3": 1,
+   "share, 4 pins": {
+    "cm3_10": 0.37,
+    "cm3_50": 0.32,
+    "cm3_200": 0.24,
+    "cm3_1000": 0.14,
+    "over_cm3": 0
+   },
+   "share, 4 pins, housing taken as rigid": {
+    "cm3_10": 0.46,
+    "cm3_50": 0.4,
+    "cm3_200": 0.31,
+    "cm3_1000": 0.18,
+    "over_cm3": 0
+   },
+   "share, 3 pins": {
+    "cm3_10": 0.48,
+    "cm3_50": 0.41,
+    "cm3_200": 0.32,
+    "cm3_1000": 0.19,
+    "over_cm3": 0
+   },
+   "share, 3 pins, housing taken as rigid": {
+    "cm3_10": 0.56,
+    "cm3_50": 0.48,
+    "cm3_200": 0.37,
+    "cm3_1000": 0.22,
+    "over_cm3": 0
+   }
+  },
+  "stator disc, S355": {
+   "allowed": 295,
+   "highest": 885,
+   "at": [
+    6.76,
+    -0.503,
+    4.427
+   ],
+   "cm3_10": 576,
+   "cm3_50": 470,
+   "cm3_200": 394,
+   "cm3_1000": 288,
+   "over_cm3": 875,
+   "share, 4 pins": {
+    "cm3_10": 0.94,
+    "cm3_50": 0.77,
+    "cm3_200": 0.64,
+    "cm3_1000": 0.47,
+    "over_cm3": 0
+   },
+   "share, 4 pins, housing taken as rigid": {
+    "cm3_10": 1.19,
+    "cm3_50": 0.97,
+    "cm3_200": 0.81,
+    "cm3_1000": 0.59,
+    "over_cm3": 39
+   },
+   "share, 3 pins": {
+    "cm3_10": 1.22,
+    "cm3_50": 1.0,
+    "cm3_200": 0.84,
+    "cm3_1000": 0.61,
+    "over_cm3": 45
+   },
+   "share, 3 pins, housing taken as rigid": {
+    "cm3_10": 1.44,
+    "cm3_50": 1.18,
+    "cm3_200": 0.98,
+    "cm3_1000": 0.72,
+    "over_cm3": 162
+   }
+  }
+ }
+}

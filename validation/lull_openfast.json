@@ -1,0 +1,90 @@
+{
+ "as the standard has it": {
+  "tip": 17.69,
+  "flap": 76.54,
+  "base": 454.74,
+  "baseLow": -141.03,
+  "rpm": 8.22,
+  "pitch": 8.18,
+  "baseBefore": [
+   204.8,
+   229.5
+  ],
+  "vsStandard": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "core": [
+   0,
+   0,
+   0
+  ]
+ },
+ "first drop filled in": {
+  "tip": 16.48,
+  "flap": 72.48,
+  "base": 386.42,
+  "baseLow": -173.14,
+  "rpm": 8.32,
+  "pitch": 8.86,
+  "baseBefore": [
+   204.8,
+   229.5
+  ],
+  "vsStandard": [
+   -6.8,
+   -5.3,
+   -15.0
+  ],
+  "core": [
+   -2.7,
+   -5,
+   -15.5
+  ]
+ },
+ "25 s long": {
+  "tip": 20.56,
+  "flap": 86.12,
+  "base": 432.31,
+  "baseLow": -276.57,
+  "rpm": 9.42,
+  "pitch": 15.44,
+  "baseBefore": [
+   204.8,
+   229.5
+  ],
+  "vsStandard": [
+   16.2,
+   12.5,
+   -4.9
+  ],
+  "core": [
+   4.9,
+   8.7,
+   -4.3
+  ]
+ },
+ "wind model's 50-year gust": {
+  "tip": 15.56,
+  "flap": 65.0,
+  "base": 274.82,
+  "baseLow": 23.25,
+  "rpm": 8.52,
+  "pitch": 12.28,
+  "baseBefore": [
+   204.8,
+   229.5
+  ],
+  "vsStandard": [
+   -12.0,
+   -15.1,
+   -39.6
+  ],
+  "core": [
+   -13.8,
+   -14.4,
+   -31.2
+  ]
+ }
+}

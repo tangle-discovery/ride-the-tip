@@ -1,0 +1,30 @@
+{
+ "about": "highest fore-aft bending at the tower foot, MNm; written by validation/lull_drawn.mjs; one gust, 11 m/s, no turbulence",
+ "gust": 4.06,
+ "published": {
+  "with_the_drop": [
+   385.7,
+   373.2,
+   388.4
+  ],
+  "drop_filled_in": [
+   314.4,
+   307.9,
+   319.9
+  ],
+  "falls_by_percent": 17.6
+ },
+ "drawn": {
+  "with_the_drop": [
+   363.6,
+   352.6,
+   362
+  ],
+  "drop_filled_in": [
+   354.5,
+   346,
+   365.2
+  ],
+  "falls_by_percent": -0.4
+ }
+}

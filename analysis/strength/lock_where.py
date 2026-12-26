@@ -1,0 +1,15 @@
+"""Where the two meshes of the rotor lock housing come apart (7.44 mm on 40, 9.45 on 28, both elastic): the same solid of crew/checks/lock_hold.py, elastic, 3.76 MN either way, with the elements near the housing and those of the disc, drum and ribs farther out refined separately. Prints how far bore, housing and disc move, and how much the disc and housing are joined at the plane between them.
+python lock_where.py      on the farm only"""
+import sys, pathlib; HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[1]; sys.path[:0] = [str(HERE), str(HERE.parent), str(ROOT / 'crew/checks'), str(ROOT / 'crew'), str(ROOT / 'cad'), str(ROOT)]; sys.argv = ['x', 'size=40']
+import numpy as np, tet10, fe_castings as F, spot       # spot: every solve in a process of its own
+f = ROOT / 'crew/checks/lock_hold.py'; src = f.read_text(); assert src.count('VOut=size*4') == 1; K = dict(__name__='K', __file__=str(f)); exec(compile(src.replace('VOut=size*4', 'VOut=FAR'), str(f), 'exec'), K)
+from build123d import Solid; s, m = K['body'](); D0, D1 = m.D0 / 1e3, m.D1 / 1e3
+for x in (m.D0 - 1, m.D0 + 1, m.D1 - 1, m.D1 - .2, m.D1 + .2, m.D1 + 2, m.D1 + 20):
+    c = s & Solid.make_box(.1, 800, 1500).moved(__import__('build123d').Location((x, -540, 3700))); print(f'section at x {x:.1f}, y -540 to 260, z 3700 to 5200: {sum(q.volume for q in c.solids()) / .1 / 1e4:.0f} cm2', flush=True)
+for near, out in ((40, 160), (40, 60), (28, 112), (28, 60), (20, 60)):
+    K['size'], K['FAR'] = float(near), float(out); X, T, S = K['mesh'](s, m.D1); tet10.sound(X, T); C, n = F.faces(X, S); r = np.hypot(C[:, 1], C[:, 2] - m.RLK / 1e3); L = []
+    for w in (1, -1):
+        pick = (np.abs(r - .0962) < .0015) & (n[:, 1] * w < -.5) & (np.abs(n[:, 0]) < .3) & (C[:, 0] > m.B1 / 1e3); Q = S[pick]; a = np.linalg.norm(np.cross(X[Q[:, 1]] - X[Q[:, 0]], X[Q[:, 2]] - X[Q[:, 0]]), axis=1) / 2; xs = C[pick, 0]; x0 = (a * xs).sum() / a.sum(); I = (a * (xs - x0)**2).sum(); e = (m.B0 + m.B1) / 2e3 - x0; L.append(F.press(X, S, pick, lambda x: np.outer(1 / a.sum() + (x[:, 0] - x0) * e / I, [0, w * 3.76e6, 0])))
+    an = np.degrees(np.arctan2(X[:, 1], X[:, 2])); fix = np.nonzero((np.abs(np.abs(an) - 45) < .02) | ((X[:, 0] < m.S['mb2'] / 1e3 + .001) & (np.hypot(X[:, 1], X[:, 2]) < 1.692)))[0]; U, _ = tet10.solve(X, T, fix, L, 210e9, .3, 4); x, y, z = X.T
+    P = {'whole': x > 0, 'bore': (np.abs(np.hypot(y, z - m.RLK / 1e3) - .0962) < .0005) & (x > m.B1 / 1e3), 'disc under the housing': (x > D0 - .001) & (x < D1 + .001) & (np.abs(y) < .5) & (z > 4.2) & (z < 4.5), 'disc rim beside it': (x > D0) & (x < D1 + .001) & (np.abs(y) > .8) & (np.abs(y) < 1.2) & (z > 4.0), 'housing at the disc': (x > D1 + .02) & (x < D1 + .06) & (np.abs(y) < .5) & (z > 4.40) & (z < 4.52)}
+    print(f'near {near}, far {out}: {len(X)} nodes, load {[l.sum(0).round(-3).tolist() for l in L]}; held nodes {len(fix)}; ' + '; '.join(f'{k} ' + ' / '.join(f'{np.linalg.norm(u[q], axis=1).max() * 1e3:.2f}' for u in U) + ' mm (' + ', '.join(f'{a_ * 1e3:.2f}' for a_ in U[0][q].mean(0)) + ')' for k, q in P.items() if q.any()), flush=True)

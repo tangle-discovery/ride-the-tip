@@ -1,0 +1,9 @@
+{
+  "name": "IEA 15 MW, as published",
+  "size": 1,
+  "blades": 3,
+  "onLand": false,
+  "wind": { "scale": 9.77, "shape": 2.12, "source": "assumed: class I offshore, mean 8.7 m/s at the hub" },
+  "sea": { "Hs": 1.5, "Tp": 7 },
+  "shear": 0.14
+}

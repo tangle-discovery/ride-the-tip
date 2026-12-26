@@ -1,0 +1,27 @@
+analysis/work/bedlim_t100_n48/bedlim_t100_n48.sta
+     1         28     1U    8  0.619951E+00  0.619951E+00  0.617363E-04
+     1         28     2U    8  0.619951E+00  0.619951E+00  0.154341E-04
+analysis/work/bedlim_t50_n48/bedlim_t50_n48.sta
+     1         23     2U   10  0.365816E+00  0.365816E+00  0.154341E-04
+     1         23     3U    9  0.365816E+00  0.365816E+00  0.385852E-05
+analysis/work/bedlim_t50_n48_hard2050/bedlim_t50_n48_hard2050.sta
+     1         38     1U    8  0.451525E+00  0.451525E+00  0.281286E-02
+     1         38     2     5  0.452228E+00  0.452228E+00  0.703215E-03
+analysis/work/bedlim_t50_n72/bedlim_t50_n72.sta
+     1         13     1     3  0.345488E+00  0.345488E+00  0.208125E-02
+     1         14     1     5  0.348609E+00  0.348609E+00  0.312188E-02
+analysis/work/bedlim_t50_ringnone_n48/bedlim_t50_ringnone_n48.sta
+     1         23     1     5  0.349884E+00  0.349884E+00  0.171490E-05
+     1         24     1U   10  0.349884E+00  0.349884E+00  0.171490E-05
+analysis/work/bedlim_t50_webs3x100h900_n48/bedlim_t50_webs3x100h900_n48.sta
+     1         24     1     4  0.366899E+00  0.366899E+00  0.154341E-04
+     1         25     1U    9  0.366899E+00  0.366899E+00  0.231511E-04
+total 132
+drwxr-xr-x  2 root   root   4096 Dec 24 15:36 fe
+drwxr-xr-x 12 ubuntu ubuntu 4096 Dec 24 15:29 .
+drwxr-xr-x 15 ubuntu ubuntu 4096 Dec 24 15:29 ..
+-rw-r--r--  1 ubuntu ubuntu 2246 Dec 24 15:29 loc_a.json
+-rw-r--r--  1 ubuntu ubuntu 1821 Dec 24 15:29 loc_b.json
+-rw-r--r--  1 ubuntu ubuntu 2483 Dec 24 15:29 loc_c.json
+-rw-r--r--  1 ubuntu ubuntu 2541 Dec 24 15:29 loc_d.json
+Thu Dec 24 15:37:32 UTC 2026

@@ -1,0 +1,564 @@
+{
+ "frame_disc120": {
+  "pull_over_stiffness": 0.564,
+  "grows": 2.29,
+  "tilt_mrad_for_1_mm": -0.096,
+  "alone": {
+   "frame_with_nose": 0.39,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    2.13,
+    -1.212
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.364
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_drawn130": {
+  "pull_over_stiffness": 0.605,
+  "grows": 2.53,
+  "tilt_mrad_for_1_mm": -0.138,
+  "alone": {
+   "frame_with_nose": 0.435,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    2.37,
+    -1.347
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.365
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_drawn90": {
+  "pull_over_stiffness": 0.607,
+  "grows": 2.54,
+  "tilt_mrad_for_1_mm": -0.135,
+  "alone": {
+   "frame_with_nose": 0.436,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    2.39,
+    -1.341
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.363
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_foot140": {
+  "pull_over_stiffness": 0.559,
+  "grows": 2.27,
+  "tilt_mrad_for_1_mm": -0.101,
+  "alone": {
+   "frame_with_nose": 0.387,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    2.09,
+    -1.208
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.358
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_rib24": {
+  "pull_over_stiffness": 0.508,
+  "grows": 2.03,
+  "tilt_mrad_for_1_mm": -0.016,
+  "alone": {
+   "frame_with_nose": 0.325,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.79,
+    -1.013
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.366
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_rib60": {
+  "pull_over_stiffness": 0.585,
+  "grows": 2.41,
+  "tilt_mrad_for_1_mm": -0.115,
+  "alone": {
+   "frame_with_nose": 0.413,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    2.26,
+    -1.272
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.365
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_seat160": {
+  "pull_over_stiffness": 0.6,
+  "grows": 2.5,
+  "tilt_mrad_for_1_mm": -0.135,
+  "alone": {
+   "frame_with_nose": 0.429,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    2.34,
+    -1.332
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.366
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_tube110": {
+  "pull_over_stiffness": 0.518,
+  "grows": 2.07,
+  "tilt_mrad_for_1_mm": -0.014,
+  "alone": {
+   "frame_with_nose": 0.334,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.86,
+    -0.986
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.363
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_drawn_shims": {
+  "pull_over_stiffness": 0.588,
+  "grows": 2.42,
+  "tilt_mrad_for_1_mm": -0.075,
+  "alone": {
+   "frame_with_nose": 0.4,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.276
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    2.19,
+    -1.244
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.366
+   ],
+   "generator_rotor_itself": [
+    0.75,
+    0.583
+   ]
+  }
+ },
+ "frame_t110f110_shims": {
+  "pull_over_stiffness": 0.491,
+  "grows": 1.97,
+  "tilt_mrad_for_1_mm": 0.077,
+  "alone": {
+   "frame_with_nose": 0.287,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.276
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.59,
+    -0.853
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.36
+   ],
+   "generator_rotor_itself": [
+    0.75,
+    0.583
+   ]
+  }
+ },
+ "frame_t110f140_bare": {
+  "pull_over_stiffness": 0.468,
+  "grows": 1.88,
+  "tilt_mrad_for_1_mm": 0.067,
+  "alone": {
+   "frame_with_nose": 0.277,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.54,
+    -0.806
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.357
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_t110f140_shims": {
+  "pull_over_stiffness": 0.463,
+  "grows": 1.86,
+  "tilt_mrad_for_1_mm": 0.07,
+  "alone": {
+   "frame_with_nose": 0.272,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.51,
+    -0.808
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.358
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_t110f140_shims_fine": {
+  "pull_over_stiffness": 0.481,
+  "grows": 1.93,
+  "tilt_mrad_for_1_mm": 0.097,
+  "alone": {
+   "frame_with_nose": 0.274,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.276
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.52,
+    -0.812
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.54,
+    -1.342
+   ],
+   "generator_rotor_itself": [
+    0.75,
+    0.583
+   ]
+  }
+ },
+ "frame_t110f140_stuck": {
+  "pull_over_stiffness": 0.447,
+  "grows": 1.81,
+  "tilt_mrad_for_1_mm": 0.09,
+  "alone": {
+   "frame_with_nose": 0.254,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.4,
+    -0.795
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.358
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "frame_t110f140d65_shims": {
+  "pull_over_stiffness": 0.447,
+  "grows": 1.81,
+  "tilt_mrad_for_1_mm": 0.098,
+  "alone": {
+   "frame_with_nose": 0.253,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.258
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.4,
+    -0.77
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.358
+   ],
+   "generator_rotor_itself": [
+    0.7,
+    0.546
+   ]
+  }
+ },
+ "t110f110_shims": {
+  "pull_over_stiffness": 0.491,
+  "grows": 1.97,
+  "tilt_mrad_for_1_mm": 0.077,
+  "alone": {
+   "frame_with_nose": 0.287,
+   "nose_at_bearings": 0.008,
+   "rollers": 0.003,
+   "shaft": 0.008,
+   "drum": 0.276
+  },
+  "sag_mm_mrad_down": {
+   "stator_frame": [
+    1.59,
+    -0.853
+   ],
+   "rotor_by_nose_rollers_play": [
+    0.56,
+    -1.36
+   ],
+   "generator_rotor_itself": [
+    0.75,
+    0.583
+   ]
+  }
+ },
+ "mm, t110f110_shims": {
+  "play 0.35, as hung": {
+   "no_wind": 1.06,
+   "everyday_mean": 1.04,
+   "below_it_95_in_100": 1.15,
+   "everyday_largest": 1.61,
+   "everyday_largest_at_the_ends_of_the_coils": 4.48,
+   "swing_from_the_mean": 0.58,
+   "worst run x 1.0, at the ends": [
+    4.87,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    5.63,
+    "dlc13_U24.csv.gz"
+   ]
+  },
+  "play 0.35, set out": {
+   "no_wind": 0.0,
+   "everyday_mean": 0.07,
+   "below_it_95_in_100": 0.18,
+   "everyday_largest": 0.55,
+   "everyday_largest_at_the_ends_of_the_coils": 3.61,
+   "swing_from_the_mean": 0.58,
+   "worst run x 1.0, at the ends": [
+    3.97,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    5.16,
+    "dlc13_U24.csv.gz"
+   ]
+  },
+  "play 0.35, set out, 0.3 mm wrong": {
+   "no_wind": 0.59,
+   "everyday_mean": 0.57,
+   "below_it_95_in_100": 0.68,
+   "everyday_largest": 1.14,
+   "everyday_largest_at_the_ends_of_the_coils": 3.47,
+   "swing_from_the_mean": 0.58,
+   "worst run x 1.0, at the ends": [
+    3.66,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    4.61,
+    "dlc13_U24.csv.gz"
+   ]
+  },
+  "play 0.70, as hung": {
+   "no_wind": 0.9,
+   "everyday_mean": 0.92,
+   "below_it_95_in_100": 1.1,
+   "everyday_largest": 2.3,
+   "everyday_largest_at_the_ends_of_the_coils": 4.78,
+   "swing_from_the_mean": 1.39,
+   "worst run x 1.0, at the ends": [
+    5.17,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    5.93,
+    "dlc13_U24.csv.gz"
+   ]
+  },
+  "play 0.70, set out": {
+   "no_wind": 0.0,
+   "everyday_mean": 0.13,
+   "below_it_95_in_100": 0.32,
+   "everyday_largest": 1.39,
+   "everyday_largest_at_the_ends_of_the_coils": 4.16,
+   "swing_from_the_mean": 1.39,
+   "worst run x 1.0, at the ends": [
+    4.55,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    5.75,
+    "dlc13_U24.csv.gz"
+   ]
+  },
+  "play 0.70, set out, 0.3 mm wrong": {
+   "no_wind": 0.59,
+   "everyday_mean": 0.62,
+   "below_it_95_in_100": 0.8,
+   "everyday_largest": 1.99,
+   "everyday_largest_at_the_ends_of_the_coils": 4.69,
+   "swing_from_the_mean": 1.39,
+   "worst run x 1.0, at the ends": [
+    4.88,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    5.48,
+    "dlc13_U24.csv.gz"
+   ]
+  },
+  "play 1.00, as hung": {
+   "no_wind": 0.76,
+   "everyday_mean": 0.83,
+   "below_it_95_in_100": 1.13,
+   "everyday_largest": 2.89,
+   "everyday_largest_at_the_ends_of_the_coils": 5.05,
+   "swing_from_the_mean": 2.09,
+   "worst run x 1.0, at the ends": [
+    5.43,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    6.19,
+    "dlc13_U24.csv.gz"
+   ]
+  },
+  "play 1.00, set out": {
+   "no_wind": 0.0,
+   "everyday_mean": 0.2,
+   "below_it_95_in_100": 0.54,
+   "everyday_largest": 2.12,
+   "everyday_largest_at_the_ends_of_the_coils": 5.13,
+   "swing_from_the_mean": 2.09,
+   "worst run x 1.0, at the ends": [
+    5.33,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    6.26,
+    "dlc13_U24.csv.gz"
+   ]
+  },
+  "play 1.00, set out, 0.3 mm wrong": {
+   "no_wind": 0.59,
+   "everyday_mean": 0.67,
+   "below_it_95_in_100": 0.99,
+   "everyday_largest": 2.71,
+   "everyday_largest_at_the_ends_of_the_coils": 5.73,
+   "swing_from_the_mean": 2.09,
+   "worst run x 1.0, at the ends": [
+    5.93,
+    "dlc13_U24.csv.gz"
+   ],
+   "worst run x 1.35, at the ends": [
+    6.53,
+    "dlc13_U24.csv.gz"
+   ]
+  }
+ }
+}

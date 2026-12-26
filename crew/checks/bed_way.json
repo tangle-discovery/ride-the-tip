@@ -1,0 +1,2767 @@
+{
+ "about": "PROVISIONAL. A way for pitch gearbox with yoke, stretcher and person with rescue gear from the end of the bore through both cross walls of the proposed bedplate and the opening to starboard, found by a search in a grid of 25 mm. Straight moves between the places, tested in steps of 20 mm. A stand-in, not the drawn bedplate; new ladder, steps, platform and rail were not in it; surroundings: the nacelle as last drawn. The bedplate will change once more; to be run again on the drawn one. The way down to the tower is not in it.",
+ "frame": "yaw axis at x 0, y 0; x downwind, y to port, z up from 144,386 mm above sea level; millimetres",
+ "turns": "heading about z, pitch, roll about its own long axis, degrees; at 0, 0, 0 the long axis lies along x",
+ "bodies": {
+  "gear": "round body of balls round the drawn gearbox with yoke, 1,813 long, 624 across; place = middle of the balls",
+  "stretcher": "1,900 x 500 x 400",
+  "person": "1,900 x 650 x 450"
+ },
+ "walls": {
+  "thin": "110 to 150",
+  "thick": "125 to 170"
+ },
+ "face_s": 7900,
+ "front_wall": {
+  "thick": 120,
+  "bore": 1100,
+  "ring": [
+   550,
+   780,
+   320
+  ]
+ },
+ "rear_wall": {
+  "thick": 50,
+  "manhole": 1100
+ },
+ "ways": {
+  "stretcher_thin": {
+   "free_mm": 75,
+   "places": [
+    {
+     "at_mm": [
+      -3702,
+      49,
+      4759
+     ],
+     "turn_deg": [
+      -2,
+      5,
+      -168
+     ],
+     "free_mm": 602
+    },
+    {
+     "at_mm": [
+      -1882,
+      105,
+      4484
+     ],
+     "turn_deg": [
+      2,
+      -11,
+      78
+     ],
+     "free_mm": 212
+    },
+    {
+     "at_mm": [
+      -1096,
+      -32,
+      3793
+     ],
+     "turn_deg": [
+      11,
+      -28,
+      -12
+     ],
+     "free_mm": 156
+    },
+    {
+     "at_mm": [
+      -1305,
+      53,
+      3680
+     ],
+     "turn_deg": [
+      1,
+      -32,
+      -31
+     ],
+     "free_mm": 80
+    },
+    {
+     "at_mm": [
+      -992,
+      51,
+      3290
+     ],
+     "turn_deg": [
+      0,
+      -43,
+      -87
+     ],
+     "free_mm": 136
+    },
+    {
+     "at_mm": [
+      -338,
+      -34,
+      2638
+     ],
+     "turn_deg": [
+      -23,
+      -39,
+      -124
+     ],
+     "free_mm": 170
+    },
+    {
+     "at_mm": [
+      -108,
+      257,
+      2454
+     ],
+     "turn_deg": [
+      26,
+      -8,
+      -85
+     ],
+     "free_mm": 142
+    },
+    {
+     "at_mm": [
+      -117,
+      340,
+      2390
+     ],
+     "turn_deg": [
+      28,
+      -5,
+      -67
+     ],
+     "free_mm": 172
+    },
+    {
+     "at_mm": [
+      -197,
+      -303,
+      2027
+     ],
+     "turn_deg": [
+      -21,
+      -11,
+      12
+     ],
+     "free_mm": 226
+    },
+    {
+     "at_mm": [
+      -555,
+      -2077,
+      1863
+     ],
+     "turn_deg": [
+      -57,
+      -2,
+      62
+     ],
+     "free_mm": 159
+    },
+    {
+     "at_mm": [
+      -338,
+      -2550,
+      2070
+     ],
+     "turn_deg": [
+      -83,
+      11,
+      83
+     ],
+     "free_mm": 112
+    },
+    {
+     "at_mm": [
+      -266,
+      -3215,
+      2139
+     ],
+     "turn_deg": [
+      -103,
+      18,
+      77
+     ],
+     "free_mm": 102
+    },
+    {
+     "at_mm": [
+      26,
+      -3523,
+      2283
+     ],
+     "turn_deg": [
+      -65,
+      35,
+      43
+     ],
+     "free_mm": 116
+    },
+    {
+     "at_mm": [
+      -17,
+      -3411,
+      2731
+     ],
+     "turn_deg": [
+      -35,
+      44,
+      43
+     ],
+     "free_mm": 136
+    },
+    {
+     "at_mm": [
+      -255,
+      -3636,
+      2197
+     ],
+     "turn_deg": [
+      -24,
+      3,
+      365
+     ],
+     "free_mm": 259
+    }
+   ]
+  },
+  "person_thin": {
+   "free_mm": 75,
+   "places": [
+    {
+     "at_mm": [
+      -3939,
+      71,
+      4760
+     ],
+     "turn_deg": [
+      -2,
+      -10,
+      169
+     ],
+     "free_mm": 576
+    },
+    {
+     "at_mm": [
+      -2853,
+      82,
+      4623
+     ],
+     "turn_deg": [
+      0,
+      -11,
+      121
+     ],
+     "free_mm": 82
+    },
+    {
+     "at_mm": [
+      -514,
+      -151,
+      4069
+     ],
+     "turn_deg": [
+      -4,
+      -27,
+      -7
+     ],
+     "free_mm": 98
+    },
+    {
+     "at_mm": [
+      -1307,
+      61,
+      3695
+     ],
+     "turn_deg": [
+      3,
+      -37,
+      -36
+     ],
+     "free_mm": 97
+    },
+    {
+     "at_mm": [
+      -1159,
+      54,
+      3504
+     ],
+     "turn_deg": [
+      3,
+      -44,
+      -64
+     ],
+     "free_mm": 104
+    },
+    {
+     "at_mm": [
+      -311,
+      10,
+      2447
+     ],
+     "turn_deg": [
+      -5,
+      -57,
+      -128
+     ],
+     "free_mm": 116
+    },
+    {
+     "at_mm": [
+      16,
+      -249,
+      2219
+     ],
+     "turn_deg": [
+      -34,
+      -2,
+      39
+     ],
+     "free_mm": 343
+    },
+    {
+     "at_mm": [
+      -234,
+      -353,
+      1891
+     ],
+     "turn_deg": [
+      -61,
+      -14,
+      53
+     ],
+     "free_mm": 388
+    },
+    {
+     "at_mm": [
+      -262,
+      -2804,
+      2003
+     ],
+     "turn_deg": [
+      -108,
+      9,
+      115
+     ],
+     "free_mm": 151
+    },
+    {
+     "at_mm": [
+      -270,
+      -3197,
+      2149
+     ],
+     "turn_deg": [
+      -82,
+      11,
+      67
+     ],
+     "free_mm": 88
+    },
+    {
+     "at_mm": [
+      -175,
+      -3290,
+      2133
+     ],
+     "turn_deg": [
+      -79,
+      15,
+      61
+     ],
+     "free_mm": 88
+    },
+    {
+     "at_mm": [
+      -121,
+      -3392,
+      2169
+     ],
+     "turn_deg": [
+      -74,
+      19,
+      53
+     ],
+     "free_mm": 88
+    },
+    {
+     "at_mm": [
+      -19,
+      -3521,
+      2318
+     ],
+     "turn_deg": [
+      -61,
+      28,
+      60
+     ],
+     "free_mm": 88
+    },
+    {
+     "at_mm": [
+      -328,
+      -3676,
+      2517
+     ],
+     "turn_deg": [
+      -61,
+      67,
+      44
+     ],
+     "free_mm": 88
+    },
+    {
+     "at_mm": [
+      -431,
+      -3636,
+      2750
+     ],
+     "turn_deg": [
+      -46,
+      61,
+      47
+     ],
+     "free_mm": 219
+    },
+    {
+     "at_mm": [
+      -129,
+      -3588,
+      2196
+     ],
+     "turn_deg": [
+      -19,
+      -2,
+      5
+     ],
+     "free_mm": 212
+    }
+   ]
+  },
+  "stretcher_thick": {
+   "free_mm": 75,
+   "places": [
+    {
+     "at_mm": [
+      -3702,
+      49,
+      4759
+     ],
+     "turn_deg": [
+      -2,
+      5,
+      -168
+     ],
+     "free_mm": 602
+    },
+    {
+     "at_mm": [
+      -1681,
+      159,
+      4335
+     ],
+     "turn_deg": [
+      3,
+      -14,
+      59
+     ],
+     "free_mm": 145
+    },
+    {
+     "at_mm": [
+      -1096,
+      -32,
+      3793
+     ],
+     "turn_deg": [
+      11,
+      -28,
+      -12
+     ],
+     "free_mm": 156
+    },
+    {
+     "at_mm": [
+      -1305,
+      53,
+      3680
+     ],
+     "turn_deg": [
+      1,
+      -32,
+      -31
+     ],
+     "free_mm": 80
+    },
+    {
+     "at_mm": [
+      -992,
+      51,
+      3290
+     ],
+     "turn_deg": [
+      0,
+      -43,
+      -87
+     ],
+     "free_mm": 136
+    },
+    {
+     "at_mm": [
+      -206,
+      -434,
+      2298
+     ],
+     "turn_deg": [
+      -26,
+      -33,
+      -72
+     ],
+     "free_mm": 122
+    },
+    {
+     "at_mm": [
+      364,
+      -892,
+      2236
+     ],
+     "turn_deg": [
+      -33,
+      -8,
+      -13
+     ],
+     "free_mm": 384
+    },
+    {
+     "at_mm": [
+      -644,
+      -1887,
+      2081
+     ],
+     "turn_deg": [
+      -58,
+      -3,
+      42
+     ],
+     "free_mm": 142
+    },
+    {
+     "at_mm": [
+      -405,
+      -2159,
+      2061
+     ],
+     "turn_deg": [
+      -79,
+      1,
+      72
+     ],
+     "free_mm": 141
+    },
+    {
+     "at_mm": [
+      -184,
+      -3367,
+      2128
+     ],
+     "turn_deg": [
+      -85,
+      3,
+      143
+     ],
+     "free_mm": 122
+    },
+    {
+     "at_mm": [
+      73,
+      -3502,
+      2430
+     ],
+     "turn_deg": [
+      -50,
+      20,
+      96
+     ],
+     "free_mm": 128
+    },
+    {
+     "at_mm": [
+      100,
+      -3578,
+      2511
+     ],
+     "turn_deg": [
+      -42,
+      20,
+      92
+     ],
+     "free_mm": 127
+    },
+    {
+     "at_mm": [
+      -255,
+      -3636,
+      2197
+     ],
+     "turn_deg": [
+      -24,
+      3,
+      365
+     ],
+     "free_mm": 259
+    }
+   ]
+  },
+  "person_thick": {
+   "free_mm": 75,
+   "places": [
+    {
+     "at_mm": [
+      -3939,
+      71,
+      4760
+     ],
+     "turn_deg": [
+      -2,
+      -10,
+      169
+     ],
+     "free_mm": 576
+    },
+    {
+     "at_mm": [
+      -2001,
+      63,
+      4530
+     ],
+     "turn_deg": [
+      1,
+      -12,
+      83
+     ],
+     "free_mm": 196
+    },
+    {
+     "at_mm": [
+      -1380,
+      43,
+      4171
+     ],
+     "turn_deg": [
+      4,
+      -20,
+      37
+     ],
+     "free_mm": 124
+    },
+    {
+     "at_mm": [
+      -1251,
+      41,
+      3591
+     ],
+     "turn_deg": [
+      3,
+      -41,
+      -51
+     ],
+     "free_mm": 154
+    },
+    {
+     "at_mm": [
+      -934,
+      45,
+      3215
+     ],
+     "turn_deg": [
+      3,
+      -54,
+      -107
+     ],
+     "free_mm": 163
+    },
+    {
+     "at_mm": [
+      -623,
+      -111,
+      2735
+     ],
+     "turn_deg": [
+      -42,
+      -38,
+      -82
+     ],
+     "free_mm": 103
+    },
+    {
+     "at_mm": [
+      -549,
+      -182,
+      2665
+     ],
+     "turn_deg": [
+      -39,
+      -34,
+      -71
+     ],
+     "free_mm": 87
+    },
+    {
+     "at_mm": [
+      107,
+      -150,
+      2469
+     ],
+     "turn_deg": [
+      -22,
+      -27,
+      -30
+     ],
+     "free_mm": 111
+    },
+    {
+     "at_mm": [
+      -355,
+      -1852,
+      1949
+     ],
+     "turn_deg": [
+      -77,
+      -1,
+      69
+     ],
+     "free_mm": 112
+    },
+    {
+     "at_mm": [
+      -312,
+      -2652,
+      2028
+     ],
+     "turn_deg": [
+      -90,
+      6,
+      89
+     ],
+     "free_mm": 95
+    },
+    {
+     "at_mm": [
+      -292,
+      -3410,
+      2178
+     ],
+     "turn_deg": [
+      -87,
+      19,
+      63
+     ],
+     "free_mm": 88
+    },
+    {
+     "at_mm": [
+      -204,
+      -3432,
+      2382
+     ],
+     "turn_deg": [
+      -86,
+      39,
+      4
+     ],
+     "free_mm": 91
+    },
+    {
+     "at_mm": [
+      -224,
+      -3485,
+      2502
+     ],
+     "turn_deg": [
+      -80,
+      40,
+      3
+     ],
+     "free_mm": 96
+    },
+    {
+     "at_mm": [
+      -320,
+      -3602,
+      2883
+     ],
+     "turn_deg": [
+      -85,
+      45,
+      -4
+     ],
+     "free_mm": 91
+    },
+    {
+     "at_mm": [
+      -226,
+      -3661,
+      3199
+     ],
+     "turn_deg": [
+      -69,
+      47,
+      -14
+     ],
+     "free_mm": 88
+    },
+    {
+     "at_mm": [
+      -656,
+      -3519,
+      3116
+     ],
+     "turn_deg": [
+      -48,
+      27,
+      -8
+     ],
+     "free_mm": 138
+    },
+    {
+     "at_mm": [
+      -129,
+      -3588,
+      2196
+     ],
+     "turn_deg": [
+      -19,
+      -2,
+      5
+     ],
+     "free_mm": 212
+    }
+   ]
+  },
+  "gear_round_thin": {
+   "free_mm": 75.0,
+   "places": [
+    {
+     "at_mm": [
+      -3780,
+      0,
+      4377
+     ],
+     "turn_deg": [
+      0,
+      0,
+      0
+     ],
+     "free_mm": 273
+    },
+    {
+     "at_mm": [
+      -2893,
+      13,
+      4485
+     ],
+     "turn_deg": [
+      1,
+      1,
+      0
+     ],
+     "free_mm": 148
+    },
+    {
+     "at_mm": [
+      -1607,
+      154,
+      4530
+     ],
+     "turn_deg": [
+      12,
+      -7,
+      0
+     ],
+     "free_mm": 168
+    },
+    {
+     "at_mm": [
+      -1083,
+      299,
+      3853
+     ],
+     "turn_deg": [
+      10,
+      -26,
+      0
+     ],
+     "free_mm": 203
+    },
+    {
+     "at_mm": [
+      -1261,
+      85,
+      3569
+     ],
+     "turn_deg": [
+      5,
+      -31,
+      0
+     ],
+     "free_mm": 152
+    },
+    {
+     "at_mm": [
+      -675,
+      17,
+      2766
+     ],
+     "turn_deg": [
+      4,
+      -58,
+      0
+     ],
+     "free_mm": 228
+    },
+    {
+     "at_mm": [
+      153,
+      196,
+      2252
+     ],
+     "turn_deg": [
+      24,
+      -38,
+      0
+     ],
+     "free_mm": 189
+    },
+    {
+     "at_mm": [
+      -420,
+      -1754,
+      1835
+     ],
+     "turn_deg": [
+      -73,
+      4,
+      0
+     ],
+     "free_mm": 253
+    },
+    {
+     "at_mm": [
+      -567,
+      -2145,
+      1950
+     ],
+     "turn_deg": [
+      -73,
+      14,
+      0
+     ],
+     "free_mm": 87
+    },
+    {
+     "at_mm": [
+      -217,
+      -2341,
+      1935
+     ],
+     "turn_deg": [
+      -80,
+      13,
+      0
+     ],
+     "free_mm": 91
+    },
+    {
+     "at_mm": [
+      -300,
+      -2989,
+      2057
+     ],
+     "turn_deg": [
+      -98,
+      18,
+      0
+     ],
+     "free_mm": 179
+    },
+    {
+     "at_mm": [
+      -8,
+      -3534,
+      2311
+     ],
+     "turn_deg": [
+      -53,
+      29,
+      0
+     ],
+     "free_mm": 100
+    },
+    {
+     "at_mm": [
+      -124,
+      -3647,
+      2421
+     ],
+     "turn_deg": [
+      -30,
+      33,
+      0
+     ],
+     "free_mm": 204
+    },
+    {
+     "at_mm": [
+      -441,
+      -3556,
+      2198
+     ],
+     "turn_deg": [
+      -21,
+      30,
+      0
+     ],
+     "free_mm": 218
+    }
+   ]
+  },
+  "gear_round_thick": {
+   "free_mm": 75.0,
+   "places": [
+    {
+     "at_mm": [
+      -3780,
+      0,
+      4377
+     ],
+     "turn_deg": [
+      0,
+      0,
+      0
+     ],
+     "free_mm": 273
+    },
+    {
+     "at_mm": [
+      -2893,
+      13,
+      4485
+     ],
+     "turn_deg": [
+      1,
+      1,
+      0
+     ],
+     "free_mm": 148
+    },
+    {
+     "at_mm": [
+      -1796,
+      146,
+      4542
+     ],
+     "turn_deg": [
+      9,
+      -3,
+      0
+     ],
+     "free_mm": 109
+    },
+    {
+     "at_mm": [
+      -1432,
+      203,
+      4305
+     ],
+     "turn_deg": [
+      11,
+      -13,
+      0
+     ],
+     "free_mm": 164
+    },
+    {
+     "at_mm": [
+      -1083,
+      299,
+      3853
+     ],
+     "turn_deg": [
+      10,
+      -26,
+      0
+     ],
+     "free_mm": 203
+    },
+    {
+     "at_mm": [
+      -1261,
+      85,
+      3569
+     ],
+     "turn_deg": [
+      5,
+      -31,
+      0
+     ],
+     "free_mm": 152
+    },
+    {
+     "at_mm": [
+      -759,
+      27,
+      2881
+     ],
+     "turn_deg": [
+      4,
+      -55,
+      0
+     ],
+     "free_mm": 175
+    },
+    {
+     "at_mm": [
+      125,
+      231,
+      2285
+     ],
+     "turn_deg": [
+      16,
+      -42,
+      0
+     ],
+     "free_mm": 123
+    },
+    {
+     "at_mm": [
+      511,
+      -482,
+      2085
+     ],
+     "turn_deg": [
+      22,
+      -42,
+      0
+     ],
+     "free_mm": 308
+    },
+    {
+     "at_mm": [
+      -367,
+      -1894,
+      1967
+     ],
+     "turn_deg": [
+      -74,
+      3,
+      0
+     ],
+     "free_mm": 115
+    },
+    {
+     "at_mm": [
+      -315,
+      -2148,
+      1949
+     ],
+     "turn_deg": [
+      -75,
+      5,
+      0
+     ],
+     "free_mm": 85
+    },
+    {
+     "at_mm": [
+      -308,
+      -3060,
+      2056
+     ],
+     "turn_deg": [
+      -85,
+      17,
+      0
+     ],
+     "free_mm": 93
+    },
+    {
+     "at_mm": [
+      -36,
+      -3513,
+      2414
+     ],
+     "turn_deg": [
+      -63,
+      26,
+      0
+     ],
+     "free_mm": 132
+    },
+    {
+     "at_mm": [
+      -34,
+      -3603,
+      2613
+     ],
+     "turn_deg": [
+      -45,
+      30,
+      0
+     ],
+     "free_mm": 158
+    },
+    {
+     "at_mm": [
+      -441,
+      -3556,
+      2198
+     ],
+     "turn_deg": [
+      -21,
+      30,
+      0
+     ],
+     "free_mm": 218
+    }
+   ]
+  }
+ },
+ "withdrawn": {
+  "which": [
+   "gear_thin",
+   "gear_thick"
+  ],
+  "why": "24 December: the search left out the height of the gearbox and tested it as a flat slab, not as a round body of 624 mm. Do not use. Stretcher and person are not affected.",
+  "places": {
+   "gear_thin": {
+    "free_mm": 75,
+    "places": [
+     {
+      "at_mm": [
+       -3780,
+       0,
+       4377
+      ],
+      "turn_deg": [
+       0,
+       0,
+       0
+      ],
+      "free_mm": 375
+     },
+     {
+      "at_mm": [
+       -2309,
+       -30,
+       4639
+      ],
+      "turn_deg": [
+       17,
+       -28,
+       0
+      ],
+      "free_mm": 253
+     },
+     {
+      "at_mm": [
+       -1118,
+       53,
+       3400
+      ],
+      "turn_deg": [
+       6,
+       -45,
+       0
+      ],
+      "free_mm": 229
+     },
+     {
+      "at_mm": [
+       86,
+       -197,
+       2501
+      ],
+      "turn_deg": [
+       -20,
+       -26,
+       0
+      ],
+      "free_mm": 250
+     },
+     {
+      "at_mm": [
+       357,
+       -605,
+       2551
+      ],
+      "turn_deg": [
+       -42,
+       -9,
+       0
+      ],
+      "free_mm": 294
+     },
+     {
+      "at_mm": [
+       -575,
+       -2015,
+       2264
+      ],
+      "turn_deg": [
+       -64,
+       -8,
+       0
+      ],
+      "free_mm": 100
+     },
+     {
+      "at_mm": [
+       -329,
+       -2348,
+       2173
+      ],
+      "turn_deg": [
+       -74,
+       0,
+       0
+      ],
+      "free_mm": 95
+     },
+     {
+      "at_mm": [
+       -261,
+       -3004,
+       1971
+      ],
+      "turn_deg": [
+       -94,
+       13,
+       0
+      ],
+      "free_mm": 189
+     },
+     {
+      "at_mm": [
+       -68,
+       -3288,
+       1947
+      ],
+      "turn_deg": [
+       -65,
+       9,
+       0
+      ],
+      "free_mm": 85
+     },
+     {
+      "at_mm": [
+       25,
+       -3335,
+       2005
+      ],
+      "turn_deg": [
+       -59,
+       4,
+       0
+      ],
+      "free_mm": 82
+     },
+     {
+      "at_mm": [
+       137,
+       -3488,
+       1949
+      ],
+      "turn_deg": [
+       -41,
+       -9,
+       0
+      ],
+      "free_mm": 109
+     },
+     {
+      "at_mm": [
+       -160,
+       -3612,
+       2148
+      ],
+      "turn_deg": [
+       -22,
+       -6,
+       0
+      ],
+      "free_mm": 308
+     }
+    ]
+   },
+   "gear_thick": {
+    "free_mm": 75,
+    "places": [
+     {
+      "at_mm": [
+       -3780,
+       0,
+       4377
+      ],
+      "turn_deg": [
+       0,
+       0,
+       0
+      ],
+      "free_mm": 375
+     },
+     {
+      "at_mm": [
+       -2178,
+       25,
+       4592
+      ],
+      "turn_deg": [
+       17,
+       -27,
+       0
+      ],
+      "free_mm": 175
+     },
+     {
+      "at_mm": [
+       -496,
+       125,
+       2549
+      ],
+      "turn_deg": [
+       0,
+       -55,
+       0
+      ],
+      "free_mm": 182
+     },
+     {
+      "at_mm": [
+       -35,
+       -621,
+       2270
+      ],
+      "turn_deg": [
+       -29,
+       -15,
+       0
+      ],
+      "free_mm": 167
+     },
+     {
+      "at_mm": [
+       -444,
+       -1939,
+       2010
+      ],
+      "turn_deg": [
+       -70,
+       6,
+       0
+      ],
+      "free_mm": 113
+     },
+     {
+      "at_mm": [
+       -398,
+       -2070,
+       2036
+      ],
+      "turn_deg": [
+       -74,
+       8,
+       0
+      ],
+      "free_mm": 93
+     },
+     {
+      "at_mm": [
+       -234,
+       -3166,
+       2057
+      ],
+      "turn_deg": [
+       -78,
+       14,
+       0
+      ],
+      "free_mm": 108
+     },
+     {
+      "at_mm": [
+       -423,
+       -3528,
+       2912
+      ],
+      "turn_deg": [
+       -114,
+       55,
+       0
+      ],
+      "free_mm": 158
+     },
+     {
+      "at_mm": [
+       223,
+       -3550,
+       3212
+      ],
+      "turn_deg": [
+       -89,
+       50,
+       0
+      ],
+      "free_mm": 137
+     },
+     {
+      "at_mm": [
+       -304,
+       -3262,
+       3890
+      ],
+      "turn_deg": [
+       -86,
+       -15,
+       0
+      ],
+      "free_mm": 298
+     },
+     {
+      "at_mm": [
+       -160,
+       -3612,
+       2148
+      ],
+      "turn_deg": [
+       -22,
+       -6,
+       0
+      ],
+      "free_mm": 308
+     }
+    ]
+   }
+  }
+ },
+ "gear_round": "gear_round_*: the gearbox as a round body, 1,813 x 624 x 624 mm with its yoke, without motor and brake; replaces the withdrawn ways. Provisional like the others: stand-in, no ladder, steps, platform or rail.",
+ "tower_way": {
+  "job": "head-way-8",
+  "what": "legs from hub and nacelle floor down into the tower, with ladder, steps, platform, rail and cables as drawn; casting as stand-in, walls heavy = 200 to 250, thick = 125 to 170",
+  "rows": [
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1",
+    "result": "FLOOD person lower manhole -> platform hatch: widest 25 also between the places 28 start 154 goal 87 steps 106 narrowest at [-1000, 0, 1600, 172, -82, 0]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      28
+     ],
+     [
+      "yaw.inner_handrail",
+      62
+     ],
+     [
+      "yaw.inner_deck_kick",
+      88
+     ],
+     [
+      "yaw.web_ladder",
+      91
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      166
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1",
+    "result": "FLOOD person inside the bedplate -> platform hatch: widest 20 also between the places 14 start 87 goal 87 steps 221 narrowest at [-600, -250, 2400, 232, -22, 45]",
+    "nearest": [
+     [
+      "electrical.export_cable_0",
+      21
+     ],
+     [
+      "bedplate (stand-in)",
+      43
+     ],
+     [
+      "yaw.inner_handrail",
+      154
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_m1_300",
+    "result": "FLOOD person lower manhole -> platform hatch: widest -215 also between the places -238 start -113 goal 87 steps 101 narrowest at [-1350, 0, 3000, 0, -8, 0]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      -212
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_m1_300",
+    "result": "FLOOD person inside the bedplate -> platform hatch: widest -35 also between the places -36 start 87 goal 87 steps 139 narrowest at [-700, -900, 1750, 330, -30, 45]",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      -34
+     ],
+     [
+      "bedplate (stand-in)",
+      9
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_inner_handrail",
+    "result": "FLOOD person lower manhole -> platform hatch: widest 60 also between the places 62 start 154 goal 87 steps 95 narrowest at [-1000, -50, 1450, 142, -82, 135]",
+    "nearest": [
+     [
+      "yaw.inner_deck_kick",
+      62
+     ],
+     [
+      "yaw.web_ladder",
+      116
+     ],
+     [
+      "bedplate (stand-in)",
+      118
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      194
+     ],
+     [
+      "tower.yaw_ladder_cap",
+      246
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_inner_handrail",
+    "result": "FLOOD person inside the bedplate -> platform hatch: widest 60 also between the places 48 start 153 goal 87 steps 101 narrowest at [-800, -550, 1700, 307, -15, 0]",
+    "nearest": [
+     [
+      "tower.yaw_ladder_cap",
+      60
+     ],
+     [
+      "yaw.web_ladder",
+      138
+     ],
+     [
+      "electrical.export_cable_1",
+      322
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_inner_handrail_web_ladder",
+    "result": "FLOOD person lower manhole -> platform hatch: widest 60 also between the places 62 start 187 goal 87 steps 95 narrowest at [-800, 0, 2650, 75, -82, 90]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      62
+     ],
+     [
+      "electrical.export_cable_0",
+      338
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_inner_handrail_web_ladder",
+    "result": "FLOOD person inside the bedplate -> platform hatch: widest 60 also between the places 48 start 153 goal 87 steps 101 narrowest at [-800, -350, 1450, 112, -22, 0]",
+    "nearest": [
+     [
+      "tower.yaw_ladder_rail",
+      62
+     ],
+     [
+      "yaw.inner_deck_kick",
+      175
+     ],
+     [
+      "electrical.export_cable_1",
+      188
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_opening_inner_step",
+    "result": "FLOOD person lower manhole -> platform hatch: widest 25 also between the places 28 start 154 goal 87 steps 106 narrowest at [-1000, 0, 1600, 172, -82, 0]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      28
+     ],
+     [
+      "yaw.inner_handrail",
+      62
+     ],
+     [
+      "yaw.inner_deck_kick",
+      88
+     ],
+     [
+      "yaw.web_ladder",
+      91
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      166
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_opening_inner_step",
+    "result": "FLOOD person inside the bedplate -> platform hatch: widest 20 also between the places 14 start 87 goal 87 steps 221 narrowest at [-600, -250, 2400, 232, -22, 45]",
+    "nearest": [
+     [
+      "electrical.export_cable_0",
+      21
+     ],
+     [
+      "bedplate (stand-in)",
+      43
+     ],
+     [
+      "yaw.inner_handrail",
+      154
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_web_ladder",
+    "result": "FLOOD person lower manhole -> platform hatch: widest 25 also between the places 24 start 187 goal 87 steps 101 narrowest at [-750, 0, 2850, 97, -82, 0]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      28
+     ],
+     [
+      "yaw.inner_handrail",
+      138
+     ],
+     [
+      "electrical.export_cable_0",
+      238
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_web_ladder",
+    "result": "FLOOD person inside the bedplate -> platform hatch: widest 25 also between the places 12 start 87 goal 87 steps 181 narrowest at [-650, -950, 1950, 292, -30, 45]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      28
+     ],
+     [
+      "electrical.export_cable_1",
+      65
+     ],
+     [
+      "yaw.inner_handrail",
+      68
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_yaw__inner__web_ladder_opening_inner",
+    "result": "FLOOD person lower manhole -> platform hatch: widest 150 also between the places 147 start 187 goal 188 steps 100 narrowest at [-700, 50, 2850, 37, -82, 45]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      151
+     ],
+     [
+      "electrical.export_cable_0",
+      195
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_flood_1_without_yaw__inner__web_ladder_opening_inner",
+    "result": "FLOOD person inside the bedplate -> platform hatch: widest 150 also between the places 145 start 153 goal 188 steps 80 narrowest at [-1050, -1300, 800, 338, -30, 0]",
+    "nearest": [
+     [
+      "yaw.cable_beam",
+      151
+     ],
+     [
+      "yaw.brake_ring_clamp_screw",
+      269
+     ],
+     [
+      "yaw.brake_ring_tee_return",
+      280
+     ],
+     [
+      "yaw.caliper_hose",
+      293
+     ],
+     [
+      "yaw.brake_ring_clamp_half",
+      304
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      494
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_plane_2900_860_head_0_roll_0_from_-770",
+    "result": "PLANE person y 20.0 head 0 roll 0 narrowest 48 at (-980, 20, 1700, -102) at the",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      48
+     ],
+     [
+      "bedplate (stand-in)",
+      72
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      79
+     ],
+     [
+      "yaw.web_ladder",
+      96
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person nacelle floor -> in the opening free 75 places [[-56, -4052, 2298, 3, -47, -99], [46, -3951, 2660, -14, -55, -49], [-36, -3357, 2691, -25, -41, -49], [-599, -3271, 2688, -13, -40, -39], [-810, -3261, 2812, -18, -6, -37], [-558, -3454, 2917, -26, 34, -43], [-290, -3669, 2794, -68, 51, -38], [-305, -3517, 2500, -90, 38, 2], [-324, -3161, 2156, -106, 31, 41]]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      76
+     ],
+     [
+      "deck.drive_hoop",
+      81
+     ],
+     [
+      "deck.socket_box",
+      130
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person in the opening -> inside the bedplate free 75 places [[-299, -2853, 2023, -103, 26, 68], [-321, -2400, 1822, -86, 22, 51], [-243, -1950, 1667, -90, 18, 52], [-25, -1679, 1464, -75, 16, 46], [-61, -1661, 1534, -38, 19, 21], [-388, -2042, 1565, -22, 5, -17], [-625, -1945, 1427, -3, -2, -49], [-687, -1601, 1315, 16, -10, -82], [-539, -1256, 1610, -7, -14, -99]]",
+    "nearest": [
+     [
+      "yaw.opening_inner_step",
+      76
+     ],
+     [
+      "bedplate (stand-in)",
+      91
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person lower manhole -> inside the bedplate free 25 places [[-747, -57, 2924, 3, -82, 161], [-1289, 64, 3083, -11, -26, 62], [-581, -61, 2876, 31, -28, -17], [405, 374, 2674, 5, 2, -1], [714, -185, 2442, -44, -38, -23], [1032, -499, 2331, 34, -45, -8], [1437, -1168, 1584, 72, -10, -48], [727, -1026, 1247, 4, -11, -65], [-375, -1089, 1706, -12, -15, -112]]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      28
+     ],
+     [
+      "yaw.web_ladder",
+      67
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person lower manhole -> on the ladder in the platform hatch NOT FOUND",
+    "nearest": []
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person inside the bedplate -> on the ladder in the platform hatch NOT FOUND",
+    "nearest": []
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person on the ladder in the platform hatch -> under the platform free 75 places [[-1063, 5, 868, -9, -88, 19], [-1055, 0, 570, -10, -88, 14], [-1046, -6, 275, -14, -87, 9], [-1037, -12, -21, -17, -87, 5], [-1028, -19, -316, -21, -86, 0], [-1019, -25, -611, -24, -85, -4], [-1011, -31, -907, -28, -84, -8], [-1002, -37, -1190, -32, -83, -13], [-1042, -73, -1176, -15, -86, -13]]",
+    "nearest": [
+     [
+      "tower.yaw_ladder_rail",
+      88
+     ],
+     [
+      "yaw.inner_deck_kick",
+      88
+     ],
+     [
+      "yaw.inner_deck_trimmer",
+      88
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person under the platform -> over the hatch of the yaw deck free 25 places [[-973, -131, -1101, -9, -92, -10], [-635, 929, -552, -4, -70, -15], [-192, 1440, -1083, 13, -10, -29], [984, 1542, -321, 69, -11, 6], [1354, 581, -206, 92, 17, -1], [1340, -160, -1056, 117, 31, 18], [912, -648, -868, 75, 11, 51], [555, -1490, -210, -26, -43, 71], [732, -2112, -1285, -11, -80, 91]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      33
+     ],
+     [
+      "tower.tower_rail_hand",
+      42
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      64
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person over the hatch of the yaw deck -> in the hatch of the yaw deck free 25 places [[803, -2213, -1643, 7, -90, 117], [804, -2212, -1790, 5, -90, 114], [805, -2211, -1938, 3, -90, 112], [806, -2210, -2086, 1, -89, 109], [807, -2210, -2168, 0, -89, 108], [808, -2209, -2316, -1, -89, 105], [809, -2208, -2463, -3, -89, 102], [809, -2207, -2611, -5, -89, 100], [810, -2206, -2759, -7, -89, 97]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      48
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      64
+     ],
+     [
+      "tower.tower_rail_hand",
+      106
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person in the hatch of the yaw deck -> below the yaw deck free 25 places [[810, -2206, -2759, -7, -89, 97], [864, -2156, -2975, -2, -83, 67], [902, -2188, -3180, -1, -80, 53], [878, -2124, -3317, 13, -63, 52], [870, -2115, -3311, 9, -75, 7], [809, -2094, -3443, 5, -80, -20], [678, -1841, -3424, 11, -82, -27], [640, -1735, -3617, 17, -80, -63], [681, -1688, -3838, 21, -83, -82], [802, -1700, -4087, 25, -92, -84]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      28
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      120
+     ],
+     [
+      "tower.tower_ladder_stringer_end",
+      123
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1",
+    "result": "FLOOD stretcher lower manhole -> platform hatch: widest 60 also between the places 58 start 202 goal 138 steps 105 narrowest at [-800, 0, 2350, 172, -75, 0]",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      62
+     ],
+     [
+      "bedplate (stand-in)",
+      116
+     ],
+     [
+      "yaw.web_ladder",
+      188
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1",
+    "result": "FLOOD stretcher inside the bedplate -> platform hatch: widest 60 also between the places 53 start 138 goal 138 steps 198 narrowest at [-600, -550, 2250, 262, -22, 45]",
+    "nearest": [
+     [
+      "electrical.export_cable_0",
+      61
+     ],
+     [
+      "yaw.web_ladder",
+      101
+     ],
+     [
+      "electrical.export_cable_1",
+      128
+     ],
+     [
+      "yaw.inner_handrail",
+      169
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_m1_300",
+    "result": "FLOOD stretcher lower manhole -> platform hatch: widest -155 also between the places -157 start -67 goal 138 steps 154 narrowest at [-1300, 0, 3150, 0, -22, 0]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      -151
+     ],
+     [
+      "yaw.web_ladder",
+      201
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_m1_300",
+    "result": "FLOOD stretcher inside the bedplate -> platform hatch: widest 0 also between the places 1 start 138 goal 138 steps 142 narrowest at [-700, -900, 1850, 345, -15, 90]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      1
+     ],
+     [
+      "yaw.inner_handrail",
+      30
+     ],
+     [
+      "electrical.export_cable_1",
+      112
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_inner_handrail",
+    "result": "FLOOD stretcher lower manhole -> platform hatch: widest 110 also between the places 112 start 212 goal 138 steps 90 narrowest at [-750, -50, 2150, 90, -82, 0]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      112
+     ],
+     [
+      "yaw.web_ladder",
+      188
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_inner_handrail",
+    "result": "FLOOD stretcher inside the bedplate -> platform hatch: widest 110 also between the places 112 start 191 goal 138 steps 79 narrowest at [-900, -550, 1450, 105, -22, 45]",
+    "nearest": [
+     [
+      "yaw.web_ladder",
+      112
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      191
+     ],
+     [
+      "electrical.export_cable_1",
+      353
+     ],
+     [
+      "yaw.inner_deck_kick",
+      517
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_inner_handrail_web_ladder",
+    "result": "FLOOD stretcher lower manhole -> platform hatch: widest 110 also between the places 98 start 225 goal 138 steps 89 narrowest at [-750, -100, 2500, 45, -82, 45]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      112
+     ],
+     [
+      "electrical.export_cable_1",
+      327
+     ],
+     [
+      "electrical.export_cable_0",
+      341
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_inner_handrail_web_ladder",
+    "result": "FLOOD stretcher inside the bedplate -> platform hatch: widest 110 also between the places 112 start 191 goal 138 steps 79 narrowest at [-1000, -300, 1550, 105, -60, 45]",
+    "nearest": [
+     [
+      "tower.yaw_ladder_rail",
+      112
+     ],
+     [
+      "bedplate (stand-in)",
+      113
+     ],
+     [
+      "yaw.inner_deck_kick",
+      183
+     ],
+     [
+      "tower.yaw_ladder_cap",
+      231
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_opening_inner_step",
+    "result": "FLOOD stretcher lower manhole -> platform hatch: widest 60 also between the places 58 start 202 goal 138 steps 105 narrowest at [-800, 0, 2350, 172, -75, 0]",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      62
+     ],
+     [
+      "bedplate (stand-in)",
+      116
+     ],
+     [
+      "yaw.web_ladder",
+      188
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_opening_inner_step",
+    "result": "FLOOD stretcher inside the bedplate -> platform hatch: widest 60 also between the places 53 start 138 goal 138 steps 198 narrowest at [-600, -550, 2250, 262, -22, 45]",
+    "nearest": [
+     [
+      "electrical.export_cable_0",
+      61
+     ],
+     [
+      "yaw.web_ladder",
+      101
+     ],
+     [
+      "electrical.export_cable_1",
+      128
+     ],
+     [
+      "yaw.inner_handrail",
+      169
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_web_ladder",
+    "result": "FLOOD stretcher lower manhole -> platform hatch: widest 60 also between the places 58 start 219 goal 138 steps 100 narrowest at [-800, 0, 2350, 172, -75, 0]",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      62
+     ],
+     [
+      "bedplate (stand-in)",
+      116
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_web_ladder",
+    "result": "FLOOD stretcher inside the bedplate -> platform hatch: widest 60 also between the places 58 start 138 goal 138 steps 182 narrowest at [-600, 400, 2500, 90, -30, 135]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      61
+     ],
+     [
+      "yaw.inner_handrail",
+      259
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_yaw__inner__web_ladder_opening_inner",
+    "result": "FLOOD stretcher lower manhole -> platform hatch: widest 150 also between the places 146 start 225 goal 213 steps 85 narrowest at [-850, -50, 1600, 127, -75, 0]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      151
+     ],
+     [
+      "yaw.export_hanger_bolt",
+      204
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      238
+     ],
+     [
+      "tower.yaw_ladder_cap",
+      376
+     ],
+     [
+      "electrical.export_cable_1",
+      406
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_flood_1_without_yaw__inner__web_ladder_opening_inner",
+    "result": "FLOOD stretcher inside the bedplate -> platform hatch: widest 150 also between the places 152 start 191 goal 213 steps 71 narrowest at [-1000, -750, 1100, 278, -53, 135]",
+    "nearest": [
+     [
+      "yaw.cable_beam",
+      152
+     ],
+     [
+      "tower.yaw_ladder_cap",
+      155
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      179
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_plane_2900_860_head_0_roll_0_from_-770",
+    "result": "PLANE stretcher y 20.0 head 0 roll 0 narrowest 79 at (-1000, 20, 1720, -105) at the",
+    "nearest": [
+     [
+      "tower.yaw_ladder_rail",
+      79
+     ],
+     [
+      "bedplate (stand-in)",
+      93
+     ],
+     [
+      "yaw.inner_handrail",
+      104
+     ],
+     [
+      "yaw.web_ladder",
+      163
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher nacelle floor -> in the opening free 75 places [[-57, -4053, 2295, 1, -45, -97], [27, -3837, 2338, -22, -32, -59], [-230, -3394, 2411, -22, -18, -22], [-90, -3484, 2502, -9, 11, 12], [-38, -3635, 2499, -23, 30, 40], [-12, -3496, 2311, -62, 27, 34], [-338, -3254, 2217, -90, 24, 64], [-367, -3025, 2057, -112, 21, 114]]",
+    "nearest": [
+     [
+      "deck.drive_hoop",
+      79
+     ],
+     [
+      "bedplate (stand-in)",
+      104
+     ],
+     [
+      "deck.air_hose",
+      159
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher in the opening -> inside the bedplate free 75 places [[-249, -2760, 1962, -100, 29, 161], [-212, -2510, 1843, -93, 26, 152], [-242, -2416, 1654, -85, 25, 146], [-315, -2188, 1636, -80, 21, 128], [-431, -1920, 1584, -82, 19, 124], [-401, -1889, 1631, -73, 16, 100], [-353, -1838, 1709, -57, 11, 62], [-350, -1723, 1742, -44, 5, 27], [-393, -1544, 1731, -31, 0, -6], [-435, -1364, 1720, -19, -5, -39], [-478, -1185, 1709, -7, -10, -72]]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      88
+     ],
+     [
+      "yaw.opening_inner_step",
+      176
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher lower manhole -> inside the bedplate free 25 places [[-683, -61, 2950, 16, -86, 25], [-810, 87, 2923, -26, -71, 28], [-717, -192, 2810, -56, -61, 26], [-696, -354, 2376, -75, -41, 14], [-553, -815, 2048, -78, -29, 8], [-762, -1327, 1840, -74, -25, -14], [-1076, -1690, 1822, -59, -6, -48], [-1073, -1634, 1413, -24, -15, -58], [-966, -1324, 1560, 0, -23, -64], [-499, -1095, 1703, -1, -13, -88]]",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      30
+     ],
+     [
+      "bedplate (stand-in)",
+      73
+     ],
+     [
+      "electrical.export_cable_1",
+      162
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher lower manhole -> on the ladder in the platform hatch NOT FOUND",
+    "nearest": []
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher inside the bedplate -> on the ladder in the platform hatch NOT FOUND",
+    "nearest": []
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher on the ladder in the platform hatch -> under the platform free 75 places [[-1065, 0, 750, -3, -90, -10], [-1054, -4, 603, -1, -90, -7], [-1043, -7, 455, 0, -89, -3], [-1031, -10, 308, 2, -89, 0], [-1020, -14, 161, 4, -89, 3], [-1009, -17, 14, 5, -89, 6], [-998, -21, -133, 7, -88, 10], [-986, -24, -280, 9, -88, 13], [-975, -27, -427, 10, -88, 16], [-964, -31, -575, 12, -88, 19], [-952, -34, -722, 14, -87, 23], [-941, -37, -869, 15, -87, 26], [-930, -41, -1016, 17, -87, 29], [-920, -44, -1143, 19, -87, 32], [-1025, -138, -1123, 16, -90, 33]]",
+    "nearest": [
+     [
+      "tower.loop_basket_0",
+      97
+     ],
+     [
+      "tower.yaw_ladder_rung",
+      265
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher under the platform -> over the hatch of the yaw deck free 75 places [[-1025, -138, -1123, 16, -90, 33], [-687, -783, -1046, 11, -81, 16], [-83, -1246, -1067, 19, -75, 33], [-304, -1557, -840, 44, -54, 19], [-200, -1142, -806, 15, -26, 34], [62, -1445, -629, -13, -42, 35], [445, -1751, -670, -30, -64, 52], [699, -2125, -1131, -14, -77, 58], [778, -2198, -1577, 30, -85, 83]]",
+    "nearest": [
+     [
+      "tower.tower_rail_hand",
+      77
+     ],
+     [
+      "tower.tower_rail_post",
+      124
+     ],
+     [
+      "yaw.caliper_bridge",
+      141
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher over the hatch of the yaw deck -> in the hatch of the yaw deck free 75 places [[819, -2190, -1754, 32, -92, 98], [821, -2187, -1901, 30, -91, 98], [824, -2184, -2047, 27, -90, 98], [818, -2190, -2196, 27, -90, 99], [812, -2196, -2346, 26, -90, 100], [807, -2202, -2495, 25, -90, 101], [832, -2174, -2535, 19, -87, 97], [801, -2208, -2658, 24, -90, 102]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      90
+     ],
+     [
+      "tower.tower_rail_post",
+      121
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      136
+     ]
+    ]
+   },
+   {
+    "case": "heavy_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher in the hatch of the yaw deck -> below the yaw deck free 75 places [[801, -2208, -2658, 24, -90, 102], [1021, -2152, -3021, 13, -72, 62], [1234, -1844, -3256, 32, -51, 47], [1380, -1406, -3325, 34, -48, 38], [1528, -855, -3373, 24, -53, 16], [1233, -709, -3263, 31, -40, -46], [869, -876, -3235, 23, -53, -57], [1046, -1114, -3261, -3, -65, -83], [963, -1325, -3727, 12, -74, -90], [806, -1701, -4041, 9, -84, -99]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      77
+     ],
+     [
+      "tower.tower_ladder_stringer_end",
+      145
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      166
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_flood_1",
+    "result": "FLOOD person lower manhole -> platform hatch: widest 35 also between the places 33 start 163 goal 87 steps 103 narrowest at [-750, 0, 2750, 52, -90, 0]",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      38
+     ],
+     [
+      "bedplate (stand-in)",
+      76
+     ],
+     [
+      "yaw.web_ladder",
+      162
+     ],
+     [
+      "electrical.export_cable_0",
+      213
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_flood_1",
+    "result": "FLOOD person inside the bedplate -> platform hatch: widest 35 also between the places 33 start 88 goal 87 steps 218 narrowest at [-650, -900, 2050, 285, -30, 45]",
+    "nearest": [
+     [
+      "electrical.export_cable_1",
+      36
+     ],
+     [
+      "bedplate (stand-in)",
+      45
+     ],
+     [
+      "yaw.inner_handrail",
+      96
+     ],
+     [
+      "electrical.export_cable_0",
+      106
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_plane_2900_860_head_0_roll_0_from_-770",
+    "result": "PLANE person y 20.0 head 0 roll 0 narrowest 55 at (-1000, 20, 1740, -102) at the",
+    "nearest": [
+     [
+      "tower.yaw_ladder_rail",
+      55
+     ],
+     [
+      "yaw.inner_handrail",
+      62
+     ],
+     [
+      "bedplate (stand-in)",
+      79
+     ],
+     [
+      "yaw.web_ladder",
+      91
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person nacelle floor -> in the opening free 50 places [[-56, -4052, 2298, 3, -47, -99], [-200, -3751, 2417, -32, -35, -64], [-277, -3427, 2558, -23, -20, -35], [-12, -3403, 2855, -11, 15, -5], [-27, -3535, 2883, -32, 55, -18], [-137, -3585, 2687, -72, 50, 26], [-463, -3497, 2381, -106, 31, 66], [-370, -3078, 2157, -103, 30, 107]]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      52
+     ],
+     [
+      "deck.socket_box",
+      230
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person in the opening -> inside the bedplate free 75 places [[-239, -2778, 1982, -101, 30, 135], [-202, -2528, 1862, -93, 27, 128], [-298, -2376, 1727, -83, 25, 111], [-370, -2190, 1622, -72, 23, 96], [-460, -1936, 1500, -68, 24, 90], [-430, -1910, 1574, -63, 18, 72], [-372, -1859, 1717, -53, 8, 37], [-363, -1740, 1778, -42, -1, 5], [-401, -1551, 1758, -30, -7, -24], [-440, -1362, 1738, -18, -14, -54], [-478, -1173, 1718, -6, -20, -83]]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      84
+     ],
+     [
+      "electrical.export_cable_1",
+      89
+     ],
+     [
+      "yaw.opening_inner_step",
+      199
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person lower manhole -> inside the bedplate free 10 places [[-668, -55, 2956, 28, -89, 47], [-1013, -307, 3021, 47, -40, 6], [-411, -72, 2819, 16, -12, -16], [440, -64, 2666, -26, 5, -30], [1260, -124, 2394, -11, -16, -31], [1561, -777, 1879, -6, -15, -27], [919, -1161, 1291, 14, -3, -50], [-34, -1045, 1069, 5, -2, -63], [-529, -1107, 1574, -1, -20, -95]]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      11
+     ],
+     [
+      "yaw.web_ladder",
+      81
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person lower manhole -> on the ladder in the platform hatch NOT FOUND",
+    "nearest": []
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person inside the bedplate -> on the ladder in the platform hatch NOT FOUND",
+    "nearest": []
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person on the ladder in the platform hatch -> under the platform free 75 places [[-1063, 5, 868, -9, -88, 19], [-1055, 0, 570, -10, -88, 14], [-1046, -6, 275, -14, -87, 9], [-1037, -12, -21, -17, -87, 5], [-1028, -19, -316, -21, -86, 0], [-1019, -25, -611, -24, -85, -4], [-1011, -31, -907, -28, -84, -8], [-1002, -37, -1190, -32, -83, -13], [-1042, -73, -1176, -15, -86, -13]]",
+    "nearest": [
+     [
+      "tower.yaw_ladder_rail",
+      88
+     ],
+     [
+      "yaw.inner_deck_kick",
+      88
+     ],
+     [
+      "yaw.inner_deck_trimmer",
+      88
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person under the platform -> over the hatch of the yaw deck free 25 places [[-973, -131, -1101, -9, -92, -10], [-635, 929, -552, -4, -70, -15], [-192, 1440, -1083, 13, -10, -29], [984, 1542, -321, 69, -11, 6], [1354, 581, -206, 92, 17, -1], [1340, -160, -1056, 117, 31, 18], [912, -648, -868, 75, 11, 51], [555, -1490, -210, -26, -43, 71], [732, -2112, -1285, -11, -80, 91]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      33
+     ],
+     [
+      "tower.tower_rail_hand",
+      42
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      64
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person over the hatch of the yaw deck -> in the hatch of the yaw deck free 25 places [[803, -2213, -1643, 7, -90, 117], [804, -2212, -1790, 5, -90, 114], [805, -2211, -1938, 3, -90, 112], [806, -2210, -2086, 1, -89, 109], [807, -2210, -2168, 0, -89, 108], [808, -2209, -2316, -1, -89, 105], [809, -2208, -2463, -3, -89, 102], [809, -2207, -2611, -5, -89, 100], [810, -2206, -2759, -7, -89, 97]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      48
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      64
+     ],
+     [
+      "tower.tower_rail_hand",
+      106
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_person_tour_1_seeds_6_n_40000",
+    "result": "LEG person in the hatch of the yaw deck -> below the yaw deck free 25 places [[810, -2206, -2759, -7, -89, 97], [864, -2156, -2975, -2, -83, 67], [902, -2188, -3180, -1, -80, 53], [878, -2124, -3317, 13, -63, 52], [870, -2115, -3311, 9, -75, 7], [809, -2094, -3443, 5, -80, -20], [678, -1841, -3424, 11, -82, -27], [640, -1735, -3617, 17, -80, -63], [681, -1688, -3838, 21, -83, -82], [802, -1700, -4087, 25, -92, -84]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      28
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      120
+     ],
+     [
+      "tower.tower_ladder_stringer_end",
+      123
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_flood_1",
+    "result": "FLOOD stretcher lower manhole -> platform hatch: widest 65 also between the places 57 start 212 goal 138 steps 99 narrowest at [-800, -50, 2750, 105, -82, 0]",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      67
+     ],
+     [
+      "bedplate (stand-in)",
+      82
+     ],
+     [
+      "yaw.web_ladder",
+      194
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_flood_1",
+    "result": "FLOOD stretcher inside the bedplate -> platform hatch: widest 65 also between the places 57 start 156 goal 138 steps 193 narrowest at [-650, -1050, 1800, 338, -22, 90]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      67
+     ],
+     [
+      "yaw.inner_handrail",
+      144
+     ],
+     [
+      "electrical.export_cable_1",
+      179
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_plane_2900_860_head_0_roll_0_from_-770",
+    "result": "PLANE stretcher y 20.0 head 0 roll 0 narrowest 88 at (-1000, 20, 1620, -100) at the",
+    "nearest": [
+     [
+      "yaw.inner_handrail",
+      88
+     ],
+     [
+      "bedplate (stand-in)",
+      117
+     ],
+     [
+      "tower.yaw_ladder_rail",
+      123
+     ],
+     [
+      "yaw.web_ladder",
+      200
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher nacelle floor -> in the opening free 75 places [[-57, -4053, 2295, 1, -45, -97], [140, -3570, 2585, 14, -32, -87], [-270, -3310, 2690, -15, -15, -78], [-646, -3463, 2746, -50, -9, -78], [-280, -3717, 3122, -37, 25, -83], [-53, -3645, 2932, -42, 44, -32], [-70, -3572, 2562, -57, 33, 29], [-133, -3339, 2241, -74, 29, 79], [-133, -2904, 1964, -101, 31, 116]]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      76
+     ],
+     [
+      "deck.socket_box",
+      167
+     ],
+     [
+      "deck.stop_conduit_2",
+      225
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher in the opening -> inside the bedplate free 75 places [[-251, -2744, 1963, -98, 30, 141], [-226, -2426, 1804, -84, 26, 114], [-347, -2141, 1704, -77, 23, 93], [-355, -1972, 1499, -63, 22, 65], [-277, -1835, 1596, -52, 22, 8], [-157, -1751, 1771, -42, 22, -52], [-139, -1505, 1748, -26, 20, -113], [-120, -1259, 1724, -11, 19, -174]]",
+    "nearest": [
+     [
+      "yaw.opening_inner_step",
+      90
+     ],
+     [
+      "bedplate (stand-in)",
+      145
+     ],
+     [
+      "yaw.inner_deck_grating",
+      288
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher lower manhole -> inside the bedplate free 75 places [[-696, -55, 2950, 26, -91, 5], [-1101, -54, 2941, 1, -22, 10], [-166, -32, 2726, -5, -9, -4], [409, -461, 2812, -47, 2, -7], [928, -509, 2227, -92, -22, -26], [1600, -497, 2156, -27, -26, -50], [1179, -1314, 2106, 16, 5, -92], [466, -1213, 1427, 10, 23, -151]]",
+    "nearest": [
+     [
+      "bedplate (stand-in)",
+      77
+     ],
+     [
+      "electrical.export_cable_0",
+      131
+     ],
+     [
+      "yaw.web_ladder",
+      215
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher lower manhole -> on the ladder in the platform hatch NOT FOUND",
+    "nearest": []
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher inside the bedplate -> on the ladder in the platform hatch NOT FOUND",
+    "nearest": []
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher on the ladder in the platform hatch -> under the platform free 75 places [[-1065, 0, 750, -3, -90, -10], [-1054, -4, 603, -1, -90, -7], [-1043, -7, 455, 0, -89, -3], [-1031, -10, 308, 2, -89, 0], [-1020, -14, 161, 4, -89, 3], [-1009, -17, 14, 5, -89, 6], [-998, -21, -133, 7, -88, 10], [-986, -24, -280, 9, -88, 13], [-975, -27, -427, 10, -88, 16], [-964, -31, -575, 12, -88, 19], [-952, -34, -722, 14, -87, 23], [-941, -37, -869, 15, -87, 26], [-930, -41, -1016, 17, -87, 29], [-920, -44, -1143, 19, -87, 32], [-1025, -138, -1123, 16, -90, 33]]",
+    "nearest": [
+     [
+      "tower.loop_basket_0",
+      97
+     ],
+     [
+      "tower.yaw_ladder_rung",
+      265
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher under the platform -> over the hatch of the yaw deck free 75 places [[-1025, -138, -1123, 16, -90, 33], [-687, -783, -1046, 11, -81, 16], [-83, -1246, -1067, 19, -75, 33], [-304, -1557, -840, 44, -54, 19], [-200, -1142, -806, 15, -26, 34], [62, -1445, -629, -13, -42, 35], [445, -1751, -670, -30, -64, 52], [699, -2125, -1131, -14, -77, 58], [778, -2198, -1577, 30, -85, 83]]",
+    "nearest": [
+     [
+      "tower.tower_rail_hand",
+      77
+     ],
+     [
+      "tower.tower_rail_post",
+      124
+     ],
+     [
+      "yaw.caliper_bridge",
+      141
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher over the hatch of the yaw deck -> in the hatch of the yaw deck free 75 places [[819, -2190, -1754, 32, -92, 98], [821, -2187, -1901, 30, -91, 98], [824, -2184, -2047, 27, -90, 98], [818, -2190, -2196, 27, -90, 99], [812, -2196, -2346, 26, -90, 100], [807, -2202, -2495, 25, -90, 101], [832, -2174, -2535, 19, -87, 97], [801, -2208, -2658, 24, -90, 102]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      90
+     ],
+     [
+      "tower.tower_rail_post",
+      121
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      136
+     ]
+    ]
+   },
+   {
+    "case": "thick_face_7900_down_1_load_stretcher_tour_1_seeds_6_n_40000",
+    "result": "LEG stretcher in the hatch of the yaw deck -> below the yaw deck free 75 places [[801, -2208, -2658, 24, -90, 102], [1021, -2152, -3021, 13, -72, 62], [1234, -1844, -3256, 32, -51, 47], [1380, -1406, -3325, 34, -48, 38], [1528, -855, -3373, 24, -53, 16], [1233, -709, -3263, 31, -40, -46], [869, -876, -3235, 23, -53, -57], [1046, -1114, -3261, -3, -65, -83], [963, -1325, -3727, 12, -74, -90], [806, -1701, -4041, 9, -84, -99]]",
+    "nearest": [
+     [
+      "tower.tower_opening_frame",
+      77
+     ],
+     [
+      "tower.tower_ladder_stringer_end",
+      145
+     ],
+     [
+      "tower.tower_fall_rail_end",
+      166
+     ]
+    ]
+   }
+  ]
+ }
+}

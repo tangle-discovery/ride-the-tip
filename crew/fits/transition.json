@@ -1,0 +1,261 @@
+[
+ {
+  "a": "transition.mussel_cluster*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "cakes of mussels sit in the film of weed that covers the wall"
+ },
+ {
+  "a": "transition.weed_tuft*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "tufts root in the film they grow out of"
+ },
+ {
+  "a": "transition.barnacle_patch*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "barnacles sit on the wall, the film closes round them"
+ },
+ {
+  "a": "transition.girth_weld_*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film runs over the bead of the weld"
+ },
+ {
+  "a": "transition.seam_weld_*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film runs over the bead of the weld"
+ },
+ {
+  "a": "transition.stub_pad*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film closes over the edge of the doubler plate"
+ },
+ {
+  "a": "transition.ladder_bracket_pad*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film closes over the edge of the pad"
+ },
+ {
+  "a": "transition.tide_digit_*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film grows over the painted marks"
+ },
+ {
+  "a": "transition.tide_tick_*",
+  "b": "transition.slime_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film grows over the painted marks"
+ },
+ {
+  "a": "transition.mussel_cluster*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "cakes of mussels sit in the film of weed that covers the wall"
+ },
+ {
+  "a": "transition.weed_tuft*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "tufts root in the film they grow out of"
+ },
+ {
+  "a": "transition.barnacle_patch*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "barnacles sit on the wall, the film closes round them"
+ },
+ {
+  "a": "transition.girth_weld_*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film runs over the bead of the weld"
+ },
+ {
+  "a": "transition.seam_weld_*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film runs over the bead of the weld"
+ },
+ {
+  "a": "transition.stub_pad*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film closes over the edge of the doubler plate"
+ },
+ {
+  "a": "transition.ladder_bracket_pad*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film closes over the edge of the pad"
+ },
+ {
+  "a": "transition.tide_digit_*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film grows over the painted marks"
+ },
+ {
+  "a": "transition.tide_tick_*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 9.5,
+  "why": "the film grows over the painted marks"
+ },
+ {
+  "a": "transition.slime_film*",
+  "b": "transition.weed_film*",
+  "kind": "grown",
+  "deep": 7,
+  "why": "where the two belts of growth meet they lie over one another"
+ },
+ {
+  "a": "transition.mussel_cluster*",
+  "b": "transition.girth_weld_*",
+  "kind": "grown",
+  "deep": 5,
+  "why": "growth sits on the bead of the weld as on the wall"
+ },
+ {
+  "a": "transition.weed_tuft*",
+  "b": "transition.girth_weld_*",
+  "kind": "grown",
+  "deep": 5,
+  "why": "growth sits on the bead of the weld as on the wall"
+ },
+ {
+  "a": "transition.barnacle_patch*",
+  "b": "transition.girth_weld_*",
+  "kind": "grown",
+  "deep": 5,
+  "why": "growth sits on the bead of the weld as on the wall"
+ },
+ {
+  "a": "transition.mussel_cluster*",
+  "b": "transition.seam_weld_*",
+  "kind": "grown",
+  "deep": 5,
+  "why": "growth sits on the bead of the weld as on the wall"
+ },
+ {
+  "a": "transition.weed_tuft*",
+  "b": "transition.seam_weld_*",
+  "kind": "grown",
+  "deep": 5,
+  "why": "growth sits on the bead of the weld as on the wall"
+ },
+ {
+  "a": "transition.barnacle_patch*",
+  "b": "transition.seam_weld_*",
+  "kind": "grown",
+  "deep": 5,
+  "why": "growth sits on the bead of the weld as on the wall"
+ },
+ {
+  "a": "transition.weed_tuft*",
+  "b": "transition.mussel_cluster*",
+  "kind": "grown",
+  "deep": 4.5,
+  "why": "weed roots at the edge of the mussel cake"
+ },
+ {
+  "a": "transition.weed_tuft*",
+  "b": "transition.weed_tuft*",
+  "kind": "grown",
+  "deep": 3.5,
+  "why": "soft fronds of one tuft lie on each other at the root"
+ },
+ {
+  "a": "transition.weed_small*",
+  "b": "transition.weed_small*",
+  "kind": "grown",
+  "deep": 3.5,
+  "why": "soft fronds of one tuft lie on each other at the root"
+ },
+ {
+  "a": "transition.mussel_small*",
+  "b": "transition.slime_fender*",
+  "kind": "grown",
+  "deep": 6.5,
+  "why": "sits in the film of growth that covers the tube"
+ },
+ {
+  "a": "transition.weed_small*",
+  "b": "transition.slime_fender*",
+  "kind": "grown",
+  "deep": 6.5,
+  "why": "sits in the film of growth that covers the tube"
+ },
+ {
+  "a": "transition.barnacle_small*",
+  "b": "transition.slime_fender*",
+  "kind": "grown",
+  "deep": 6.5,
+  "why": "sits in the film of growth that covers the tube"
+ },
+ {
+  "a": "transition.mussel_small*",
+  "b": "transition.weed_fender*",
+  "kind": "grown",
+  "deep": 6.5,
+  "why": "sits in the film of growth that covers the tube"
+ },
+ {
+  "a": "transition.weed_small*",
+  "b": "transition.weed_fender*",
+  "kind": "grown",
+  "deep": 6.5,
+  "why": "sits in the film of growth that covers the tube"
+ },
+ {
+  "a": "transition.barnacle_small*",
+  "b": "transition.weed_fender*",
+  "kind": "grown",
+  "deep": 6.5,
+  "why": "sits in the film of growth that covers the tube"
+ },
+ {
+  "a": "transition.stub_fender_half*",
+  "b": "transition.weed_fender*",
+  "kind": "grown",
+  "deep": 6,
+  "why": "the film closes over the root of the stub"
+ },
+ {
+  "a": "transition.stub_sleeve*",
+  "b": "transition.weed_fender*",
+  "kind": "grown",
+  "deep": 6,
+  "why": "the film closes over the root of the sleeve"
+ },
+ {
+  "a": "transition.anode_ring_*",
+  "b": "transition.anode_standoff*",
+  "kind": "weld",
+  "deep": 4,
+  "why": "the ring is welded to the ends of its stand-offs"
+ }
+]

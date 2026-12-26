@@ -1,0 +1,7 @@
+-u cutaway 1200 750 128
+-u bearing 1200 800 128
+-u generator 960 640 128
+-u bladeroot 960 640 128
+-u heli 1200 800 128
+-u exploded 1200 800 96
+-u flange 960 640 128

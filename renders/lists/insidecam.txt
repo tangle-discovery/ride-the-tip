@@ -1,0 +1,6 @@
+-A0 cutaway 960 540 64 without=('blade','cover','cooling','electrical','deck') az=0 cam=on_shaft(3.2,9.5,55) look=on_shaft(5.4,1.2,60) lens=32
+-B0 cutaway 960 540 64 without=('blade','cover','cooling','electrical','deck') az=0 cam=on_shaft(8.2,8.5,40) look=on_shaft(5.6,1.8,45) lens=30
+-C0 cutaway 960 540 64 without=('blade','cover','cooling','electrical','deck') az=0 cam=on_shaft(1.5,7.5,30) look=on_shaft(5.8,1.0,40) lens=28
+-A200 cutaway 960 540 64 without=('blade','cover','cooling','electrical','deck') az=200 cam=on_shaft(3.2,9.5,55) look=on_shaft(5.4,1.2,60) lens=32
+-B200 cutaway 960 540 64 without=('blade','cover','cooling','electrical','deck') az=200 cam=on_shaft(8.2,8.5,40) look=on_shaft(5.6,1.8,45) lens=30
+-C200 cutaway 960 540 64 without=('blade','cover','cooling','electrical','deck') az=200 cam=on_shaft(1.5,7.5,30) look=on_shaft(5.8,1.0,40) lens=28

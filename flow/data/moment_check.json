@@ -1,0 +1,31 @@
+{
+ "7": {
+  "level": "fine",
+  "scale_of_holes": 0.978,
+  "measured_pressures": {
+   "cn": [
+    0.801,
+    0.906,
+    0.864,
+    0.755,
+    0.505
+   ],
+   "thrust": 1151,
+   "root_moment": 1719
+  },
+  "ours": {
+   "cn": [
+    0.8067,
+    0.9303,
+    0.8676,
+    0.76,
+    0.5512
+   ],
+   "thrust": 1179,
+   "root_moment": 1770,
+   "full_integral": 1731.8
+  },
+  "gauge": 1447.0,
+  "published_thrust": 1149
+ }
+}

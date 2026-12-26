@@ -1,0 +1,10 @@
+// Does the calm before the gust load the tower of the machine as DRAWN, as it does that of the published one?   node validation/lull_drawn.mjs   (half a minute) writes validation/lull_drawn.json
+// The design standard's gust at 11 m/s, with its first drop and with that drop filled in; one gust, one wind speed, no turbulence, no waves; begun at three places of the turn, the highest counts. First done by the truth checker, repeated here by the page's owner.
+import fs from 'node:fs'
+import { createTurbine, prepare, designGust } from '../sim/turbine.js'
+import { machine } from '../sim/drawn.js'
+const rd = f => JSON.parse(fs.readFileSync(new URL('../' + f, import.meta.url))), pub = rd('data/reference.json'), A = designGust(11), eog = s => -.37 * A * Math.sin(3 * Math.PI * s) * (1 - Math.cos(2 * Math.PI * s)), g = Array.from({ length: 421 }, (_, i) => i / 420), W = { with_the_drop: g.map(eog), drop_filled_in: g.map(s => s < .5 ? Math.max(0, eog(s)) : eog(s)) }, out = { about: 'highest fore-aft bending at the tower foot, MNm; ' + 'written by validation/lull_drawn.mjs; one gust, 11 m/s, no turbulence', gust: +A.toFixed(3) }
+for (const [name, ref] of [['published', pub], ['drawn', machine(pub, rd('run/machine_drawn.json'))]]) { const P = prepare(ref), o = { U: 11, TI: 0, Hs: 0, dt: .01 }, seed = createTurbine(ref, { prepared: P, ...o }), r = {}; while (seed.state.time < 80) seed.step(.05)
+  for (const k in W) { r[k] = []; for (let i = 0; i < 3; i++) { const t = createTurbine(ref, { prepared: P, ...o }); t.copyFrom(seed); while (t.state.time < 80 + i * .88) t.step(.02); t.set({ gust: { A, T: 10.5, delay: 2, w: W[k] } }); const T = t.state.time; let b = 0; while (t.state.time < T + 22 && !t.state.broken) { t.step(.05); b = Math.max(b, t.state.towerBaseFA) } r[k].push(+(b / 1e6).toFixed(1)) } }
+  r.falls_by_percent = +(100 * (1 - Math.max(...r.drop_filled_in) / Math.max(...r.with_the_drop))).toFixed(1); out[name] = r }
+fs.writeFileSync(new URL('lull_drawn.json', import.meta.url), JSON.stringify(out, null, 1) + '\n'); console.log(JSON.stringify(out))

@@ -1,0 +1,20 @@
+instants (6, 125) surface nodes 141200
+top 4298.838532831881 [-0.836 -2.644  1.564] dlc12_U22_s3.csv.gz
+loads there {'Fs': np.float64(-0.15), 'Fy': np.float64(0.0), 'Fz': np.float64(-10.79), 'Ms': np.float64(26.71), 'My': np.float64(-66.73), 'Mz': np.float64(78.18)}
+  Fs alone: 2 MPa at that node, largest anywhere 7
+  Fz alone: 318 MPa at that node, largest anywhere 556
+  Ms alone: 516 MPa at that node, largest anywhere 516
+  My alone: 790 MPa at that node, largest anywhere 991
+  Mz alone: 2697 MPa at that node, largest anywhere 2697
+surface m2 227 {200: '66.6 %', 400: '30.7 %', 1000: '1.0 %', 2000: '0.1 %', 3000: '0.0 %'}
+above 1000 lie in z 0.99939376 6.1172085
+4299 MPa at [-0.84 -2.64  1.56] mean of the nodes within 100 mm 2975
+3808 MPa at [0.8  2.16 2.86] mean of the nodes within 100 mm 1938
+2897 MPa at [-0.88  2.37  2.76] mean of the nodes within 100 mm 1496
+2861 MPa at [-0.84  2.64  1.56] mean of the nodes within 100 mm 1921
+2755 MPa at [0.9  2.62 1.68] mean of the nodes within 100 mm 1480
+2325 MPa at [ 0.8  -2.16  2.86] mean of the nodes within 100 mm 1290
+1952 MPa at [-0.84 -2.36  2.84] mean of the nodes within 100 mm 1148
+1706 MPa at [ 0.9  -2.62  1.68] mean of the nodes within 100 mm 1046
+1655 MPa at [-3.95  0.59  6.12] mean of the nodes within 100 mm 351
+1398 MPa at [0.9  2.42 2.21] mean of the nodes within 100 mm 956

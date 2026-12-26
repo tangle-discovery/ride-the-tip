@@ -1,0 +1,4 @@
+[
+{"a": "genrotor.disc_seam_weld", "b": "genrotor.disc_plate", "kind": "weld", "deep": 3.6, "why": "ground seams that join the sectors of the end disc: the bead is drawn 3 mm into the plate it has melted"},
+{"a": "genrotor.skin_seam_weld", "b": "genrotor.box_skin", "kind": "weld", "deep": 3.6, "why": "ground seams that join the sectors of the box skin: the bead is drawn 3 mm into the plate it has melted"}
+]

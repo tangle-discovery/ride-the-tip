@@ -1,0 +1,81 @@
+{"p": "balance_plug", "in": "bearing", "does": "{what}. They make up for the side of the turning part that came out lighter."}
+{"p": "cage_grease|cage_grease_rear", "in": "bearing", "does": "{what}. It feeds the rollers as they pass."}
+{"p": "outlet_fitting", "in": "bearing", "does": "{what}. Each joins one pipe to one outlet, tight against the pressure of the pump."}
+{"p": "inlet_fitting", "in": "bearing", "does": "{what}. They join the pipe from the pump to the distributor."}
+{"p": "sensor_cable|probe_cable|vibration_cable", "in": "bearing", "does": "{what}. They carry the readings to the junction box."}
+{"p": "probe_post", "in": "bearing", "does": "{what}. They hold the probes at a fixed distance from the shaft."}
+{"p": "grease_patch", "in": "bearing", "does": "{what}. It shows where the bearing pushes its used grease out."}
+{"p": "grease_union_rear", "in": "bearing", "does": "{what}. Here the lines can be opened when the nose is taken off."}
+{"p": "station_fitting", "in": "bearing", "does": "{what}. They join the main lines to the block."}
+{"p": "spare_plug", "in": "bearing", "does": "{what}. They keep dirt out until a line is needed."}
+{"p": "line_tag|line_tag_nose", "in": "bearing", "does": "{what}. They tell which line feeds which place."}
+{"p": "line_rake", "in": "bearing", "does": "{what}. They hold the lines side by side and off the floor."}
+{"p": "line_cover", "in": "bearing", "does": "{what}. It keeps boots off the pipes."}
+{"p": "slip_socket", "in": "bearing", "does": "{what}. Here the cables to the hub are plugged in and can be taken off without tools on the rings."}
+{"p": "slip_shaft", "in": "bearing", "does": "{what}. It carries the rings and turns with the hub, and the cables run through it."}
+{"p": "slip_signal_ins", "in": "bearing", "does": "{what}. It keeps the signals of neighbouring rings apart."}
+{"p": "slip_sleeve", "in": "bearing", "does": "{what}. It keeps the live rings away from the steel shaft."}
+{"p": "slip_bearing", "in": "bearing", "does": "{what}. They keep the turning shaft in the middle of the standing housing."}
+{"p": "slip_shell", "in": "bearing", "does": "{what}. It carries the brushes and keeps fingers and dust out."}
+{"p": "slip_lid", "in": "bearing", "does": "{what}. It is opened to look at the brushes and to vacuum out the dust."}
+{"p": "slip_tie_rod", "in": "bearing", "does": "{what}. They hold the two end plates at their distance."}
+{"p": "brush_holder", "in": "bearing", "does": "{what}. They guide each brush straight onto its ring and let it follow as it wears."}
+{"p": "brush_pigtail", "in": "bearing", "does": "{what}. They carry the current, so that it need not go through the spring."}
+{"p": "signal_brush", "in": "bearing", "does": "{what}. They pick up weak signals with many fine wires that touch at once."}
+{"p": "encoder_bracket", "in": "bearing", "does": "{what}. It holds the encoder still while its shaft turns."}
+{"p": "slip_plug", "in": "bearing", "does": "{what}. Here the cables of the nacelle are joined to the slip ring."}
+{"p": "shaft_clamp_liner", "in": "bearing", "does": "{what}. It fills the gap and lets the band grip without marking the shaft."}
+{"p": "earth_bracket", "in": "bearing", "does": "{what}. They hold brushes and pickups at the right distance from the turning track."}
+{"p": "earth_holder|front_earth_holder", "in": "bearing", "does": "{what}. They guide the brushes onto the track."}
+{"p": "earth_spring|front_earth_spring", "in": "bearing", "does": "{what}. They press the brushes onto the track as these grow shorter."}
+{"p": "front_earth_arm_foot", "in": "bearing", "does": "{what}. They give the arms a flat seat to be bolted to."}
+{"p": "pickup_bracket", "in": "bearing", "does": "{what}. They hold the pickups a small gap away from what they count."}
+{"p": "pickup_box", "in": "bearing", "does": "{what}. Here the thin cable of a pickup meets the cable to the control."}
+{"p": "walkway_grating", "in": "bearing", "does": "{what}. One walks on them to the hub; dirt and water fall through."}
+{"p": "walkway_beam", "in": "bearing", "does": "{what}. They carry the grating panels and stand on the bands."}
+{"p": "toe_plate", "in": "bearing", "does": "{what}. They stop tools from rolling off the walkway."}
+{"p": "nose_handrail", "in": "bearing", "does": "{what}. One holds on to it on the way to the hub."}
+{"p": "rail_standoff", "in": "bearing", "does": "{what}. They hold the rail far enough from the wall for a hand to go round it."}
+{"p": "cleat_rail", "in": "bearing", "does": "{what}. The cleats of the cables are bolted to them."}
+{"p": "wall_cleat_block", "in": "bearing", "does": "{what}. They hold the cables off the wall, so that air gets behind."}
+{"p": "hub_connector_pin", "in": "bearing", "does": "{what}. They pass current and signals from plug to socket."}
+{"p": "lamp_box", "in": "bearing", "does": "{what}. Here each lamp takes its current from the cable that runs through."}
+{"p": "nose_junction", "in": "bearing", "does": "{what}. It gathers many thin cables into one trunk."}
+{"p": "junction_blank", "in": "bearing", "does": "{what}. They keep the box tight where no cable goes in."}
+{"p": "signal_connector", "in": "bearing", "does": "{what}. It lets the trunk be parted when the slip ring is changed."}
+{"p": "nose_conduit", "in": "bearing", "does": "{what}. They keep boots and edges off the thin cables."}
+{"p": "lamp_cable", "in": "bearing", "does": "{what}. They bring the current to the lamps."}
+{"p": "waste_bottle", "in": "bearing", "does": "{what}. They catch what the bearing pushes out; the weight tells whether the grease gets through."}
+{"p": "drip_tray", "in": "bearing", "does": "{what}. It catches what drips from pumps and fittings."}
+{"p": "pump_bracket", "in": "bearing", "does": "{what}. It holds the pump upright on the station."}
+{"p": "grease_pump", "in": "bearing", "does": "{what}. It presses small shots of grease through long lines to the rollers."}
+{"p": "pump_motor", "in": "bearing", "does": "{what}. It turns the eccentric that moves the pump elements."}
+{"p": "reservoir_grease", "in": "bearing", "does": "{what}. It is the stock from which the pump draws."}
+{"p": "reservoir_lid", "in": "bearing", "does": "{what}. It keeps dust out and lets air in as the grease sinks."}
+{"p": "reservoir_rod", "in": "bearing", "does": "{what}. They pull lid and base onto the clear tube."}
+{"p": "pump_element", "in": "bearing", "does": "{what}. Each is a small piston that feeds one line and opens if the line is blocked."}
+{"p": "scale", "in": "bearing", "does": "{what}. It shows how much grease is left."}
+{"p": "pump_gauge", "in": "bearing", "does": "{what}. It shows whether the line is free, blocked or open."}
+{"p": "pump_tube", "in": "bearing", "does": "{what}. It takes the grease from the piston to the first valve."}
+{"p": "check_valve", "in": "bearing", "does": "{what}. They let grease go forward only, so that the line stays full between two shots."}
+{"p": "controller_door", "in": "bearing", "does": "{what}. It keeps damp out and opens for work on the wiring."}
+{"p": "controller_lamp", "in": "bearing", "does": "{what}. It is lit while the pumps run."}
+{"p": "controller_lamp_red", "in": "bearing", "does": "{what}. It is lit when a shot of grease did not arrive."}
+{"p": "controller_button", "in": "bearing", "does": "{what}. They start an extra round of grease and clear a fault."}
+{"p": "controller_plate", "in": "bearing", "does": "{what}. It gives type and voltage of the controller."}
+{"p": "station_cable", "in": "bearing", "does": "{what}. They bring the current to the motors."}
+{"p": "waste_drum", "in": "bearing", "does": "{what}. It takes old grease until it is brought ashore."}
+{"p": "drum_strap", "in": "bearing", "does": "{what}. It keeps the drum from tipping when the nacelle sways."}
+{"p": "grease_pail", "in": "bearing", "does": "{what}. The reservoir is filled from it."}
+{"p": "grease_pail_lid", "in": "bearing", "does": "{what}. It keeps water and grit out of the fresh grease."}
+{"p": "cartridge_shelf", "in": "bearing", "does": "{what}. They keep the cartridges upright and in sight."}
+{"p": "shelf_bracket", "in": "bearing", "does": "{what}. They carry the shelves."}
+{"p": "grease_cartridge", "in": "bearing", "does": "{what}. They fit the hand gun, for places the pump does not reach."}
+{"p": "cartridge_cap", "in": "bearing", "does": "{what}. They keep the grease in and the dirt out until a cartridge is used."}
+{"p": "slip_coupling_front|slip_coupling_rear", "in": "bearing", "does": "{what}. It passes the turning from hub to slip ring and lets them wobble a little against each other."}
+{"p": "slip_drive_stub", "in": "bearing", "does": "{what}. The coupling grips here and turns the drum."}
+{"p": "sledge_pocket", "in": "bearing", "does": "{what}. They hold the sledge under the floor, out of the way of boots."}
+{"p": "harness_standoff", "in": "bearing", "does": "{what}. They hold the rail off the wall, so that a slider and a glove pass."}
+{"p": "way_bar_hinge|way_bar_pin", "in": "bearing", "does": "{what}. The bar swings on it across the way or back to the wall."}
+{"p": "way_bar_catch", "in": "bearing", "does": "{what}. It holds the bar shut while the rotor can turn."}
+{"p": "handover_block", "in": "bearing", "does": "{what}. They hold the cables off the last band, so that air gets behind and nothing rubs."}

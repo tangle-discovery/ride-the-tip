@@ -1,0 +1,1237 @@
+{
+ "made_by": "node validation/measured/run.mjs",
+ "prediction": "validation/measured/PREDICTION.md",
+ "cases": [
+  {
+   "name": "NREL/NASA Ames Phase VI, sequence S",
+   "kind": "wind tunnel, 10.06 m, two blades",
+   "rows": [
+    {
+     "quantity": "torque, 7 m/s",
+     "unit": "N m",
+     "measured": 800.74,
+     "low": 655.13,
+     "high": 946.35,
+     "core": 775.94,
+     "gap": -24.796,
+     "gap_percent": -3.0966,
+     "band": {
+      "rel": 0.1
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "torque, 15 m/s",
+     "unit": "N m",
+     "measured": 1163.8,
+     "low": 998.68,
+     "high": 1329,
+     "core": 6.2832,
+     "gap": -1157.6,
+     "gap_percent": -99.46,
+     "band": {
+      "rel": 0.15
+     },
+     "accepted": false
+    },
+    {
+     "quantity": "thrust, 7 m/s",
+     "unit": "N",
+     "measured": 1149.1,
+     "low": 1132.2,
+     "high": 1166.1,
+     "core": 1219.6,
+     "gap": 70.5,
+     "gap_percent": 6.1351,
+     "band": {
+      "rel": 0.1
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "thrust, 15 m/s",
+     "unit": "N",
+     "measured": 2279,
+     "low": 2156.9,
+     "high": 2401.1,
+     "core": 1474.3,
+     "gap": -804.76,
+     "gap_percent": -35.312,
+     "band": {
+      "rel": 0.15
+     },
+     "accepted": false
+    }
+   ],
+   "numerics": {
+    "dt_halved": {
+     "7": {
+      "torque": 775.94,
+      "thrust": 1219.6
+     },
+     "15": {
+      "torque": 6.3035,
+      "thrust": 1474.3
+     }
+    },
+    "stations_doubled": {
+     "7": {
+      "torque": 773.63,
+      "thrust": 1224
+     },
+     "15": {
+      "torque": 13.179,
+      "thrust": 1486.6
+     }
+    }
+   },
+   "variations": {
+    "deck polars, adjusted for rotation inboard": {
+     "7": {
+      "torque": 822.11,
+      "thrust": 1289.1
+     },
+     "15": {
+      "torque": 1047.1,
+      "thrust": 2237
+     }
+    },
+    "wind raised for tunnel walls (1.4 %, 0.5 %)": {
+     "7": {
+      "torque": 797.35,
+      "thrust": 1235.1
+     },
+     "15": {
+      "torque": -9.2303,
+      "thrust": 1476.9
+     }
+    },
+    "pitch 3 deg at the 75 % reference (wrong reading, for scale)": {
+     "7": {
+      "torque": 771.32,
+      "thrust": 1308.9
+     },
+     "15": {
+      "torque": -365.06,
+      "thrust": 1450.6
+     }
+    }
+   },
+   "curve_core": [
+    {
+     "U": 5,
+     "torque": 279.75,
+     "thrust": 708.24
+    },
+    {
+     "U": 6,
+     "torque": 518.49,
+     "thrust": 994.43
+    },
+    {
+     "U": 7,
+     "torque": 775.94,
+     "thrust": 1219.6
+    },
+    {
+     "U": 8,
+     "torque": 979.12,
+     "thrust": 1352.3
+    },
+    {
+     "U": 9,
+     "torque": 1133.8,
+     "thrust": 1441.3
+    },
+    {
+     "U": 10,
+     "torque": 1078.2,
+     "thrust": 1447.3
+    },
+    {
+     "U": 11,
+     "torque": 967.02,
+     "thrust": 1456.2
+    },
+    {
+     "U": 13,
+     "torque": 552.46,
+     "thrust": 1453.6
+    },
+    {
+     "U": 15,
+     "torque": 6.2832,
+     "thrust": 1474.3
+    },
+    {
+     "U": 17,
+     "torque": -296.67,
+     "thrust": 1579.7
+    },
+    {
+     "U": 20,
+     "torque": -317.25,
+     "thrust": 1842.2
+    },
+    {
+     "U": 25,
+     "torque": 20.418,
+     "thrust": 2388.1
+    }
+   ]
+  },
+  {
+   "name": "Oldenburg 1.8 m rotor, pitch steps",
+   "kind": "open-jet wind tunnel, three blades",
+   "R_over_U_s": 0.14851,
+   "rows": [
+    {
+     "quantity": "thrust overshoot, load rising",
+     "unit": "of the step",
+     "measured": 0.43388,
+     "low": null,
+     "high": null,
+     "core": 0.40805,
+     "gap": -0.025838,
+     "gap_percent": -5.9551,
+     "band": {
+      "abs": 0.1
+     },
+     "accepted": true,
+     "peak_time_measured": 0.0849,
+     "peak_time_core": 0.07585
+    },
+    {
+     "quantity": "thrust recovery time, load rising",
+     "unit": "s",
+     "measured": 0.17859,
+     "low": null,
+     "high": null,
+     "core": 0.21245,
+     "gap": 0.033853,
+     "gap_percent": 18.956,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "flap overshoot, load rising",
+     "unit": "of the step",
+     "measured": 0.28111,
+     "low": null,
+     "high": null,
+     "core": 0.39878,
+     "gap": 0.11766,
+     "gap_percent": 41.857,
+     "band": {
+      "abs": 0.1
+     },
+     "accepted": false,
+     "peak_time_measured": 0.0929,
+     "peak_time_core": 0.0755
+    },
+    {
+     "quantity": "flap recovery time, load rising",
+     "unit": "s",
+     "measured": 0.22527,
+     "low": null,
+     "high": null,
+     "core": 0.22098,
+     "gap": -0.0042913,
+     "gap_percent": -1.9049,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.25, load rising",
+     "unit": "s",
+     "measured": 0.338,
+     "low": null,
+     "high": null,
+     "core": 0.22355,
+     "gap": -0.11445,
+     "gap_percent": -33.861,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0084,
+     "core_at_blade": 0.22355,
+     "scored": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.3, load rising",
+     "unit": "s",
+     "measured": 0.188,
+     "low": null,
+     "high": null,
+     "core": 0.17035,
+     "gap": -0.01765,
+     "gap_percent": -9.3883,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0083024,
+     "core_at_blade": 0.17035,
+     "scored": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.4, load rising",
+     "unit": "s",
+     "measured": 0.153,
+     "low": null,
+     "high": null,
+     "core": 0.15635,
+     "gap": 0.00335,
+     "gap_percent": 2.1895,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0073505,
+     "core_at_blade": 0.15635,
+     "scored": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.5, load rising",
+     "unit": "s",
+     "measured": 0.163,
+     "low": null,
+     "high": null,
+     "core": 0.16615,
+     "gap": 0.00315,
+     "gap_percent": 1.9325,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0075782,
+     "core_at_blade": 0.16615,
+     "scored": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.6, load rising",
+     "unit": "s",
+     "measured": 0.173,
+     "low": null,
+     "high": null,
+     "core": 0.17035,
+     "gap": -0.00265,
+     "gap_percent": -1.5318,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.005829,
+     "core_at_blade": 0.17035,
+     "scored": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.7, load rising",
+     "unit": "s",
+     "measured": 0.163,
+     "low": null,
+     "high": null,
+     "core": 0.17315,
+     "gap": 0.01015,
+     "gap_percent": 6.227,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0048024,
+     "core_at_blade": 0.17315,
+     "scored": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.8, load rising",
+     "unit": "s",
+     "measured": 0.183,
+     "low": null,
+     "high": null,
+     "core": 0.16615,
+     "gap": -0.01685,
+     "gap_percent": -9.2077,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.005572,
+     "core_at_blade": 0.16335,
+     "scored": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.9, load rising",
+     "unit": "s",
+     "measured": 0.193,
+     "low": null,
+     "high": null,
+     "core": 0.14935,
+     "gap": -0.04365,
+     "gap_percent": -22.617,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0060591,
+     "core_at_blade": 0.13955,
+     "scored": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.95, load rising",
+     "unit": "s",
+     "measured": 0.213,
+     "low": null,
+     "high": null,
+     "core": 0.14235,
+     "gap": -0.07065,
+     "gap_percent": -33.169,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0064471,
+     "core_at_blade": 0.13535,
+     "scored": false
+    },
+    {
+     "quantity": "steady thrust, pitch -0.9",
+     "unit": "N",
+     "measured": 50.138,
+     "low": null,
+     "high": null,
+     "core": 48.512,
+     "gap": -1.6264,
+     "gap_percent": -3.2439,
+     "band": {
+      "rel": 0.1
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "steady thrust, pitch 5.0",
+     "unit": "N",
+     "measured": 26.465,
+     "low": null,
+     "high": null,
+     "core": 24.939,
+     "gap": -1.5261,
+     "gap_percent": -5.7665,
+     "band": {
+      "rel": 0.1
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "thrust overshoot, load falling",
+     "unit": "of the step",
+     "measured": 0.62692,
+     "low": null,
+     "high": null,
+     "core": 0.6234,
+     "gap": -0.0035123,
+     "gap_percent": -0.56025,
+     "band": {
+      "abs": 0.1
+     },
+     "accepted": true,
+     "peak_time_measured": 0.0969,
+     "peak_time_core": 0.0699
+    },
+    {
+     "quantity": "thrust recovery time, load falling",
+     "unit": "s",
+     "measured": 0.091799,
+     "low": null,
+     "high": null,
+     "core": 0.11738,
+     "gap": 0.025583,
+     "gap_percent": 27.868,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "steady flap, pitch -0.9",
+     "unit": "N m",
+     "measured": 8.962,
+     "low": null,
+     "high": null,
+     "core": 8.5027,
+     "gap": -0.4593,
+     "gap_percent": -5.125,
+     "band": {
+      "rel": 0.1
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "steady flap, pitch 5.0",
+     "unit": "N m",
+     "measured": 4.3301,
+     "low": null,
+     "high": null,
+     "core": 4.1196,
+     "gap": -0.21046,
+     "gap_percent": -4.8605,
+     "band": {
+      "rel": 0.1
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "flap overshoot, load falling",
+     "unit": "of the step",
+     "measured": 0.54424,
+     "low": null,
+     "high": null,
+     "core": 0.59136,
+     "gap": 0.047121,
+     "gap_percent": 8.6582,
+     "band": {
+      "abs": 0.1
+     },
+     "accepted": true,
+     "peak_time_measured": 0.0849,
+     "peak_time_core": 0.0699
+    },
+    {
+     "quantity": "flap recovery time, load falling",
+     "unit": "s",
+     "measured": 0.10049,
+     "low": null,
+     "high": null,
+     "core": 0.11698,
+     "gap": 0.016491,
+     "gap_percent": 16.411,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "steady torque, pitch -0.9",
+     "unit": "N m",
+     "measured": 2.8416,
+     "low": null,
+     "high": null,
+     "core": 2.8104,
+     "gap": -0.031186,
+     "gap_percent": -1.0975,
+     "band": {
+      "rel": 0.2
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "steady torque, pitch 5.0",
+     "unit": "N m",
+     "measured": 1.8187,
+     "low": null,
+     "high": null,
+     "core": 1.8346,
+     "gap": 0.015911,
+     "gap_percent": 0.87484,
+     "band": {
+      "rel": 0.2
+     },
+     "accepted": true
+    },
+    {
+     "quantity": "axial induction r/R 0.25, pitch -0.9",
+     "unit": "-",
+     "measured": 0.2487,
+     "low": null,
+     "high": null,
+     "core": 0.31718,
+     "gap": 0.068473,
+     "gap_percent": 27.532,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": false,
+     "ci95": 0.0082993,
+     "core_at_blade": 0.31739,
+     "scored": false,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "axial induction r/R 0.25, pitch 5.0",
+     "unit": "-",
+     "measured": 0.15295,
+     "low": null,
+     "high": null,
+     "core": 0.2008,
+     "gap": 0.047852,
+     "gap_percent": 31.287,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0082993,
+     "core_at_blade": 0.20115,
+     "scored": false,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.25, load falling",
+     "unit": "s",
+     "measured": 0.263,
+     "low": null,
+     "high": null,
+     "core": 0.14655,
+     "gap": -0.11645,
+     "gap_percent": -44.278,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": false,
+     "ci95": 0.0082993,
+     "core_at_blade": 0.14655,
+     "scored": false
+    },
+    {
+     "quantity": "axial induction r/R 0.3, pitch -0.9",
+     "unit": "-",
+     "measured": 0.2863,
+     "low": null,
+     "high": null,
+     "core": 0.31055,
+     "gap": 0.02425,
+     "gap_percent": 8.47,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.008364,
+     "core_at_blade": 0.31059,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "axial induction r/R 0.3, pitch 5.0",
+     "unit": "-",
+     "measured": 0.16805,
+     "low": null,
+     "high": null,
+     "core": 0.17445,
+     "gap": 0.0063998,
+     "gap_percent": 3.8082,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.008364,
+     "core_at_blade": 0.17453,
+     "scored": true,
+     "inside_ci95": true
+    },
+    {
+     "quantity": "induction t63 r/R 0.3, load falling",
+     "unit": "s",
+     "measured": 0.218,
+     "low": null,
+     "high": null,
+     "core": 0.14655,
+     "gap": -0.07145,
+     "gap_percent": -32.775,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.008364,
+     "core_at_blade": 0.14655,
+     "scored": true
+    },
+    {
+     "quantity": "axial induction r/R 0.4, pitch -0.9",
+     "unit": "-",
+     "measured": 0.32752,
+     "low": null,
+     "high": null,
+     "core": 0.30271,
+     "gap": -0.024812,
+     "gap_percent": -7.5758,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0070358,
+     "core_at_blade": 0.30272,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "axial induction r/R 0.4, pitch 5.0",
+     "unit": "-",
+     "measured": 0.17923,
+     "low": null,
+     "high": null,
+     "core": 0.14773,
+     "gap": -0.031503,
+     "gap_percent": -17.576,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0070358,
+     "core_at_blade": 0.14776,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.4, load falling",
+     "unit": "s",
+     "measured": 0.188,
+     "low": null,
+     "high": null,
+     "core": 0.13955,
+     "gap": -0.04845,
+     "gap_percent": -25.771,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0070358,
+     "core_at_blade": 0.13955,
+     "scored": true
+    },
+    {
+     "quantity": "axial induction r/R 0.5, pitch -0.9",
+     "unit": "-",
+     "measured": 0.33451,
+     "low": null,
+     "high": null,
+     "core": 0.30464,
+     "gap": -0.029867,
+     "gap_percent": -8.9287,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0071755,
+     "core_at_blade": 0.30469,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "axial induction r/R 0.5, pitch 5.0",
+     "unit": "-",
+     "measured": 0.16912,
+     "low": null,
+     "high": null,
+     "core": 0.12384,
+     "gap": -0.045288,
+     "gap_percent": -26.778,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0071755,
+     "core_at_blade": 0.12395,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.5, load falling",
+     "unit": "s",
+     "measured": 0.158,
+     "low": null,
+     "high": null,
+     "core": 0.12695,
+     "gap": -0.03105,
+     "gap_percent": -19.652,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0071755,
+     "core_at_blade": 0.12695,
+     "scored": true
+    },
+    {
+     "quantity": "axial induction r/R 0.6, pitch -0.9",
+     "unit": "-",
+     "measured": 0.33257,
+     "low": null,
+     "high": null,
+     "core": 0.33247,
+     "gap": -0.000098509,
+     "gap_percent": -0.029621,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0052486,
+     "core_at_blade": 0.33272,
+     "scored": true,
+     "inside_ci95": true
+    },
+    {
+     "quantity": "axial induction r/R 0.6, pitch 5.0",
+     "unit": "-",
+     "measured": 0.14222,
+     "low": null,
+     "high": null,
+     "core": 0.12289,
+     "gap": -0.019328,
+     "gap_percent": -13.59,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0052486,
+     "core_at_blade": 0.12336,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.6, load falling",
+     "unit": "s",
+     "measured": 0.113,
+     "low": null,
+     "high": null,
+     "core": 0.12695,
+     "gap": 0.01395,
+     "gap_percent": 12.345,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0052486,
+     "core_at_blade": 0.12695,
+     "scored": true
+    },
+    {
+     "quantity": "axial induction r/R 0.7, pitch -0.9",
+     "unit": "-",
+     "measured": 0.35201,
+     "low": null,
+     "high": null,
+     "core": 0.37245,
+     "gap": 0.020441,
+     "gap_percent": 5.8068,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0046594,
+     "core_at_blade": 0.37351,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "axial induction r/R 0.7, pitch 5.0",
+     "unit": "-",
+     "measured": 0.15288,
+     "low": null,
+     "high": null,
+     "core": 0.13746,
+     "gap": -0.015422,
+     "gap_percent": -10.088,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0046594,
+     "core_at_blade": 0.13916,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.7, load falling",
+     "unit": "s",
+     "measured": 0.123,
+     "low": null,
+     "high": null,
+     "core": 0.12975,
+     "gap": 0.00675,
+     "gap_percent": 5.4878,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0046594,
+     "core_at_blade": 0.12975,
+     "scored": true
+    },
+    {
+     "quantity": "axial induction r/R 0.8, pitch -0.9",
+     "unit": "-",
+     "measured": 0.37428,
+     "low": null,
+     "high": null,
+     "core": 0.39663,
+     "gap": 0.022354,
+     "gap_percent": 5.9725,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0047937,
+     "core_at_blade": 0.40352,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "axial induction r/R 0.8, pitch 5.0",
+     "unit": "-",
+     "measured": 0.16235,
+     "low": null,
+     "high": null,
+     "core": 0.14243,
+     "gap": -0.019924,
+     "gap_percent": -12.272,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0047937,
+     "core_at_blade": 0.1498,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.8, load falling",
+     "unit": "s",
+     "measured": 0.113,
+     "low": null,
+     "high": null,
+     "core": 0.12275,
+     "gap": 0.00975,
+     "gap_percent": 8.6283,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0047937,
+     "core_at_blade": 0.12555,
+     "scored": true
+    },
+    {
+     "quantity": "axial induction r/R 0.9, pitch -0.9",
+     "unit": "-",
+     "measured": 0.37934,
+     "low": null,
+     "high": null,
+     "core": 0.42051,
+     "gap": 0.041176,
+     "gap_percent": 10.855,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0055192,
+     "core_at_blade": 0.46052,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "axial induction r/R 0.9, pitch 5.0",
+     "unit": "-",
+     "measured": 0.15688,
+     "low": null,
+     "high": null,
+     "core": 0.15087,
+     "gap": -0.0060069,
+     "gap_percent": -3.829,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0055192,
+     "core_at_blade": 0.18215,
+     "scored": true,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.9, load falling",
+     "unit": "s",
+     "measured": 0.128,
+     "low": null,
+     "high": null,
+     "core": 0.11295,
+     "gap": -0.01505,
+     "gap_percent": -11.758,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0055192,
+     "core_at_blade": 0.11715,
+     "scored": true
+    },
+    {
+     "quantity": "axial induction r/R 0.95, pitch -0.9",
+     "unit": "-",
+     "measured": 0.3392,
+     "low": null,
+     "high": null,
+     "core": 0.32431,
+     "gap": -0.014886,
+     "gap_percent": -4.3884,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0063897,
+     "core_at_blade": 0.60995,
+     "scored": false,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "axial induction r/R 0.95, pitch 5.0",
+     "unit": "-",
+     "measured": 0.12846,
+     "low": null,
+     "high": null,
+     "core": 0.11589,
+     "gap": -0.012562,
+     "gap_percent": -9.7793,
+     "band": {
+      "abs": 0.05
+     },
+     "accepted": true,
+     "ci95": 0.0063897,
+     "core_at_blade": 0.27306,
+     "scored": false,
+     "inside_ci95": false
+    },
+    {
+     "quantity": "induction t63 r/R 0.95, load falling",
+     "unit": "s",
+     "measured": 0.138,
+     "low": null,
+     "high": null,
+     "core": 0.10595,
+     "gap": -0.03205,
+     "gap_percent": -23.225,
+     "band": {
+      "rel": 0.35
+     },
+     "accepted": true,
+     "ci95": 0.0063897,
+     "core_at_blade": 0.08635,
+     "scored": false
+    }
+   ],
+   "numerics": {
+    "thrust, load rising": {
+     "baseline": {
+      "before": 24.927,
+      "after": 48.678,
+      "overshoot": 0.40805,
+      "peak_t": 0.07585,
+      "recovery": 0.21245,
+      "t63": 0.02755
+     },
+     "dt_halved": {
+      "before": 24.927,
+      "after": 48.677,
+      "overshoot": 0.40768,
+      "peak_t": 0.07585,
+      "recovery": 0.21265,
+      "t63": 0.027375
+     },
+     "stations_doubled": {
+      "before": 25.596,
+      "after": 49.303,
+      "overshoot": 0.39615,
+      "peak_t": 0.07585,
+      "recovery": 0.20616,
+      "t63": 0.02755
+     }
+    },
+    "flap, load rising": {
+     "baseline": {
+      "before": 4.1179,
+      "after": 8.5155,
+      "overshoot": 0.39878,
+      "peak_t": 0.0755,
+      "recovery": 0.22098,
+      "t63": 0.0279
+     },
+     "dt_halved": {
+      "before": 4.1179,
+      "after": 8.5154,
+      "overshoot": 0.39844,
+      "peak_t": 0.0755,
+      "recovery": 0.2212,
+      "t63": 0.02755
+     },
+     "stations_doubled": {
+      "before": 4.2725,
+      "after": 8.6693,
+      "overshoot": 0.38293,
+      "peak_t": 0.0755,
+      "recovery": 0.21168,
+      "t63": 0.02755
+     }
+    },
+    "torque, load rising": {
+     "baseline": {
+      "before": 1.8331,
+      "after": 2.8279,
+      "overshoot": 1.5917,
+      "peak_t": 0.07445,
+      "recovery": 0.18825,
+      "t63": 0.01355
+     },
+     "dt_halved": {
+      "before": 1.8331,
+      "after": 2.8279,
+      "overshoot": 1.59,
+      "peak_t": 0.074275,
+      "recovery": 0.18844,
+      "t63": 0.013375
+     },
+     "stations_doubled": {
+      "before": 1.9004,
+      "after": 2.8962,
+      "overshoot": 1.572,
+      "peak_t": 0.07445,
+      "recovery": 0.18657,
+      "t63": 0.01355
+     }
+    },
+    "thrust, load falling": {
+     "baseline": {
+      "before": 48.512,
+      "after": 24.939,
+      "overshoot": 0.6234,
+      "peak_t": 0.0699,
+      "recovery": 0.11738,
+      "t63": 0.0286
+     },
+     "dt_halved": {
+      "before": 48.512,
+      "after": 24.939,
+      "overshoot": 0.62234,
+      "peak_t": 0.069725,
+      "recovery": 0.1175,
+      "t63": 0.02825
+     },
+     "stations_doubled": {
+      "before": 49.206,
+      "after": 25.608,
+      "overshoot": 0.6477,
+      "peak_t": 0.0699,
+      "recovery": 0.11736,
+      "t63": 0.02895
+     }
+    },
+    "flap, load falling": {
+     "baseline": {
+      "before": 8.5027,
+      "after": 4.1196,
+      "overshoot": 0.59136,
+      "peak_t": 0.0699,
+      "recovery": 0.11698,
+      "t63": 0.0286
+     },
+     "dt_halved": {
+      "before": 8.5027,
+      "after": 4.1196,
+      "overshoot": 0.59033,
+      "peak_t": 0.0699,
+      "recovery": 0.1171,
+      "t63": 0.028425
+     },
+     "stations_doubled": {
+      "before": 8.6603,
+      "after": 4.2742,
+      "overshoot": 0.62124,
+      "peak_t": 0.0699,
+      "recovery": 0.11742,
+      "t63": 0.0293
+     }
+    },
+    "torque, load falling": {
+     "baseline": {
+      "before": 2.8104,
+      "after": 1.8346,
+      "overshoot": 1.7093,
+      "peak_t": 0.06955,
+      "recovery": 0.12861,
+      "t63": 0.02055
+     },
+     "dt_halved": {
+      "before": 2.8104,
+      "after": 1.8346,
+      "overshoot": 1.7069,
+      "peak_t": 0.069375,
+      "recovery": 0.1287,
+      "t63": 0.020375
+     },
+     "stations_doubled": {
+      "before": 2.8854,
+      "after": 1.9018,
+      "overshoot": 1.7559,
+      "peak_t": 0.06955,
+      "recovery": 0.12862,
+      "t63": 0.02055
+     }
+    }
+   },
+   "variations": {
+    "torque transient, load rising (no band set)": {
+     "measured": {
+      "before": 1.8419,
+      "after": 2.856,
+      "overshoot": 0.9646,
+      "peak_t": 0.0789,
+      "recovery": 0.21689,
+      "t63": 0.0249
+     },
+     "core": {
+      "before": 1.8331,
+      "after": 2.8279,
+      "overshoot": 1.5917,
+      "peak_t": 0.07445,
+      "recovery": 0.18825,
+      "t63": 0.01355
+     }
+    },
+    "flap moment about the shaft axis, load rising": {
+     "before": 4.8657,
+     "after": 9.9758,
+     "overshoot": 0.40007,
+     "peak_t": 0.07585,
+     "recovery": 0.21977,
+     "t63": 0.0279
+    },
+    "torque transient, load falling (no band set)": {
+     "measured": {
+      "before": 2.8416,
+      "after": 1.8187,
+      "overshoot": 1.2432,
+      "peak_t": 0.0969,
+      "recovery": 0.11787,
+      "t63": 0.0389
+     },
+     "core": {
+      "before": 2.8104,
+      "after": 1.8346,
+      "overshoot": 1.7093,
+      "peak_t": 0.06955,
+      "recovery": 0.12861,
+      "t63": 0.02055
+     }
+    },
+    "flap moment about the shaft axis, load falling": {
+     "before": 9.9581,
+     "after": 4.8678,
+     "overshoot": 0.59581,
+     "peak_t": 0.0699,
+     "recovery": 0.11704,
+     "t63": 0.0286
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"p": "*", "in": "genrotor", "does": "{what}."}
+{"p": "box_*|disc_*|skin_*|web_*", "in": "genrotor", "does": "{what}. Part of the hollow box that closes the drum and ties it to the shaft.", "without": "The drum tips and goes oval under the pull of its own magnets, and the gap closes on one side.", "load": "computed", "calc": "analysis/generator/stiff_drum.py", "note": "only how stiff the whole box is, 0.37 of the pull at most; no stress, no weld and no bolt"}
+{"p": "rim_*|front_flange_*|belt_*|drum_rib*", "in": "genrotor", "way": "weldment", "does": "{what}. One of the belts and flanges that are there to keep ten metres of thin steel round.", "without": "The rim goes oval under the pull of the magnets, until these touch the coils."}
+{"p": "filter_*", "in": "genrotor", "does": "{what}. Part of the filters in front of the man-holes.", "without": "Salt and dust settle on the windings; where they get damp, a current starts to creep."}

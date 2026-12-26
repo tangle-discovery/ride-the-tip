@@ -1,0 +1,1819 @@
+{
+ "counted": "2026-12-25",
+ "drawn": "the published sizes, as in crew/PARTS.csv",
+ "counts": {
+  "holds": 96,
+  "fails": 16,
+  "not computed": 2,
+  "gone": 3,
+  "by eye": 12
+ },
+ "kinds": [
+  {
+   "id": "blade_laminate",
+   "kind": "Blade shell and spar caps",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.826
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.812
+   },
+   "what": "0.250 % at 31 m from the root in dlc13_U12",
+   "by_hand": false
+  },
+  {
+   "id": "blade_root_studs",
+   "kind": "Blade root studs, 200 a blade, with nuts and sleeves",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.762
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.71
+   },
+   "what": "life 139 years",
+   "by_hand": false
+  },
+  {
+   "id": "blade_root_glue",
+   "kind": "Glue of the root inserts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.869
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.835
+   },
+   "what": "16.7 MPa",
+   "by_hand": false
+  },
+  {
+   "id": "pitch_balls",
+   "kind": "Pitch bearing: balls and raceways",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.784
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.754
+   },
+   "what": "530 kN on one of 260 balls",
+   "by_hand": false
+  },
+  {
+   "id": "pitch_hub_bolts",
+   "kind": "Studs of the pitch bearing into the hub",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.909
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.874
+   },
+   "what": "120 M42 on r 2.87 m: 705 kN each, preload 784; life 139 years",
+   "by_hand": false
+  },
+  {
+   "id": "pitch_gear",
+   "kind": "Pitch gear: teeth of ring and pinion, pinion shaft",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.565
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.831
+   },
+   "what": "409 kN on a tooth of module 25, 2 drives",
+   "by_hand": false
+  },
+  {
+   "id": "pitch_web",
+   "kind": "Plate across the boss with ribs, lugs and bolts: carries the pitch drives",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.071
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.07
+   },
+   "what": "44 M30: 16 kN each",
+   "by_hand": false
+  },
+  {
+   "id": "blade_lock",
+   "kind": "Lock pin of a blade for work in the hub",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.411
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.411
+   },
+   "what": "135 kN on a 62 mm pin",
+   "by_hand": false
+  },
+  {
+   "id": "hub_casting",
+   "kind": "Hub casting",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 6.841
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 6.391
+   },
+   "what": "662 MPa in dlc13_U12; fatigue life 9.95e-07 years",
+   "by_hand": false
+  },
+  {
+   "id": "hub_studs",
+   "kind": "Studs of the hub on the shaft flange",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.142
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.02
+   },
+   "what": "72 M64 on r 1.64 m: 1498 kN each, preload 1876; life 22.7 years",
+   "by_hand": false
+  },
+  {
+   "id": "main_shaft",
+   "kind": "Main shaft under the front bearing",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.014
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 2.71
+   },
+   "what": "largest swing 236 MPa; life 0.61 years on the plate curve, 1.13e+03 on the forging curve",
+   "by_hand": false
+  },
+  {
+   "id": "front_bearing",
+   "kind": "Front main bearing",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.74
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 2.505
+   },
+   "what": "life 1.2 years of 25, rating 39 MN, needed 98",
+   "by_hand": false
+  },
+  {
+   "id": "rear_bearing",
+   "kind": "Rear main bearing, takes the thrust",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.971
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 2.956
+   },
+   "what": "life 0.67 years of 25, rating 35 MN, needed 102",
+   "by_hand": false
+  },
+  {
+   "id": "bearing_clamp",
+   "kind": "End cover, its bolts, sleeves and spacers that clamp the outer rings",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.263
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.261
+   },
+   "what": "72 M24 hold 17.8 MN against 4.2 MN",
+   "by_hand": false
+  },
+  {
+   "id": "inner_clamp",
+   "kind": "Lock ring, spacers and backing ring that hold the inner rings on the nose",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.077
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.077
+   },
+   "what": "1.7 MN backwards on a 20 mm deep groove (depth assumed)",
+   "by_hand": false
+  },
+  {
+   "id": "nose",
+   "kind": "Nose that carries both bearings",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.026
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.934
+   },
+   "what": "321 MPa at s = 6.72 m",
+   "by_hand": false
+  },
+  {
+   "id": "nose_bolts",
+   "kind": "Studs of the nose on the bedplate",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.363
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.264
+   },
+   "what": "84 M56 on r 1.43 m: 1847 kN each, preload 1421; life 106 years",
+   "by_hand": false
+  },
+  {
+   "id": "bedplate",
+   "kind": "Bedplate casting with its doors and windows",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 21.698
+   },
+   "now": {
+    "verdict": "not computed",
+    "utilisation": null
+   },
+   "what": "the casting is drawn differently now (57.7 t against 56.1 t) and its finite element run has not been repeated",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_foot_bolts",
+   "kind": "Bolts of the bedplate foot into the yaw ring",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.812
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.772
+   },
+   "what": "144 M48 on r 2.88 m: 745 kN each, preload 1029; life 8.4e+03 years",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_ring_bolts",
+   "kind": "Bolts of the yaw ring into the tower top",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.693
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.706
+   },
+   "what": "144 M48 on r 3.15 m: 675 kN each, preload 1029; life 1.57e+04 years",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_balls",
+   "kind": "Yaw bearing: balls and raceways",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.022
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.796
+   },
+   "what": "560 of 703 kN; 320 balls of 100 mm press, 320 hold against lifting",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_brakes",
+   "kind": "Yaw brakes: calipers, pistons, linings, disc",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.167
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.97
+   },
+   "what": "85 MN m against 67 of 32 brakes, 0.5 bearing, 19 of the drives",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_gear",
+   "kind": "Yaw gear: teeth of ring and pinions",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 3.337
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.867
+   },
+   "what": "504 of 581 kN on each of 10 pinions, module 28",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_drive_shaft",
+   "kind": "Yaw drives: output shaft, flange bolts, drive ring",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.455
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.376
+   },
+   "what": "504 kN at the pinion",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_brake_mount",
+   "kind": "Carrier ring of the yaw brakes and its bolts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.598
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.772
+   },
+   "what": "96 M36 on r 2.78 m carry 252 kN each",
+   "by_hand": false
+  },
+  {
+   "id": "poles",
+   "kind": "Magnet poles: base plates, keeper bars, pole bolts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.301
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.134
+   },
+   "what": "14 kN pull and 3 kN shear on each of 1800 M16",
+   "by_hand": false
+  },
+  {
+   "id": "rim",
+   "kind": "Rim of the generator rotor with rings, fins and end flange",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.503
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.503
+   },
+   "what": "the magnets take 37% of the stiffness",
+   "by_hand": false
+  },
+  {
+   "id": "rim_bolts",
+   "kind": "Bolts from rim to front disc",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.243
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.243
+   },
+   "what": "26.7 of 110 MN m on 120 M24 and 144 M30",
+   "by_hand": false
+  },
+  {
+   "id": "rim_joint",
+   "kind": "Bolts of the joint between the rim segments",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.876
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.829
+   },
+   "what": "78 kN on each of 14 M30 of a joint",
+   "by_hand": false
+  },
+  {
+   "id": "gen_disc",
+   "kind": "Front disc and box of the generator rotor",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.243
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.212
+   },
+   "what": "18 MPa; weight swings +-4 MPa every turn",
+   "by_hand": false
+  },
+  {
+   "id": "disc_studs",
+   "kind": "Studs of the generator disc on the main shaft",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.593
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.593
+   },
+   "what": "26.7 of 45 MN m on 96 M48",
+   "by_hand": false
+  },
+  {
+   "id": "stator_core",
+   "kind": "Stator segments on the drum: key bars, key bolts, tie rods, pressure plates",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.532
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.532
+   },
+   "what": "17 kN shear and 41 kN pull on each of 624 M16",
+   "by_hand": false
+  },
+  {
+   "id": "stator_frame",
+   "kind": "Stator disc, drum, ribs and hub tube",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.101
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.101
+   },
+   "what": "33 MPa in the 80 mm disc",
+   "by_hand": false
+  },
+  {
+   "id": "stator_bolts",
+   "kind": "Bolts of the stator on the nose flange",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.547
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.854
+   },
+   "what": "27.1 of 31.7 MN m on 72 M56",
+   "by_hand": false
+  },
+  {
+   "id": "rotor_brake",
+   "kind": "Rotor brake: calipers, their feet and bolts, disc",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.291
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.291
+   },
+   "what": "10 calipers of 228 kN hold 11.4 MN m, 58% of rated torque",
+   "by_hand": false
+  },
+  {
+   "id": "rotor_lock",
+   "kind": "Rotor lock pins, their housings and bushings",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.691
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.447
+   },
+   "what": "1.68 MN on one of 4 pins of 160 mm; one pin alone 1.43, one pin with people in the hub of the complete rotor 0.23",
+   "by_hand": false
+  },
+  {
+   "id": "transformer",
+   "kind": "Transformer: skid, rubber mounts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.778
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.778
+   },
+   "what": "26735 kg pushed with 68.4 kN; needs 4 M16 8.8",
+   "by_hand": false
+  },
+  {
+   "id": "converters",
+   "kind": "Converter cabinets on their bases",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.448
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.007
+   },
+   "what": "631 kg, 2 kN sideways on 4 M16",
+   "by_hand": false
+  },
+  {
+   "id": "switchgear",
+   "kind": "Switchgear 66 kV on its base frames",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.448
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.006
+   },
+   "what": "604 kg, 2 kN sideways on 4 M16",
+   "by_hand": false
+  },
+  {
+   "id": "control_cabinets",
+   "kind": "Control and distribution cabinets, battery racks",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.448
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.448
+   },
+   "what": "432 kg pushed with 1.1 kN; needs 4 M16 8.8",
+   "by_hand": false
+  },
+  {
+   "id": "aux_transformer",
+   "kind": "Auxiliary transformer on its mounts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.724
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.724
+   },
+   "what": "728 kg pushed with 1.9 kN; needs 4 M16 8.8",
+   "by_hand": false
+  },
+  {
+   "id": "pump_skid",
+   "kind": "Cooling pump skids on their mounts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.007
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.007
+   },
+   "what": "4093 kg, 10 kN sideways on 48 M12",
+   "by_hand": false
+  },
+  {
+   "id": "fire_bottles",
+   "kind": "Rack of the fire bottles",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.448
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.003
+   },
+   "what": "975 kg, 2 kN sideways on 12 M16",
+   "by_hand": false
+  },
+  {
+   "id": "dryer",
+   "kind": "Air dryer on its plinth",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.448
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.012
+   },
+   "what": "1112 kg, 3 kN sideways on 4 M16",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_hydraulics",
+   "kind": "Hydraulic unit of the brakes on its tray",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.448
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.041
+   },
+   "what": "966 kg, 2 kN sideways on 1 M16",
+   "by_hand": false
+  },
+  {
+   "id": "main_girders",
+   "kind": "Main girders of the nacelle floor, with splices and cross beams",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.137
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.725
+   },
+   "what": "109 MPa at the bracket; 142 t on the frame",
+   "by_hand": false
+  },
+  {
+   "id": "frame_brackets",
+   "kind": "Brackets that carry the girders on the foot of the bedplate",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.512
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.71
+   },
+   "what": "1612 kN down and 91 kN sideways 0.48 m outside the lug, on the worst of 4; 10 M42 10.9",
+   "by_hand": false
+  },
+  {
+   "id": "drive_ring_support",
+   "kind": "Ring plate and gussets under the brackets of the main girders",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 4.903
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.418
+   },
+   "what": "504 kN on a pinion 0.20 m below the plate: 136 MPa, gussets not counted",
+   "by_hand": false
+  },
+  {
+   "id": "outriggers",
+   "kind": "Outriggers and cantilevers that carry floor edge, cover and deck columns",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.199
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.327
+   },
+   "what": "218 kN on each of 7",
+   "by_hand": false
+  },
+  {
+   "id": "nacelle_floor",
+   "kind": "Nacelle floor: joists, edge beam, rim, plates",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.165
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.162
+   },
+   "what": "joist of 2.17 m, 3.3 kN m",
+   "by_hand": false
+  },
+  {
+   "id": "upper_deck",
+   "kind": "Upper deck: beams, joists, gratings, seats",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.223
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.223
+   },
+   "what": "span 2.20 m between columns",
+   "by_hand": false
+  },
+  {
+   "id": "deck_columns",
+   "kind": "Columns of the upper deck and their feet",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.881
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.833
+   },
+   "what": "59 kN down and 5.4 kN sideways on each of 10",
+   "by_hand": false
+  },
+  {
+   "id": "crane_beam",
+   "kind": "Runway of the 5 t crane, hangers, splice, end stops",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.626
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.584
+   },
+   "what": "5670 kg on spans of 6.2 m and 1.4 m overhang",
+   "by_hand": false
+  },
+  {
+   "id": "crane_portals",
+   "kind": "Portals of the crane: beams, posts, ties, braces, feet and corbels",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.242
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.533
+   },
+   "what": "98 kN on one portal, 4.9 kN sideways at a post",
+   "by_hand": false
+  },
+  {
+   "id": "crane_hoist",
+   "kind": "Hoist of the crane: rope, hook block, pins, trolley",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.543
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.543
+   },
+   "what": "rope 19 mm in 4 falls",
+   "by_hand": false
+  },
+  {
+   "id": "winch",
+   "kind": "Service winch 2 t: rope, sheave arm, bolts, hook",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.384
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.981
+   },
+   "what": "rope 13 mm, single fall over the sheave",
+   "by_hand": false
+  },
+  {
+   "id": "chain_hoist",
+   "kind": "Chain hoist 500 kg and its trolley",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.645
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.645
+   },
+   "what": "span 6.64 m, 15.4 of 23.9 kN m",
+   "by_hand": false
+  },
+  {
+   "id": "cover_mounts",
+   "kind": "Mounts of the nacelle cover",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.372
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.372
+   },
+   "what": "685 kN of wind on 34 mounts, 32 kN on the worst",
+   "by_hand": false
+  },
+  {
+   "id": "cover_panels",
+   "kind": "Panels, ribs and joints of the nacelle cover",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.223
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.395
+   },
+   "what": "ribs 1.60 m apart, skins 7.0 mm on 30 mm foam",
+   "by_hand": false
+  },
+  {
+   "id": "rear_frame",
+   "kind": "Steel frame behind the rear wall of the cover",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 3.724
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.88
+   },
+   "what": "posts of 179 cm3 over 8.7 m between their feet, each with 1.80 m of wall: 56 kN m",
+   "by_hand": false
+  },
+  {
+   "id": "heli_platform",
+   "kind": "Helicopter hoist platform: trusses, columns, beams, gratings",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.125
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.97
+   },
+   "what": "444 kN on 47 m2 reaching 5.5 m past the columns",
+   "by_hand": false
+  },
+  {
+   "id": "cooler_portal",
+   "kind": "Portal of the roof coolers: legs, beam, posts, bolts",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 5.335
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.873
+   },
+   "what": "129 kN of wind, 196 kN m in each of 2 legs, 72 in each of 5 posts",
+   "by_hand": false
+  },
+  {
+   "id": "roof_masts",
+   "kind": "Masts for wind sensors, lights and lightning",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.387
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.513
+   },
+   "what": "tube 114 mm, 8.1 kN m, stays not counted",
+   "by_hand": false
+  },
+  {
+   "id": "cover_lifting",
+   "kind": "Lifting lugs of the cover halves",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.958
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.526
+   },
+   "what": "19.0 t, 181 kN on a lug of 24 mm",
+   "by_hand": false
+  },
+  {
+   "id": "tower_wall",
+   "kind": "Tower wall",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.445
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.976
+   },
+   "what": "213 of 218 MPa at 82 m in the gust with the grid lost (U24_loss_5.25s); 0.68 at 82 m in extreme turbulence",
+   "by_hand": false
+  },
+  {
+   "id": "tp_wall",
+   "kind": "Wall of the transition piece",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.879
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.732
+   },
+   "what": "170 of 232 MPa at 12 m in the gust with the grid lost (U24_loss_5.25s); 0.59 at 6 m in extreme turbulence",
+   "by_hand": false
+  },
+  {
+   "id": "pile_wall",
+   "kind": "Pile wall down to the sea bed",
+   "before": {
+    "verdict": "not computed",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.71
+   },
+   "what": "169 of 238 MPa at -4 m in the gust with the grid lost (U24_loss_5.25s); 0.61 at -4 m in extreme turbulence",
+   "by_hand": false
+  },
+  {
+   "id": "tower_welds",
+   "kind": "Ring welds of the tower",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.131
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.9
+   },
+   "what": "welds ground flush, as the parts list says; as laid it would be 1.14",
+   "by_hand": true
+  },
+  {
+   "id": "tower_door",
+   "kind": "Door opening and its frame",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.057
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.4
+   },
+   "what": "our stored finite element result for a 60 mm wall with this same frame, on the coarse mesh",
+   "by_hand": true
+  },
+  {
+   "id": "tower_flange_15",
+   "kind": "Ring flange at 15 m and its studs",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.095
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.032
+   },
+   "what": "200 M72: stud 2570 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 971 years",
+   "by_hand": false
+  },
+  {
+   "id": "tower_flange_41",
+   "kind": "Ring flange at 41 m and its studs",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.045
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.027
+   },
+   "what": "180 M72: stud 2558 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 1.85e+03 years",
+   "by_hand": false
+  },
+  {
+   "id": "tower_flange_67",
+   "kind": "Ring flange at 67 m and its studs",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.086
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.039
+   },
+   "what": "168 M64: stud 2006 of 1930 kN in the gust with the grid lost (U24_loss_5.25s); life 1.05e+03 years",
+   "by_hand": false
+  },
+  {
+   "id": "tower_flange_106",
+   "kind": "Ring flange at 106 m and its studs",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.214
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.032
+   },
+   "what": "144 M64: stud 1992 of 1930 kN in the gust with the grid lost (U24_loss_5.25s); life 1.75e+03 years",
+   "by_hand": false
+  },
+  {
+   "id": "tp_flange",
+   "kind": "Studs between transition piece and pile",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.096
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.032
+   },
+   "what": "208 M72: stud 2570 of 2491 kN in the gust with the grid lost (U24_loss_5.25s); life 809 years",
+   "by_hand": false
+  },
+  {
+   "id": "pile_weld",
+   "kind": "Ring weld of the pile at the sea bed",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.541
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.896
+   },
+   "what": "life 43 years with factor 3, weld ground flush as drawn; ground flush 43; plate for 25 years 97 mm as welded, 65 mm ground flush",
+   "by_hand": false
+  },
+  {
+   "id": "pile_soil",
+   "kind": "Pile held by the ground, sideways and down",
+   "before": {
+    "verdict": "not computed",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.563
+   },
+   "what": "0.10 of 0.5 degrees; 48 MN on 85 MN of outside friction",
+   "by_hand": false
+  },
+  {
+   "id": "tower_top",
+   "kind": "Top flange of the tower with the wall below it",
+   "before": {
+    "verdict": "not computed",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "not computed",
+    "utilisation": null
+   },
+   "what": "no finite element run for the present shape",
+   "by_hand": false
+  },
+  {
+   "id": "boat_landing",
+   "kind": "Boat landing: fender tubes, stubs, flanges and their bolts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.61
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.61
+   },
+   "what": "473 kN between stubs 4.0 m apart",
+   "by_hand": false
+  },
+  {
+   "id": "ext_platform",
+   "kind": "Outside platform: beams, braces, rim, gratings",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.139
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.139
+   },
+   "what": "48 kN on a beam of 24",
+   "by_hand": false
+  },
+  {
+   "id": "davit",
+   "kind": "Davit crane 1 t: column, slewing ring bolts, boom, ram pin, rope",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.656
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.656
+   },
+   "what": "28 kN at 3 m; 16 slewing bolts M20 on r 0.33 m",
+   "by_hand": false
+  },
+  {
+   "id": "tp_trunnions",
+   "kind": "Trunnions on which the transition piece is lifted",
+   "before": {
+    "verdict": "not computed",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.489
+   },
+   "what": "187 t, 1031 kN on a trunnion",
+   "by_hand": false
+  },
+  {
+   "id": "tp_decks",
+   "kind": "Decks inside the transition piece: beams, hangers, plates",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.819
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.39
+   },
+   "what": "the sum measured the gap between two light beams and missed the four heavy ones between them",
+   "by_hand": true
+  },
+  {
+   "id": "tower_floors",
+   "kind": "Floors inside the tower: beams, shoes, bolts, plates",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.599
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.903
+   },
+   "what": "beam of 7.3 m at 89 m carries a strip of 1.15 m",
+   "by_hand": false
+  },
+  {
+   "id": "jtubes",
+   "kind": "Cable tubes outside with clamps, brackets and bolts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.151
+   },
+   "now": {
+    "verdict": "gone",
+    "utilisation": null
+   },
+   "what": "no longer in the machine",
+   "by_hand": false
+  },
+  {
+   "id": "damper",
+   "kind": "Swinging damper: rods, bracket and bolts",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.174
+   },
+   "now": {
+    "verdict": "gone",
+    "utilisation": null
+   },
+   "what": "no longer in the machine",
+   "by_hand": false
+  },
+  {
+   "id": "service_lift",
+   "kind": "Service lift: ropes, head beam, car frame",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.96
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.96
+   },
+   "what": "730 kg on a rope of 10 mm",
+   "by_hand": false
+  },
+  {
+   "id": "sea_cables",
+   "kind": "Hang-offs of the sea cables",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.126
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.113
+   },
+   "what": "26 kN on 36 wires",
+   "by_hand": false
+  },
+  {
+   "id": "hanging_cables",
+   "kind": "Hanger of the three 66 kV cables under the bedplate and their clamps",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.358
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.325
+   },
+   "what": "2014 kg, 27 kN on 6 M16",
+   "by_hand": false
+  },
+  {
+   "id": "cable_bends",
+   "kind": "Bends of the power cables",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.75
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.55
+   },
+   "what": "generator_cable 540 mm drawn, 540 wanted; lv_cable 420 mm drawn, 420 wanted; export_cable 480 mm drawn, 744 wanted; sea_cable 4000 mm drawn, 2400 wanted",
+   "by_hand": false
+  },
+  {
+   "id": "anodes",
+   "kind": "Anodes against rust, cage and inside",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 6.487
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.999
+   },
+   "what": "7.1 t drawn, 7.1 t needed: 70 bars of 101 kg",
+   "by_hand": false
+  },
+  {
+   "id": "rails",
+   "kind": "Guard rails, posts and gates",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.69
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.69
+   },
+   "what": "five kinds of post measured, the others are the same tubes",
+   "by_hand": false
+  },
+  {
+   "id": "ladders",
+   "kind": "Ladders: stiles, rungs, brackets, struts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.554
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.689
+   },
+   "what": "five kinds measured",
+   "by_hand": false
+  },
+  {
+   "id": "anchors",
+   "kind": "Anchor points and fall-arrest rails for people",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.889
+   },
+   "now": {
+    "verdict": "fails",
+    "utilisation": 1.111
+   },
+   "what": "pull with 1.5 for prying",
+   "by_hand": false
+  },
+  {
+   "id": "stairs",
+   "kind": "Stairs, walkways and small platforms",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.155
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.75
+   },
+   "what": "the gallery is no longer in the machine and was taken out of the sum",
+   "by_hand": true
+  },
+  {
+   "id": "blade_glued",
+   "kind": "Glued on the blade: serrations, fins, edge shells",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.115
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.88
+   },
+   "what": "the code assumed 60 mm of overlap; the drawn tape is 70 mm wide",
+   "by_hand": true
+  },
+  {
+   "id": "blade_closing",
+   "kind": "Plate and hatch that close the blade root, a man standing on them",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.087
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.087
+   },
+   "what": "5.1 kN on a lid held by 4 latches",
+   "by_hand": false
+  },
+  {
+   "id": "blade_lifting",
+   "kind": "Bushes in the blade for the lifting yoke",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.486
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.668
+   },
+   "what": "603 kN on a bush of 94 x 72 mm: 89 MPa",
+   "by_hand": false
+  },
+  {
+   "id": "hub_inside",
+   "kind": "Cabinets, boxes and covers turning with the hub",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.846
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.846
+   },
+   "what": "cabinet 278 kg on 4 rubber mounts",
+   "by_hand": false
+  },
+  {
+   "id": "spinner_skin",
+   "kind": "Panels of the spinner and their screws",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.103
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.144
+   },
+   "what": "196 kN on a panel with 53 screws",
+   "by_hand": false
+  },
+  {
+   "id": "overhead_pipes",
+   "kind": "Pipes, fire main and cable ladders over people: hangers, rods, clamps",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.39
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.305
+   },
+   "what": "pipes 0.6 t on 18 rods, trays 0.7 t on 14 hangers",
+   "by_hand": false
+  },
+  {
+   "id": "bottles",
+   "kind": "Fire bottles in their rack: straps and foot bolts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.249
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.249
+   },
+   "what": "11 bottles, 383 N sideways each",
+   "by_hand": false
+  },
+  {
+   "id": "air_coolers",
+   "kind": "Air coolers hanging in the stator drum",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.024
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.024
+   },
+   "what": "181 kg on 4 straps of 300 mm2",
+   "by_hand": false
+  },
+  {
+   "id": "brake_calipers",
+   "kind": "Rotor brake: feet, cheeks and bridge bolts of the calipers",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.742
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.742
+   },
+   "what": "241 kN clamping, 261 kN along the disc on each caliper",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_drive_mount",
+   "kind": "Yaw drives: flange bolts and the joints of the housing",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.658
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.246
+   },
+   "what": "504 kN on the pinion, 103 kN m",
+   "by_hand": false
+  },
+  {
+   "id": "doors",
+   "kind": "Doors and hatches in the wind: tower door, gallery door, roof and belly hatch",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 2.363
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.241
+   },
+   "what": "11.0 kN on the tower door, 18.3 kN lifting one roof lid",
+   "by_hand": false
+  },
+  {
+   "id": "deck_masts_sea",
+   "kind": "Lantern, camera and radome posts, bollard",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.537
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.537
+   },
+   "what": "gust of 70 m/s",
+   "by_hand": false
+  },
+  {
+   "id": "anode_cage",
+   "kind": "Anode cage: ring tubes, stand-offs, pads on the pile",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.217
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.228
+   },
+   "what": "9.6 t, 157 kN of wave on 48 stand-offs",
+   "by_hand": false
+  },
+  {
+   "id": "cables_short",
+   "kind": "Cable clamps in a short circuit and under the weight of the cables",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.164
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.164
+   },
+   "what": "6.1 kN per metre between 66 kV cables; clamps 1.50 m apart in the tower, 2.6 m in the nacelle",
+   "by_hand": false
+  },
+  {
+   "id": "loose_stores",
+   "kind": "Rack, crates, drums, pump units in the nacelle",
+   "before": {
+    "verdict": "fails",
+    "utilisation": 1.237
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.356
+   },
+   "what": "0.26 g sideways; the rack has bolts in the floor",
+   "by_hand": false
+  },
+  {
+   "id": "pressure",
+   "kind": "Pipes and vessels under pressure: glycol, fire gas, brake oil",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.363
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.364
+   },
+   "what": "walls 7.4, 4.7 and 10.1 mm, twice the volume over the skin",
+   "by_hand": false
+  },
+  {
+   "id": "casting_lifting",
+   "kind": "Lifting points of hub, bedplate, generator",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.771
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.775
+   },
+   "what": "hub 1124, bedplate 477, rotor 215, stator 553 kN on one point",
+   "by_hand": false
+  },
+  {
+   "id": "spinner",
+   "kind": "Spinner: posts, cross beams, stringers, skin",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.364
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.364
+   },
+   "what": "36.6 kN on each of 9 posts",
+   "by_hand": false
+  },
+  {
+   "id": "pitch_drives",
+   "kind": "Pitch drives: pinion shaft, flange bolts",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.285
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.422
+   },
+   "what": "387 kN on a tooth, 58 kN m on a shaft",
+   "by_hand": false
+  },
+  {
+   "id": "inner_tubes",
+   "kind": "Tubes for the sea cables inside the pile, with ties and flange",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.049
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.023
+   },
+   "what": "43 kN on one tube",
+   "by_hand": false
+  },
+  {
+   "id": "hatches",
+   "kind": "Hatch leaves people may stand on",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.399
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.399
+   },
+   "what": "plate 6 mm",
+   "by_hand": false
+  },
+  {
+   "id": "slot_wedges",
+   "kind": "Wedges and packing that hold the windings in the slots",
+   "before": {
+    "verdict": "holds",
+    "utilisation": 0.089
+   },
+   "now": {
+    "verdict": "holds",
+    "utilisation": 0.089
+   },
+   "what": "7226 N per metre of slot at three times 8967 ampere turns",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_lock",
+   "kind": "Yaw lock pins",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "lightning_path",
+   "kind": "Lightning path: receptors, cables, brushes",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "covers",
+   "kind": "Hatches, doors, collars, filters, guards, drip trays",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "sea_growth",
+   "kind": "Bell mouth, feet and seals of the cable tubes",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "gone",
+    "utilisation": null
+   },
+   "what": "no longer in the machine",
+   "by_hand": false
+  },
+  {
+   "id": "shaft_furniture",
+   "kind": "Slip ring, cage pieces, clamp band and brushes",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "small_rails",
+   "kind": "Guards and rails round the switchgear, hoops over the yaw drives, rest of the davit, tie-downs",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "gas_vessels",
+   "kind": "Accumulators, breaker tubes",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_drive_gears",
+   "kind": "Gears and bearings inside the yaw drives",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "yaw_brake_parts",
+   "kind": "Pads, pistons and lines of the yaw brakes",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "live_parts",
+   "kind": "Bus bars and windings in a short circuit",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "small_brackets",
+   "kind": "Small brackets, ladders and trays of cables",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "floor_boxes",
+   "kind": "Cabinets standing on the floors of tower and transition piece",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  },
+  {
+   "id": "outside_boards",
+   "kind": "Boards, horn and loudspeakers outside",
+   "before": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "now": {
+    "verdict": "by eye",
+    "utilisation": null
+   },
+   "what": "",
+   "by_hand": false
+  }
+ ]
+}

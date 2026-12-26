@@ -1,0 +1,4 @@
+{
+ "what": "What the page does with a reason (what if it were missing, why this shape, how it fails) that no test, no sum and no opened source stands behind. cut: it is not in the page; what if it were missing then says that it was not checked. folded: behind the words Assumed, not tested. open: shown at once. The texts stay in crew/facts and crew/say_*.jsonl. One word, then node page/build.mjs. A shape stands when its entry in crew/say_*.jsonl has tested: words, or a source for why with read: opened and checked: true, set after somebody else has opened it; a failure when a source for it was opened or a sum of ours is named; what if it were missing when its rule in crew/facts has proof: words and checked: true.",
+ "untested": "cut"
+}

@@ -1,0 +1,155 @@
+{
+ "t110f110_shims, gap 10, oval at 10 mm 0.62, play 0.70, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.89,
+  "gap_mm": 10.0,
+  "oval": 0.62,
+  "play_mm": 0.7,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": -2.13,
+   "largest moment of all runs; pull as at the gap heat leaves": -3.67,
+   "999 of 1000 hours; pull as at the drawn gap": -1.38,
+   "999 of 1000 hours; pull as at the gap heat leaves": -2.79,
+   "95 of 100 hours; pull as at the drawn gap": 0.44,
+   "95 of 100 hours; pull as at the gap heat leaves": -0.64
+  },
+  "shift_and_tilt": 0.491
+ },
+ "t110f110_shims, gap 10, oval at 10 mm 0.62, play 0.35, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.89,
+  "gap_mm": 10.0,
+  "oval": 0.62,
+  "play_mm": 0.35,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": -0.91,
+   "largest moment of all runs; pull as at the gap heat leaves": -2.23,
+   "999 of 1000 hours; pull as at the drawn gap": -0.11,
+   "999 of 1000 hours; pull as at the gap heat leaves": -1.28,
+   "95 of 100 hours; pull as at the drawn gap": 0.94,
+   "95 of 100 hours; pull as at the gap heat leaves": -0.03
+  },
+  "shift_and_tilt": 0.491
+ },
+ "t110f110_shims, gap 10, oval at 10 mm 0.62, play 0.20, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.89,
+  "gap_mm": 10.0,
+  "oval": 0.62,
+  "play_mm": 0.2,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": -0.52,
+   "largest moment of all runs; pull as at the gap heat leaves": -1.76,
+   "999 of 1000 hours; pull as at the drawn gap": 0.33,
+   "999 of 1000 hours; pull as at the gap heat leaves": -0.76,
+   "95 of 100 hours; pull as at the drawn gap": 1.11,
+   "95 of 100 hours; pull as at the gap heat leaves": 0.16
+  },
+  "shift_and_tilt": 0.491
+ },
+ "t110f110_shims, gap 12, oval at 10 mm 0.62, play 0.70, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.85,
+  "gap_mm": 12.0,
+  "oval": 0.564,
+  "play_mm": 0.7,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": 0.1,
+   "largest moment of all runs; pull as at the gap heat leaves": -1.13,
+   "999 of 1000 hours; pull as at the drawn gap": 0.9,
+   "999 of 1000 hours; pull as at the gap heat leaves": -0.2,
+   "95 of 100 hours; pull as at the drawn gap": 2.69,
+   "95 of 100 hours; pull as at the gap heat leaves": 1.88
+  },
+  "shift_and_tilt": 0.468
+ },
+ "t110f110_shims, gap 12, oval at 10 mm 0.62, play 0.35, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.84,
+  "gap_mm": 12.0,
+  "oval": 0.564,
+  "play_mm": 0.35,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": 1.31,
+   "largest moment of all runs; pull as at the gap heat leaves": 0.28,
+   "999 of 1000 hours; pull as at the drawn gap": 2.15,
+   "999 of 1000 hours; pull as at the gap heat leaves": 1.25,
+   "95 of 100 hours; pull as at the drawn gap": 3.2,
+   "95 of 100 hours; pull as at the gap heat leaves": 2.48
+  },
+  "shift_and_tilt": 0.468
+ },
+ "t110f110_shims, gap 12, oval at 10 mm 0.62, play 0.20, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.84,
+  "gap_mm": 12.0,
+  "oval": 0.564,
+  "play_mm": 0.2,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": 1.81,
+   "largest moment of all runs; pull as at the gap heat leaves": 0.85,
+   "999 of 1000 hours; pull as at the drawn gap": 2.6,
+   "999 of 1000 hours; pull as at the gap heat leaves": 1.77,
+   "95 of 100 hours; pull as at the drawn gap": 3.37,
+   "95 of 100 hours; pull as at the gap heat leaves": 2.67
+  },
+  "shift_and_tilt": 0.468
+ },
+ "t110f110_shims, gap 13, oval at 10 mm 0.62, play 0.70, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.82,
+  "gap_mm": 13.0,
+  "oval": 0.533,
+  "play_mm": 0.7,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": 1.21,
+   "largest moment of all runs; pull as at the gap heat leaves": 0.1,
+   "999 of 1000 hours; pull as at the drawn gap": 2.04,
+   "999 of 1000 hours; pull as at the gap heat leaves": 1.05,
+   "95 of 100 hours; pull as at the drawn gap": 3.81,
+   "95 of 100 hours; pull as at the gap heat leaves": 3.1
+  },
+  "shift_and_tilt": 0.455
+ },
+ "t110f110_shims, gap 13, oval at 10 mm 0.62, play 0.35, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.82,
+  "gap_mm": 13.0,
+  "oval": 0.533,
+  "play_mm": 0.35,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": 2.42,
+   "largest moment of all runs; pull as at the gap heat leaves": 1.5,
+   "999 of 1000 hours; pull as at the drawn gap": 3.27,
+   "999 of 1000 hours; pull as at the gap heat leaves": 2.48,
+   "95 of 100 hours; pull as at the drawn gap": 4.32,
+   "95 of 100 hours; pull as at the gap heat leaves": 3.69
+  },
+  "shift_and_tilt": 0.455
+ },
+ "t110f110_shims, gap 13, oval at 10 mm 0.62, play 0.20, set out for 10 m/s": {
+  "frame": "t110f110_shims",
+  "set_out_for_wind": 10.0,
+  "standing_still_off_mm": 0.82,
+  "gap_mm": 13.0,
+  "oval": 0.533,
+  "play_mm": 0.2,
+  "left_mm": {
+   "largest moment of all runs; pull as at the drawn gap": 2.94,
+   "largest moment of all runs; pull as at the gap heat leaves": 2.09,
+   "999 of 1000 hours; pull as at the drawn gap": 3.72,
+   "999 of 1000 hours; pull as at the gap heat leaves": 3.0,
+   "95 of 100 hours; pull as at the drawn gap": 4.49,
+   "95 of 100 hours; pull as at the gap heat leaves": 3.89
+  },
+  "shift_and_tilt": 0.455
+ }
+}

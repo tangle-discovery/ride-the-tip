@@ -1,0 +1,15 @@
+"""Joint of the generator disc on the thicker shaft: bore r 2310, studs and dowels on r 2400, disc ring 100 thick as drawn. Hand sums. EN 1993-1-8 friction 0.3, material factor 1.25, preload 0.7 of the strength; classes, factors and steels from memory. Nothing was built.
+Loads: weight and place of the generator rotor from the drawn parts; largest torque of the load series x 1.35; short circuit 3 x rated torque x 1.35 (assumed), or x 1.1 as an accident; air gap: pull_gradient of analysis/generator with the rotor 3 mm off centre (assumed);
+a blade missing: 21.55 x 1.35 + 3.2 x 1.5 MN m held by lock pins at r 5044, and the worst sideways push if one pin takes 3.76 MN and nothing answers it.      python gen_disc_seat.py"""
+from base import *; series(); import sys, build as B
+P = B.P; B.nodes(P); m, x = turning()['gen_rotor']; S = 4.17; R, RB, t = 2.4, P.drum_box_ri / 1e3, .1; g = claim('generator/results_pull.json', 'pull_gradient')
+rated = 17.6e6; run = max(float(np.abs(r['d']['torque_Nm']).max()) for r in series().runs) * GF; short, acc = 3 * rated * 1.35, 3 * rated * 1.1; hold = 21.55e6 * 1.35 + 3.2e6 * 1.5; push = 3.76e6
+W = m * G * GW; gap = g * np.pi * 5.07 * 2.17 * .003 * GF; M = W * abs(x - S) + gap * abs(x - S); pin = push * abs(P.brake_mid / 1e3 - S if hasattr(P, 'brake_mid') else 6.74 - S)
+print(f'generator rotor {m/1e3:.0f} t at s {x:.2f}; weight {W/1e6:.2f} MN, air gap 3 mm off centre {gap/1e6:.2f} MN, tilting in the joint {M/1e6:.2f} MN m; turning {run/1e6:.1f}, short circuit {short/1e6:.1f} (as an accident {acc/1e6:.1f}), blade missing {hold/1e6:.1f} MN m')
+for n, d in ((96, 48), (96, 56)):
+    h = .3 * n * preload(d) * R / GM2; pull = lambda M_: 2 * M_ / (n * R); q = lambda T, V: (T + V * R) / h
+    print(f'{n} M{d} on r 2400, {2*np.pi*R*1e3/n:.0f} apart: friction holds {h/1e6:.1f} MN m; turning with weight {q(run, W+gap):.2f}, short circuit {q(short, W):.2f}, as an accident {q(acc, W):.2f}; blade missing {q(hold, W):.2f}, with 3.76 MN sideways {q(hold, W+push):.2f}; pull in a stud {pull(M)/1e3:.0f} kN = {pull(M)/ft(d):.3f}, with the pin push {pull(M+pin)/1e3:.0f} kN = {pull(M+pin)/ft(d):.2f}')
+    r = phi(d / 1e3, .35) * 2 * pull(W * abs(x - S)) / (AS[d] * 1e-6); print(f'   swing of a stud under the turning weight {r/1e6:.1f} N/mm2 (cut-off of class 50: {50*(30/d)**.25*.4**(1/3)*.05**.2/1.15:.0f})')
+Fd = .6 * 900e6 * np.pi / 4 * .04**2 / GM2; print(f'8 dowels of 40, 900 N/mm2, alone: {8*Fd*R/1e6:.1f} MN m; they place the parts, they do not carry')
+w = RB - R; tau = lambda T: T / (2 * np.pi * R * R * t); mr = M / (np.pi * R * R) * w / 2 * 6 / t**2; one = M / (np.pi * R) * 6 / t**2
+print(f'disc ring 100 thick from the studs to the box (r {RB*1e3:.0f}): shear {tau(short)/1e6:.0f} N/mm2 in a short circuit of {fy(.1)/3**.5/1e6:.0f}; bending under the tilting +-{mr/1e6:.0f} N/mm2 if the box behind is stiff, at the very most +-{one/1e6:.0f} if it turned freely; free iron between holes of 60: {2*np.pi*R*1e3/96-60:.0f} mm, bore to hole edge {2400-30-2310} mm')

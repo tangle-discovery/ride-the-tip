@@ -1,0 +1,2 @@
+B="analysis/reference_bedplate/bedplate.py"
+CP=32 fe strength-ref-3 "$B run n=48" "$B run n=64" "$B run n=96" "$B run n=144" "$B run n=48 ccx=1" "$B run n=96 ccx=1" "$B run n=96 rings=none" "$B run n=96 rings=foot" "$B run n=96 rings=none foot=soft" "$B run n=144 rings=none foot=soft" "$B run n=96 rings=foot foot=soft" "$B run n=96 t=100" "$B run n=96 t=150" "$B run n=96 t=200" "$B run n=96 webs=.25,.5,.75" "$B run n=96 t=75"

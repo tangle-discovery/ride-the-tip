@@ -1,0 +1,21 @@
+20495 nodes 9962 tets 29 s
+60365 unknowns, 4 million entries, 4 s
+factored, 14 s
+reactions against loads: 1.1e-11 of the forces, 1.3e-11 of the moments missing at worst
+solved 46 s
+{"bare": true, "size": 60.0, "r": 5000.0, "t": 36.6, "h": 2560.0, "w": 1260.0, "f": 128.0, "i": 130.0, "o": 70.0, "nodes": 20495, "plain_wall": 0.9417198227122328, "edge": 3.274437626555142, "edge_at": [4.924, 0.624, 0.737]}
+done 46 s
+24842 nodes 12262 tets 39 s
+73254 unknowns, 5 million entries, 7 s
+factored, 15 s
+reactions against loads: 9.5e-12 of the forces, 9.7e-12 of the moments missing at worst
+solved 58 s
+{"bare": false, "size": 60.0, "r": 5000.0, "t": 36.6, "h": 2560.0, "w": 1260.0, "f": 128.0, "i": 130.0, "o": 70.0, "nodes": 24842, "plain_wall": 0.9910527999563397, "hot": 1.8015044795722086, "outside": {"hot_spot": 1.8015044795722086, "at_y_z": [0.469, 1.086], "at_04t": 1.7237375836565592, "at_10t": 1.6076675897526047}, "inside": {"hot_spot": 1.7309572011837266, "at_y_z": [0.521, 1.022], "at_04t": 1.604042334866813, "at_10t": 1.414617161259479}, "inner_edge": 1.9591456762977595, "inner_edge_at": [4.87, 0.498, 0.716]}
+done 60 s
+35239 nodes 17992 tets 57 s
+104293 unknowns, 7 million entries, 10 s
+factored, 21 s
+reactions against loads: 3.2e-12 of the forces, 9.7e-13 of the moments missing at worst
+solved 81 s
+{"bare": false, "size": 40.0, "r": 5000.0, "t": 36.6, "h": 2560.0, "w": 1260.0, "f": 128.0, "i": 130.0, "o": 70.0, "nodes": 35239, "plain_wall": 0.9932053749999998, "hot": 1.7822300899677548, "outside": {"hot_spot": 1.7822300899677548, "at_y_z": [0.434, 1.121], "at_04t": 1.7063538452809932, "at_10t": 1.5931057188828412}, "inside": {"hot_spot": 1.6753213601157924, "at_y_z": [0.53, 1.008], "at_04t": 1.5693155340846396, "at_10t": 1.4110978832918741}, "inner_edge": 1.957294893865173, "inner_edge_at": [4.87, 0.497, 0.719]}
+done 84 s

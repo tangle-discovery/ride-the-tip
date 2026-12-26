@@ -1,0 +1,18 @@
+#!/bin/bash
+# crew/slot COMMAND ...   the only way to run anything heavy here: two CAD jobs (python) and one render (blender) at a time, first come, first served (slotq.py).
+# The box has 16 GB and about three cores for all of us. So: short jobs, one part rather than the module, small previews. Ten minutes at most.
+[ -f $HOME/shop/env.sh ] && . $HOME/shop/env.sh
+H=$(cd "$(dirname "$0")" && pwd); D=${CREW_DIR:-$HOME/scratch/crew}; mkdir -p "$D"
+export OMP_NUM_THREADS=2 TMPDIR="$D"; k=geo; for a in "$@"; do case "${a##*/}" in blender) k=render;; quick.py) k=quick;; esac; done
+[ -n "$SLOT_HELD" ] && exec "$@"
+[ -n "$SLOT_LOAD" ] && { k=quick; export SLOT_PRIO=1 SLOT_LEAD=1; }      # only loads a scene and saves it, one thread: a light place, not the render place
+# who goes to the front: a module that has never been built whole, the pictures of the round, the lead (SLOT_LEAD=1). Nobody else, whatever they set.
+[ -n "$SLOT_LEAD" ] || case "$*" in
+  *build.py*only=*) unset SLOT_PRIO;;
+  *build.py\ [a-z]*) n=${*#*build.py }; n=${n%% *}; if [ "$D" != "$HOME/scratch/crew" ] || { [ -f "$D"/mod/$n/open/parts.json ] && [ -f "$D"/mod/$n/closed/parts.json ]; }; then unset SLOT_PRIO; else export SLOT_PRIO=1; fi;;
+  *page/*) k=quick; export SLOT_PRIO=1;;      # the page in a browser shares the light place and goes first: once in five minutes
+  *shots.py*|*shoot.py*|*strips.py*|*close.py*|*film.py*|*trial.py*|*clash.py*) ;;
+  *) unset SLOT_PRIO;;
+esac
+case "$*" in *only=*) ;; *build.py*|*export.py*) SLOT_TIME=${SLOT_TIME:-1800};; esac      # a whole module may take half an hour; what is built is kept if it is stopped
+exec /usr/bin/env python3 -I "$H"/slotq.py $k nice -n 5 timeout ${SLOT_TIME:-600} "$@"

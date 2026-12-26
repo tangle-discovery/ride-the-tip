@@ -1,0 +1,101 @@
+{
+ "claims": [],
+ "data": {
+  "cases": {
+   "drawn, soil": {
+    "Hz": 0.132494,
+    "margin": 5.15398,
+    "steel_t": 0.0
+   },
+   "weight faults gone": {
+    "Hz": 0.13419,
+    "margin": 6.50009,
+    "steel_t": 0.0
+   },
+   "and hub 40 t lighter": {
+    "Hz": 0.136002,
+    "margin": 7.93847,
+    "steel_t": 0.0
+   },
+   "pile -60 to 5 m x 1.19": {
+    "Hz": 0.138608,
+    "margin": 10.0067,
+    "steel_t": 157.037,
+    "factor": 1.18994
+   },
+   "pile -45 to 5 m x 1.19": {
+    "Hz": 0.138604,
+    "margin": 10.0036,
+    "steel_t": 120.08,
+    "factor": 1.19238
+   },
+   "transition piece and tower foot 5 to 41 m x 1.39": {
+    "Hz": 0.138603,
+    "margin": 10.0024,
+    "steel_t": 133.922,
+    "factor": 1.39062
+   },
+   "tower 15 to 67 m x 1.30": {
+    "Hz": 0.138602,
+    "margin": 10.0016,
+    "steel_t": 131.222,
+    "factor": 1.29932
+   },
+   "pile to tower foot -45 to 41 m x 1.11": {
+    "Hz": 0.138615,
+    "margin": 10.0122,
+    "steel_t": 110.561,
+    "factor": 1.11426
+   },
+   "all, -60 to 67 m x 1.09": {
+    "Hz": 0.138607,
+    "margin": 10.0058,
+    "steel_t": 126.924,
+    "factor": 1.09277
+   },
+   "pile -60 to 5 m x 1.10, hub 40 t lighter": {
+    "Hz": 0.138609,
+    "margin": 10.0071,
+    "steel_t": 86.4298,
+    "factor": 1.10449
+   },
+   "pile -45 to 5 m x 1.11, hub 40 t lighter": {
+    "Hz": 0.138601,
+    "margin": 10.0006,
+    "steel_t": 65.8606,
+    "factor": 1.10547
+   },
+   "transition piece and tower foot 5 to 41 m x 1.20, hub 40 t lighter": {
+    "Hz": 0.138602,
+    "margin": 10.0016,
+    "steel_t": 68.3518,
+    "factor": 1.19922
+   },
+   "tower 15 to 67 m x 1.16, hub 40 t lighter": {
+    "Hz": 0.138604,
+    "margin": 10.0033,
+    "steel_t": 69.1796,
+    "factor": 1.15771
+   },
+   "pile to tower foot -45 to 41 m x 1.06, hub 40 t lighter": {
+    "Hz": 0.138602,
+    "margin": 10.0012,
+    "steel_t": 62.3823,
+    "factor": 1.06445
+   },
+   "all, -60 to 67 m x 1.05, hub 40 t lighter": {
+    "Hz": 0.138616,
+    "margin": 10.0129,
+    "steel_t": 72.8279,
+    "factor": 1.05322
+   },
+   "sand after API, faults gone": {
+    "Hz": 0.126169,
+    "margin": 0.134498,
+    "steel_t": 0.0
+   }
+  },
+  "factor": 0.964179,
+  "clamped": 0.14572
+ }
+}

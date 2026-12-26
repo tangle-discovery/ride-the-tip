@@ -1,0 +1,27 @@
+bedref_t50_n48_ccx 18144 nodes 8928 tets 52.4 t
+done 185 s
+factored, 20 s
+reactions against loads: 1.2e-11 of the forces, 6.1e-12 of the moments missing at worst
+done 33 s
+factored, 36 s
+reactions against loads: 3.7e-12 of the forces, 3.1e-12 of the moments missing at worst
+done 46 s
+factored, 24 s
+reactions against loads: 2.5e-12 of the forces, 2.1e-12 of the moments missing at worst
+done 40 s
+factored, 58 s
+reactions against loads: 4.1e-11 of the forces, 3.5e-11 of the moments missing at worst
+done 77 s
+factored, 114 s
+reactions against loads: 8.7e-11 of the forces, 4.5e-11 of the moments missing at worst
+done 144 s
+1240 instants
+bedref_t100_n48 {'t_mm': 100.0, 'nodes': 18144, 'mass_t': 91.98614262340108, 'stress': 681, 'stress_999': 657, 'stress_99': 598, 'above_allowed': 0.047337962962962964, 'everywhere': 1204, 'at': [-4.730000019073486, -0.20999999344348907, 3.859999895095825], 'round_deg': 191.25, 'loads': [1188000.0, 0.0, -8363000.0, 30020000.0, -90740000.0, 30070000.0], 'beam': 313, 'beam_D': 2.2081376311322267, 'beam_moment': 97, 'h':
+bedref_t150_n48 {'t_mm': 150.0, 'nodes': 18144, 'mass_t': 130.67160841720593, 'stress': 421, 'stress_999': 413, 'stress_99': 388, 'above_allowed': 0.0, 'everywhere': 852, 'at': [-4.369999885559082, -0.47999998927116394, 3.619999885559082], 'round_deg': 198.75, 'loads': [1188000.0, 0.0, -8363000.0, 30020000.0, -90740000.0, 30070000.0], 'beam': 223, 'beam_D': 2.2081376311322267, 'beam_moment': 97, 'h': 0.38145549583178
+bedref_t200_n48 {'t_mm': 200.0, 'nodes': 18144, 'mass_t': 168.4682298984222, 'stress': 299, 'stress_999': 295, 'stress_99': 278, 'above_allowed': 0.0, 'everywhere': 614, 'at': [-4.369999885559082, -0.47999998927116394, 3.619999885559082], 'round_deg': 198.75, 'loads': [1188000.0, 0.0, -8363000.0, 30020000.0, -90740000.0, 30070000.0], 'beam': 179, 'beam_D': 2.2081376311322267, 'beam_moment': 97, 'h': 0.527075311612994
+bedref_t50_n48 {'t_mm': 50.0, 'nodes': 18144, 'mass_t': 52.411832517007085, 'stress': 1386, 'stress_999': 1341, 'stress_99': 1145, 'above_allowed': 0.3508101851851852, 'everywhere': 2941, 'at': [-4.510000228881836, -0.27000001072883606, 3.6500000953674316], 'round_deg': 191.25, 'loads': [1188000.0, 0.0, -8363000.0, 30020000.0, -90740000.0, 30070000.0], 'beam': 585, 'beam_D': 2.2081376311322267, 'beam_moment': 97, 'h'
+bedref_t50_n48_ccx {'t_mm': 50.0, 'nodes': 18144, 'mass_t': 52.411832517007085, 'stress': 1369, 'stress_999': 1347, 'stress_99': 1157, 'above_allowed': 0.3489583333333333, 'everywhere': 3012, 'at': [-4.46999979019165, 0.0, 3.5999999046325684], 'round_deg': 180.0, 'loads': [820700.0, 0.0, -8325000.0, 25660000.0, -95020000.0, -11370000.0], 'beam': 585, 'beam_D': 2.2081376311322267, 'beam_moment': 97, 'h': 0.12846659299
+bedref_t50_n64 {'t_mm': 50.0, 'nodes': 29568, 'mass_t': 52.485180722947774, 'stress': 1838, 'stress_999': 1497, 'stress_99': 1180, 'above_allowed': 0.3571901483050847, 'everywhere': 3192, 'at': [-4.789999961853027, 0.0, 3.799999952316284], 'round_deg': 180.0, 'loads': [820700.0, 0.0, -8325000.0, 25660000.0, -95020000.0, -11370000.0], 'beam': 585, 'beam_D': 2.2081376311322267, 'beam_moment': 97, 'h': 0.202711965734734
+bedref_t50_noring_n48 {'t_mm': 50.0, 'nodes': 15840, 'mass_t': 40.75784017094294, 'stress': 2523, 'stress_999': 2373, 'stress_99': 1931, 'above_allowed': 0.5956018518518519, 'everywhere': 3476, 'at': [-4.210000038146973, -1.0299999713897705, 5.230000019073486], 'round_deg': 292.5, 'loads': [1188000.0, 0.0, -8363000.0, 30020000.0, -90740000.0, 30070000.0], 'beam': 585, 'beam_D': 2.2081376311322267, 'beam_moment': 97, 
+bedref_t50_webs3_n48 {'t_mm': 50.0, 'nodes': 22752, 'mass_t': 89.47096142786278, 'stress': 1090, 'stress_999': 954, 'stress_99': 808, 'above_allowed': 0.08322704081632654, 'everywhere': 2333, 'at': [-4.769999980926514, 0.0, 3.7899999618530273], 'round_deg': 180.0, 'loads': [820700.0, 0.0, -8325000.0, 25660000.0, -95020000.0, -11370000.0], 'beam': 585, 'beam_D': 2.2081376311322267, 'beam_moment': 97, 'h': 0.1975325221
+wrote analysis/strength/results_bedplate_ref.json  (214 s)

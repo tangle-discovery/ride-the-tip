@@ -1,0 +1,3 @@
+// What leaves the terminals of the generator, W. loss: [a, b, c] of run/generator_losses.json, kW = a T^2 + b n + c n^2 with T in MNm and n in rpm; null: the published efficiency, as the model has it.
+// z: size of the machine beside the drawn one; torque goes with its cube, speed with one over it, power and losses with its square. The same sum as output() in run/machine.mjs
+export const output = (s, loss, z = 1) => { if (!loss || !(s.torque > 0)) return s.power; const T = s.torque / 1e6 / z ** 3, n = s.omega * 30 / Math.PI * z; return s.torque * s.omega - 1e3 * z * z * (loss[0] * T * T + loss[1] * n + loss[2] * n * n) }

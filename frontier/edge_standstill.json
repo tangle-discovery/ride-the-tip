@@ -1,0 +1,1123 @@
+{
+ "modesHz": [
+  0.5383914403239358,
+  0.7274911720078954,
+  1.5997612093985558,
+  2.2752663527411876
+ ],
+ "edgeModeTipDirection": [
+  0.11301691375396913,
+  0.9935930641895241
+ ],
+ "deckDampingRatio": 0.0048,
+ "cases": [
+  {
+   "mode": "flap",
+   "U": 10,
+   "lagChords": 0,
+   "worstAirDampingPct": -7.363,
+   "atWindAngleDeg": 16,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 23,
+    "ifDeck0p48pct": 21,
+    "if1pct": 18
+   },
+   "bandsAtDeck": [
+    [
+     -30,
+     -25
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": 0.8
+  },
+  {
+   "mode": "flap",
+   "U": 10,
+   "lagChords": 1,
+   "worstAirDampingPct": -4.213,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 15,
+    "ifDeck0p48pct": 13,
+    "if1pct": 10
+   },
+   "bandsAtDeck": [
+    [
+     -28,
+     -26
+    ],
+    [
+     14,
+     23
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 10,
+   "lagChords": 2,
+   "worstAirDampingPct": -1.486,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 5,
+    "ifDeck0p48pct": 4,
+    "if1pct": 2
+   },
+   "bandsAtDeck": [
+    [
+     14,
+     17
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 10,
+   "lagChords": 4,
+   "worstAirDampingPct": 0.226,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 0,
+    "ifDeck0p48pct": 0,
+    "if1pct": 0
+   },
+   "bandsAtDeck": [],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 15,
+   "lagChords": 0,
+   "worstAirDampingPct": -11.098,
+   "atWindAngleDeg": 16,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 23,
+    "ifDeck0p48pct": 22,
+    "if1pct": 18
+   },
+   "bandsAtDeck": [
+    [
+     -30,
+     -25
+    ],
+    [
+     -23,
+     -23
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": 1.2
+  },
+  {
+   "mode": "flap",
+   "U": 15,
+   "lagChords": 1,
+   "worstAirDampingPct": -8.391,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 16,
+    "ifDeck0p48pct": 15,
+    "if1pct": 15
+   },
+   "bandsAtDeck": [
+    [
+     -29,
+     -26
+    ],
+    [
+     14,
+     24
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 15,
+   "lagChords": 2,
+   "worstAirDampingPct": -4.599,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 11,
+    "ifDeck0p48pct": 9,
+    "if1pct": 8
+   },
+   "bandsAtDeck": [
+    [
+     14,
+     22
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 15,
+   "lagChords": 4,
+   "worstAirDampingPct": -0.909,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 3,
+    "ifDeck0p48pct": 2,
+    "if1pct": 0
+   },
+   "bandsAtDeck": [
+    [
+     15,
+     16
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 20,
+   "lagChords": 0,
+   "worstAirDampingPct": -14.806,
+   "atWindAngleDeg": 16,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 23,
+    "ifDeck0p48pct": 23,
+    "if1pct": 21
+   },
+   "bandsAtDeck": [
+    [
+     -30,
+     -23
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": 1.7
+  },
+  {
+   "mode": "flap",
+   "U": 20,
+   "lagChords": 1,
+   "worstAirDampingPct": -12.52,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 19,
+    "ifDeck0p48pct": 18,
+    "if1pct": 17
+   },
+   "bandsAtDeck": [
+    [
+     -29,
+     -26
+    ],
+    [
+     14,
+     27
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 20,
+   "lagChords": 2,
+   "worstAirDampingPct": -8.469,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 15,
+    "ifDeck0p48pct": 15,
+    "if1pct": 13
+   },
+   "bandsAtDeck": [
+    [
+     -29,
+     -26
+    ],
+    [
+     14,
+     24
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 20,
+   "lagChords": 4,
+   "worstAirDampingPct": -2.98,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 5,
+    "ifDeck0p48pct": 5,
+    "if1pct": 4
+   },
+   "bandsAtDeck": [
+    [
+     14,
+     18
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 30,
+   "lagChords": 0,
+   "worstAirDampingPct": -22.076,
+   "atWindAngleDeg": 16,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 23,
+    "ifDeck0p48pct": 23,
+    "if1pct": 22
+   },
+   "bandsAtDeck": [
+    [
+     -30,
+     -23
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": 2.5
+  },
+  {
+   "mode": "flap",
+   "U": 30,
+   "lagChords": 1,
+   "worstAirDampingPct": -20.465,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 23,
+    "ifDeck0p48pct": 22,
+    "if1pct": 19
+   },
+   "bandsAtDeck": [
+    [
+     -30,
+     -25
+    ],
+    [
+     -23,
+     -23
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 30,
+   "lagChords": 2,
+   "worstAirDampingPct": -16.8,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 18,
+    "ifDeck0p48pct": 16,
+    "if1pct": 15
+   },
+   "bandsAtDeck": [
+    [
+     -29,
+     -26
+    ],
+    [
+     14,
+     25
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 30,
+   "lagChords": 4,
+   "worstAirDampingPct": -9.214,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 11,
+    "ifDeck0p48pct": 11,
+    "if1pct": 9
+   },
+   "bandsAtDeck": [
+    [
+     -27,
+     -27
+    ],
+    [
+     14,
+     23
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 50,
+   "lagChords": 0,
+   "worstAirDampingPct": -36.614,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 23,
+    "ifDeck0p48pct": 23,
+    "if1pct": 23
+   },
+   "bandsAtDeck": [
+    [
+     -30,
+     -23
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": 3.2
+  },
+  {
+   "mode": "flap",
+   "U": 50,
+   "lagChords": 1,
+   "worstAirDampingPct": -35.675,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 23,
+    "ifDeck0p48pct": 23,
+    "if1pct": 23
+   },
+   "bandsAtDeck": [
+    [
+     -30,
+     -23
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 50,
+   "lagChords": 2,
+   "worstAirDampingPct": -33.061,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 23,
+    "ifDeck0p48pct": 20,
+    "if1pct": 19
+   },
+   "bandsAtDeck": [
+    [
+     -29,
+     -25
+    ],
+    [
+     -23,
+     -23
+    ],
+    [
+     14,
+     27
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "flap",
+   "U": 50,
+   "lagChords": 4,
+   "worstAirDampingPct": -25.217,
+   "atWindAngleDeg": 15,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 15,
+    "ifDeck0p48pct": 15,
+    "if1pct": 15
+   },
+   "bandsAtDeck": [
+    [
+     -29,
+     -26
+    ],
+    [
+     14,
+     24
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 10,
+   "lagChords": 0,
+   "worstAirDampingPct": -3.48,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 100,
+    "ifDeck0p48pct": 49,
+    "if1pct": 14
+   },
+   "bandsAtDeck": [
+    [
+     -35,
+     -16
+    ],
+    [
+     14,
+     31
+    ],
+    [
+     135,
+     145
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": 4.5
+  },
+  {
+   "mode": "edge",
+   "U": 10,
+   "lagChords": 1,
+   "worstAirDampingPct": -2.323,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 77,
+    "ifDeck0p48pct": 42,
+    "if1pct": 10
+   },
+   "bandsAtDeck": [
+    [
+     -34,
+     -15
+    ],
+    [
+     15,
+     31
+    ],
+    [
+     141,
+     145
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 10,
+   "lagChords": 2,
+   "worstAirDampingPct": -1.786,
+   "atWindAngleDeg": -27,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 86,
+    "ifDeck0p48pct": 39,
+    "if1pct": 7
+   },
+   "bandsAtDeck": [
+    [
+     -34,
+     -14
+    ],
+    [
+     15,
+     30
+    ],
+    [
+     144,
+     145
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 10,
+   "lagChords": 4,
+   "worstAirDampingPct": -1.539,
+   "atWindAngleDeg": -27,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 89,
+    "ifDeck0p48pct": 46,
+    "if1pct": 6
+   },
+   "bandsAtDeck": [
+    [
+     -35,
+     -14
+    ],
+    [
+     15,
+     30
+    ],
+    [
+     144,
+     151
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 15,
+   "lagChords": 0,
+   "worstAirDampingPct": -5.216,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 127,
+    "ifDeck0p48pct": 75,
+    "if1pct": 36
+   },
+   "bandsAtDeck": [
+    [
+     -51,
+     -48
+    ],
+    [
+     -35,
+     -15
+    ],
+    [
+     13,
+     32
+    ],
+    [
+     44,
+     56
+    ],
+    [
+     129,
+     145
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": 8.4
+  },
+  {
+   "mode": "edge",
+   "U": 15,
+   "lagChords": 1,
+   "worstAirDampingPct": -4.072,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 100,
+    "ifDeck0p48pct": 51,
+    "if1pct": 31
+   },
+   "bandsAtDeck": [
+    [
+     -35,
+     -15
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     135,
+     145
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 15,
+   "lagChords": 2,
+   "worstAirDampingPct": -3.103,
+   "atWindAngleDeg": -27,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 95,
+    "ifDeck0p48pct": 58,
+    "if1pct": 23
+   },
+   "bandsAtDeck": [
+    [
+     -36,
+     -14
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     138,
+     151
+    ],
+    [
+     153,
+     154
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 15,
+   "lagChords": 4,
+   "worstAirDampingPct": -2.484,
+   "atWindAngleDeg": -27,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 98,
+    "ifDeck0p48pct": 67,
+    "if1pct": 19
+   },
+   "bandsAtDeck": [
+    [
+     -37,
+     -12
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     139,
+     160
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 20,
+   "lagChords": 0,
+   "worstAirDampingPct": -6.955,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 142,
+    "ifDeck0p48pct": 90,
+    "if1pct": 47
+   },
+   "bandsAtDeck": [
+    [
+     -54,
+     -47
+    ],
+    [
+     -35,
+     -15
+    ],
+    [
+     13,
+     32
+    ],
+    [
+     44,
+     63
+    ],
+    [
+     126,
+     146
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": 12.6
+  },
+  {
+   "mode": "edge",
+   "U": 20,
+   "lagChords": 1,
+   "worstAirDampingPct": -5.912,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 111,
+    "ifDeck0p48pct": 66,
+    "if1pct": 42
+   },
+   "bandsAtDeck": [
+    [
+     -49,
+     -48
+    ],
+    [
+     -36,
+     -15
+    ],
+    [
+     12,
+     32
+    ],
+    [
+     44,
+     47
+    ],
+    [
+     131,
+     147
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 20,
+   "lagChords": 2,
+   "worstAirDampingPct": -4.647,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 106,
+    "ifDeck0p48pct": 69,
+    "if1pct": 39
+   },
+   "bandsAtDeck": [
+    [
+     -38,
+     -14
+    ],
+    [
+     12,
+     32
+    ],
+    [
+     135,
+     157
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 20,
+   "lagChords": 4,
+   "worstAirDampingPct": -3.578,
+   "atWindAngleDeg": -27,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 102,
+    "ifDeck0p48pct": 77,
+    "if1pct": 37
+   },
+   "bandsAtDeck": [
+    [
+     -39,
+     -12
+    ],
+    [
+     12,
+     32
+    ],
+    [
+     137,
+     164
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 30,
+   "lagChords": 0,
+   "worstAirDampingPct": -10.439,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 154,
+    "ifDeck0p48pct": 117,
+    "if1pct": 71
+   },
+   "bandsAtDeck": [
+    [
+     -145,
+     -142
+    ],
+    [
+     -57,
+     -47
+    ],
+    [
+     -38,
+     -15
+    ],
+    [
+     12,
+     36
+    ],
+    [
+     43,
+     70
+    ],
+    [
+     123,
+     147
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": "over 15"
+  },
+  {
+   "mode": "edge",
+   "U": 30,
+   "lagChords": 1,
+   "worstAirDampingPct": -9.61,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 129,
+    "ifDeck0p48pct": 94,
+    "if1pct": 55
+   },
+   "bandsAtDeck": [
+    [
+     -145,
+     -144
+    ],
+    [
+     -53,
+     -47
+    ],
+    [
+     -38,
+     -15
+    ],
+    [
+     11,
+     36
+    ],
+    [
+     44,
+     57
+    ],
+    [
+     127,
+     147
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 30,
+   "lagChords": 2,
+   "worstAirDampingPct": -8.15,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 126,
+    "ifDeck0p48pct": 79,
+    "if1pct": 51
+   },
+   "bandsAtDeck": [
+    [
+     -49,
+     -48
+    ],
+    [
+     -39,
+     -14
+    ],
+    [
+     11,
+     36
+    ],
+    [
+     44,
+     48
+    ],
+    [
+     131,
+     148
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     159,
+     159
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 30,
+   "lagChords": 4,
+   "worstAirDampingPct": -6.208,
+   "atWindAngleDeg": -27,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 115,
+    "ifDeck0p48pct": 89,
+    "if1pct": 53
+   },
+   "bandsAtDeck": [
+    [
+     -41,
+     -12
+    ],
+    [
+     11,
+     36
+    ],
+    [
+     134,
+     166
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 50,
+   "lagChords": 0,
+   "worstAirDampingPct": -17.416,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 163,
+    "ifDeck0p48pct": 142,
+    "if1pct": 101
+   },
+   "bandsAtDeck": [
+    [
+     -147,
+     -137
+    ],
+    [
+     -59,
+     -47
+    ],
+    [
+     -39,
+     -14
+    ],
+    [
+     10,
+     40
+    ],
+    [
+     43,
+     76
+    ],
+    [
+     121,
+     147
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": "over 15"
+  },
+  {
+   "mode": "edge",
+   "U": 50,
+   "lagChords": 1,
+   "worstAirDampingPct": -16.862,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 150,
+    "ifDeck0p48pct": 129,
+    "if1pct": 91
+   },
+   "bandsAtDeck": [
+    [
+     -147,
+     -138
+    ],
+    [
+     -57,
+     -47
+    ],
+    [
+     -39,
+     -14
+    ],
+    [
+     10,
+     40
+    ],
+    [
+     43,
+     68
+    ],
+    [
+     123,
+     147
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 50,
+   "lagChords": 2,
+   "worstAirDampingPct": -15.552,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 143,
+    "ifDeck0p48pct": 113,
+    "if1pct": 77
+   },
+   "bandsAtDeck": [
+    [
+     -148,
+     -140
+    ],
+    [
+     -54,
+     -47
+    ],
+    [
+     -40,
+     -14
+    ],
+    [
+     10,
+     40
+    ],
+    [
+     43,
+     57
+    ],
+    [
+     126,
+     148
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  },
+  {
+   "mode": "edge",
+   "U": 50,
+   "lagChords": 4,
+   "worstAirDampingPct": -12.723,
+   "atWindAngleDeg": -28,
+   "unstableDegreesOf360": {
+    "ifStructure0p2pct": 127,
+    "ifDeck0p48pct": 116,
+    "if1pct": 64
+   },
+   "bandsAtDeck": [
+    [
+     -148,
+     -143
+    ],
+    [
+     -50,
+     -47
+    ],
+    [
+     -41,
+     -13
+    ],
+    [
+     9,
+     40
+    ],
+    [
+     43,
+     48
+    ],
+    [
+     130,
+     168
+    ]
+   ],
+   "tipAmplitudeWhereGrowthStops_m": null
+  }
+ ],
+ "check": {
+  "closedForm": 0.08685571141449518,
+  "computed": 0.0868557114150557,
+  "error": 6.45350439754111e-12
+ }
+}

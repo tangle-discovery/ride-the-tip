@@ -1,0 +1,18 @@
+{
+ "cover_mounts": {
+  "verdict": "joint not covered",
+  "why": "covers the rubber only; fork bolts, foot bolts and foot studs are not covered. "
+ },
+ "crane_portals": {
+  "verdict": "joint not covered",
+  "why": "covers buckling of a post only; portal bolts and foot bolts are not covered. "
+ },
+ "deck_masts_sea": {
+  "verdict": "joint not covered",
+  "why": "covers the bollard and the posts; the bolts of the lantern posts are not covered. "
+ },
+ "poles": {
+  "verdict": "withdrawn",
+  "why": "WITHDRAWN: the sum spread the load over 516 bolts, but 228 of 400 modules have none; new sum by hand in crew/checks/rotor_screws.py. Before: "
+ }
+}

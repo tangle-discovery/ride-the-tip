@@ -1,0 +1,53 @@
+{
+ "base": {
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "bearing": {
+  "source": "2a008056961b68ca182749af9afe4513e56e7bb3",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "blade": {
+  "source": "47a326940162653f31f0b1a2124d2624953623e9",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "cooling": {
+  "source": "4c19cf1c8795bcc5795b528930944bee36812737",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "cover": {
+  "source": "2366872df7555ab51bf0cc3eea8ebdb9891e90dc",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "deck": {
+  "source": "fb1d20e5f0f19050119ef2f63c7e7cd9820a7412",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "electrical": {
+  "source": "fa8e1954c92133067dd31839b98b9236e8e8eb68",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "genrotor": {
+  "source": "800f654c17e5a0a3489a4793698185375b90ed42",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "hub": {
+  "source": "4ea654b9f34df3b4bedd54133bb98d1cead8a695",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "stator": {
+  "source": "84071c0347b641bab1f5f9d038df2031c6caeaad",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "tower": {
+  "source": "31155c90cf7aa9c57cbdd128abec73596af351e9",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "transition": {
+  "source": "1c2dffa1c7b43bb1bcf8379627056dd42987f94b",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ },
+ "yaw": {
+  "source": "dd353ef9a3ea7c4d520304fbc8d5b5f691674b8a",
+  "common": "8989a5e732eb62e494893ce8c4750b0a5a27c042"
+ }
+}

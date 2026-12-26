@@ -1,0 +1,61 @@
+{"p": "tower_weld_long_inside|tower_weld_long_inside_front|tower_weld_long_inside_short|tower_weld_long_inside_short_front", "in": "tower", "does": "{what}. It closes the rolled plate to a ring."}
+{"p": "tower_stud", "in": "tower", "does": "{what}. Pulled long, it presses two flanges together so hard that the wind hardly opens them."}
+{"p": "tower_bolt_number", "in": "tower", "does": "{what}. It lets a loose stud be named and found again next year."}
+{"p": "aviation_bracket", "in": "tower", "does": "{what}. It holds the light clear of the wall."}
+{"p": "aviation_base", "in": "tower", "does": "{what}. It holds lamp and electronics dry."}
+{"p": "aviation_lens", "in": "tower", "does": "{what}. It lets out only the colour that pilots know as an obstacle."}
+{"p": "tower_fall_rail_clamp|tower_fall_rail_clamp_end", "in": "tower", "does": "{what}. It holds the rail on the ladder and takes the jerk of a fall."}
+{"p": "lift_side_panel|lift_back_panel", "in": "tower", "does": "{what}. It keeps arms and bags inside the cabin, and one sees through the holes."}
+{"p": "lift_door_frame|lift_door_mesh", "in": "tower", "does": "{what}. It closes the cabin while it moves."}
+{"p": "lift_hoist_motor", "in": "tower", "does": "{what}. It climbs up the rope with the cabin and holds it when the current fails."}
+{"p": "lift_catch", "in": "tower", "does": "{what}. It grips the second rope as soon as the cabin runs too fast."}
+{"p": "lift_rope", "in": "tower", "does": "{what}. One carries the cabin, the other is there for the day the first breaks."}
+{"p": "lift_guide_wire", "in": "tower", "does": "{what}. It keeps the cabin from swinging against the wall."}
+{"p": "gate_call_box", "in": "tower", "does": "{what}. It holds the buttons where one waits for the lift."}
+{"p": "gate_call_button", "in": "tower", "does": "{what}. They call the cabin to this platform."}
+{"p": "aux_cable", "in": "tower", "does": "{what}. They bring current for light, lift and pumps up the tower."}
+{"p": "fibre_cable", "in": "tower", "does": "{what}. It carries the data between nacelle and foot as light, which lightning does not disturb."}
+{"p": "earth_cable", "in": "tower", "does": "{what}. It leads fault currents and lightning down beside the tower wall."}
+{"p": "emergency_light", "in": "tower", "does": "{what}. It lights the way down when the grid fails."}
+{"p": "emergency_light_lens", "in": "tower", "does": "{what}. Its colour shows from far that this is the way out."}
+{"p": "smoke_pipe_sleeve", "in": "tower", "does": "{what}. It joins two lengths of pipe, so that no false air gets in."}
+{"p": "antenna_cable|antenna_cable_piece", "in": "tower", "does": "{what}. It lets radio out along its whole length, for one aerial does not reach through steel floors."}
+{"p": "socket_box", "in": "tower", "does": "{what}. It holds the sockets dry and in reach."}
+{"p": "socket_blue", "in": "tower", "does": "{what}. Hand lamps and small tools are plugged in here."}
+{"p": "socket_red", "in": "tower", "does": "{what}. Bolt pumps and other strong tools are plugged in here."}
+{"p": "phone_box", "in": "tower", "does": "{what}. One can call for help where the radio is dead."}
+{"p": "door_leaf", "in": "tower", "does": "{what}. It closes the only way in at the foot."}
+{"p": "door_weld", "in": "tower", "does": "{what}. It joins frame and wall, just where the wall is weakened by the opening."}
+{"p": "weather_hood", "in": "tower", "does": "{what}. It keeps rain and drips off the door and off the person who opens it."}
+{"p": "stair_tread", "in": "tower", "does": "{what}. One steps on it; water and dirt fall through."}
+{"p": "stair_rail", "in": "tower", "does": "{what}. One holds on to it, and it stops a fall to the side."}
+{"p": "cabinet_lamp", "in": "tower", "does": "{what}. It shows from outside whether the cabinet is on or has a fault."}
+{"p": "cabinet_switch", "in": "tower", "does": "{what}. It cuts the cabinet off, and can be locked while people work behind it."}
+{"p": "cabinet_screen", "in": "tower", "does": "{what}. It shows what the turbine does, and orders are given on it."}
+{"p": "cabinet_plate", "in": "tower", "does": "{what}. It tells which cabinet in the plans this is."}
+{"p": "dehumidifier_panel", "in": "tower", "does": "{what}. The wanted dryness is set on it."}
+{"p": "rescue_bag", "in": "tower", "does": "{what}. It holds what two people need to bring a third one down."}
+{"p": "stretcher", "in": "tower", "does": "{what}. A hurt person is carried on it through hatches and down to the boat."}
+{"p": "stretcher_strap", "in": "tower", "does": "{what}. It holds the person on the stretcher when it hangs upright."}
+{"p": "tower_rail_post", "in": "tower", "does": "{what}. It carries the rails and passes a push into the floor."}
+{"p": "tower_rail_hand", "in": "tower", "does": "{what}. It stops a person at the height of the hip."}
+{"p": "tower_rail_knee", "in": "tower", "does": "{what}. It stops a person who slips and slides under the upper rail."}
+{"p": "hatch_lid", "in": "tower", "does": "{what}. It closes the hole behind the person who climbed through, and one can stand on it."}
+{"p": "hatch_spring_rod|hatch_spring_shut_rod", "in": "tower", "does": "{what}. It passes the push of the gas to the lid, which then feels light."}
+{"p": "can_tag", "in": "tower", "does": "{what}. It leads from this piece of wall back to the papers of its steel."}
+{"p": "smoke_detector", "in": "tower", "does": "{what}. It gives the alarm to the whole tower."}
+{"p": "speaker", "in": "tower", "does": "{what}. It brings calls and alarms to every platform."}
+{"p": "lv_breaker", "in": "tower", "does": "{what}. It cuts one circuit off when too much current flows."}
+{"p": "lv_contactor", "in": "tower", "does": "{what}. It switches a motor or a heater on the order of the control."}
+{"p": "lv_module", "in": "tower", "does": "{what}. It turns voltages into messages for the control, and orders into voltages."}
+{"p": "lv_terminal", "in": "tower", "does": "{what}. Here a wire from outside meets a wire of the cabinet."}
+{"p": "ups_door", "in": "tower", "does": "{what}. It keeps dust off the batteries and hands off the terminals."}
+{"p": "vibration_sensor|vibration_sensor_front", "in": "tower", "does": "{what}. It tells the control when the tower swings more than it should."}
+{"p": "door_lock", "in": "tower", "without": "Strangers can walk in, to cables under 66,000 volts."}
+{"p": "tower_opening_frame", "in": "tower", "without": "The edge of the opening is sharp and weak, and the platform bends beside it."}
+{"p": "tower_weld_long_inside_door", "in": "tower", "does": "{what}. It closes the plate of the can with the door into a ring."}
+{"p": "wall_pass_cable", "in": "tower", "does": "{what}. It brings the current to the lights outside."}
+{"p": "floor_rod_pin", "in": "tower", "does": "{what}. It holds the rod to its eye and lets it turn a little."}
+{"p": "lift_head_yoke", "in": "tower", "does": "{what}. It hands the pull of the lift to the posts."}
+{"p": "loop_saddle_pad", "in": "tower", "does": "{what}. It presses them down without cutting into them."}
+{"p": "camera", "in": "tower", "does": "{what}. It shows who is at the door and how high the waves run before a boat comes."}

@@ -1,0 +1,4 @@
+{
+ "how": "The one switch for output, efficiency, heat and the energy of a year on the page. generator: 'published' = shaft power times the efficiency in the published controller file; 'drawn' = shaft power less the losses of the drawn generator, run/generator_losses.json (hand sum). It is turned only at the freeze and before the final run of the cases, for run/machine.mjs reads it too: page and run always stand on the same word. Turn it to 'drawn' then if three things are true: the generator's owner says that the cooling is drawn and its fit test is clean; that file is committed; heat and air gap come from the agreed sheet with the field run; the build stops when the file is missing. If not, it stays 'published' for both, and the fault on the cooling stays on the page. With 'drawn' the words say 'at the generator's terminals', not 'to the grid'.",
+ "generator": "published"
+}

@@ -1,0 +1,196 @@
+{
+ "what": "What holds the rotor while people are in the hub, by hand sums: pins and their housings (turning_line.py lock_pin, crew/turner.py strength), turning tool alone (turner_hold.py). Pins: both together, 0.5 mm out of place against each other (the most allowed). Tool: all four cylinders pinned, oil shut in, no pump. Nothing here has been built.",
+ "wind_m_s": 12,
+ "wind": "mean, assumed, gust factor 1.2; no published limit found",
+ "not_counted": "stator disc under the lock housings and the mounts (solid model running)",
+ "one_pin_alone": {
+  "27.2 MNm": 1.78,
+  "15.4 MNm": 1.01,
+  "3.5 MNm": 0.25
+ },
+ "steps": {
+  "sea-13": {
+   "moment_MNm": 3.5,
+   "case": "blade 1 on the hook, no other blade on: wind only",
+   "holds": {
+    "pins": {
+     "share": 0.21,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.15,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "sea-14": {
+   "moment_MNm": 27.2,
+   "case": "hook gone while people are in the hub; the blades that are on stand at their worst angle",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "sea-15": {
+   "moment_MNm": 15.4,
+   "case": "blade 2 on the hook, held level; blade 1 a third of a turn away",
+   "holds": {
+    "pins": {
+     "share": 0.6,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.6,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   },
+   "stroke_confirmed": true
+  },
+  "sea-16": {
+   "moment_MNm": 27.2,
+   "case": "hook gone while people are in the hub; the blades that are on stand at their worst angle",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "sea-17": {
+   "moment_MNm": 27.2,
+   "case": "blade 3 on the hook, held level; blades 1 and 2 on",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "sea-18": {
+   "moment_MNm": 27.2,
+   "case": "as sea-17 until the hook lets go; complete rotor after that, 3.5 MN m",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "out-1": {
+   "moment_MNm": 27.2,
+   "case": "complete rotor, but one blade is about to leave: counted as missing",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "out-2": {
+   "moment_MNm": 27.2,
+   "case": "as before",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "out-3": {
+   "moment_MNm": 27.2,
+   "case": "as before",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "out-4": {
+   "moment_MNm": 27.2,
+   "case": "root nuts being loosened: blade counted as gone, no hook",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  },
+  "out-5": {
+   "moment_MNm": 27.2,
+   "case": "one blade gone, the others at their worst angle",
+   "holds": {
+    "pins": {
+     "share": 0.98,
+     "verdict": "not released: the stator disc under the housings is not calculated yet",
+     "governs": "the pins themselves; housing foot 760 mm about 0.85"
+    },
+    "tool": {
+     "share": 0.93,
+     "verdict": "not released: the stator disc under the mounts is not calculated yet",
+     "governs": "oil against its 700 bar, without factors on the load; steel at most 0.85 (shoe)"
+    }
+   }
+  }
+ },
+ "factors": "for people's work: weight x 1.35, wind x 1.5, material 1.1 (steel) and 1.25 (pins, bolts, welds). FROM MEMORY, not looked up: to be checked against EN 1990 (loads), EN 1993-1-1 and -1-8 (steel, welds, pins), and EN 13155 and the machinery rules on lifting people. No claim that any of them was followed.",
+ "condition": "The tool counts only at the end of the stroke where the blade pushes the drawn-out pair of cylinders in (ends A and B in crew/turner.py), the blades on starboard at turn 90, 330, 210. sea-15 stands the other way round: 418 bar of 700, its share is for that direction. In the 27.2 MNm steps the wrong end would give 1.06.",
+ "changes": [
+  "none open; shapes of commit a057094 (36 holes, new shoe)"
+ ],
+ "released": false
+}

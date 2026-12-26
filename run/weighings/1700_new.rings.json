@@ -1,0 +1,113 @@
+{
+ "what": "bending moment at which the wall of the tower buckles at the foot of every can: EN 1993-1-6 annex D, fabrication class B, yield 345 MPa, formula from memory; walls and weights as weighed in run/machine_drawn.json; no factors in carries_MNm; computed, nothing was built (analysis/strength/tower_walls.py limits)",
+ "gamma_material": 1.1,
+ "gamma_weight": 1.1,
+ "gamma_load": {
+  "stop": 1.35,
+  "storm": 1.35,
+  "gust": 1.1
+ },
+ "rings": [
+  {
+   "z": 15.0,
+   "D_m": 10.0,
+   "wall_mm": 46.0,
+   "weight_above_t": 2890.6,
+   "A_m2": 1.43849,
+   "W_m3": 3.56328,
+   "resistance_MPa": 253.4,
+   "carries_MNm": 832.68
+  },
+  {
+   "z": 28.0,
+   "D_m": 10.0,
+   "wall_mm": 43.0,
+   "weight_above_t": 2695.1,
+   "A_m2": 1.34508,
+   "W_m3": 3.3339,
+   "resistance_MPa": 247.41,
+   "carries_MNm": 759.3
+  },
+  {
+   "z": 41.0,
+   "D_m": 9.926,
+   "wall_mm": 40.0,
+   "weight_above_t": 2541.7,
+   "A_m2": 1.24231,
+   "W_m3": 3.05805,
+   "resistance_MPa": 241.34,
+   "carries_MNm": 676.64
+  },
+  {
+   "z": 54.0,
+   "D_m": 9.443,
+   "wall_mm": 38.0,
+   "weight_above_t": 2397.6,
+   "A_m2": 1.12277,
+   "W_m3": 2.62934,
+   "resistance_MPa": 241.2,
+   "carries_MNm": 579.12
+  },
+  {
+   "z": 67.0,
+   "D_m": 8.833,
+   "wall_mm": 38.0,
+   "weight_above_t": 2276.9,
+   "A_m2": 1.04995,
+   "W_m3": 2.29869,
+   "resistance_MPa": 247.45,
+   "carries_MNm": 519.92
+  },
+  {
+   "z": 80.0,
+   "D_m": 8.151,
+   "wall_mm": 38.0,
+   "weight_above_t": 2158.1,
+   "A_m2": 0.96853,
+   "W_m3": 1.95531,
+   "resistance_MPa": 254.55,
+   "carries_MNm": 454.97
+  },
+  {
+   "z": 93.0,
+   "D_m": 7.39,
+   "wall_mm": 38.0,
+   "weight_above_t": 2061.6,
+   "A_m2": 0.87769,
+   "W_m3": 1.60493,
+   "resistance_MPa": 262.61,
+   "carries_MNm": 384.5
+  },
+  {
+   "z": 106.0,
+   "D_m": 6.909,
+   "wall_mm": 37.0,
+   "weight_above_t": 1966.1,
+   "A_m2": 0.79879,
+   "W_m3": 1.36502,
+   "resistance_MPa": 265.78,
+   "carries_MNm": 329.84
+  },
+  {
+   "z": 119.0,
+   "D_m": 6.748,
+   "wall_mm": 34.0,
+   "weight_above_t": 1875.5,
+   "A_m2": 0.71715,
+   "W_m3": 1.1977,
+   "resistance_MPa": 260.99,
+   "carries_MNm": 281.86
+  },
+  {
+   "z": 132.0,
+   "D_m": 6.572,
+   "wall_mm": 33.0,
+   "weight_above_t": 1788.4,
+   "A_m2": 0.67791,
+   "W_m3": 1.10268,
+   "resistance_MPa": 260.71,
+   "carries_MNm": 258.95
+  }
+ ],
+ "head_added_t": 415.4
+}

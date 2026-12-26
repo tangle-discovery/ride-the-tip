@@ -1,0 +1,6 @@
+-a generator 1200 800 160 cam=on_shaft(8.2,7.2,68) look=on_shaft(6.3,5.05,89) focus=on_shaft(6.8,5.05,88) lens=50. without=('cover','cooling','electrical','deck','hub','blade','yaw')
+-b generator 1200 800 160 cam=on_shaft(7.6,6.3,64) look=on_shaft(6.2,5.1,90) focus=on_shaft(6.5,5.05,88) lens=40. without=('cover','cooling','electrical','deck','hub','blade','yaw')
+-c generator 1200 800 160 cam=on_shaft(6.6,7.0,62) look=on_shaft(6.0,5.1,90) focus=on_shaft(6.2,5.1,89) lens=40. without=('cover','cooling','electrical','deck','hub','blade','yaw')
+-r cutaway 1200 750 128
+-r pumps 960 640 128
+-r yaw 1200 800 128

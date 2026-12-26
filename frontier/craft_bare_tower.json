@@ -1,0 +1,133 @@
+{
+ "core": {
+  "turbine.js": "b33a40cd19fb",
+  "beam.js": "18a01a7dbc8f",
+  "wind.js": "dd58a26513f6"
+ },
+ "cases": [
+  {
+   "case": "bare tower on its pile",
+   "hertz": 0.475,
+   "windAtTop_ms": 17.2,
+   "movingMass_t": 187,
+   "ordinary": {
+    "swing_m": 3.09,
+    "widths": 0.474,
+    "pushedLength_D": 10.5,
+    "footMoment_MNm": 692,
+    "footStressRange_MPa": 451,
+    "weldLife_hours": 7,
+    "lifePerTenHourNight_pct": 140
+   },
+   "still_night": {
+    "swing_m": 5.5,
+    "widths": 0.845,
+    "pushedLength_D": 30,
+    "footMoment_MNm": 1232,
+    "footStressRange_MPa": 804,
+    "weldLife_hours": 1.2,
+    "lifePerTenHourNight_pct": 800
+   },
+   "pushFromTopThird_pct": 36,
+   "second": {
+    "hertz": 1.89,
+    "windAtTop_ms": 68
+   }
+  },
+  {
+   "case": "bare tower standing on the quay, foot held",
+   "hertz": 0.773,
+   "windAtTop_ms": 27.9,
+   "movingMass_t": 122,
+   "ordinary": {
+    "swing_m": 4.56,
+    "widths": 0.7,
+    "pushedLength_D": 12,
+    "footMoment_MNm": 2118,
+    "footStressRange_MPa": 1382,
+    "weldLife_hours": 0.15,
+    "lifePerTenHourNight_pct": 6600
+   },
+   "still_night": {
+    "swing_m": 5.39,
+    "widths": 0.828,
+    "pushedLength_D": 30,
+    "footMoment_MNm": 2503,
+    "footStressRange_MPa": 1633,
+    "weldLife_hours": 0.092,
+    "lifePerTenHourNight_pct": 11000
+   },
+   "pushFromTopThird_pct": 53,
+   "second": {
+    "hertz": 3.25,
+    "windAtTop_ms": 118
+   }
+  },
+  {
+   "case": "nacelle and rotor on, not turning, same damping",
+   "hertz": 0.173,
+   "windAtTop_ms": 6.2,
+   "movingMass_t": 1230,
+   "ordinary": {
+    "swing_m": 0.18,
+    "widths": 0.028,
+    "pushedLength_D": 6,
+    "footMoment_MNm": 31,
+    "footStressRange_MPa": 20,
+    "weldLife_hours": 1200000,
+    "lifePerTenHourNight_pct": 0.00086
+   },
+   "still_night": {
+    "swing_m": 0.36,
+    "widths": 0.055,
+    "pushedLength_D": 12.6,
+    "footMoment_MNm": 61,
+    "footStressRange_MPa": 40,
+    "weldLife_hours": 41000,
+    "lifePerTenHourNight_pct": 0.024
+   },
+   "pushFromTopThird_pct": 39,
+   "second": {
+    "hertz": 1.03,
+    "windAtTop_ms": 37
+   }
+  },
+  {
+   "case": "bare on its pile, damping 1 % of critical as the published deck",
+   "hertz": 0.475,
+   "windAtTop_ms": 17.2,
+   "movingMass_t": 187,
+   "ordinary": {
+    "swing_m": 0.33,
+    "widths": 0.051,
+    "pushedLength_D": 6,
+    "footMoment_MNm": 75,
+    "footStressRange_MPa": 49,
+    "weldLife_hours": 5600,
+    "lifePerTenHourNight_pct": 0.18
+   },
+   "still_night": {
+    "swing_m": 1.05,
+    "widths": 0.161,
+    "pushedLength_D": 25.4,
+    "footMoment_MNm": 235,
+    "footStressRange_MPa": 153,
+    "weldLife_hours": 180,
+    "lifePerTenHourNight_pct": 5.6
+   },
+   "pushFromTopThird_pct": 36,
+   "second": {
+    "hertz": 1.89,
+    "windAtTop_ms": 68
+   }
+  }
+ ],
+ "checks": {
+  "pipe_hertz": 0.3936,
+  "hand_hertz": 0.3936,
+  "pipe_widths": 0.3219,
+  "hand_widths": 0.322,
+  "K": 0.125,
+  "K_in_source": 0.13
+ }
+}

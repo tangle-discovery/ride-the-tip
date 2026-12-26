@@ -1,0 +1,6 @@
+// First beats of the drawn machine for other tower walls: node tower_beat.mjs '[{"name":"..","walls":[[lo,hi,mm],..],"head":kg more on top}]'  -> JSON lines {name, Hz, over_one_turn, tonnes against the drawn tower}
+import fs from 'node:fs'; import { build } from './tower_stop.mjs'; import { prepare } from '../../sim/turbine.js'
+const A = (d, t) => Math.PI / 4 * (d ** 2 - (d - 2 * t) ** 2), D0 = JSON.parse(fs.readFileSync(new URL('../../run/machine_drawn.json', import.meta.url))), R = D0.support.rows, one = 7.56 / 60
+for (const j of JSON.parse(process.argv[2])) { let m = 0; for (let i = 0; i + 1 < R.length; i++) { const [z0, d0, t0] = R[i], z1 = R[i + 1][0], n = 20; if (z1 - z0 < 1e-6) continue
+    for (let k = 0; k < n; k++) { const z = z0 + (z1 - z0) * (k + .5) / n, w = (k + .5) / n, d = d0 + (R[i + 1][1] - d0) * w, t = t0 + (R[i + 1][2] - t0) * w, f = (j.walls || []).find(([a, b]) => z >= a && z < b); if (f) m += 7.85 * (A(d, f[2] / 1e3) - A(d, t / 1e3)) * (z1 - z0) / n } }
+  const f = prepare(build({ weights: 'drawn', walls: j.walls, hub: j.head ? -j.head : 0 })).modesTower[0]; console.log(JSON.stringify({ name: j.name, Hz: +f.toFixed(4), over_one_turn: +(f / one).toFixed(3), tonnes: +m.toFixed(1) })) }

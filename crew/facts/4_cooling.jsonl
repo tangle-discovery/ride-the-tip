@@ -1,0 +1,195 @@
+{"p": "cooler_header|cooler_header_cap|cooler_tube|cooler_fin|cooler_nozzle", "in": "cooling", "way": "alu_sheet", "does": "{what}.", "without": "The heat stays in the cooling water, and the machine must run slower or stop.", "made": "Aluminium pressed or rolled to shape with a skin that melts earlier, stacked in a frame, brazed in one go in a furnace. The core is filled with air under water, and bubbles are looked for.", "size": "Assumed: outline chosen in {file}; the heat the cooler gives off was not calculated."}
+{"p": "cooler_side_frame|cooler_tie_flat", "in": "cooling", "way": "alu_profile"}
+{"p": "cooler_tie_rod|rack_rod_*|fire_hang_rod_*|water_pump_rod", "in": "cooling", "way": "bolt", "does": "{what}.", "without": "What it holds together comes apart or falls, and cooling water or a pipe comes down."}
+{"p": "cooler_guard_mesh", "in": "cooling", "way": "stainless_small", "does": "{what}.", "without": "A stone or a lump of ice makes a hole in a thin tube; the water runs out, and the machine stops."}
+{"p": "cooler_guard_frame|cooler_post*|cooler_rail|cooler_cleat|cooler_arm|cooler_stay_plate", "in": "cooling", "way": "galv"}
+{"p": "cooler_lug|skid_lug", "in": "cooling", "way": "lift_lug"}
+{"p": "cooler_bleed_pipe|cooler_drain_nipple|cool_thermowell", "in": "cooling", "way": "pipe_ss"}
+{"p": "cooler_drain_cock|expansion_pipe_cock|gauge_board_valve", "in": "cooling", "way": "valve_body"}
+{"p": "cooler_bleed_valve", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "Air stays at the top, half the cooler does nothing, and on hot days the machine must run slower."}
+{"p": "relief_valve", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "When the shut circuit warms up, its weakest hose bursts and hot glycol sprays about."}
+{"p": "fire_check_valve", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "The gas blows out where a bottle has been taken away, instead of going to the fire."}
+{"p": "fire_bottle_valve", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "The gas stays in the bottle when it burns, or has leaked away unseen before."}
+{"p": "expansion_tank_valve", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "The tank loses its gas with the years; the warm water finds no room, and the circuit loses water at every start."}
+{"p": "cooler_data_plate|exchanger_data_plate|silencer_label|dry_sign|air_sticker|skid_sign_plate|gauge_label", "in": "cooling", "way": "label"}
+{"p": "cooler_pad|air_mount|skid_mount", "in": "cooling", "way": "rubber_mount"}
+{"p": "cooler_cleat_block", "in": "cooling", "way": "alu_sheet", "load": "by eye"}
+{"p": "cooler_post_boot_*|cool_roof_boot_hot|cool_roof_boot_cold", "in": "cooling", "way": "rubber_moulded", "does": "{what}.", "without": "Rain runs down post or pipe into the machine house and onto cabinets."}
+{"p": "cooler_boot_band|cool_roof_boot_band|cool_roof_boot_ring|canvas_band|rack_insulation_band|rack_cradle_strap", "in": "cooling", "way": "stainless_small", "does": "{what}.", "without": "The soft part slips off, and rain, air or water leaks at its edge."}
+{"p": "cooler_stay_rod|cooler_turnbuckle|cooler_stay_fork", "in": "cooling", "way": "machined", "does": "{what}.", "without": "The row of coolers leans sideways in a storm, the pipes tear, and the machine stops."}
+{"p": "cooler_step_grating", "in": "cooling", "way": "grating", "does": "{what}.", "without": "Whoever cleans the coolers stands on a wet, sloping roof 150 metres up."}
+{"p": "cooler_step_stanchion|cooler_step_rail_*", "in": "cooling", "way": "yellow_tube", "does": "{what}.", "without": "One step back, and a person falls 150 metres."}
+{"p": "cooler_step_rail_end", "in": "cooling", "way": "yellow_tube", "does": "{what}.", "without": "A sleeve or a harness catches on the open end of a tube, just beside the edge."}
+{"p": "cooler_step_toe_*", "in": "cooling", "way": "galv", "does": "{what}.", "without": "A spanner rolls over the edge and falls on a deck where people work.", "load": "none"}
+{"p": "cooler_beam*|cooler_leg*|front_post*|front_arm*|front_cross|trafo_pipe_post*|cool_riser_post*", "in": "cooling", "way": "weldment"}
+{"p": "leg_conduit|air_conduit|air_conduit_rib", "in": "cooling", "way": "plastic_tube", "does": "{what}.", "without": "Cables lie bare across steel edges and rub through; the coolers' sensors and fans go dead."}
+{"p": "rack_conduit_*", "in": "cooling", "way": "pipe_steel", "does": "{what}.", "without": "Cables lie bare across steel edges and rub through; the sensors at their end go dead."}
+{"p": "leg_box|skid_sensor_box|duct_fan_box|axial_terminal", "in": "cooling", "way": "bought", "does": "{what}.", "without": "The joints of the wires get wet, and the fan or sensor behind them goes dead."}
+{"p": "cool_riser_hot|cool_riser_cold|cool_header_*|cool_down_pipe|link_hot|link_cold|cool_reducer|converter_cold|converter_warm|transformer_warm|transformer_cold|link_tee*|rack_hot|rack_cold|rack_hot_port|rack_cold_port|stator_cold|stator_hot|stator_cold_port|stator_hot_port|pump_suction_*|pump_discharge_pipe|skid_*header|skid_glycol_*|skid_bypass|skid_water_*|expansion_pipe|expansion_pipe_water", "in": "cooling", "way": "pipe_ss"}
+{"p": "rack_drain_pipe", "in": "cooling", "way": "pipe_ss", "does": "{what}.", "without": "Hot water from a relief valve runs over the cabinets."}
+{"p": "rack_air_pipe", "in": "cooling", "way": "pipe_ss", "does": "{what}.", "without": "There is no compressed air on this side; tools and valves that need it do not work."}
+{"p": "relief_pipe", "in": "cooling", "way": "pipe_ss", "does": "{what}.", "without": "When the pressure is let off, hot glycol sprays where people stand."}
+{"p": "cool_clamp_*|cool_clip_*|cool_ubolt_*", "in": "cooling", "way": "galv_small", "does": "{what}.", "without": "The pipe shakes at the rhythm of the pump until a weld cracks and the cooling water runs out."}
+{"p": "cool_flange_*", "in": "cooling", "way": "flange", "does": "{what}.", "without": "The pipes can only be welded; a damaged piece cannot be changed at sea, and the machine stands."}
+{"p": "cool_blind_flange_*", "in": "cooling", "way": "flange", "does": "{what}.", "without": "The pipe is open at its end, and all the cooling water runs out."}
+{"p": "cool_flange_bolt*", "in": "cooling", "way": "bolt", "does": "{what}.", "without": "The joint opens, the cooling water runs out, and the machine stops.", "load": "none"}
+{"p": "cool_flange_nut*", "in": "cooling", "way": "nut", "does": "{what}.", "without": "The bolt cannot be tightened; the joint opens and the cooling water runs out.", "load": "none"}
+{"p": "cool_gasket_*", "in": "cooling", "way": "gasket", "does": "Flat rubber gasket between two flanges.", "without": "The joint drips from the first day, and the circuit slowly loses its water."}
+{"p": "cool_band_red_*|cool_band_blue_*", "in": "cooling", "way": "paint_mark", "does": "{what}.", "without": "In a hurry the wrong one of two like pipes is opened, and hot water comes out."}
+{"p": "cool_arrow_*", "in": "cooling", "way": "label", "does": "{what}.", "without": "After a repair a pump or a valve is put in backwards, and the machine is not cooled."}
+{"p": "cool_riser_cross|cool_strut_*", "in": "cooling", "way": "galv"}
+{"p": "cooler_nozzle_weld", "in": "cooling", "way": "weld", "load": "none"}
+{"p": "cool_hose_inlet|cool_hose_return|glycol_hose", "in": "cooling", "way": "hose"}
+{"p": "fire_hose|fire_hose_front", "in": "cooling", "way": "hose", "does": "{what}.", "without": "The gas blows out beside the bottle, and the fire goes on."}
+{"p": "cool_hose_end_*", "in": "cooling", "way": "hose_end", "does": "{what}.", "without": "The hose slips off its pipe under pressure; hot water sprays out, and the machine stops."}
+{"p": "cool_sensor_head|skid_flow_meter", "in": "cooling", "way": "electronics", "does": "{what}.", "without": "The control does not notice that the cooling fails until the machine itself is hot."}
+{"p": "cool_butterfly_*", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "To mend one part the whole circuit must be emptied, and the machine stands for longer."}
+{"p": "cool_check_body_*|cool_check_flap_*", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "The running pump pushes its water back through the resting one, and too little reaches the machine."}
+{"p": "cool_strainer_*", "in": "cooling", "way": "cast_small", "does": "{what}.", "without": "Weld beads from the pipes go through the pump and block narrow channels, and the converter overheats."}
+{"p": "three_way_body", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "In winter the water gets so cold that dew falls in the cabinets, and they short."}
+{"p": "three_way_actuator", "in": "cooling", "way": "bought_machine", "does": "{what}.", "without": "In winter the water gets so cold that dew falls in the cabinets, and they short."}
+{"p": "valve_tag", "in": "cooling", "way": "label", "does": "{what}.", "without": "The wrong valve is shut, and the machine loses its cooling."}
+{"p": "valve_tag_chain", "in": "cooling", "way": "chain", "does": "{what}.", "without": "The number plate falls off, and the next person shuts the wrong valve."}
+{"p": "rack_insulation|rack_insulation_seam|rack_insulation_end", "in": "cooling", "way": "insulation", "does": "{what}.", "without": "Cold pipes drip on the cabinets, and warm ones burn a hand."}
+{"p": "rack_saddle_block", "in": "cooling", "way": "plastic"}
+{"p": "fire_manifold|fire_main|fire_branch|fire_tee|fire_nozzle_pipe|fire_pipe_cap", "in": "cooling", "way": "pipe_steel", "does": "{what}.", "without": "The gas does not reach the fire, and the machine house burns."}
+{"p": "rack_fire_pipe", "in": "cooling", "way": "pipe_steel", "does": "{what}.", "without": "The gas does not reach the fire, and the machine house burns."}
+{"p": "cool_sleeve_*|cool_cap_*", "in": "cooling", "way": "fitting", "does": "{what}.", "without": "The pipe is open at this place, and water, gas or air runs out."}
+{"p": "rack_fill_pipe|gauge_line_*", "in": "cooling", "way": "pipe_copper"}
+{"p": "fill_drop", "in": "cooling", "way": "pipe_copper", "does": "{what}.", "without": "The circuit has to be filled with buckets; air gets in, and the pumps do not draw."}
+{"p": "rack_smoke_pipe", "in": "cooling", "way": "plastic_tube", "does": "{what}.", "without": "Smoke must drift to the detector by itself, and the alarm comes late."}
+{"p": "intake_duct_shell|supply_duct_1_shell|supply_duct_shell|supply_elbow|duct_flange_*|silencer_shell|silencer_end|silencer_rib", "in": "cooling", "way": "duct"}
+{"p": "rack_air_duct_seam|duct_bead_*", "in": "cooling", "way": "duct", "does": "{what}. It stiffens the thin sheet.", "without": "The thin duct dents and drums, and its seam opens."}
+{"p": "rack_air_duct|rack_air_duct_coupling", "in": "cooling", "way": "duct", "does": "{what}.", "without": "The slip ring gets hot and its brushes wear fast; when they are gone, the blades lose their supply."}
+{"p": "rack_duct_strap", "in": "cooling", "way": "galv_small"}
+{"p": "duct_fan_body", "in": "cooling", "way": "bought_machine", "does": "{what}.", "without": "No air reaches the slip ring; it gets hot and its brushes wear fast."}
+{"p": "duct_fan_filter|supply_outlet|supply_end_grille", "in": "cooling", "way": "alu_sheet"}
+{"p": "intake_louvre|intake_frame", "in": "cooling", "way": "alu_sheet", "does": "{what}.", "without": "Rain is sucked in with the air and wets filters and cabinets."}
+{"p": "rack_air_duct_forward|canvas_joint|supply_canvas", "in": "cooling", "way": "rubber_moulded", "does": "{what}.", "without": "The shake of the fan runs along the ducts until their seams crack.", "made": "Coated cloth cut and glued to a sleeve, edges doubled, wire laid in where it must stay round. Smoke or a hand finds the leaks."}
+{"p": "fire_bottle", "in": "cooling", "way": "pressure_bottle", "does": "{what}.", "without": "There is no gas to put out a fire in a cabinet; it burns on and takes the machine house with it."}
+{"p": "fire_bottle_solenoid", "in": "cooling", "way": "bought", "does": "{what}.", "without": "The alarm sounds, the bottles stay shut, and the machine house burns."}
+{"p": "fire_rack_*", "in": "cooling", "way": "weldment"}
+{"p": "fire_rack_floor|fire_strap|fire_strap_front", "in": "cooling", "way": "galv", "does": "{what}.", "without": "Bottles of more than a hundred kilos fall over when the nacelle sways, and hit people or break their valves."}
+{"p": "fire_main_hanger|fire_hang_strut", "in": "cooling", "way": "galv", "does": "{what}.", "without": "The pipe breaks off when the gas rushes in, and the gas does not reach the fire."}
+{"p": "fire_nozzle", "in": "cooling", "way": "fitting_brass", "does": "{what}.", "without": "The gas shoots out as one jet and leaves the fire burning in the corners."}
+{"p": "fire_selector_valve|fire_selector_drive", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "Half the gas goes where there is no fire, and the rest may not be enough."}
+{"p": "fire_control_box", "in": "cooling", "way": "bought", "does": "{what}.", "without": "Nobody and nothing gives the order to release the gas, and the machine house burns."}
+{"p": "fire_control_window", "in": "cooling", "way": "glass"}
+{"p": "fire_release", "in": "cooling", "way": "bought", "does": "{what}.", "without": "Whoever sees the fire cannot act and has to wait until the detectors see it too."}
+{"p": "fire_control_lamp|fire_beacon", "in": "cooling", "way": "lens", "does": "{what}.", "without": "People do not see that they must get out before the gas comes, and it takes their air."}
+{"p": "skid_control_lamp_green", "in": "cooling", "way": "lens", "does": "{what}.", "without": "Nobody passing by sees that the pump has stopped; the machine shows it by growing hot."}
+{"p": "extinguisher_gauge", "in": "cooling", "way": "bought", "does": "{what}.", "without": "A bottle that has lost its pressure looks ready, and fails when it burns."}
+{"p": "smoke_unit|smoke_unit_face", "in": "cooling", "way": "bought_machine", "does": "{what}.", "without": "A smouldering cable is noticed only when it burns."}
+{"p": "smoke_unit_plate", "in": "cooling", "way": "galv_small"}
+{"p": "smoke_detector", "in": "cooling", "way": "bought"}
+{"p": "glycol_drum", "in": "cooling", "way": "bought"}
+{"p": "glycol_pallet|glycol_pallet_foot|glycol_grid", "in": "cooling", "way": "galv", "does": "{what}.", "without": "A leaking drum empties itself over the floor and down the tower; glycol is slippery and poisonous."}
+{"p": "glycol_hand_pump", "in": "cooling", "way": "bought_machine", "does": "{what}.", "without": "Glycol has to be poured in by the can; air gets in, and the pumps lose their water."}
+{"p": "glycol_pump", "in": "cooling", "way": "bought_machine", "does": "{what}.", "without": "The water stands still, converter and transformer grow hot, and the machine stops."}
+{"p": "glycol_cap", "in": "cooling", "way": "plastic"}
+{"p": "drip_canister_cap", "in": "cooling", "way": "plastic", "does": "{what}.", "without": "What was caught spills on the ladder on the way down."}
+{"p": "fill_valve|fill_check", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "The circuit empties itself into the filling line, and the machine loses its cooling."}
+{"p": "dry_plinth|axial_stand|axial_stand_beam|axial_stand_foot", "in": "cooling", "way": "weldment", "load": "none"}
+{"p": "dry_post|dry_beam_x|dry_beam_y", "in": "cooling", "way": "alu_profile", "load": "none"}
+{"p": "dry_panel_*|dry_floor_panel|dry_partition|air_panel_*|filter_door|filter_house_shell|filter_upper_panel", "in": "cooling", "way": "galv_sheet"}
+{"p": "dry_display", "in": "cooling", "way": "electronics"}
+{"p": "dry_wheel", "in": "cooling", "way": "bought", "does": "{what}.", "without": "The air stays damp, and steel and contacts in the machine house rust.", "made": "Glass paper folded to a honeycomb, wound to a wheel, dipped in water glass, turned to silica gel in a bath, dried. Weighed dry and damp to see how much water it holds.", "size": "Assumed: size and speed chosen in {file}; how much water it takes out was not calculated."}
+{"p": "dry_wheel_rim|dry_wheel_spoke", "in": "cooling", "way": "alu_sheet"}
+{"p": "dry_wheel_hub|pump_shaft_end|pump_motor_packer", "in": "cooling", "way": "machined_plain"}
+{"p": "dry_cassette|dry_cassette_bar", "in": "cooling", "way": "galv_sheet"}
+{"p": "dry_seal_bar", "in": "cooling", "way": "rubber_profile"}
+{"p": "dry_wheel_motor|axial_motor|pump_motor|water_pump_motor|water_pump_*|cabin_fan_hub", "in": "cooling", "way": "bought_machine"}
+{"p": "dry_wheel_belt", "in": "cooling", "way": "rubber_moulded", "does": "{what}.", "without": "The drying wheel stands still, the air stays damp, and steel and contacts rust.", "made": "Rubber laid with cords round a drum, baked in a mould, cut to width. Its tension is tried with a thumb."}
+{"p": "dry_wheel_heater", "in": "cooling", "way": "winding", "does": "{what}.", "without": "The wheel fills with water and dries nothing any more; steel and contacts rust.", "made": "Bought in: resistance wire in a metal tube filled with pressed magnesia powder, ends sealed. Its resistance and insulation are measured."}
+{"p": "dry_drain", "in": "cooling", "way": "plastic_tube"}
+{"p": "dry_wet_air|dry_wet_air_collar", "in": "cooling", "way": "duct", "does": "{what}.", "without": "The water taken out of the air is blown back into it, and steel and contacts rust."}
+{"p": "salt_filter_frame|salt_filter_rail", "in": "cooling", "way": "stainless_small"}
+{"p": "salt_filter_pleat", "in": "cooling", "way": "webbing", "does": "{what}.", "without": "Salt gets in with the air, draws water wherever it settles, and eats contacts and windings.", "made": "Bought in: fine fibre sheet that sheds water, folded, glued into its frame. The pressure drop shows when it is full; then it is exchanged."}
+{"p": "filter_gauge", "in": "cooling", "way": "bought"}
+{"p": "air_back_*", "in": "cooling", "way": "sheet_painted"}
+{"p": "air_isolator", "in": "cooling", "way": "bought", "does": "{what}.", "without": "Somebody switches the fan on while a colleague has a hand in it."}
+{"p": "air_isolator_plate", "in": "cooling", "way": "galv_small"}
+{"p": "air_lifting_eye", "in": "cooling", "way": "forged_eye"}
+{"p": "axial_casing|axial_strut|axial_foot", "in": "cooling", "way": "galv", "load": "none"}
+{"p": "axial_wheel|cabin_fan_blade", "in": "cooling", "way": "bought_machine", "does": "{what}.", "without": "No air moves; the machine house grows hot, and the machine must run slower."}
+{"p": "cabin_fan_plate|cabin_fan_guard", "in": "cooling", "way": "galv_small", "does": "{what}.", "without": "Fingers or a sleeve get into the turning fan.", "load": "none"}
+{"p": "damper_frame", "in": "cooling", "way": "duct"}
+{"p": "damper_actuator", "in": "cooling", "way": "bought_machine", "does": "{what}.", "without": "In a fire the duct goes on bringing fresh air, and the flames grow."}
+{"p": "damper_blade", "in": "cooling", "way": "alu_sheet", "does": "{what}.", "without": "In a fire the duct goes on bringing fresh air, and the flames grow."}
+{"p": "silencer_baffle", "in": "cooling", "way": "insulation", "does": "{what}.", "without": "The fan is so loud that people cannot hear each other, nor a bearing that fails."}
+{"p": "duct_stand*", "in": "cooling", "way": "galv"}
+{"p": "duct_stand_cap", "in": "cooling", "way": "plastic", "does": "{what}.", "without": "The sharp end of the strut cuts whoever brushes past."}
+{"p": "skid_side_channel|skid_cross_channel|skid_post|skid_beam_*|skid_tank_shelf|exchanger_column|exchanger_foot|pump_base_plate", "in": "cooling", "way": "weldment"}
+{"p": "skid_mount_plate|skid_mount_top", "in": "cooling", "way": "galv_small", "load": "by eye"}
+{"p": "skid_drip_tray", "in": "cooling", "way": "stainless_small", "does": "{what}.", "without": "Drops run over the floor, people slip, and glycol gets into the yaw gear."}
+{"p": "drip_canister", "in": "cooling", "way": "plastic", "does": "{what}.", "without": "The tray runs over, and nobody knows how fast the pump leaks."}
+{"p": "pump_bearing_housing", "in": "cooling", "way": "cast_small"}
+{"p": "pump_coupling", "in": "cooling", "way": "machined_plain", "does": "{what}.", "without": "The motor turns and the pump stands still; without cooling the machine stops.", "load": "by eye"}
+{"p": "pump_coupling_spider", "in": "cooling", "way": "rubber_moulded"}
+{"p": "pump_coupling_guard", "in": "cooling", "way": "yellow_plate", "does": "{what}.", "without": "A sleeve gets wound round the turning shaft, and the arm with it.", "load": "none"}
+{"p": "cool_bellows_89|cool_bellows_71.2", "in": "cooling", "way": "rubber_moulded", "does": "{what}.", "without": "The shaking of the pump runs through every pipe until a weld cracks and the water runs out."}
+{"p": "cool_bellows_flange_*", "in": "cooling", "way": "galv_small"}
+{"p": "skid_motor_cable|skid_water_cable_*", "in": "cooling", "way": "cable"}
+{"p": "exchanger_frame_plate|exchanger_pressure_plate", "in": "cooling", "way": "weldment"}
+{"p": "exchanger_plate", "in": "cooling", "way": "stainless_small", "does": "{what}.", "without": "The heat of the generator does not get from its water into the glycol, and the machine stops.", "made": "Thin stainless sheet pressed with waves in one stroke, holes punched, rubber laid in the groove, hung on its bar. The pack is squeezed to a measured length, then each side is put under pressure alone.", "size": "Assumed: size and number chosen in {file}; the heat that goes over was not calculated."}
+{"p": "exchanger_gasket", "in": "cooling", "way": "rubber_moulded", "does": "{what}.", "without": "Glycol and water leak out between the plates, and the machine loses its cooling."}
+{"p": "exchanger_tie_bolt", "in": "cooling", "way": "bolt", "does": "{what}.", "without": "The pack of plates springs open and sprays hot water, and the machine stops."}
+{"p": "exchanger_carry_bar|exchanger_guide_bar", "in": "cooling", "way": "galv"}
+{"p": "expansion_tank", "in": "cooling", "way": "pressure_bottle", "does": "{what}.", "without": "Water grows as it warms and finds no room; at every start some is lost, until the pumps draw air.", "made": "Two bowls pressed from steel sheet, a rubber bladder between, rims welded; painted, filled with gas. Tried with pressure, the gas measured again at each service.", "size": "Assumed: chosen in {file}; the volume was not calculated.", "load": "none"}
+{"p": "expansion_tank_foot", "in": "cooling", "way": "weldment", "load": "none"}
+{"p": "gauge_board", "in": "cooling", "way": "alu_sheet"}
+{"p": "cool_gauge", "in": "cooling", "way": "bought", "does": "{what}.", "without": "A blocked strainer is found only when the pump is hot, and then the machine stops."}
+{"p": "skid_control_box", "in": "cooling", "way": "sheet_cabinet"}
+{"p": "skid_control_bracket", "in": "cooling", "way": "galv_small"}
+{"p": "leg_sign", "in": "cooling", "way": "label"}
+{"p": "salt_filter_clamp", "in": "cooling", "way": "galv_small", "does": "{what}.", "without": "Air slips past beside the filter, and its salt eats contacts and windings."}
+{"p": "cooler_post_bolt|cooler_leg_bolt|cooler_beam_splice_bolt|cool_riser_post_bolt|front_post_bolt|front_arm_bolt|duct_stand_bolt|cool_strut_bolt|duct_flange_bolt|air_panel_screw|air_back_screw", "in": "cooling", "way": "bolt"}
+{"p": "cooler_beam_splice_nut|rack_rod_nut", "in": "cooling", "way": "nut"}
+{"p": "rack_rod_washer", "in": "cooling", "way": "washer"}
+{"p": "air_panel_handle|air_back_handle", "in": "cooling", "way": "plastic"}
+{"p": "skid_control_plate|water_pump_plate", "in": "cooling", "way": "label", "does": "{what}.", "without": "The wrong pump is switched off or ordered, and the machine loses its cooling."}
+{"p": "skid_sticker_hot", "in": "cooling", "way": "label", "does": "{what}.", "without": "Somebody touches the pipe and burns a hand."}
+{"p": "skid_tray_drain", "in": "cooling", "way": "valve_body", "does": "{what}.", "without": "The tray runs over, and people slip on the glycol."}
+{"p": "rack_air_duct_wire", "in": "cooling", "way": "spring", "does": "{what}.", "without": "The soft duct is sucked flat; the slip ring gets no air and grows hot."}
+{"p": "rack_air_nozzle", "in": "cooling", "way": "alu_sheet", "does": "{what}.", "without": "The air misses the slip ring, and it grows hot."}
+{"p": "skid_sensor_cable_*", "in": "cooling", "way": "cable", "does": "{what}.", "without": "The control does not know pressure and heat of the cooling water, and stops the machine to be safe."}
+{"p": "cool_strainer_bolt", "in": "cooling", "way": "bolt", "does": "{what}.", "without": "The cover lifts, and glycol sprays over the pump."}
+{"p": "smoke_detector", "in": "cooling", "without": "A fire here is found later, by the other detectors or by a person."}
+{"p": "fire_reducer|fire_tee_end", "in": "cooling", "without": "The pipe is open at this place. The gas blows out there and does not reach the fire."}
+{"p": "fire_rack_foot|fire_rack_post|fire_rack_rail|fire_rack_sleeper|fire_rack_top", "in": "cooling", "without": "The bottles do not stand firm. One weighs more than a hundred kilos; if it falls, it can hit a person or break its valve."}
+{"p": "fire_control_window", "in": "cooling", "without": "The display is open to damp and dirt, and it can fail unseen."}
+{"p": "cooler_step_midrail_*", "in": "cooling", "without": "A person can slip through under the top rail and fall from the roof, 150 metres above the sea."}
+{"p": "cooler_leg|cooler_leg_foot|cooler_leg_gusset|cooler_leg_head|cooler_leg_knee|cooler_beam_side|cooler_beam_middle|cooler_beam_splice|cooler_post|cooler_post_foot*|cooler_post_gusset|cooler_stay_plate|cooler_cleat|cooler_cleat_block", "in": "cooling", "without": "The steelwork under the coolers is weaker or open at this place. In a storm the coolers can lean over, tear their pipes or come down."}
+{"p": "cooler_beam_end|cooler_post_cap", "in": "cooling", "without": "Rain gets into the hollow steel and rusts it from inside, where nobody sees it."}
+{"p": "cooler_arm", "in": "cooling", "without": "The header pipes and the step behind the coolers have nothing to lie on. A person on the step falls with it."}
+{"p": "cooler_side_frame", "in": "cooling", "without": "Nothing holds the two headers of the cooler apart but its thin tubes, and the cooler cannot be bolted to its posts."}
+{"p": "cooler_tie_flat", "in": "cooling", "without": "The pressure of the water makes the core bulge, until a tube cracks and the cooler leaks."}
+{"p": "cooler_pad", "in": "cooling", "without": "The cooler stands metal on metal. It rubs and shakes on its rail."}
+{"p": "cooler_guard_frame", "in": "cooling", "without": "The mesh in front of the cooler has nothing to hang on. Hail or a dropped tool can hit the thin fins."}
+{"p": "cool_riser_post|cool_riser_post_foot|cool_riser_cross|cool_strut_[0-9]*|cool_strut_foot|cool_strut_foot_narrow|rack_strut_[0-9]*|rack_side_post|rack_side_plate|front_arm|front_arm_foot|front_arm_foot_inner*|front_arm_high|front_cross|front_post|front_post_low|front_post_foot*|front_post_gusset|trafo_pipe_post|trafo_pipe_post_foot|converter_pipe_foot|skid_beam_x|skid_beam_y|skid_beam_back|skid_beam_pump|skid_post", "in": "cooling", "without": "The pipe is not held at this place. It sags and shakes until a joint opens, and the cooling water runs out."}
+{"p": "front_post_cap|trafo_pipe_post_cap", "in": "cooling", "without": "Damp gets into the hollow post and rusts it from inside, where nobody sees it."}
+{"p": "cool_bellows_flange_*", "in": "cooling", "without": "The bellows cannot be bolted to its pipe, and the cooling water runs out."}
+{"p": "cool_floor_stud", "in": "cooling", "without": "What stands on it is not bolted down at this place, and can shift when the nacelle sways."}
+{"p": "skid_side_channel|skid_cross_channel", "in": "cooling", "without": "The pumps and the heat exchanger have no common frame to stand on. Their pipes would have to hold them."}
+{"p": "skid_mount|skid_mount_plate|skid_mount_top", "in": "cooling", "without": "The shaking of the pumps goes straight into the floor."}
+{"p": "pump_base_plate", "in": "cooling", "without": "Pump and motor do not stay in line. The coupling and the seal of the pump wear out, and it leaks."}
+{"p": "skid_tank_shelf", "in": "cooling", "without": "The expansion tanks hang on their pipes, and a pipe can break."}
+{"p": "expansion_pipe_cock", "in": "cooling", "without": "The tank cannot be shut off. To work on its pipe, the whole circuit has to be drained."}
+{"p": "exchanger_frame_plate|exchanger_pressure_plate", "in": "cooling", "without": "The thin plates cannot be squeezed together. Water and glycol run out between them."}
+{"p": "exchanger_carry_bar|exchanger_guide_bar|exchanger_column", "in": "cooling", "without": "The thin plates do not hang in line. Their seals do not meet, and the exchanger leaks."}
+{"p": "exchanger_foot", "in": "cooling", "without": "The exchanger does not stand firm, and pulls at its pipes when the nacelle sways."}
+{"p": "skid_control_bracket", "in": "cooling", "without": "The control box of the pumps hangs on its cables."}
+{"p": "skid_control_hinge", "in": "cooling", "without": "The door of the control box comes off, and a person can reach the wires inside."}
+{"p": "air_isolator_plate", "in": "cooling", "without": "The switch that cuts off the fan hangs on its cable. Whoever works at the fan can miss it."}
+{"p": "air_mount", "in": "cooling", "without": "The shaking of the fan goes straight into the deck."}
+{"p": "cabin_fan_strut", "in": "cooling", "without": "The motor and the wheel of the fan have nothing to hold them in the ring."}
+{"p": "duct_stand|duct_stand_arm|duct_stand_brace|duct_stand_bracket|duct_stand_foot", "in": "cooling", "without": "The air duct behind the cabinets is not held at this place. It sags, its joints open, and it can fall."}
+{"p": "rack_duct_strap", "in": "cooling", "without": "The air duct lies loose on its support and can slide off."}
+{"p": "rack_saddle_block", "in": "cooling", "without": "The pipe presses its soft insulation flat where it rests. Water settles on the cold metal there and drips."}
+{"p": "dry_mesh_door", "in": "cooling", "without": "A person can reach into the drying unit, to the turning wheel."}
+{"p": "dry_hinge", "in": "cooling", "without": "The door of the drying unit comes off."}
+{"p": "dry_wheel_bearing|dry_motor_bracket", "in": "cooling", "without": "The drying wheel does not turn. The air stays damp, and steel and contacts rust."}
+{"p": "dry_cassette_rail", "in": "cooling", "without": "The cassette with the drying wheel has nothing to stand on."}
+{"p": "salt_filter_rail", "in": "cooling", "without": "The filter cassette does not sit tight. Air goes past it, and salt comes in with the air."}
+{"p": "filter_gauge_bracket", "in": "cooling", "without": "The gauge hangs on its thin hoses. When they slip off, nobody sees that the filter is full."}
+{"p": "smoke_unit_plate", "in": "cooling", "without": "The smoke suction unit has nothing to be screwed to and hangs on its pipe."}

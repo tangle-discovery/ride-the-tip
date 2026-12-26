@@ -1,0 +1,126 @@
+{
+ "edge": [
+  {
+   "section": 43,
+   "last_pct": 2.5,
+   "lower_down_deg": 5.822935134706464,
+   "upper_down_deg": 9.531199507339975,
+   "middle_down_deg": 7.67706732102322,
+   "strip_on_lower_off_middle_deg": 1.8541321863167557
+  },
+  {
+   "section": 43,
+   "last_pct": 5.0,
+   "lower_down_deg": 5.11515056283883,
+   "upper_down_deg": 9.71589749957702,
+   "middle_down_deg": 7.415524031207925,
+   "strip_on_lower_off_middle_deg": 2.300373468369095
+  },
+  {
+   "section": 43,
+   "last_pct": 10.0,
+   "lower_down_deg": 3.6570364593063034,
+   "upper_down_deg": 10.065740204928604,
+   "middle_down_deg": 6.861388332117453,
+   "strip_on_lower_off_middle_deg": 3.2043518728111504
+  },
+  {
+   "section": 46,
+   "last_pct": 2.5,
+   "lower_down_deg": 5.822935134706464,
+   "upper_down_deg": 9.531199507339975,
+   "middle_down_deg": 7.67706732102322,
+   "strip_on_lower_off_middle_deg": 1.8541321863167557
+  },
+  {
+   "section": 46,
+   "last_pct": 5.0,
+   "lower_down_deg": 5.11515056283883,
+   "upper_down_deg": 9.71589749957702,
+   "middle_down_deg": 7.415524031207925,
+   "strip_on_lower_off_middle_deg": 2.300373468369095
+  },
+  {
+   "section": 46,
+   "last_pct": 10.0,
+   "lower_down_deg": 3.6570364593063034,
+   "upper_down_deg": 10.065740204928604,
+   "middle_down_deg": 6.861388332117453,
+   "strip_on_lower_off_middle_deg": 3.2043518728111504
+  },
+  {
+   "section": 49,
+   "last_pct": 2.5,
+   "lower_down_deg": 5.822935134706464,
+   "upper_down_deg": 9.531199507339975,
+   "middle_down_deg": 7.67706732102322,
+   "strip_on_lower_off_middle_deg": 1.8541321863167557
+  },
+  {
+   "section": 49,
+   "last_pct": 5.0,
+   "lower_down_deg": 5.11515056283883,
+   "upper_down_deg": 9.71589749957702,
+   "middle_down_deg": 7.415524031207925,
+   "strip_on_lower_off_middle_deg": 2.300373468369095
+  },
+  {
+   "section": 49,
+   "last_pct": 10.0,
+   "lower_down_deg": 3.6570364593063034,
+   "upper_down_deg": 10.065740204928604,
+   "middle_down_deg": 6.861388332117453,
+   "strip_on_lower_off_middle_deg": 3.2043518728111504
+  }
+ ],
+ "pitch": [
+  {
+   "wind": 8,
+   "reynolds_million": 9.863665540540536,
+   "slowed_air_mm": [
+    32.864276199303085,
+    65.72855239860617
+   ],
+   "louder_above_hz": [
+    698.73743333763,
+    2595.3104666826257
+   ]
+  },
+  {
+   "wind": 11,
+   "reynolds_million": 13.238749999999998,
+   "slowed_air_mm": [
+    30.9857735878099,
+    61.9715471756198
+   ],
+   "louder_above_hz": [
+    994.682282585492,
+    3694.534192460399
+   ]
+  },
+  {
+   "wind": 14,
+   "reynolds_million": 13.265810810810807,
+   "slowed_air_mm": [
+    30.973121738826354,
+    61.94624347765271
+   ],
+   "louder_above_hz": [
+    997.1226103852929,
+    3703.5982671453744
+   ]
+  },
+  {
+   "wind": 20,
+   "reynolds_million": 13.402618243243241,
+   "slowed_air_mm": [
+    30.909630247151863,
+    61.81926049430373
+   ],
+   "louder_above_hz": [
+    1009.4750325547852,
+    3749.4786923463453
+   ]
+  }
+ ]
+}

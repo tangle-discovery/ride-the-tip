@@ -1,0 +1,10 @@
+18:35:59 testing the solver
+{"flat": -0.2256, "standing": -0.2256, "sound": true, "mending_library": "foam-transpose.so"}
+18:36:00 ours_10_quick: solving, run settings, to iteration 800
+18:54:30 ours_10_quick: solver ended
+18:54:30 ours_10_quick: iteration 800, change of torque -0.35%, of thrust -0.13%
+18:54:30 ours_10_quick: solving, run settings, to iteration 1050
+19:20:56 ours_10_quick: solver ended
+19:20:56 ours_10_quick: iteration 1050, change of torque -0.02%, of thrust +0.01%
+19:20:57 ours_10_quick: sound; reducing
+19:20:57 ours_10_quick: done

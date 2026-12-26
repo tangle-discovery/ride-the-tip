@@ -1,0 +1,658 @@
+{
+ "claims": [
+  {
+   "id": "analysis.bearings.front_weight",
+   "label": "Front bearing radial load from weight alone",
+   "value": 17745600.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py statics on published masses and positions",
+   "note": "published masses and stations, centre of mass of the blades from the drawn blades: hub 69.0 t at 4.36 m and blades 203.8 t at 7.13 m ahead of the front bearing, generator rotor 130.3 t behind it, bearings 1.2 m apart"
+  },
+  {
+   "id": "analysis.bearings.rear_weight",
+   "label": "Rear bearing radial load from weight alone, pulling down",
+   "value": 13659600.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py statics on published masses and positions",
+   "note": "same inputs"
+  },
+  {
+   "id": "analysis.bearings.front_max",
+   "label": "Front bearing highest radial load in all runs",
+   "value": 57285500.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "Earlier loads: 5.34e+07 (first controller), 5.29e+07 (published controller, narrow repeating wind, no blade twist). Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+  },
+  {
+   "id": "analysis.bearings.rear_max",
+   "label": "Rear bearing highest radial load in all runs",
+   "value": 53215900.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "Earlier loads: 5.05e+07 (first controller), 4.99e+07 (published controller, narrow repeating wind, no blade twist). Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+  },
+  {
+   "id": "analysis.bearings.needed_front",
+   "label": "Dynamic rating a front bearing needs for 25 years at the published spacing",
+   "value": 66427100.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "Earlier loads: 6.18e+07 (first controller), 6.19e+07 (published controller, narrow repeating wind, no blade twist). loads x speed only; 3.6 times the catalogue figure below. 988 mm of roller in our ring space"
+  },
+  {
+   "id": "analysis.bearings.needed_rear",
+   "label": "Dynamic rating a rear bearing needs for 25 years at the published spacing",
+   "value": 77474500.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "Earlier loads: 6.95e+07 (first controller), 6.97e+07 (published controller, narrow repeating wind, no blade twist). 4.1 times the catalogue figure; 1215 mm of roller over two rows. Both sets together need 2.20 m of roller in a 1.2 m spacing: they do not fit"
+  },
+  {
+   "id": "analysis.bearings.catalogue",
+   "label": "Largest-bore spherical roller bearing we found listed: 248/1800, bore 1.8 m",
+   "value": 18700000.0,
+   "unit": "N",
+   "kind": "published",
+   "source": "https://medias.schaeffler.com/medias/en!hp.ec.br.pr/248*248/1800-B-MB",
+   "note": "opened: false. Read from a search result; the page refuses us. No listed bearing found at the published 2.2 m bore, so one would be made to order"
+  },
+  {
+   "id": "analysis.bearings.C_front",
+   "label": "Rating of the front roller set we drew",
+   "value": 39117700.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. ISO 281 formula; one row of 49 rollers 135 x 500 mm"
+  },
+  {
+   "id": "analysis.bearings.C_rear",
+   "label": "Rating of the rear roller set we drew",
+   "value": 34542300.0,
+   "unit": "N",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. two rows of 49 rollers 135 x 215 mm, 6.88 degrees"
+  },
+  {
+   "id": "analysis.bearings.L10_pair",
+   "label": "Basic life of our two roller sets together",
+   "value": 1.29445,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "Earlier loads: 1.77 (first controller), 1.75 (published controller, narrow repeating wind, no blade twist). Those hung the blades at the place of the hub, 4.36 m ahead of the front bearing instead of 7.13, and took 10 degrees for the contact angle instead of the 6.9 drawn, so they cannot be compared with this figure one to one. The number to quote: the pair fails when either one does, so it lasts shorter than each alone. belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. One wind seed at a time: 1.21 to 1.34. Weight alone, no wind: 4 front, 7 rear"
+  },
+  {
+   "id": "analysis.bearings.L10_front",
+   "label": "Basic life of the front roller set we drew",
+   "value": 4.27924,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "Earlier loads: 5.44 (first controller), 5.41 (published controller, narrow repeating wind, no blade twist). belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+  },
+  {
+   "id": "analysis.bearings.L10_rear",
+   "label": "Basic life of the rear roller set we drew",
+   "value": 1.69271,
+   "unit": "years",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "Earlier loads: 2.37 (first controller), 2.35 (published controller, narrow repeating wind, no blade twist). belongs to OUR roller set, not to the reference, which names no bearing. The constants of ISO 281 are from memory and no maker's figure stands behind the rating. Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+  },
+  {
+   "id": "analysis.bearings.fa_fr",
+   "label": "Rear bearing mean axial over mean radial load",
+   "value": 0.128766,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "limit e = 0.18 for a contact angle of 6.9 degrees; above it one roller row unloads"
+  },
+  {
+   "id": "analysis.bearings.fa_fr_time",
+   "label": "Operating time with axial/radial above e",
+   "value": 29.5775,
+   "unit": "%",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "Load series: sim/turbine.js with the published controller (sim/rosco.js)"
+  },
+  {
+   "id": "analysis.bearings.hertz_front",
+   "label": "Contact pressure, our front set, life-equivalent load",
+   "value": 1307200000.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "most loaded roller 1485 kN, hand 4.08 F/Z 1484 kN"
+  },
+  {
+   "id": "analysis.bearings.hertz_rear",
+   "label": "Contact pressure, our rear set, mean load",
+   "value": 1470630000.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": ""
+  },
+  {
+   "id": "analysis.bearings.hertz_front_max",
+   "label": "Contact pressure, our front set, highest load",
+   "value": 2343920000.0,
+   "unit": "Pa",
+   "kind": "computed",
+   "source": "analysis/bearings/bearings.py",
+   "note": "ISO 76 static limit for rollers is 4 GPa"
+  }
+ ],
+ "data": {
+  "bins": [
+   {
+    "U": 4,
+    "P1": 18895200.0,
+    "P2": 18122700.0,
+    "Fr2": 14446500.0,
+    "Fa": 792077.0,
+    "FaFr": 0.0545149,
+    "hours": 8037.66,
+    "My": 702412.0,
+    "Mystd": 3763930.0
+   },
+   {
+    "U": 4,
+    "P1": 16834600.0,
+    "P2": 16045600.0,
+    "Fr2": 11900800.0,
+    "Fa": 837247.0,
+    "FaFr": 0.0679051,
+    "hours": 8037.66,
+    "My": 2800840.0,
+    "Mystd": 4506810.0
+   },
+   {
+    "U": 4,
+    "P1": 18148100.0,
+    "P2": 17074000.0,
+    "Fr2": 13502100.0,
+    "Fa": 748463.0,
+    "FaFr": 0.0558042,
+    "hours": 8037.66,
+    "My": 1128510.0,
+    "Mystd": 4115160.0
+   },
+   {
+    "U": 6,
+    "P1": 16301300.0,
+    "P2": 16563300.0,
+    "Fr2": 11336200.0,
+    "Fa": 1145530.0,
+    "FaFr": 0.103978,
+    "hours": 10312.4,
+    "My": 3631880.0,
+    "Mystd": 4753560.0
+   },
+   {
+    "U": 6,
+    "P1": 16408900.0,
+    "P2": 16890700.0,
+    "Fr2": 11615900.0,
+    "Fa": 1177270.0,
+    "FaFr": 0.103267,
+    "hours": 10312.4,
+    "My": 3422670.0,
+    "Mystd": 4442070.0
+   },
+   {
+    "U": 6,
+    "P1": 17501600.0,
+    "P2": 18004900.0,
+    "Fr2": 12542200.0,
+    "Fa": 1195920.0,
+    "FaFr": 0.0966113,
+    "hours": 10312.4,
+    "My": 2387550.0,
+    "Mystd": 5229400.0
+   },
+   {
+    "U": 8,
+    "P1": 16004200.0,
+    "P2": 18873900.0,
+    "Fr2": 11208900.0,
+    "Fa": 1710430.0,
+    "FaFr": 0.150211,
+    "hours": 11048.2,
+    "My": 5790680.0,
+    "Mystd": 6668670.0
+   },
+   {
+    "U": 8,
+    "P1": 15453200.0,
+    "P2": 18484700.0,
+    "Fr2": 10598400.0,
+    "Fa": 1762600.0,
+    "FaFr": 0.170857,
+    "hours": 11048.2,
+    "My": 5912220.0,
+    "Mystd": 5344890.0
+   },
+   {
+    "U": 8,
+    "P1": 17002700.0,
+    "P2": 19361000.0,
+    "Fr2": 12041600.0,
+    "Fa": 1654450.0,
+    "FaFr": 0.13757,
+    "hours": 11048.2,
+    "My": 3752070.0,
+    "Mystd": 5308690.0
+   },
+   {
+    "U": 10,
+    "P1": 16672100.0,
+    "P2": 21534500.0,
+    "Fr2": 11576500.0,
+    "Fa": 2123320.0,
+    "FaFr": 0.182697,
+    "hours": 10424.4,
+    "My": 6643710.0,
+    "Mystd": 7177690.0
+   },
+   {
+    "U": 10,
+    "P1": 16802300.0,
+    "P2": 21936200.0,
+    "Fr2": 11715500.0,
+    "Fa": 2249750.0,
+    "FaFr": 0.188884,
+    "hours": 10424.4,
+    "My": 5545530.0,
+    "Mystd": 6668310.0
+   },
+   {
+    "U": 10,
+    "P1": 16305100.0,
+    "P2": 22140500.0,
+    "Fr2": 11278700.0,
+    "Fa": 2328320.0,
+    "FaFr": 0.212855,
+    "hours": 10424.4,
+    "My": 8203060.0,
+    "Mystd": 7137730.0
+   },
+   {
+    "U": 12,
+    "P1": 17071600.0,
+    "P2": 21676200.0,
+    "Fr2": 11976300.0,
+    "Fa": 2038160.0,
+    "FaFr": 0.176616,
+    "hours": 8870.21,
+    "My": 8274870.0,
+    "Mystd": 8839700.0
+   },
+   {
+    "U": 12,
+    "P1": 16964100.0,
+    "P2": 21243100.0,
+    "Fr2": 11506900.0,
+    "Fa": 2055840.0,
+    "FaFr": 0.184127,
+    "hours": 8870.21,
+    "My": 6688690.0,
+    "Mystd": 7900460.0
+   },
+   {
+    "U": 12,
+    "P1": 19813300.0,
+    "P2": 24218700.0,
+    "Fr2": 14821700.0,
+    "Fa": 2071630.0,
+    "FaFr": 0.139691,
+    "hours": 8870.21,
+    "My": 4219420.0,
+    "Mystd": 7620930.0
+   },
+   {
+    "U": 14,
+    "P1": 17464200.0,
+    "P2": 21091900.0,
+    "Fr2": 12159800.0,
+    "Fa": 1772800.0,
+    "FaFr": 0.153894,
+    "hours": 6893.47,
+    "My": 8326750.0,
+    "Mystd": 7882950.0
+   },
+   {
+    "U": 14,
+    "P1": 18199000.0,
+    "P2": 21499100.0,
+    "Fr2": 12550500.0,
+    "Fa": 1754830.0,
+    "FaFr": 0.143883,
+    "hours": 6893.47,
+    "My": 7608510.0,
+    "Mystd": 9312350.0
+   },
+   {
+    "U": 14,
+    "P1": 16449700.0,
+    "P2": 19853400.0,
+    "Fr2": 11378200.0,
+    "Fa": 1770110.0,
+    "FaFr": 0.159772,
+    "hours": 6893.47,
+    "My": 7844900.0,
+    "Mystd": 8293290.0
+   },
+   {
+    "U": 16,
+    "P1": 19830100.0,
+    "P2": 22830700.0,
+    "Fr2": 14233400.0,
+    "Fa": 1582790.0,
+    "FaFr": 0.116921,
+    "hours": 4929.93,
+    "My": 7657990.0,
+    "Mystd": 9761810.0
+   },
+   {
+    "U": 16,
+    "P1": 20673000.0,
+    "P2": 23670700.0,
+    "Fr2": 14119800.0,
+    "Fa": 1573320.0,
+    "FaFr": 0.12192,
+    "hours": 4929.93,
+    "My": 9022880.0,
+    "Mystd": 10271000.0
+   },
+   {
+    "U": 16,
+    "P1": 19964900.0,
+    "P2": 22816300.0,
+    "Fr2": 13588700.0,
+    "Fa": 1578010.0,
+    "FaFr": 0.129019,
+    "hours": 4929.93,
+    "My": 7834210.0,
+    "Mystd": 9017710.0
+   },
+   {
+    "U": 18,
+    "P1": 20604600.0,
+    "P2": 23134900.0,
+    "Fr2": 14494100.0,
+    "Fa": 1426190.0,
+    "FaFr": 0.107386,
+    "hours": 3260.3,
+    "My": 8543100.0,
+    "Mystd": 9810190.0
+   },
+   {
+    "U": 18,
+    "P1": 19484000.0,
+    "P2": 21857700.0,
+    "Fr2": 13976100.0,
+    "Fa": 1431850.0,
+    "FaFr": 0.105844,
+    "hours": 3260.3,
+    "My": 7967230.0,
+    "Mystd": 10922900.0
+   },
+   {
+    "U": 18,
+    "P1": 20355700.0,
+    "P2": 22997600.0,
+    "Fr2": 14871000.0,
+    "Fa": 1452710.0,
+    "FaFr": 0.102858,
+    "hours": 3260.3,
+    "My": 7948860.0,
+    "Mystd": 10286200.0
+   },
+   {
+    "U": 20,
+    "P1": 20324400.0,
+    "P2": 22706600.0,
+    "Fr2": 14584400.0,
+    "Fa": 1345230.0,
+    "FaFr": 0.0987242,
+    "hours": 2000.48,
+    "My": 9268790.0,
+    "Mystd": 9722740.0
+   },
+   {
+    "U": 20,
+    "P1": 21715400.0,
+    "P2": 24117700.0,
+    "Fr2": 15746500.0,
+    "Fa": 1342170.0,
+    "FaFr": 0.0899247,
+    "hours": 2000.48,
+    "My": 9120390.0,
+    "Mystd": 12489400.0
+   },
+   {
+    "U": 20,
+    "P1": 22272200.0,
+    "P2": 24175400.0,
+    "Fr2": 15323200.0,
+    "Fa": 1328290.0,
+    "FaFr": 0.0971057,
+    "hours": 2000.48,
+    "My": 6661520.0,
+    "Mystd": 11098200.0
+   },
+   {
+    "U": 22,
+    "P1": 21094900.0,
+    "P2": 23554700.0,
+    "Fr2": 14906100.0,
+    "Fa": 1262360.0,
+    "FaFr": 0.0938461,
+    "hours": 1141.55,
+    "My": 11774700.0,
+    "Mystd": 11701500.0
+   },
+   {
+    "U": 22,
+    "P1": 18144700.0,
+    "P2": 20826700.0,
+    "Fr2": 12910600.0,
+    "Fa": 1262440.0,
+    "FaFr": 0.105688,
+    "hours": 1141.55,
+    "My": 12652300.0,
+    "Mystd": 11567800.0
+   },
+   {
+    "U": 22,
+    "P1": 20437300.0,
+    "P2": 22619400.0,
+    "Fr2": 13981200.0,
+    "Fa": 1249450.0,
+    "FaFr": 0.0960412,
+    "hours": 1141.55,
+    "My": 10595700.0,
+    "Mystd": 11233300.0
+   },
+   {
+    "U": 24,
+    "P1": 20388100.0,
+    "P2": 22620100.0,
+    "Fr2": 15121300.0,
+    "Fa": 1214850.0,
+    "FaFr": 0.0844535,
+    "hours": 606.886,
+    "My": 10368800.0,
+    "Mystd": 12289900.0
+   },
+   {
+    "U": 24,
+    "P1": 23269200.0,
+    "P2": 25361500.0,
+    "Fr2": 16751500.0,
+    "Fa": 1205770.0,
+    "FaFr": 0.0778353,
+    "hours": 606.886,
+    "My": 9684070.0,
+    "Mystd": 13643800.0
+   },
+   {
+    "U": 24,
+    "P1": 20179800.0,
+    "P2": 22218000.0,
+    "Fr2": 14205200.0,
+    "Fa": 1196330.0,
+    "FaFr": 0.0896144,
+    "hours": 606.886,
+    "My": 11212000.0,
+    "Mystd": 12515300.0
+   }
+  ],
+  "L": [
+   4.27924,
+   1.69271,
+   1.29445
+  ],
+  "rows": [
+   15663900.0,
+   2260350.0
+  ],
+  "reversal_hours": 19003.1,
+  "hours": 202576.0,
+  "a_iso": {
+   "0.1": [
+    [
+     0.247403,
+     1.05076
+    ],
+    [
+     0.222127,
+     1.05076
+    ]
+   ],
+   "0.3": [
+    [
+     0.424966,
+     1.05076
+    ],
+    [
+     0.356129,
+     1.05076
+    ]
+   ],
+   "0.6": [
+    [
+     0.711125,
+     1.05076
+    ],
+    [
+     0.556214,
+     1.05076
+    ]
+   ]
+  },
+  "half_width": [
+   0.00144683,
+   0.00162772
+  ],
+  "Q": [
+   1485420.0,
+   808429.0
+  ],
+  "extreme": [
+   57285500.0,
+   53215900.0
+  ],
+  "equivalent": [
+   17817300.0,
+   20588900.0
+  ],
+  "sweep": {
+   "1.2": 1.29445,
+   "1.8": 3.11269,
+   "2.4": 4.99189,
+   "3.0": 6.61315,
+   "3.6": 7.95321,
+   "4.8": 9.97503,
+   "6.0": 11.4047,
+   "7.2": 12.4642,
+   "8.4": 13.2796
+  },
+  "each": {
+   "1.2": [
+    4.27924,
+    1.69271
+   ],
+   "1.8": [
+    12.6022,
+    3.827
+   ],
+   "2.4": [
+    25.2286,
+    5.83854
+   ],
+   "3.0": [
+    41.1209,
+    7.46919
+   ],
+   "3.6": [
+    59.1368,
+    8.77443
+   ],
+   "4.8": [
+    97.8661,
+    10.7074
+   ],
+   "6.0": [
+    136.289,
+    12.0651
+   ],
+   "7.2": [
+    172.05,
+    13.0724
+   ],
+   "8.4": [
+    204.354,
+    13.8495
+   ]
+  },
+  "needed": [
+   66427100.0,
+   77474500.0
+  ],
+  "roller_length": [
+   0.987753,
+   1.2148
+  ],
+  "weight_only": [
+   4.44909,
+   7.03139
+  ],
+  "by_seed": [
+   [
+    4.43049,
+    1.75972
+   ],
+   [
+    4.44777,
+    1.74151
+   ],
+   [
+    3.99171,
+    1.58777
+   ]
+  ]
+ }
+}

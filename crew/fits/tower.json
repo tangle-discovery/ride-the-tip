@@ -1,0 +1,51 @@
+[
+ {
+  "a": "tower.tower_weld_long_*",
+  "b": "tower.tower_shell*",
+  "kind": "weld",
+  "deep": 4.5,
+  "why": "cap of the weld, melted into the plate it joins"
+ },
+ {
+  "a": "tower.tower_weld_inside*",
+  "b": "tower.tower_shell*",
+  "kind": "weld",
+  "deep": 4.5,
+  "why": "cap of the weld, melted into the plate it joins"
+ },
+ {
+  "a": "tower.tower_weld_outside*",
+  "b": "tower.tower_shell*",
+  "kind": "weld",
+  "deep": 4.5,
+  "why": "cap of the weld, melted into the plate it joins"
+ },
+ {
+  "a": "tower.tower_weld_inside*",
+  "b": "tower.tower_flange_*",
+  "kind": "weld",
+  "deep": 4.5,
+  "why": "cap of the weld between can and flange neck"
+ },
+ {
+  "a": "tower.tower_weld_outside*",
+  "b": "tower.tower_flange_*",
+  "kind": "weld",
+  "deep": 4.5,
+  "why": "cap of the weld between can and flange neck"
+ },
+ {
+  "a": "tower.tower_band_boss_*",
+  "b": "tower.tower_flange_*",
+  "kind": "weld",
+  "deep": 4.0,
+  "why": "boss welded to the neck of the flange"
+ },
+ {
+  "a": "tower.door_frame*",
+  "b": "tower.door_weld*",
+  "kind": "weld",
+  "deep": 4.5,
+  "why": "weld between door frame and tower wall"
+ }
+]

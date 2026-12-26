@@ -1,0 +1,55 @@
+clash.py 08:00 UTC. 25886 pieces tested, 125915 pairs. Overlaps deeper than 5 mm, floating pieces, open solids. Frame nacelle (tower, transition: world), mm. Time was up: 505 pairs and 22969 loose pieces are left for the next run.
+
+electrical: 13751 pieces, 463 kinds (its own file); 106 overlaps by kind, 1857 pieces floating
+     60 mm   core_foot in core_packet_4, 3 places, deepest at (-700, -5119, 1673)
+  floating   1 x cage_post with 124 pieces that hold to it at (1050, -4900, 6254); nearest is electrical.cage_latch, 8 mm away
+     58 mm   core_foot in core_packet_3, 3 places, deepest at (498, -5307, 1695)
+  floating   1 x deck_rail_aux with 120 pieces that hold to it at (2175, -5560, 5480); nearest is electrical.dist_latch, 9 mm away
+     58 mm   core_foot in core_packet_5, 3 places, deepest at (502, -5117, 1695)
+  floating   165 x mesh_tray at (-2600, 4021, 4664); nothing within 60 mm
+     54 mm   core_packet_4 in hv_lead, 3 places, deepest at (1580, -5182, 4046)
+  floating   28 x fuse_blade with 2 pieces that hold to it at (-2280, 4954, 1766); nearest is electrical.fuse_base, 16 mm away
+     52 mm   export_cable_2 in overhead_ladder, 1 place, deepest at (-318, -2827, 4641)
+  floating   13 x tray_hanger with 4 pieces that hold to it at (-2700, 4030, 5195); nothing within 60 mm
+     51 mm   export_cable_0 in overhead_ladder, 2 places, deepest at (-584, -2832, 4643)
+  floating   48 x lv_winding at (-460, -5180, 2268); nearest is electrical.end_ring, 6 mm away
+     50 mm   export_cable_1 in overhead_ladder, 1 place, deepest at (-447, -2827, 4637)
+  floating   3 x gas_line with 15 pieces that hold to it at (-2495, -5321, 6467); nearest is electrical.gis_vessel, 10 mm away
+     42 mm   conservator in export_stirrup, 2 places, deepest at (-1120, -4440, 4693)
+  floating   40 x choke_fan at (1350, 5412, 3420); nearest is electrical.fan_plate, 25 mm away
+     37 mm   export_cable_2 in oil_level_gauge, 1 place, deepest at (-1191, -4346, 4851)
+  floating   3 x density_monitor with 12 pieces that hold to it at (-2560, -5323, 6664); nearest is electrical.gis_vessel, 7 mm away
+     37 mm   export_cable_2 in gauge_bezel, 1 place, deepest at (-1224, -4348, 4868)
+  floating   37 x tank_fin at (-1090, -6055, 2775); nothing within 60 mm
+     34 mm   core_packet_4 in tank_cover, 1 place, deepest at (482, -5188, 4066)
+  floating   36 x laminated_bus_minus at (-1373, 5125, 2070); nearest is electrical.laminated_bus_plus, 21 mm away
+     34 mm   burst_chute in cable_box, 2 places, deepest at (100, -5494, 6590)
+  floating   34 x cage_mesh_side at (1046, -5750, 6270); nearest is electrical.cage_post, 20 mm away
+     33 mm   export_cable_1 in overhead_post, 1 place, deepest at (-685, -4112, 4748)
+
+cooling: 13037 pieces, 508 kinds (its own file); 213 overlaps by kind, 1260 pieces floating
+     56 mm   skid_glycol_hot in three_way_body, 2 places, deepest at (3701, 5124, 3366)
+  floating   120 x cool_gauge at (3146, 4417, 2718); nearest is cooling.gauge_board, 32 mm away
+     56 mm   fire_bottle in fire_strap_front, 10 places, deepest at (5578, -4343, 2470)
+  floating   80 x pump_motor at (3786, 4610, 1750); nearest is cooling.pump_coupling_guard, 29 mm away
+     55 mm   cool_butterfly_disc_114 in stator_cold_starboard, 1 place, deepest at (-3952, -4642, 2504)
+  floating   49 x dry_mesh_door at (2475, 5189, 5640); nearest is cooling.dry_panel_front, 51 mm away
+     55 mm   cool_butterfly_disc_114 in stator_hot_starboard, 1 place, deepest at (-4258, -3146, 8114)
+  floating   48 x glycol_pump at (3532, 4485, 1750); nothing within 60 mm
+     55 mm   cool_butterfly_disc_114 in stator_hot_port, 1 place, deepest at (-4258, 3254, 8114)
+  floating   4 x water_pump_motor with 10 pieces that hold to it at (4050, 5330, 2415); nearest is cooling.water_pump_motor, 23 mm away
+     55 mm   cool_butterfly_disc_114 in stator_cold_port, 1 place, deepest at (-3948, 4642, 2504)
+  floating   43 x cool_clamp_114 at (-3240, 5274, 4556); nearest is cooling.rack_strut_540, 22 mm away
+     54 mm   cool_butterfly_lever_89 in skid_suction_header, 2 places, deepest at (4323, -4798, 2830)
+  floating   40 x valve_tag_chain at (2906, -4304, 2856); nearest is cooling.cool_butterfly_body_76, 8 mm away
+     54 mm   cool_arrow_114 in rack_hot_port, 1 place, deepest at (-2868, 5402, 4553)
+  floating   40 x gauge_board_valve at (3183, 4430, 2616); nearest is cooling.gauge_board, 16 mm away
+     48 mm   stator_hot_starboard in valve_tag, 1 place, deepest at (-4265, -3200, 8124)
+  floating   1 x filter_house_shell with 37 pieces that hold to it at (3930, 5530, 6350); nearest is cooling.salt_filter_rail, 8 mm away
+     48 mm   stator_hot_port in valve_tag, 1 place, deepest at (-4265, 3200, 8124)
+  floating   36 x rack_beam_plate at (-2242, 5657, 5228); nearest is cooling.rack_rod_nut, 13 mm away
+     47 mm   expansion_pipe in skid_suction_header, 2 places, deepest at (4311, -5038, 2833)
+  floating   31 x cool_ubolt_60 at (-2200, 6066, 4411); nearest is cooling.rack_strut_570, 39 mm away
+     47 mm   duct_fan_body in rack_duct_strap, 3 places, deepest at (3390, 5828, 4856)
+  floating   30 x cool_sensor_head at (5121, -5700, 10335); nearest is cooling.cool_thermowell, 36 mm away
+     46 mm   cool_butterfly_lever_76 in water_pump_shell, 2 places, deepest at (4050, 5407, 1896)

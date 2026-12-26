@@ -1,0 +1,385 @@
+{
+ "WITHDRAWN": "Do not quote any temperature, torque share or outside temperature from this file. The air coolers inside the stator were assumed much better than their drawn fins allow, the fans would probably stall at the flow found here, and the road of the air was not followed through the drawing. Also gone with them: every \"full torque up to\" figure. A new sum replaces this file. Losses by crowding of the current are in slot_eddy.json and stand.",
+ "as drawn": {
+  "result": "no balance: the copper grows hotter without end",
+  "torque_share_at_140_C": 0.2
+ },
+ "as drawn, coil of 80 turns": {
+  "kW": {
+   "copper_plain": 628,
+   "copper_crowding": 106,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 6.3,
+   "pressure_Pa": 245,
+   "ducts": 6,
+   "speed_gap": 6.2,
+   "speed_duct": 7.7,
+   "speed_behind the iron": 11.0,
+   "speed_window": 2.0
+  },
+  "film_duct": 36,
+  "kW_to_water_in_iron": 594,
+  "kW_to_air": 550,
+  "glycol_C": 186,
+  "roof_fins_m2_a_side": 174,
+  "water_C": 190,
+  "magnets_C": 220,
+  "current_more": 1.36,
+  "air_into_the_gap_C": 214,
+  "air_leaving_the_iron_C": 248,
+  "hottest_copper_C": 359,
+  "copper_mean_C": 340,
+  "tooth_tip_C": 309,
+  "yoke_C": 227,
+  "torque_share_at_140_C": 0.2
+ },
+ "the same, fins of the roof coolers 2.6 mm apart": {
+  "kW": {
+   "copper_plain": 336,
+   "copper_crowding": 103,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 6.3,
+   "pressure_Pa": 245,
+   "ducts": 6,
+   "speed_gap": 6.2,
+   "speed_duct": 7.7,
+   "speed_behind the iron": 11.0,
+   "speed_window": 2.0
+  },
+  "film_duct": 36,
+  "kW_to_water_in_iron": 451,
+  "kW_to_air": 399,
+  "glycol_C": 80,
+  "roof_fins_m2_a_side": 478,
+  "water_C": 82,
+  "magnets_C": 109,
+  "current_more": 1.156,
+  "air_into_the_gap_C": 102,
+  "air_leaving_the_iron_C": 127,
+  "hottest_copper_C": 205,
+  "copper_mean_C": 191,
+  "tooth_tip_C": 173,
+  "yoke_C": 111,
+  "torque_share_at_140_C": 0.54
+ },
+ "80 turns, slit 20 mm behind the iron": {
+  "kW": {
+   "copper_plain": 305,
+   "copper_crowding": 109,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 11.4,
+   "pressure_Pa": 233,
+   "ducts": 24,
+   "speed_gap": 11.1,
+   "speed_duct": 3.5,
+   "speed_behind the iron": 6.6,
+   "speed_window": 3.7
+  },
+  "film_duct": 22,
+  "kW_to_water_in_iron": 365,
+  "kW_to_air": 459,
+  "glycol_C": 79,
+  "roof_fins_m2_a_side": 478,
+  "water_C": 82,
+  "magnets_C": 101,
+  "current_more": 1.144,
+  "air_into_the_gap_C": 94,
+  "air_leaving_the_iron_C": 117,
+  "hottest_copper_C": 173,
+  "copper_mean_C": 165,
+  "tooth_tip_C": 144,
+  "yoke_C": 105,
+  "torque_share_at_140_C": 0.74
+ },
+ "80 turns, slit 20 mm, fans twice as fast": {
+  "kW": {
+   "copper_plain": 285,
+   "copper_crowding": 113,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 22.8,
+   "pressure_Pa": 930,
+   "ducts": 24,
+   "speed_gap": 22.2,
+   "speed_duct": 6.9,
+   "speed_behind the iron": 13.2,
+   "speed_window": 7.3
+  },
+  "film_duct": 34,
+  "kW_to_water_in_iron": 276,
+  "kW_to_air": 532,
+  "glycol_C": 79,
+  "roof_fins_m2_a_side": 478,
+  "water_C": 82,
+  "magnets_C": 95,
+  "current_more": 1.135,
+  "air_into_the_gap_C": 89,
+  "air_leaving_the_iron_C": 104,
+  "hottest_copper_C": 152,
+  "copper_mean_C": 146,
+  "tooth_tip_C": 126,
+  "yoke_C": 100,
+  "torque_share_at_140_C": 0.89
+ },
+ "80 turns, slit 20 mm, fans 400 Pa and 2.4 m3/s": {
+  "kW": {
+   "copper_plain": 298,
+   "copper_crowding": 110,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 14.5,
+   "pressure_Pa": 375,
+   "ducts": 24,
+   "speed_gap": 14.1,
+   "speed_duct": 4.4,
+   "speed_behind the iron": 8.4,
+   "speed_window": 4.7
+  },
+  "film_duct": 26,
+  "kW_to_water_in_iron": 334,
+  "kW_to_air": 484,
+  "glycol_C": 79,
+  "roof_fins_m2_a_side": 478,
+  "water_C": 82,
+  "magnets_C": 99,
+  "current_more": 1.14,
+  "air_into_the_gap_C": 92,
+  "air_leaving_the_iron_C": 113,
+  "hottest_copper_C": 165,
+  "copper_mean_C": 158,
+  "tooth_tip_C": 138,
+  "yoke_C": 103,
+  "torque_share_at_140_C": 0.79
+ },
+ "the same, tubes sit worse in the sheets: 400 W/m2K": {
+  "kW": {
+   "copper_plain": 302,
+   "copper_crowding": 110,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 14.5,
+   "pressure_Pa": 375,
+   "ducts": 24,
+   "speed_gap": 14.1,
+   "speed_duct": 4.4,
+   "speed_behind the iron": 8.4,
+   "speed_window": 4.7
+  },
+  "film_duct": 26,
+  "kW_to_water_in_iron": 280,
+  "kW_to_air": 542,
+  "glycol_C": 79,
+  "roof_fins_m2_a_side": 478,
+  "water_C": 83,
+  "magnets_C": 100,
+  "current_more": 1.142,
+  "air_into_the_gap_C": 93,
+  "air_leaving_the_iron_C": 117,
+  "hottest_copper_C": 170,
+  "copper_mean_C": 163,
+  "tooth_tip_C": 140,
+  "yoke_C": 114,
+  "torque_share_at_140_C": 0.76
+ },
+ "the same, only half the water": {
+  "kW": {
+   "copper_plain": 301,
+   "copper_crowding": 110,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 14.5,
+   "pressure_Pa": 375,
+   "ducts": 24,
+   "speed_gap": 14.1,
+   "speed_duct": 4.4,
+   "speed_behind the iron": 8.4,
+   "speed_window": 4.7
+  },
+  "film_duct": 26,
+  "kW_to_water_in_iron": 293,
+  "kW_to_air": 527,
+  "glycol_C": 79,
+  "roof_fins_m2_a_side": 478,
+  "water_C": 91,
+  "magnets_C": 100,
+  "current_more": 1.142,
+  "air_into_the_gap_C": 93,
+  "air_leaving_the_iron_C": 116,
+  "hottest_copper_C": 169,
+  "copper_mean_C": 162,
+  "tooth_tip_C": 140,
+  "yoke_C": 112,
+  "torque_share_at_140_C": 0.77
+ },
+ "the same, roof coolers two deep": {
+  "kW": {
+   "copper_plain": 273,
+   "copper_crowding": 111,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 14.5,
+   "pressure_Pa": 375,
+   "ducts": 24,
+   "speed_gap": 14.1,
+   "speed_duct": 4.4,
+   "speed_behind the iron": 8.4,
+   "speed_window": 4.7
+  },
+  "film_duct": 26,
+  "kW_to_water_in_iron": 326,
+  "kW_to_air": 469,
+  "glycol_C": 64,
+  "roof_fins_m2_a_side": 956,
+  "water_C": 67,
+  "magnets_C": 83,
+  "current_more": 1.118,
+  "air_into_the_gap_C": 77,
+  "air_leaving_the_iron_C": 97,
+  "hottest_copper_C": 148,
+  "copper_mean_C": 140,
+  "tooth_tip_C": 121,
+  "yoke_C": 87,
+  "torque_share_at_140_C": 0.93
+ },
+ "the same, 30 C outside": {
+  "kW": {
+   "copper_plain": 258,
+   "copper_crowding": 112,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 14.5,
+   "pressure_Pa": 375,
+   "ducts": 24,
+   "speed_gap": 14.1,
+   "speed_duct": 4.4,
+   "speed_behind the iron": 8.4,
+   "speed_window": 4.7
+  },
+  "film_duct": 26,
+  "kW_to_water_in_iron": 320,
+  "kW_to_air": 459,
+  "glycol_C": 54,
+  "roof_fins_m2_a_side": 956,
+  "water_C": 57,
+  "magnets_C": 73,
+  "current_more": 1.103,
+  "air_into_the_gap_C": 66,
+  "air_leaving_the_iron_C": 86,
+  "hottest_copper_C": 136,
+  "copper_mean_C": 128,
+  "tooth_tip_C": 110,
+  "yoke_C": 77,
+  "torque_share_at_140_C": 1.03
+ },
+ "one deep, 30 C outside": {
+  "kW": {
+   "copper_plain": 281,
+   "copper_crowding": 111,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 14.5,
+   "pressure_Pa": 375,
+   "ducts": 24,
+   "speed_gap": 14.1,
+   "speed_duct": 4.4,
+   "speed_behind the iron": 8.4,
+   "speed_window": 4.7
+  },
+  "film_duct": 26,
+  "kW_to_water_in_iron": 328,
+  "kW_to_air": 474,
+  "glycol_C": 69,
+  "roof_fins_m2_a_side": 478,
+  "water_C": 72,
+  "magnets_C": 88,
+  "current_more": 1.125,
+  "air_into_the_gap_C": 81,
+  "air_leaving_the_iron_C": 102,
+  "hottest_copper_C": 153,
+  "copper_mean_C": 146,
+  "tooth_tip_C": 126,
+  "yoke_C": 92,
+  "torque_share_at_140_C": 0.89
+ },
+ "two deep and fans of 1000 Pa, 3.6 m3/s": {
+  "kW": {
+   "copper_plain": 262,
+   "copper_crowding": 114,
+   "iron": 342,
+   "stray": 68
+  },
+  "air": {
+   "flow_m3_s": 22.8,
+   "pressure_Pa": 930,
+   "ducts": 24,
+   "speed_gap": 22.2,
+   "speed_duct": 6.9,
+   "speed_behind the iron": 13.2,
+   "speed_window": 7.3
+  },
+  "film_duct": 34,
+  "kW_to_water_in_iron": 270,
+  "kW_to_air": 516,
+  "glycol_C": 64,
+  "roof_fins_m2_a_side": 956,
+  "water_C": 67,
+  "magnets_C": 80,
+  "current_more": 1.113,
+  "air_into_the_gap_C": 74,
+  "air_leaving_the_iron_C": 89,
+  "hottest_copper_C": 135,
+  "copper_mean_C": 129,
+  "tooth_tip_C": 110,
+  "yoke_C": 84,
+  "torque_share_at_140_C": 1.04
+ },
+ "with 12 K added: 80 turns, slit 20 mm, fans 400 Pa and 2.4 m3/s": {
+  "torque_share_on_a_day_of_40_C": 0.67,
+  "full_torque_up_to_outside_C": 9
+ },
+ "with 12 K added: the same, roof coolers two deep": {
+  "torque_share_on_a_day_of_40_C": 0.8,
+  "full_torque_up_to_outside_C": 23
+ },
+ "with 12 K added: two deep and fans of 1000 Pa, 3.6 m3/s": {
+  "torque_share_on_a_day_of_40_C": 0.92,
+  "full_torque_up_to_outside_C": 34
+ },
+ "check: plane field against slices, hottest copper C": {
+  "80 turns, slit 20 mm, fans 400 Pa and 2.4 m3/s": [
+   178,
+   165
+  ],
+  "the same, roof coolers two deep": [
+   160,
+   148
+  ],
+  "two deep and fans of 1000 Pa, 3.6 m3/s": [
+   143,
+   135
+  ]
+ }
+}

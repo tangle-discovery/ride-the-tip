@@ -1,0 +1,153 @@
+{"p": "bedplate", "in": "yaw", "way": "nodular", "does": "Carries rotor and generator, and turns their load from lying to standing.", "without": "Nothing joins the rotor to the tower, and it falls.", "made": "Pattern built in pieces, packed in sand, 63 tonnes of nodular iron poured in one go, cooled slowly in the mould, blasted; both flanges milled in one setting, painted. Ultrasound looks for shrinkage holes, magnetic powder for cracks, a test bar cast with it is pulled.", "size": "Assumed: wall, ribs and windows are ours, cad/drivetrain.py, in cast iron. The centre line and the end diameters follow the reference, which has a welded steel bend with a wall of 50 mm.", "from": "assumed"}
+{"p": "bedplate_rib_*|bedplate_door_rim|window_rim|nose_flange_gusset|foot_gusset|flank_rib|belly_rib", "in": "yaw", "way": "cast_on", "does": "{what}. It is cast in one with the bedplate.", "without": "The casting that carries the rotor bends more here, and cracks begin.", "load": "by eye"}
+{"p": "lifting_trunnion", "in": "yaw", "way": "cast_on", "does": "{what}.", "without": "The casting of 63 tonnes has to be turned with slings round its flanges, and can slip out.", "load": "by eye"}
+{"p": "cast_pad|core_cover_seat|stair_boss|top_platform_boss|back_tray_pad|casting_box_pad_*|vibration_sensor_boss|earth_boss", "in": "yaw", "way": "cast_on", "does": "{what}. Only the pad is milled, not the whole casting.", "without": "The part on it stands on three high spots of rough iron, works loose and shakes until it breaks.", "load": "none"}
+{"p": "casting_number|heat_number", "in": "yaw", "way": "cast_on", "does": "{what}.", "without": "Nobody can match the casting with its test papers, and a bad one is not found.", "made": "Letters stuck on the pattern; the sand takes them over and the iron fills them. Read against the pour book."}
+{"p": "parting_line|riser_scar", "in": "yaw", "way": "cast_on", "does": "{what}. It does nothing now.", "without": "The casting loses nothing: it is a trace of the mould. Left rough, it cuts hands and hides cracks.", "made": "It comes with the casting; knocked or sawn off, ground nearly flush, painted. The ground place is looked over for cracks.", "size": "Assumed: place and size drawn by us in {file}."}
+{"p": "window_edge_rubber|door_edge_rubber", "in": "yaw", "way": "rubber_profile", "does": "{what}.", "without": "Hoses are cut and people hurt their shins on an edge of cast iron."}
+{"p": "nose_nut_cap", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "Thread and nut rust, and a slack stud that holds the rotor cannot be pulled tight again."}
+{"p": "foot_bolt", "in": "yaw", "way": "bolt_hv", "does": "{what}.", "without": "The bedplate lifts at one side in every gust, the bolts break one after the other, and nacelle and rotor come down.", "size": "Assumed: M48 x 350 and number chosen in {file}; no sum of ours covers this joint."}
+{"p": "foot_dowel", "in": "yaw", "way": "pin", "does": "{what}.", "without": "Only friction keeps the bedplate from sliding on its ring, and in the worst gust the bolts are bent."}
+{"p": "foot_bolt_mark", "in": "yaw", "way": "paint_pen"}
+{"p": "trunnion_ring_mark", "in": "yaw", "way": "paint_mark", "does": "{what}.", "without": "Slings are put where the wall is thin, and the casting cracks when it is lifted."}
+{"p": "flank_conduit_*", "in": "yaw", "way": "plastic_tube", "does": "{what}.", "without": "People step on thin cables, and the sensors of the bearing go dead."}
+{"p": "flank_end_box_*|casting_box_*|casting_cable_box", "in": "yaw", "way": "bought", "does": "{what}.", "without": "Damp and oil creep into the joints of the wires, and sensors or brakes go dead."}
+{"p": "core_cover", "in": "yaw", "way": "sheet_painted", "does": "{what}.", "without": "A hole stays open in the floor, and tools and feet go in."}
+{"p": "pad_plug", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "Rust and paint fill the threads, and new parts can only be fixed by drilling the casting."}
+{"p": "pad_bracket", "in": "yaw", "way": "galv_small", "does": "{what}.", "without": "What it carries hangs loose on the casting and rubs through or falls."}
+{"p": "casting_tag|casting_plate", "in": "yaw", "way": "label", "does": "{what}.", "without": "A report cannot say which of many like boxes it means, and the wrong one is opened."}
+{"p": "socket_box", "in": "yaw", "way": "bought", "does": "{what}.", "without": "Lamps and tools hang on a long cable through the door, and people stumble over it."}
+{"p": "socket_lid", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "Dust and drops get into the socket, and it shorts."}
+{"p": "smoke_head", "in": "yaw", "way": "bought", "does": "{what}.", "without": "A fire begins unseen where nobody is, and is noticed too late."}
+{"p": "lifeline_post", "in": "yaw", "way": "stainless_loaded", "does": "{what}.", "without": "The life line has no hold, and a slip on the round casting is a fall."}
+{"p": "lifeline_wire", "in": "yaw", "way": "wire_rope", "does": "{what}.", "without": "A slip on the round casting ends on the floor or beside it."}
+{"p": "level_block", "in": "yaw", "way": "machined_plain", "does": "{what}.", "without": "The nacelle is levelled on rough iron, and sensors that count from this zero are wrong from the start."}
+{"p": "yaw_brake_disc", "in": "yaw", "way": "machined", "does": "{what}.", "without": "The brakes have nothing to grip, and the nacelle swings on its gear teeth in every gust.", "made": "Plate cut by flame in segments, stress-relieved, both faces turned, holes drilled. Thickness and flatness are measured.", "size": "Assumed: thickness and width chosen in {file}; the braking force was not calculated."}
+{"p": "yaw_ring_fixed|yaw_ring_moving", "in": "yaw", "way": "forged_ring", "does": "{what}.", "without": "The nacelle cannot turn into the wind, or it is not held on the tower.", "made": "Steel block, pierced and rolled to a ring, hardened and tempered, turned; tracks hardened by induction and ground. Ultrasound searches ring and track, roundness is measured.", "size": "Assumed: diameter, height and tracks chosen in {file} to fit the tower top of 6.5 m, which is published; neither balls nor ring were calculated."}
+{"p": "yaw_ring_bolt", "in": "yaw", "way": "bolt_hv", "does": "{what}.", "without": "Ring and tower part a little at every gust; the bolts break one after the other, and the nacelle comes down.", "size": "Assumed: M48 and number chosen in {file}; no sum of ours covers this joint."}
+{"p": "yaw_gear_tooth", "in": "yaw", "way": "gear", "does": "{what}. Ten pinions push against it.", "without": "The motors turn and the nacelle stays where it is; the turbine misses the wind.", "made": "Cut into the forged ring outside the balls, gap after gap, flanks hardened by induction. Pitch and tooth form are measured, the flanks searched for cracks with magnetic powder."}
+{"p": "yaw_ball_*", "in": "yaw", "way": "bearing_part", "does": "{what}. Two rows carry the whole nacelle while it turns.", "without": "Ring slides on ring under some hundreds of tonnes; the drives stall, and the turbine misses the wind.", "size": "Assumed: size and number chosen in {file} to fill the ring; the load on a ball was not calculated."}
+{"p": "yaw_ball_spacer_*", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "The balls rub flats on each other, and in time the nacelle turns only in jerks."}
+{"p": "yaw_seal_top|yaw_seal_bottom", "in": "yaw", "way": "rubber_profile", "does": "{what}.", "without": "Brake dust gets between balls and track and grinds them, and the nacelle turns hard."}
+{"p": "gear_grease", "in": "yaw", "way": "grease", "does": "{what}.", "without": "The teeth run bare and rough and wear away, until the nacelle can no longer be turned."}
+{"p": "yaw_drive_ring|drive_ring_gusset", "in": "yaw", "way": "weldment", "does": "{what}.", "without": "The motors have nothing to push against, and the nacelle cannot turn into the wind."}
+{"p": "caliper_carrier|carrier_gusset", "in": "yaw", "way": "weldment", "does": "{what}.", "without": "The brakes have no hold, and the nacelle swings on its gear teeth in every gust."}
+{"p": "caliper_upper|caliper_lower|caliper_bridge", "in": "yaw", "way": "yellow_plate", "does": "{what}.", "without": "The brakes do not grip; the nacelle swings on its gear teeth in every gust until they break.", "made": "Nodular iron poured in sand, bores milled and honed, painted. Filled with oil under more than its pressure and watched for drops.", "size": "Assumed: drawn in {file}; the braking force was not calculated."}
+{"p": "caliper_piston", "in": "yaw", "way": "ground"}
+{"p": "caliper_piston_seal", "in": "yaw", "way": "rubber_moulded", "does": "{what}.", "without": "Oil runs onto the brake disc, the brake slides, and the nacelle swings in the wind."}
+{"p": "caliper_pad", "in": "yaw", "way": "machined"}
+{"p": "caliper_lining", "in": "yaw", "way": "carbon_brush", "does": "{what}. It is meant to wear, so that the disc does not.", "without": "Steel grinds on steel; the brake disc is spoilt, and the noise carries far over the water.", "made": "Fibre, resin and filler pressed on a steel back and baked. Thickness is measured at each service.", "size": "Assumed: 17 mm and its area chosen in {file}; the braking force was not calculated."}
+{"p": "caliper_dust_tray", "in": "yaw", "way": "galv_sheet", "does": "{what}.", "without": "Brake dust falls into the grease of the gear, makes a grinding paste and wears the teeth."}
+{"p": "caliper_dust_brush", "in": "yaw", "way": "brush", "does": "{what}.", "without": "Dust stays on the disc; the brake squeals and wears faster."}
+{"p": "caliper_piston_cover", "in": "yaw", "way": "machined"}
+{"p": "brake_ring_tee|brake_line_union|yaw_brake_feed_end|back_pipe_union_*", "in": "yaw", "way": "fitting"}
+{"p": "brake_ring_clamp|brake_line_clamp|back_pipe_clamp_*", "in": "yaw", "way": "plastic"}
+{"p": "caliper_hose|yaw_brake_feed|ylube_hose|hpu_hose_a", "in": "yaw", "way": "hose"}
+{"p": "yaw_brake_feed_clip|brake_line_post", "in": "yaw", "way": "galv_small"}
+{"p": "yaw_pinion|yaw_pinion_0", "in": "yaw", "way": "gear", "does": "{what}. Ten of them push the nacelle round.", "without": "One drive less turns the nacelle, and the others wear faster until the next one gives.", "size": "Assumed: 14 teeth, module 28, chosen in {file}; no tooth strength was calculated."}
+{"p": "drive_output_shaft|drive_input_shaft|motor_shaft", "in": "yaw", "way": "ground"}
+{"p": "drive_eccentric_bush", "in": "yaw", "way": "bronze", "does": "{what}.", "without": "The gear wheel cannot be set to its ring: too tight it wears, too loose it knocks until a tooth breaks."}
+{"p": "drive_nose|drive_housing_*|drive_lantern", "in": "yaw", "way": "cast_small", "does": "{what}.", "without": "Wheels and bearings have nothing to sit in; this drive is lost, and the other nine wear faster.", "load": "by eye"}
+{"p": "drive_seal", "in": "yaw", "way": "rubber_moulded", "does": "{what}.", "without": "The oil of the gearbox runs down over the brake disc, and the brake slides."}
+{"p": "drive_bearing_*", "in": "yaw", "way": "bearing_part", "does": "{what}.", "without": "The shaft bends aside, the teeth wear on one edge, and this drive fails."}
+{"p": "drive_ring_gear_*|drive_planet_*|drive_sun_*", "in": "yaw", "way": "gear", "does": "{what}.", "without": "The motor turns and the gear wheel does not; the other nine drives turn the nacelle and wear faster.", "size": "Assumed: teeth chosen in {file} so that four stages give 30,473 to 1; no tooth strength was calculated."}
+{"p": "drive_carrier_*", "in": "yaw", "way": "cast_small", "does": "{what}.", "without": "The gearbox passes nothing on; the other nine drives turn the nacelle and wear faster.", "load": "by eye"}
+{"p": "drive_planet_bearing_*", "in": "yaw", "way": "bronze", "does": "{what}.", "without": "The small wheels grind on their pins until the gearbox seizes, and the other drives must drag it along."}
+{"p": "drive_fill_plug", "in": "yaw", "way": "fitting_brass", "does": "{what}.", "without": "The oil cannot be changed; it grows old, and the gearbox wears out."}
+{"p": "drive_oil_glass|hpu_level_glass", "in": "yaw", "way": "glass", "does": "{what}.", "without": "Nobody sees that oil is missing until the drive or the brake pump has run dry."}
+{"p": "drive_oil_glass_ring", "in": "yaw", "way": "fitting_brass"}
+{"p": "drive_breather", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "Warm oil presses out past the shaft seal and runs onto the brake disc."}
+{"p": "drive_plate", "in": "yaw", "way": "label", "does": "{what}.", "without": "The wrong gearbox is ordered, and the nacelle turns with one drive less for longer."}
+{"p": "motor_stator|motor_rotor", "in": "yaw", "way": "lam_core", "does": "{what}.", "without": "The motor has no force; the other nine drives turn the nacelle and wear faster."}
+{"p": "motor_winding", "in": "yaw", "way": "winding", "does": "{what}.", "without": "The motor has no force; the other nine drives turn the nacelle and wear faster."}
+{"p": "motor_brake", "in": "yaw", "way": "bought_machine", "does": "{what}.", "without": "The wind pushes the nacelle round and turns the drives backwards."}
+{"p": "motor_fan", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "The motor grows hot and stops, and the nacelle turns with one drive less."}
+{"p": "motor_guard", "in": "yaw", "way": "galv_small", "does": "{what}.", "without": "Fingers and cable ends get into the fan."}
+{"p": "motor_cable|motor_cable_ring", "in": "yaw", "way": "cable", "does": "{what}.", "without": "The motors have no power; the nacelle cannot follow the wind, and the turbine stands still."}
+{"p": "motor_cable_tray|motor_cable_tray_a|motor_cable_tray_b|motor_tray_bracket", "in": "yaw", "way": "galv_small", "does": "{what}.", "without": "Cables hang down into the open gear and are cut."}
+{"p": "girder_weld|portal_corbel_weld", "in": "yaw", "way": "weld"}
+{"p": "girder_hole_ring", "in": "yaw", "way": "weldment", "does": "{what}.", "without": "The beam tears from the edge of the hole, and with it goes the frame behind the tower."}
+{"p": "cover_mount_seat_*|portal_corbel", "in": "yaw", "way": "weldment"}
+{"p": "penetration_frame|back_tray_transit", "in": "yaw", "way": "alu_cast", "does": "{what}.", "without": "In a fire smoke and flames pass through the hole from room to room."}
+{"p": "penetration_block|back_tray_transit_block", "in": "yaw", "way": "rubber_moulded", "does": "{what}.", "without": "Smoke passes beside the cables, and the steel edge cuts into them."}
+{"p": "inner_deck_grating|nose_walkway|stair_tread|top_platform", "in": "yaw", "way": "grating", "does": "{what}.", "without": "People step on cables and cast iron, or fall into a hole."}
+{"p": "inner_deck_plate", "in": "yaw", "way": "tread_alu", "does": "{what}.", "without": "A foot gets into the gap beside the casting, and the person falls."}
+{"p": "inner_deck_strip", "in": "yaw", "way": "alu_sheet", "does": "{what}.", "without": "A foot gets between ladder opening and cables, and the person falls.", "load": "by eye"}
+{"p": "inner_deck_kick", "in": "yaw", "way": "galv", "load": "none"}
+{"p": "inner_handrail|nose_walkway_rail|stair_rail|top_platform_rail", "in": "yaw", "way": "yellow_tube", "does": "{what}.", "without": "One step back while looking up, and a person falls through the opening."}
+{"p": "inner_gate|inner_gate_collar|door_gate_stbd", "in": "yaw", "way": "yellow_tube", "does": "{what}.", "without": "The opening stays open behind the person who came through, and the next one falls in."}
+{"p": "nose_ladder", "in": "yaw", "way": "alu_profile", "does": "{what}.", "without": "People climb over cables to reach the hub, and slip."}
+{"p": "cable_beam", "in": "yaw", "way": "weldment"}
+{"p": "cable_guide_ring", "in": "yaw", "way": "galv", "does": "{what}.", "without": "The power cables knock against the tower at every sway until one is worn through."}
+{"p": "cable_guide_roller", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "The guide ring saws into the power cables each time the nacelle turns."}
+{"p": "cable_guide_pin", "in": "yaw", "way": "pin_ss"}
+{"p": "export_hanger", "in": "yaw", "way": "machined", "does": "{what}.", "without": "A hundred and fifty metres of cable hang by their ends and tear off; the turbine is cut off.", "size": "Assumed: chosen in {file}; the weight of the cables was not worked into it."}
+{"p": "export_collar", "in": "yaw", "way": "alu_sheet", "does": "{what}.", "without": "The cable's grip slides through its plate, and the cable falls down the tower.", "load": "by eye"}
+{"p": "bedplate_lamp|door_lamp", "in": "yaw", "way": "lamp"}
+{"p": "bedplate_lamp_foot|door_lamp_foot", "in": "yaw", "way": "galv_small"}
+{"p": "hpu_drip_tray", "in": "yaw", "way": "galv_sheet", "does": "{what}.", "without": "A burst hose sends its oil over the floor and down the tower; people slip, and it can burn."}
+{"p": "hpu_tray_foot|hpu_gauge_rail|hpu_filter_bracket|hpu_accumulator_strap|hpu_accumulator_rack|hpu_accumulator_base|hpu_box_post", "in": "yaw", "way": "galv", "does": "{what}.", "without": "Heavy bottles or pipes hang by their fittings until one breaks, and the yaw brakes lose their oil."}
+{"p": "hpu_tank|hpu_tank_leg|hpu_tank_lid|hpu_clean_out_cover", "in": "yaw", "way": "tank_sheet", "does": "{what}.", "without": "The brake oil has no place to cool and drop its dirt; valves stick, and the nacelle is not held."}
+{"p": "hpu_oil", "in": "yaw", "way": "grease", "does": "{what}. It carries the push of the pump to brakes and lock.", "without": "The pump turns in air, and the brakes that hold the nacelle lose their pressure.", "made": "Mineral oil refined, mixed with additives, filtered while it is pumped in. A sample is looked at for water and grit each year."}
+{"p": "hpu_oil_seen", "in": "yaw", "way": "grease", "does": "{what}.", "without": "The machine loses nothing by the glass alone; an empty one means that the pump will soon draw air.", "made": "It is the same oil as in the tank; it stands in the glass as high as inside."}
+{"p": "hpu_level_glass_frame", "in": "yaw", "way": "alu_sheet", "does": "{what}.", "without": "The glass gets knocked and breaks, and the brake oil runs out."}
+{"p": "hpu_motor|hpu_pump", "in": "yaw", "way": "bought_machine", "does": "{what}.", "without": "The brakes hold only as long as the pressure in the bottles lasts; then the machine must stop."}
+{"p": "hpu_bell_housing", "in": "yaw", "way": "cast_small", "load": "by eye"}
+{"p": "hpu_coupling", "in": "yaw", "way": "rubber_moulded", "does": "{what}.", "without": "Pump and motor beat on each other's shafts until one fails, and the brakes lose their pressure."}
+{"p": "hpu_suction_strainer", "in": "yaw", "way": "stainless_small", "does": "{what}.", "without": "A lost washer goes through the pump and breaks it, and the brakes lose their pressure."}
+{"p": "hpu_manifold", "in": "yaw", "way": "alu_sheet", "does": "{what}.", "without": "A dozen valves must be joined by pipes; each joint can leak, and then the brakes lose their pressure.", "made": "Aluminium block, sawn, channels drilled across each other, seats milled, holes plugged, washed. Every channel is blown through and put under pressure."}
+{"p": "hpu_manifold_foot", "in": "yaw", "way": "machined_plain"}
+{"p": "hpu_valve_body|hpu_accumulator_valve|hpu_accumulator_block", "in": "yaw", "way": "valve_body"}
+{"p": "hpu_relief_valve", "in": "yaw", "way": "valve_body", "does": "{what}.", "without": "A blocked line lets the pressure climb until a hose bursts and sprays oil at people."}
+{"p": "hpu_solenoid", "in": "yaw", "way": "winding", "does": "{what}.", "without": "The valve does not move, and the brakes neither hold nor let go when they should."}
+{"p": "hpu_solenoid_wire|hpu_box_cable", "in": "yaw", "way": "cable"}
+{"p": "hpu_gauge", "in": "yaw", "way": "bought", "does": "{what}.", "without": "People open a brake line without seeing that it is under pressure."}
+{"p": "hpu_gauge_line", "in": "yaw", "way": "pipe_copper"}
+{"p": "hpu_pressure_filter|hpu_return_filter", "in": "yaw", "way": "bought", "does": "{what}.", "without": "Grit scores the valves until they stick, and the brakes neither hold nor let go when they should."}
+{"p": "hpu_filter_indicator|hpu_breather", "in": "yaw", "way": "plastic"}
+{"p": "hpu_accumulator", "in": "yaw", "way": "pressure_bottle", "does": "{what}.", "without": "When the grid fails the brakes slowly lose their pressure, and the wind turns the nacelle.", "made": "Steel billet drawn hot to a bottle, hardened, thread cut, rubber bag put in, filled with nitrogen. Tested with water above its pressure, stamped, tested again after some years.", "size": "Assumed: size and number chosen in {file}; the wall was not calculated."}
+{"p": "hpu_accumulator_pipe", "in": "yaw", "way": "tube_small"}
+{"p": "hpu_terminal_box|ylube_control", "in": "yaw", "way": "sheet_cabinet"}
+{"p": "brake_line|ring_grease_line", "in": "yaw", "way": "tube_small"}
+{"p": "ylube_frame", "in": "yaw", "way": "galv", "does": "{what}.", "without": "Pump and hopper hang on their hoses until one tears, and the yaw gear runs dry."}
+{"p": "ylube_hopper", "in": "yaw", "way": "glass"}
+{"p": "ylube_grease", "in": "yaw", "way": "grease"}
+{"p": "ylube_hopper_lid", "in": "yaw", "way": "plastic"}
+{"p": "ylube_hopper_rod", "in": "yaw", "way": "stainless_small"}
+{"p": "ylube_pump_body|ylube_pump_motor", "in": "yaw", "way": "bought_machine"}
+{"p": "ylube_pump_outlet|ring_grease_nipple", "in": "yaw", "way": "fitting_brass"}
+{"p": "ylube_pump_gauge", "in": "yaw", "way": "bought"}
+{"p": "ylube_waste_drum|ylube_waste_drum_lid", "in": "yaw", "way": "bought", "does": "{what}.", "without": "Old grease lies on the floor, and people slip on it."}
+{"p": "stair_stringer|stair_bracket", "in": "yaw", "way": "galv"}
+{"p": "top_platform_leg|top_platform_beam", "in": "yaw", "way": "galv"}
+{"p": "back_tray_cable_*|under_floor_cable|under_floor_cable_grey|casting_box_cable_*|yaw_encoder_cable", "in": "yaw", "way": "cable", "does": "{what}.", "without": "The sensor, brake or lamp at its end is dead, and the machine may have to stop."}
+{"p": "back_pipe_nozzle_*", "in": "yaw", "way": "machined_plain"}
+{"p": "under_floor_pipe_support", "in": "yaw", "way": "galv_small"}
+{"p": "vibration_sensor", "in": "yaw", "way": "electronics", "does": "{what}.", "without": "A worn bearing or ice on a blade shakes the machine, and nobody is told until something breaks."}
+{"p": "yaw_encoder", "in": "yaw", "way": "electronics", "does": "{what}.", "without": "The control does not know where the nacelle looks, and twists the power cables until they tear."}
+{"p": "strain_gauge_cover", "in": "yaw", "way": "alu_sheet", "does": "{what}.", "without": "Somebody treads on the thin sensor, and nobody knows any more how much load the casting has seen."}
+{"p": "door_step", "in": "yaw", "way": "galv", "does": "{what}.", "without": "People climb over the high rim of the door in the dark, and stumble."}
+{"p": "door_grab", "in": "yaw", "way": "yellow_tube", "does": "{what}.", "without": "The hand goes to a hose while the foot looks for the step, and the person falls."}
+{"p": "earth_strap|flange_bond", "in": "yaw", "way": "copper_braid", "does": "{what}.", "without": "Lightning goes through the balls of the bearing and leaves craters in their track."}
+{"p": "anti_slip_pad", "in": "yaw", "way": "rubber_moulded", "does": "{what}.", "without": "A boot slips on painted iron, and the person falls."}
+{"p": "grease_block", "in": "yaw", "way": "fitting", "does": "{what}.", "without": "The nearest inlet takes all the grease; the far side of the yaw bearing runs dry."}
+{"p": "grease_block_line", "in": "yaw", "way": "pipe_copper"}
+{"p": "lube_pinion", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "The teeth get grease only when somebody brings a brush, and run dry between two visits."}
+{"p": "lube_pinion_axle", "in": "yaw", "way": "pin_ss", "load": "none"}
+{"p": "waste_bottle", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "Old grease falls onto the brake disc, and the brake slides."}
+{"p": "yaw_encoder_pinion", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "The control believes that the nacelle stands still while it turns, and the power cables are twisted too far."}
+{"p": "yaw_encoder_bracket", "in": "yaw", "way": "galv_small", "does": "{what}.", "without": "The sensor loses count of the turns, and the power cables are twisted too far."}
+{"p": "twist_switch", "in": "yaw", "way": "bought", "does": "{what}.", "without": "The nacelle follows the wind round and round until the power cables tear."}
+{"p": "yaw_lock_housing", "in": "yaw", "way": "yellow_plate", "does": "{what}.", "without": "The nacelle cannot be locked, and it can turn while people work between it and the tower."}
+{"p": "yaw_lock_pin", "in": "yaw", "way": "pin", "does": "{what}.", "without": "The nacelle turns while somebody works between it and the tower.", "size": "Assumed: chosen in {file} to fit a gap of the gear; its strength was not calculated."}
+{"p": "yaw_lock_lever", "in": "yaw", "way": "machined_plain", "does": "{what}.", "without": "The lock pin has to be moved with a crowbar, and people skip it."}
+{"p": "lightning_brush", "in": "yaw", "way": "carbon_brush", "does": "{what}.", "without": "Lightning goes through the balls of the yaw bearing and leaves craters in the track."}
+{"p": "lightning_brush_box", "in": "yaw", "way": "brass_turned", "does": "{what}.", "without": "The brush lifts off the rim, and lightning goes through the yaw bearing."}
+{"p": "lightning_brush_arm", "in": "yaw", "way": "copper_bar", "does": "{what}.", "without": "The brush is joined to nothing, and lightning goes through the yaw bearing."}
+{"p": "hpu_solenoid_plug", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "The valve gets no current or cannot be changed quickly, and the brakes stay as they are."}
+{"p": "front_cantilever", "in": "yaw", "way": "weldment"}
+{"p": "casting_box_gland_*", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "A tug at the cable pulls the wires off, and damp creeps in; sensors or brakes go dead."}
+{"p": "drive_housing_bolt_*", "in": "yaw", "way": "bolt", "does": "{what}.", "without": "The stages of the gearbox gape, its oil runs out over the brake disc, and the brake slides."}
+{"p": "hpu_accumulator_plate", "in": "yaw", "way": "label", "does": "{what}.", "without": "Nobody knows when the bottle was last tested, and one that is worn out can burst."}
+{"p": "drive_pinion_nut", "in": "yaw", "way": "nut", "does": "{what}.", "without": "The gear wheel walks off its shaft until its teeth break, and this drive is lost."}
+{"p": "hpu_solenoid_lamp", "in": "yaw", "way": "lens", "does": "{what}.", "without": "Nobody sees whether the valve has current, and a fault in the brakes takes longer to find."}

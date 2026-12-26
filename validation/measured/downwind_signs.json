@@ -1,0 +1,72 @@
+[
+ {
+  "name": "weight: edgewise swing = weight x arm",
+  "by_hand": 95353.2,
+  "core": 95353.2,
+  "tolerance": 0.01,
+  "ok": true,
+  "note": "N m"
+ },
+ {
+  "name": "weight: flap, blade up, tip falls away from the tower (+)",
+  "by_hand": 6265.8,
+  "core": 6265.66,
+  "tolerance": 0.005,
+  "ok": true,
+  "note": "N m"
+ },
+ {
+  "name": "weight: flap, blade down, tip pulled to the tower (-)",
+  "by_hand": -7037.21,
+  "core": -7037.34,
+  "tolerance": 0.005,
+  "ok": true,
+  "note": "N m"
+ },
+ {
+  "name": "rotor hub sits downwind of the tower axis",
+  "by_hand": 3,
+  "core": 3,
+  "tolerance": 0.01,
+  "ok": true,
+  "note": "m"
+ },
+ {
+  "name": "spin: root flap moment pulls toward the plane of rotation (-)",
+  "by_hand": -154281,
+  "core": -154336,
+  "tolerance": 0.01,
+  "ok": true,
+  "note": "N m"
+ },
+ {
+  "name": "spin, bending blade: tip moves upwind by the beam sum (-)",
+  "by_hand": -0.264791,
+  "core": -0.266222,
+  "tolerance": 0.01,
+  "ok": true,
+  "note": "m"
+ },
+ {
+  "name": "wind: thrust downwind equals that of the upwind twin",
+  "by_hand": 23874,
+  "core": 23874,
+  "tolerance": 0.005,
+  "ok": true,
+  "note": "N"
+ },
+ {
+  "name": "wind: torque equals that of the upwind twin",
+  "by_hand": 41139.5,
+  "core": 41139.5,
+  "tolerance": 0.005,
+  "ok": true,
+  "note": "N m"
+ },
+ {
+  "name": "wind: tip of a bending blade moves downwind, away from the tower",
+  "core": 0.67224,
+  "ok": true,
+  "note": "m, against the same rotor spinning without air"
+ }
+]

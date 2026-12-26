@@ -1,0 +1,129 @@
+{"p": "upstand*|drive_coaming|riser_collar", "in": "deck", "way": "yellow_plate", "does": "{what}.", "without": "Oil and dropped nuts fall through the opening onto people and gear below.", "load": "none"}
+{"p": "floor_plate*", "in": "deck", "way": "tread_plate", "does": "{what}.", "without": "A person can step through the hole where the floor should be."}
+{"p": "yaw_hatch|hatch_leaf", "in": "deck", "way": "tread_plate", "does": "{what}.", "without": "The opening stays open, and a person or a tool falls through."}
+{"p": "floor_grating*|landing_grating", "in": "deck", "way": "grating", "does": "{what}.", "without": "A person can step through the hole where the floor should be."}
+{"p": "stair_tread", "in": "deck", "way": "grating", "does": "{what}.", "without": "The stair has a gap, and a person steps through it."}
+{"p": "hatch_pull", "in": "deck", "way": "stainless_small"}
+{"p": "toe_board*", "in": "deck", "way": "yellow_plate", "does": "{what}.", "without": "A spanner rolls over the edge and falls on someone's head.", "load": "none"}
+{"p": "toe_joint|toe_angle|toe_angle_*", "in": "deck", "way": "galv", "does": "{what}.", "without": "A spanner rolls over the edge and falls on someone's head.", "load": "none"}
+{"p": "deck_edge_beam|deck_outer_beam*|deck_cross_beam*|deck_joist*|deck_column*|deck_splice*|deck_fin_plate*|deck_seat*|deck_stiffener|column_foot|floor_support*", "in": "deck", "way": "galv"}
+{"p": "rail_top*|rail_knee*|rail_post|gate_leaf*|stair_rail|stair_rail_post", "in": "deck", "way": "yellow_tube"}
+{"p": "gate_hinge|gate_latch", "in": "deck", "way": "galv_small"}
+{"p": "ladder_side|ladder_rung", "in": "deck", "way": "alu_profile"}
+{"p": "ladder_joint|ladder_foot|fall_rail", "in": "deck", "way": "stainless_loaded"}
+{"p": "fall_runner*", "in": "deck", "way": "bought", "does": "{what}.", "without": "The harness is joined to nothing, and a slip on the ladder is a fall.", "made": "Bought in with its papers: a carriage of steel with a cam that bites the rail when it is jerked. Tried by a jerk near the ground before each climb, exchanged by its date.", "load": "by eye"}
+{"p": "cage_hoop|cage_bar", "in": "deck", "way": "galv"}
+{"p": "crane_rail", "in": "deck", "way": "machined", "does": "{what}.", "without": "The wheels wear a groove into the beam that carries the crane, and it must be taken out of use.", "load": "none"}
+{"p": "crane_buffer", "in": "deck", "way": "rubber_moulded", "does": "{what}.", "without": "The trolley hits the end with bare steel, and the heavy load swings on into people or machines."}
+{"p": "load_sign_plate*|sign_plate|rack_sign_plate|volt_sign_plate|stop_sign_plate|fire_sign_plate|sign_blue_plate*|hang_sign_plate", "in": "deck", "way": "label", "does": "{what}.", "without": "Somebody who does not know the rule gets hurt, or loads more than the part can bear."}
+{"p": "sign_letters*|sign_blue_letters*|load_sign_letters*|volt_sign_letters|hang_sign_letters*|stop_sign_letters|fire_sign_letters|rack_sign_letters", "in": "deck", "way": "label", "does": "{what}. They carry the message.", "without": "The sign cannot be read, and somebody does what it forbids."}
+{"p": "exit_letters|exit_arrow|exit_face|exit_case", "in": "deck", "way": "lamp", "does": "{what}.", "without": "In smoke or in a power cut one does not find the way out."}
+{"p": "trolley_wheel|trolley_axle|trolley_roller", "in": "deck", "way": "ground"}
+{"p": "trolley_nut|hoist_bar_nut|winch_tie_nut", "in": "deck", "way": "nut"}
+{"p": "travel_motor|travel_gearbox|winch_lantern|chain_hoist_*|tensioner_*", "in": "deck", "way": "bought_machine"}
+{"p": "hoist_gearbox|winch_gearbox|winch_motor|hoist_motor", "in": "deck", "way": "bought_machine", "load": "by eye"}
+{"p": "hoist_drum|winch_drum", "in": "deck", "way": "machined", "does": "{what}.", "without": "The rope has nothing to wind on; nothing can be lifted, and repairs wait.", "size": "Assumed: diameter chosen in {file}. How much rope it holds was worked out from drum, layers and rope; its wall was not calculated.", "from": "assumed"}
+{"p": "hoist_rope_turns|hoist_rope|winch_rope|winch_rope_inner|winch_rope_turns", "in": "deck", "way": "wire_rope", "does": "{what}.", "without": "Nothing can be lifted, and a broken heavy part waits for help from outside."}
+{"p": "rope_guide", "in": "deck", "way": "bronze", "load": "none"}
+{"p": "hoist_control|winch_control", "in": "deck", "way": "sheet_cabinet"}
+{"p": "hoist_end_plate|hoist_cross_bar|hoist_flange|hoist_sheave_strap|hoist_cross_beam", "in": "deck", "way": "yellow_plate"}
+{"p": "rope_sheave|winch_sheave", "in": "deck", "way": "cast_small", "does": "{what}.", "without": "The rope is dragged over an edge, wears through, and the load falls.", "load": "by eye"}
+{"p": "wedge_socket|winch_socket", "in": "deck", "way": "machined", "does": "{what}.", "without": "The end of the rope slips out, and the load falls."}
+{"p": "hook_block_cheek|hook_strap|chain_trolley_plate", "in": "deck", "way": "weldment"}
+{"p": "hook_block_weight|winch_ball", "in": "deck", "way": "cast_small", "does": "{what}.", "without": "The empty rope goes slack and jumps off its drum; at the next lift it is crushed."}
+{"p": "crane_hook_|winch_hook|chain_hook", "in": "deck", "way": "forged_eye", "does": "{what}.", "without": "No load can be hung on; broken heavy parts stay where they are."}
+{"p": "hook_latch|winch_latch", "in": "deck", "way": "galv_small", "does": "{what}.", "without": "A sling that goes slack jumps out of the hook, and the load falls.", "load": "none"}
+{"p": "limit_weight|limit_cord|limit_switch|winch_encoder", "in": "deck", "way": "bought", "does": "{what}.", "without": "The hook is pulled into its beam, the rope tears, and the load falls."}
+{"p": "festoon_track|festoon_track_joint|festoon_arm|festoon_car|festoon_clamp|festoon_box_bracket", "in": "deck", "way": "galv_small"}
+{"p": "festoon_saddle", "in": "deck", "way": "plastic"}
+{"p": "festoon_cable_power*|festoon_cable*|festoon_tail|light_cable*|lamp_lead|tie_lead|winch_cable|pendant_cable|chain_pendant_cable|phone_cord", "in": "deck", "way": "cable"}
+{"p": "festoon_box", "in": "deck", "way": "sheet_cabinet"}
+{"p": "winch_press_roller", "in": "deck", "way": "rubber_moulded"}
+{"p": "winch_press_arm|rope_roller_arm|winch_rope_guard", "in": "deck", "way": "galv"}
+{"p": "winch_press_shaft|winch_press_axle|winch_axle|sheave_pin|hook_block_axle|hook_crosshead|chain_trolley_wheel|chain_trolley_bar", "in": "deck", "way": "ground"}
+{"p": "winch_bearing", "in": "deck", "way": "cast_small", "load": "by eye"}
+{"p": "rope_roller", "in": "deck", "way": "plastic"}
+{"p": "pendant_wire", "in": "deck", "way": "wire_rope", "load": "none"}
+{"p": "pendant_body|pendant_button|chain_pendant", "in": "deck", "way": "bought", "does": "{what}.", "without": "Whoever steers the load cannot stand where he sees it, and it hits people or machines."}
+{"p": "pendant_stop", "in": "deck", "way": "bought", "does": "{what}.", "without": "A load that goes wrong moves on until somebody finds the main switch."}
+{"p": "hoist_chain", "in": "deck", "way": "chain", "does": "{what}.", "without": "What hangs on it falls.", "load": "by eye"}
+{"p": "safety_chain*", "in": "deck", "way": "chain", "does": "{what}.", "without": "The hatch stands open and nothing stops a step back."}
+{"p": "chain_bag", "in": "deck", "way": "webbing"}
+{"p": "hatch_frame|hatch_rib|hatch_rib_long", "in": "deck", "way": "galv"}
+{"p": "hatch_bolt_", "in": "deck", "way": "pin_ss", "does": "{what}.", "without": "The heavy leaf lifts when the wind blows from below, and falls back on people."}
+{"p": "gas_spring_rod", "in": "deck", "way": "machined_plain"}
+{"p": "gas_spring_foot", "in": "deck", "way": "galv_small"}
+{"p": "stair_nosing", "in": "deck", "way": "paint_mark", "does": "{what}.", "without": "Going down, one sees grey on grey and steps past the edge."}
+{"p": "landing_frame|landing_cross|stair_stringer|stair_foot", "in": "deck", "way": "galv"}
+{"p": "lamp_rail|lamp_box_plate|light_tray|tray_hanger|beam_clamp|lamp_guard", "in": "deck", "way": "galv_small"}
+{"p": "lamp|emergency_lamp|emergency_head", "in": "deck", "way": "lamp"}
+{"p": "lamp_lens|emergency_led", "in": "deck", "way": "lens"}
+{"p": "lamp_lens_dark", "in": "deck", "way": "lens", "does": "{what}. It is drawn dark: this one has failed.", "without": "One corner of the deck lies in the dark until the lamp is exchanged."}
+{"p": "gauge_dot", "in": "deck", "way": "bought", "does": "{what}.", "without": "A bottle that has lost its pressure looks ready, and fails when it burns."}
+{"p": "lamp_box|tie_box", "in": "deck", "way": "bought"}
+{"p": "tie_conduit", "in": "deck", "way": "plastic_tube"}
+{"p": "stop_conduit*", "in": "deck", "way": "plastic_tube", "does": "{what}.", "without": "The wire of the emergency stop is torn off by the first ladder that leans on it, and the button does nothing."}
+{"p": "bench_upright*|bench_foot*|bench_rail_bar|bench_leg|bench_side_bar|bench_front_bar|bench_shelf|tool_board|board_*", "in": "deck", "way": "sheet_painted"}
+{"p": "bench_top", "in": "deck", "way": "wood", "does": "{what}.", "without": "Small repairs have to be done on the floor, and dirt gets into bearings and valves."}
+{"p": "crate_board*|crate_lid*|crate_post*|crate_foot*|crate_batten*", "in": "deck", "way": "wood"}
+{"p": "hammer_shaft|broom_stick|broom_head", "in": "deck", "way": "wood", "does": "{what}.", "without": "The tool has no handle and cannot be used; the small job waits for the next boat."}
+{"p": "broom_hair", "in": "deck", "way": "brush"}
+{"p": "spanner|screwdriver_*|hammer_head|pliers*|torque_wrench|hacksaw*|socket|big_socket", "in": "deck", "way": "tool", "does": "{what}.", "without": "A loose bolt or a dry nipple stays as it is until the next visit, and small faults grow."}
+{"p": "vice_*|drawer*", "in": "deck", "way": "tool", "does": "{what}.", "without": "A part that needs a file or a drill goes back to the harbour, and the turbine stands until it returns."}
+{"p": "cone|cone_band", "in": "deck", "way": "plastic", "does": "{what}.", "without": "Somebody walks backwards into the open hatch."}
+{"p": "hand_ladder|ladder_strap", "in": "deck", "way": "tool", "does": "{what}.", "without": "People stand on a drum to reach a lamp, and fall off it."}
+{"p": "oil_can|grease_gun*", "in": "deck", "way": "tool", "does": "{what}.", "without": "Hinges and small bearings run dry and seize."}
+{"p": "spanner_loose", "in": "deck", "way": "tool", "does": "{what}. It should hang on its board.", "without": "The turbine is better off without it: a tool left here can fall into a gear."}
+{"p": "folder*", "in": "deck", "way": "label", "does": "{what}.", "without": "Nobody knows what was done last time, and the same fault is searched for again."}
+{"p": "loose_bolt", "in": "deck", "way": "bolt", "does": "{what}.", "without": "For one lost screw a cover stays open until the next boat.", "load": "none"}
+{"p": "spare_nut", "in": "deck", "way": "nut", "does": "{what}.", "without": "For one lost nut a joint stays loose until the next boat.", "load": "none"}
+{"p": "rubber_mat", "in": "deck", "way": "rubber_moulded", "does": "{what}.", "without": "People stand on cold, slippery steel at the bench, and parts that fall break."}
+{"p": "lashing_ring", "in": "deck", "way": "forged_eye", "does": "{what}.", "without": "The crate slides when the nacelle sways, and crushes a foot or a pipe."}
+{"p": "drum_tray|drum_grate", "in": "deck", "way": "galv", "does": "{what}.", "without": "A leaking drum runs over the floor; people slip, and the oil can burn."}
+{"p": "box_label|drum_label", "in": "deck", "way": "label", "does": "{what}.", "without": "The wrong oil or part is used, because nobody knows what is inside."}
+{"p": "spare_box*", "in": "deck", "way": "wood", "does": "{what}.", "without": "Small spares get wet and rust, and are useless when they are needed.", "made": "Paper pulp rolled to sheets, one of them waved, glued together, cut, folded, taped. (The material in the drawing is called oak; it is only the colour.)", "size": "Assumed: size chosen in {file}."}
+{"p": "reel_cable|spare_coil", "in": "deck", "way": "cable", "does": "{what}.", "without": "After a cable fault the turbine stands until the next boat."}
+{"p": "waste_*", "in": "deck", "way": "tool", "does": "{what}.", "without": "Oily rags lie in corners, and a spark sets them on fire."}
+{"p": "stop_box|stop_knob", "in": "deck", "way": "bought", "does": "{what}.", "without": "Whoever is caught by a machine cannot stop it, and has to hope that somebody hears."}
+{"p": "phone_*", "in": "deck", "way": "bought", "does": "{what}.", "without": "Radio does not get through so much steel; a person who is hurt cannot call the others."}
+{"p": "horn|horn_bracket", "in": "deck", "way": "bought", "does": "{what}.", "without": "People at the far end of the deck do not hear the alarm."}
+{"p": "camera*", "in": "deck", "way": "bought", "does": "{what}.", "without": "To see whether something leaks or burns, somebody has to sail out."}
+{"p": "socket_box|socket_red|socket_blue|breaker_window", "in": "deck", "way": "bought", "does": "{what}.", "without": "Lamps and tools run on batteries only, and work stops when they are empty."}
+{"p": "hard_hat*|coat_hook|hook_board", "in": "deck", "way": "safety_gear", "does": "{what}.", "without": "Helmets lie about and are left behind, and the next head meets the next beam."}
+{"p": "anchor_plate|anchor_eye", "in": "deck", "way": "forged_eye", "does": "{what}.", "without": "Beside an open hatch people have nothing to tie on to, and a slip is a fall.", "size": "Assumed: size chosen in {file}; the 15 kN on its sign were not checked by a calculation."}
+{"p": "floor_drain", "in": "deck", "way": "stainless_small", "does": "{what}.", "without": "Oil and water run to the lowest seam and down the tower, over ladder and cables."}
+{"p": "coil_tie", "in": "deck", "way": "plastic"}
+{"p": "sling", "in": "deck", "way": "webbing", "does": "{what}. It was left there.", "without": "Loads are tied with whatever is at hand, and one day one falls."}
+{"p": "drive_hoop|drive_hoop_bar|drive_hoop_foot", "in": "deck", "way": "yellow_tube", "does": "{what}.", "without": "A crate is set down on a yaw motor and breaks its cable box, and the nacelle turns with one drive less.", "load": "none"}
+{"p": "rack_strap|lashing_strap*|bag_band|bag_grip", "in": "deck", "way": "webbing", "does": "{what}.", "without": "What it holds slides when the nacelle sways, and hits people or machines."}
+{"p": "evacuation_bag|descent_*", "in": "deck", "way": "safety_gear", "does": "{what}.", "without": "If fire blocks the way below, people have no way down.", "load": "by eye"}
+{"p": "descent_rope", "in": "deck", "way": "fibre_rope", "does": "{what}.", "without": "If fire blocks the way below, people have no way down."}
+{"p": "air_cap|air_coupling", "in": "deck", "way": "fitting_brass"}
+{"p": "air_valve", "in": "deck", "way": "valve_body"}
+{"p": "air_filter", "in": "deck", "way": "bought"}
+{"p": "air_hose|tensioner_hose", "in": "deck", "way": "hose"}
+{"p": "detector", "in": "deck", "way": "bought", "does": "{what}.", "without": "A smouldering cable is noticed only when it burns."}
+{"p": "hang_sign_rod", "in": "deck", "way": "stainless_small", "does": "{what}.", "without": "The sign falls, on a head or out of sight."}
+{"p": "crane_beam|portal_beam|portal_post", "in": "deck", "way": "yellow_plate", "does": "{what}.", "without": "The crane has nothing to run on; heavy parts cannot be moved, and the turbine waits for help.", "size": "Assumed: section chosen in {file}; the bending was not calculated.", "load": "by eye"}
+{"p": "gas_spring_eye", "in": "deck", "way": "bought", "does": "{what}.", "without": "The spring bends and no longer holds the heavy leaf, which falls shut on people."}
+{"p": "chain_eye", "in": "deck", "way": "forged_eye", "does": "{what}.", "without": "The chain round the open hatch cannot be closed, and a person steps in."}
+{"p": "hatch_hinge_lug*", "in": "deck", "way": "galv", "does": "{what}.", "without": "The heavy leaf cannot be opened or shut safely; it falls."}
+{"p": "rail_anchor", "in": "deck", "way": "bolt", "does": "{what}.", "without": "The rail tips when somebody leans on it, and the person falls."}
+{"p": "lashing_ratchet", "in": "deck", "way": "galv_small", "does": "{what}.", "without": "The strap stays loose, and the load slides when the nacelle sways."}
+{"p": "winch_block_lamp", "in": "deck", "way": "lamp", "does": "{what}.", "without": "The crew on the ship does not see the hook come down at night."}
+{"p": "hook_block_stripe", "in": "deck", "way": "paint_mark", "does": "{what}.", "without": "A head meets a grey block in a grey room."}
+{"p": "chain_post", "in": "deck", "way": "yellow_tube", "does": "{what}.", "without": "The chain sags to the knee, and people step over the edge of the hatch."}
+{"p": "conduit_saddle_b", "in": "deck", "way": "plastic", "does": "{what}.", "without": "The conduit hangs on the stop button and pulls it off the wall."}
+{"p": "crate_*", "in": "deck", "way": "wood", "does": "{what}.", "without": "The spares arrive wet or broken, and the turbine waits for new ones."}
+{"p": "crate_sign_plate|crate_sign_letters", "in": "deck", "way": "label", "does": "{what}.", "without": "Every crate must be opened to find a part, while the turbine stands."}
+{"p": "rack_post|rack_foot|rack_shelf|rack_brace", "in": "deck", "way": "galv", "does": "{what}.", "without": "The spares lie on the floor, and people stumble over them."}
+{"p": "cart_body|cart_drawer|cart_grip", "in": "deck", "way": "tool", "does": "{what}.", "without": "Tools are carried by hand and laid down where they roll away or fall."}
+{"p": "cart_wheel|cart_top", "in": "deck", "way": "rubber_moulded", "does": "{what}.", "without": "Heavy tools have to be carried, or slide off the cart onto feet."}
+{"p": "cart_fork", "in": "deck", "way": "galv", "does": "{what}.", "without": "The cart cannot be steered or rolled, and heavy tools have to be carried."}
+{"p": "oil_drum|oil_drum_b", "in": "deck", "way": "tool", "does": "{what}.", "without": "A gearbox that has lost oil stands until the next boat, and the drive with it."}
+{"p": "filter_cartridge", "in": "deck", "way": "bought", "does": "{what}.", "without": "A full filter stays in until the next boat, and dirty oil wears the valves."}
+{"p": "reel_flange|reel_core|reel_chock", "in": "deck", "way": "wood", "does": "{what}.", "without": "The spare cable rolls about or falls into loops, and has kinks when it is needed."}
+{"p": "spare_bin|toolbox|parts_bin|drum_bung", "in": "deck", "way": "tool", "does": "{what}.", "without": "Small parts lie about and are lost, or oil runs out and people slip."}
+{"p": "hook_nut", "in": "deck", "way": "nut", "does": "{what}.", "without": "The hook falls out of its block, and the load with it."}
+{"p": "fall_rail_clamp", "in": "deck", "way": "stainless_loaded", "does": "{what}.", "without": "The rail pulls off the ladder just when it has to catch."}
+{"p": "crane_buffer_nut", "in": "deck", "way": "nut", "load": "none"}

@@ -1,0 +1,758 @@
+{
+ "3.76 MN on the pin, side +1": [
+  {
+   "load": 0.3617,
+   "MN": 1.36,
+   "balance": true,
+   "left": 0.00199,
+   "rounds": 67,
+   "moves_mm": 3.418,
+   "disc, S355": {
+    "strain_pct": 0.42,
+    "at": [
+     6.76,
+     -0.57,
+     4.3
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 1,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 0.23,
+    "at": [
+     6.81,
+     -0.38,
+     4.52
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 1,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.001,
+   "leans_mm": 0.847,
+   "nodes": 353
+  },
+  {
+   "load": 0.4681,
+   "MN": 1.76,
+   "balance": true,
+   "left": 0.00169,
+   "rounds": 52,
+   "moves_mm": 4.436,
+   "disc, S355": {
+    "strain_pct": 0.58,
+    "at": [
+     6.76,
+     -0.57,
+     4.3
+    ],
+    "pct_10cm3": 0.01,
+    "cm3_over_0.2pct": 1,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 0.52,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.07,
+    "cm3_over_0.2pct": 3,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.0,
+   "leans_mm": 1.099,
+   "nodes": 353
+  },
+  {
+   "load": 0.4814,
+   "MN": 1.81,
+   "balance": true,
+   "left": 0.00134,
+   "rounds": 23,
+   "moves_mm": 4.565,
+   "disc, S355": {
+    "strain_pct": 0.6,
+    "at": [
+     6.76,
+     -0.57,
+     4.3
+    ],
+    "pct_10cm3": 0.01,
+    "cm3_over_0.2pct": 1,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 0.56,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.08,
+    "cm3_over_0.2pct": 5,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.0,
+   "leans_mm": 1.131,
+   "nodes": 353
+  },
+  {
+   "load": 0.5798,
+   "MN": 2.18,
+   "balance": true,
+   "left": 0.00189,
+   "rounds": 39,
+   "moves_mm": 5.536,
+   "disc, S355": {
+    "strain_pct": 0.76,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.06,
+    "cm3_over_0.2pct": 2,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 0.93,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.23,
+    "cm3_over_0.2pct": 12,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": -0.003,
+   "leans_mm": 1.369,
+   "nodes": 353
+  },
+  {
+   "load": 0.6277,
+   "MN": 2.36,
+   "balance": true,
+   "left": 0.00198,
+   "rounds": 33,
+   "moves_mm": 6.023,
+   "disc, S355": {
+    "strain_pct": 1.11,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.09,
+    "cm3_over_0.2pct": 2,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 1.14,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.32,
+    "cm3_over_0.2pct": 22,
+    "cm3_over_1pct": 1,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": -0.006,
+   "leans_mm": 1.487,
+   "nodes": 353
+  },
+  {
+   "load": 0.7394,
+   "MN": 2.78,
+   "balance": true,
+   "left": 0.00187,
+   "rounds": 38,
+   "moves_mm": 7.216,
+   "disc, S355": {
+    "strain_pct": 2.05,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.2,
+    "cm3_over_0.2pct": 7,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 1.72,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.53,
+    "cm3_over_0.2pct": 76,
+    "cm3_over_1pct": 3,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.01,
+    "at": [
+     6.76,
+     -0.38,
+     4.38
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": -0.016,
+   "leans_mm": 1.777,
+   "nodes": 353
+  },
+  {
+   "load": 0.7979,
+   "MN": 3.0,
+   "balance": true,
+   "left": 0.00196,
+   "rounds": 33,
+   "moves_mm": 7.882,
+   "disc, S355": {
+    "strain_pct": 2.56,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.23,
+    "cm3_over_0.2pct": 10,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 2.07,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.67,
+    "cm3_over_0.2pct": 132,
+    "cm3_over_1pct": 4,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.03,
+    "at": [
+     6.76,
+     -0.38,
+     4.38
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": -0.024,
+   "leans_mm": 1.938,
+   "nodes": 353
+  },
+  {
+   "load": 1.0,
+   "MN": 3.76,
+   "balance": true,
+   "left": 0.00199,
+   "rounds": 42,
+   "moves_mm": 10.61,
+   "disc, S355": {
+    "strain_pct": 4.52,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.39,
+    "cm3_over_0.2pct": 83,
+    "cm3_over_1pct": 1,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 3.71,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 1.35,
+    "cm3_over_0.2pct": 616,
+    "cm3_over_1pct": 24,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.16,
+    "at": [
+     6.76,
+     -0.38,
+     4.38
+    ],
+    "pct_10cm3": 0.01,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": -0.064,
+   "leans_mm": 2.621,
+   "nodes": 353
+  }
+ ],
+ "3.76 MN on the pin, side -1": [
+  {
+   "load": 0.3617,
+   "MN": 1.36,
+   "balance": true,
+   "left": 0.00178,
+   "rounds": 62,
+   "moves_mm": 2.848,
+   "disc, S355": {
+    "strain_pct": 0.42,
+    "at": [
+     6.76,
+     -0.57,
+     4.3
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 1,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 0.23,
+    "at": [
+     6.81,
+     -0.38,
+     4.52
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 1,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.116,
+   "leans_mm": 0.687,
+   "nodes": 353
+  },
+  {
+   "load": 0.4681,
+   "MN": 1.76,
+   "balance": true,
+   "left": 0.00157,
+   "rounds": 52,
+   "moves_mm": 3.695,
+   "disc, S355": {
+    "strain_pct": 0.58,
+    "at": [
+     6.76,
+     -0.57,
+     4.3
+    ],
+    "pct_10cm3": 0.01,
+    "cm3_over_0.2pct": 1,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 0.53,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.06,
+    "cm3_over_0.2pct": 3,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.15,
+   "leans_mm": 0.89,
+   "nodes": 353
+  },
+  {
+   "load": 0.4814,
+   "MN": 1.81,
+   "balance": true,
+   "left": 0.00144,
+   "rounds": 28,
+   "moves_mm": 3.803,
+   "disc, S355": {
+    "strain_pct": 0.6,
+    "at": [
+     6.76,
+     -0.57,
+     4.3
+    ],
+    "pct_10cm3": 0.01,
+    "cm3_over_0.2pct": 1,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 0.57,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.06,
+    "cm3_over_0.2pct": 5,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.154,
+   "leans_mm": 0.916,
+   "nodes": 353
+  },
+  {
+   "load": 0.5798,
+   "MN": 2.18,
+   "balance": true,
+   "left": 0.002,
+   "rounds": 39,
+   "moves_mm": 4.613,
+   "disc, S355": {
+    "strain_pct": 0.76,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.06,
+    "cm3_over_0.2pct": 2,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 0.95,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.17,
+    "cm3_over_0.2pct": 8,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.186,
+   "leans_mm": 1.107,
+   "nodes": 353
+  },
+  {
+   "load": 0.6277,
+   "MN": 2.36,
+   "balance": true,
+   "left": 0.00172,
+   "rounds": 32,
+   "moves_mm": 5.027,
+   "disc, S355": {
+    "strain_pct": 1.1,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.09,
+    "cm3_over_0.2pct": 2,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 1.15,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.24,
+    "cm3_over_0.2pct": 13,
+    "cm3_over_1pct": 1,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.0,
+    "at": [
+     6.52,
+     -0.37,
+     4.36
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.202,
+   "leans_mm": 1.202,
+   "nodes": 353
+  },
+  {
+   "load": 0.7394,
+   "MN": 2.78,
+   "balance": true,
+   "left": 0.00182,
+   "rounds": 39,
+   "moves_mm": 6.129,
+   "disc, S355": {
+    "strain_pct": 2.04,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.2,
+    "cm3_over_0.2pct": 10,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 1.74,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.46,
+    "cm3_over_0.2pct": 44,
+    "cm3_over_1pct": 3,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.01,
+    "at": [
+     6.76,
+     -0.38,
+     4.38
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.239,
+   "leans_mm": 1.438,
+   "nodes": 353
+  },
+  {
+   "load": 0.7979,
+   "MN": 3.0,
+   "balance": true,
+   "left": 0.0019,
+   "rounds": 35,
+   "moves_mm": 6.86,
+   "disc, S355": {
+    "strain_pct": 2.55,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.23,
+    "cm3_over_0.2pct": 10,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 2.09,
+    "at": [
+     6.81,
+     -0.37,
+     4.53
+    ],
+    "pct_10cm3": 0.66,
+    "cm3_over_0.2pct": 82,
+    "cm3_over_1pct": 4,
+    "cm3_over_5pct": 0
+   },
+   "ribs, S690": {
+    "strain_pct": 0.03,
+    "at": [
+     6.76,
+     -0.38,
+     4.38
+    ],
+    "pct_10cm3": 0.0,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.259,
+   "leans_mm": 1.577,
+   "nodes": 353
+  },
+  {
+   "load": 1.0,
+   "MN": 3.76,
+   "balance": true,
+   "left": 0.00171,
+   "rounds": 46,
+   "moves_mm": 11.527,
+   "disc, S355": {
+    "strain_pct": 4.48,
+    "at": [
+     6.76,
+     -0.51,
+     4.44
+    ],
+    "pct_10cm3": 0.39,
+    "cm3_over_0.2pct": 81,
+    "cm3_over_1pct": 1,
+    "cm3_over_5pct": 0
+   },
+   "behind the disc, S690": {
+    "strain_pct": 6.14,
+    "at": [
+     6.86,
+     -0.08,
+     5.12
+    ],
+    "pct_10cm3": 3.53,
+    "cm3_over_0.2pct": 404,
+    "cm3_over_1pct": 43,
+    "cm3_over_5pct": 1
+   },
+   "ribs, S690": {
+    "strain_pct": 0.16,
+    "at": [
+     6.76,
+     -0.38,
+     4.38
+    ],
+    "pct_10cm3": 0.01,
+    "cm3_over_0.2pct": 0,
+    "cm3_over_1pct": 0,
+    "cm3_over_5pct": 0
+   },
+   "narrower_mm": 0.352,
+   "leans_mm": 2.298,
+   "nodes": 353
+  }
+ ]
+}

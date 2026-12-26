@@ -1,0 +1,3 @@
+The first case was made to fail on purpose; the larger mesh after it must not start:
+FAILED at ours_10_quick: nothing after it is run
+TEST farm_job exit 1; coarse folder there: no

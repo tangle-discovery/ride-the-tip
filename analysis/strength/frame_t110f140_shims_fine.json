@@ -1,0 +1,38 @@
+{
+ "args": {
+  "size": "95",
+  "tube": "110",
+  "foot": "140",
+  "tag": "t110f140_shims_fine",
+  "threads": "4"
+ },
+ "nodes": 311439,
+ "steel_t": 203.4,
+ "coil 1 MN": {
+  "coil_mm": 0.572,
+  "coil_mrad": -0.33154,
+  "b1_mm": 0.0045,
+  "b2_mm": 0.0034
+ },
+ "coil 1 MNm": {
+  "coil_mm": -0.3315,
+  "coil_mrad": 0.30522,
+  "b1_mm": -0.0022,
+  "b2_mm": -0.0006
+ },
+ "b1 1 MN": {
+  "coil_mm": 0.0045,
+  "coil_mrad": -0.00224,
+  "b1_mm": 0.073,
+  "b2_mm": 0.015
+ },
+ "b2 1 MN": {
+  "coil_mm": 0.0034,
+  "coil_mrad": -0.00064,
+  "b1_mm": 0.015,
+  "b2_mm": 0.0115
+ },
+ "waves 2": 0.584,
+ "waves 3": 0.2558,
+ "waves 4": 0.1706
+}

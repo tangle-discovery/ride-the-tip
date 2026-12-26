@@ -1,0 +1,14 @@
+- evening 1280 720 128
+- heli 1200 800 128 cam=(36,44,178) look=(1.5,0,151) focus=(5,0,155) sky=bank
+- cutaway 1200 750 128
+- landing 1200 800 128
+- bearing 960 640 128
+- yaw 960 640 128 open='all' cam=(4.3,.9,146.8) look=(2.75,2.0,145.7) focus=(2.95,2.0,145.9) lens=24. flash=110.
+- flange 960 640 128
+- bladeroot 960 640 128
+- bladecut 960 640 128
+- pumps 960 640 128
+- exploded 1200 800 96
+-a generator 960 640 128 cam=on_shaft(6.6,4.2,42) look=on_shaft(5.5,4.95,3) focus=on_shaft(5.8,4.95,3) lens=28.
+-b generator 960 640 128 cam=on_shaft(7.6,3.9,30) look=on_shaft(5.8,4.95,2) focus=on_shaft(6.4,4.95,2) lens=28.
+-c generator 960 640 128 cam=on_shaft(6.9,5.6,36) look=on_shaft(5.5,4.9,2) focus=on_shaft(5.9,4.95,2) lens=30.

@@ -1,0 +1,27 @@
+instants (18, 272) surface nodes 18273
+top 646.7268069086539 [ 2.72  -2.594 -2.287] dlc13_U12.csv.gz
+loads there {'Fflap1': np.float64(0.8), 'Fedge1': np.float64(-0.15), 'Fpull1': np.float64(2.04), 'Medge1': np.float64(-6.01), 'Mflap1': np.float64(21.11), 'Mtwist1': np.float64(0.0), 'Fflap2': np.float64(0.8), 'Fedge2': np.float64(0.52), 'Fpull2': np.float64(0.72), 'Medge2': np.float64(20.75), 'Mflap2': np.float64(111.65), 'Mtwist2': np.float64(0.0), 'Fflap3': np.float64(0.8), 'Fedge3': np.float64(0.81), 'Fpull3': np.float64(1.66), 'Medge3': np.float64(32.21), 'Mflap3': np.float64(50.65), 'Mtwist3': np.float64(0.0)}
+  Fflap1 alone: 5 MPa at that node, largest anywhere 24
+  Fedge1 alone: 2 MPa at that node, largest anywhere 4
+  Fpull1 alone: 23 MPa at that node, largest anywhere 42
+  Medge1 alone: 6 MPa at that node, largest anywhere 22
+  Mflap1 alone: 79 MPa at that node, largest anywhere 138
+  Fflap2 alone: 18 MPa at that node, largest anywhere 24
+  Fedge2 alone: 9 MPa at that node, largest anywhere 15
+  Fpull2 alone: 7 MPa at that node, largest anywhere 15
+  Medge2 alone: 25 MPa at that node, largest anywhere 77
+  Mflap2 alone: 663 MPa at that node, largest anywhere 724
+  Fflap3 alone: 6 MPa at that node, largest anywhere 24
+  Fedge3 alone: 11 MPa at that node, largest anywhere 23
+  Fpull3 alone: 15 MPa at that node, largest anywhere 34
+  Medge3 alone: 67 MPa at that node, largest anywhere 119
+  Mflap3 alone: 119 MPa at that node, largest anywhere 321
+surface m2 364 {200: '20.1 %', 400: '1.9 %', 1000: '0.0 %', 2000: '0.0 %', 3000: '0.0 %'}
+Traceback (most recent call last):
+  File "HOME/scratch/strength/where.py", line 10, in <module>
+    at=v>1e9; print('above 1000 lie in z',X[at][:,2].min(),X[at][:,2].max()); 
+                                          ^^^^^^^^^^^^^^^^
+  File "HOME/shop/mamba/envs/cad/lib/python3.12/site-packages/numpy/_core/_methods.py", line 45, in _amin
+    return umr_minimum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation minimum which has no identity

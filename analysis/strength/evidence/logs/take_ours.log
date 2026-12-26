@@ -1,0 +1,18 @@
+{'with factors': 938, 'without factors': 926} instants
+bed_ours_t100to250_n64 104.2 t {'with factors': (288, 288, 0), 'without factors': (238, 238, 0)} ratio {'tilt': 3.558, 'yaw': 3.339, 'torque': 2.737} limit tilt 95 life 1.7 a factor 0.75
+bed_ours_t100to250_webs2x100h900_n64 123.1 t {'with factors': (233, 233, 0), 'without factors': (197, 197, 0)} ratio {'tilt': 2.282, 'yaw': 1.877, 'torque': 2.019} limit tilt 112 life 3 a factor 0.80
+bed_ours_t120to150_r1600_n64 107.8 t {'with factors': (316, 316, 0), 'without factors': (255, 255, 0)} ratio {'tilt': 3.577, 'yaw': 3.594, 'torque': 2.608} limit tilt 75 life 0.2 a factor 0.59
+bed_ours_t120to150_r1900_n64 116.1 t {'with factors': (247, 247, 0), 'without factors': (199, 199, 0)} ratio {'tilt': 3.3, 'yaw': 3.474, 'torque': 2.398} limit tilt 95 life 1.4 a factor 0.73
+bed_ours_t80to100_r1600_n64 76.5 t {'with factors': (474, 474, 0), 'without factors': (383, 383, 0)} ratio {'tilt': 3.681, 'yaw': 3.868, 'torque': 2.606} limit tilt 50 life 0.0082 a factor 0.42
+bed_ours_t80to100_r1600_webs2x100h900_n64 99.1 t {'with factors': (389, 389, 0), 'without factors': (313, 313, 0)} ratio {'tilt': 2.233, 'yaw': 1.8, 'torque': 1.814} limit tilt 58 life 0.02 a factor 0.46
+bed_ours_t80to100_r1900_n64 82.3 t {'with factors': (385, 385, 0), 'without factors': (310, 310, 0)} ratio {'tilt': 3.335, 'yaw': 3.687, 'torque': 2.422} limit tilt 61 life 0.028 a factor 0.48
+bed_ours_t80to100_r1900_webs2x100h900_n64 108.1 t {'with factors': (324, 324, 0), 'without factors': (260, 260, 0)} ratio {'tilt': 2.079, 'yaw': 1.817, 'torque': 1.719} limit tilt 69 life 0.066 a factor 0.53
+bed_ours_t80to150_r1600_n64 85.8 t {'with factors': (341, 341, 0), 'without factors': (279, 279, 0)} ratio {'tilt': 3.601, 'yaw': 3.65, 'torque': 2.616} limit tilt 70 life 0.16 a factor 0.57
+bed_ours_t80to150_r1600_webs2x100h900_n64 108.2 t {'with factors': (282, 282, 0), 'without factors': (239, 239, 0)} ratio {'tilt': 2.246, 'yaw': 1.768, 'torque': 1.802} limit tilt 84 life 0.3 a factor 0.62
+bed_ours_t80to150_r1900_n64 93.0 t {'with factors': (302, 302, 0), 'without factors': (248, 248, 0)} ratio {'tilt': 3.297, 'yaw': 3.498, 'torque': 2.425} limit tilt 89 life 1 a factor 0.71
+bed_ours_t80to150_r1900_webs2x100h900_n64 118.6 t {'with factors': (258, 258, 0), 'without factors': (219, 219, 0)} ratio {'tilt': 2.097, 'yaw': 1.779, 'torque': 1.715} limit tilt 105 life 2 a factor 0.76
+bed_ours_t80to200_r1600_n64 94.8 t {'with factors': (329, 329, 0), 'without factors': (272, 272, 0)} ratio {'tilt': 3.476, 'yaw': 3.447, 'torque': 2.604} limit tilt 93 life 0.97 a factor 0.71
+bed_ours_t80to200_r1600_webs2x100h900_n64 117.1 t {'with factors': (285, 285, 0), 'without factors': (242, 242, 0)} ratio {'tilt': 2.253, 'yaw': 1.775, 'torque': 1.793} limit tilt 115 life 3.8 a factor 0.82
+bed_ours_t80to200_r1900_n64 103.4 t {'with factors': (296, 296, 0), 'without factors': (244, 244, 0)} ratio {'tilt': 3.213, 'yaw': 3.314, 'torque': 2.42} limit tilt 110 life 2.7 a factor 0.79
+bed_ours_t80to200_r1900_webs2x100h900_n64 128.9 t {'with factors': (263, 263, 0), 'without factors': (223, 223, 0)} ratio {'tilt': 2.058, 'yaw': 1.716, 'torque': 1.709} limit tilt 145 life 9.6 a factor 0.91
+written results_ours.json

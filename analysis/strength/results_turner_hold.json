@@ -1,0 +1,32 @@
+{
+ "27.2 MNm out pushes": {
+  "share": 0.93,
+  "part": "oil against 700 bar",
+  "side": "pull"
+ },
+ "27.2 MNm out pulls": {
+  "share": 1.06,
+  "part": "oil against 700 bar",
+  "side": "push"
+ },
+ "15.4 MNm out pushes": {
+  "share": 0.52,
+  "part": "oil against 700 bar",
+  "side": "pull"
+ },
+ "15.4 MNm out pulls": {
+  "share": 0.6,
+  "part": "oil against 700 bar",
+  "side": "push"
+ },
+ "3.5 MNm out pushes": {
+  "share": 0.13,
+  "part": "eye of the rod, 90 mm",
+  "side": "push"
+ },
+ "3.5 MNm out pulls": {
+  "share": 0.15,
+  "part": "eye of the rod, 90 mm",
+  "side": "push"
+ }
+}

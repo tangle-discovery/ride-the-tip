@@ -1,0 +1,3 @@
+cd ~/machine; . analysis/env.sh; export PATH=$HOME/shop/bin:$PATH; mkdir -p ~/scratch/strength/ran
+fe() { n=$1; shift; bash analysis/strength/farm_fe.sh $n ${CP:-32} "$@" || { echo "not sent: $n"; return; }; farm wait $n | tail -60 | cut -c1-200; cp -l ~/lane/farm/done/$n/analysis/work/fe/*.npz analysis/work/fe/; }
+tower() { farm run $1 --cpus ${2:-8} --hours 0.5 --send sim data/reference.json run/machine_drawn.json analysis/strength/tower_stop.mjs analysis/strength/tower_there.sh analysis/strength/tower_faults.json analysis/strength/tower_jobs.json --get analysis/strength/tower_done.jsonl -- bash analysis/strength/tower_there.sh; farm wait $1 | tail -5; cp ~/lane/farm/done/$1/analysis/strength/tower_done.jsonl analysis/work/$1.jsonl; }

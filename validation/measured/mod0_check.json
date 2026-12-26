@@ -1,0 +1,215 @@
+{
+ "base": [
+  {
+   "U": 5,
+   "rotor_kW": 29.385,
+   "power_kW": 20.791,
+   "thrust_kN": 14.664,
+   "flat_steady": 0.55955,
+   "flat_cyclic": 15.026,
+   "edge_steady": 4.1815,
+   "edge_cyclic": 98.051,
+   "stalled": 0
+  },
+  {
+   "U": 6,
+   "rotor_kW": 54.641,
+   "power_kW": 44.784,
+   "thrust_kN": 18.229,
+   "flat_steady": 20.727,
+   "flat_cyclic": 16.589,
+   "edge_steady": 7.7994,
+   "edge_cyclic": 98.056,
+   "stalled": 0.022966
+  },
+  {
+   "U": 7,
+   "rotor_kW": 78.466,
+   "power_kW": 67.418,
+   "thrust_kN": 21.342,
+   "flat_steady": 39.353,
+   "flat_cyclic": 17.331,
+   "edge_steady": 11.319,
+   "edge_cyclic": 98.055,
+   "stalled": 0.073256
+  },
+  {
+   "U": 8,
+   "rotor_kW": 94.046,
+   "power_kW": 82.219,
+   "thrust_kN": 23.768,
+   "flat_steady": 54.574,
+   "flat_cyclic": 16.941,
+   "edge_steady": 13.757,
+   "edge_cyclic": 98.04,
+   "stalled": 0.14212
+  }
+ ],
+ "half time step": [
+  {
+   "U": 5,
+   "rotor_kW": 29.384,
+   "power_kW": 20.79,
+   "thrust_kN": 14.664,
+   "flat_steady": 0.55949,
+   "flat_cyclic": 15.026,
+   "edge_steady": 4.1817,
+   "edge_cyclic": 98.052,
+   "stalled": 0
+  },
+  {
+   "U": 6,
+   "rotor_kW": 54.64,
+   "power_kW": 44.783,
+   "thrust_kN": 18.229,
+   "flat_steady": 20.727,
+   "flat_cyclic": 16.589,
+   "edge_steady": 7.7994,
+   "edge_cyclic": 98.056,
+   "stalled": 0.022983
+  },
+  {
+   "U": 7,
+   "rotor_kW": 78.465,
+   "power_kW": 67.417,
+   "thrust_kN": 21.342,
+   "flat_steady": 39.353,
+   "flat_cyclic": 17.331,
+   "edge_steady": 11.319,
+   "edge_cyclic": 98.055,
+   "stalled": 0.073248
+  },
+  {
+   "U": 8,
+   "rotor_kW": 94.044,
+   "power_kW": 82.217,
+   "thrust_kN": 23.768,
+   "flat_steady": 54.574,
+   "flat_cyclic": 16.941,
+   "edge_steady": 13.757,
+   "edge_cyclic": 98.04,
+   "stalled": 0.14209
+  }
+ ],
+ "twice the stations": [
+  {
+   "U": 5,
+   "rotor_kW": 29.618,
+   "power_kW": 21.013,
+   "thrust_kN": 14.716,
+   "flat_steady": 0.96301,
+   "flat_cyclic": 15.047,
+   "edge_steady": 4.215,
+   "edge_cyclic": 98.095,
+   "stalled": 0
+  },
+  {
+   "U": 6,
+   "rotor_kW": 55.168,
+   "power_kW": 45.285,
+   "thrust_kN": 18.313,
+   "flat_steady": 21.297,
+   "flat_cyclic": 16.614,
+   "edge_steady": 7.8729,
+   "edge_cyclic": 98.101,
+   "stalled": 0.025002
+  },
+  {
+   "U": 7,
+   "rotor_kW": 79.155,
+   "power_kW": 68.072,
+   "thrust_kN": 21.442,
+   "flat_steady": 40.03,
+   "flat_cyclic": 17.314,
+   "edge_steady": 11.424,
+   "edge_cyclic": 98.098,
+   "stalled": 0.076187
+  },
+  {
+   "U": 8,
+   "rotor_kW": 94.659,
+   "power_kW": 82.801,
+   "thrust_kN": 23.855,
+   "flat_steady": 55.354,
+   "flat_cyclic": 16.908,
+   "edge_steady": 13.833,
+   "edge_cyclic": 98.078,
+   "stalled": 0.14358
+  }
+ ],
+ "twice the time": [
+  {
+   "U": 5,
+   "rotor_kW": 29.384,
+   "power_kW": 20.79,
+   "thrust_kN": 14.664,
+   "flat_steady": 0.55947,
+   "flat_cyclic": 15.026,
+   "edge_steady": 4.1817,
+   "edge_cyclic": 98.052,
+   "stalled": 0
+  },
+  {
+   "U": 6,
+   "rotor_kW": 54.64,
+   "power_kW": 44.783,
+   "thrust_kN": 18.229,
+   "flat_steady": 20.727,
+   "flat_cyclic": 16.589,
+   "edge_steady": 7.7997,
+   "edge_cyclic": 98.054,
+   "stalled": 0.022954
+  },
+  {
+   "U": 7,
+   "rotor_kW": 78.465,
+   "power_kW": 67.417,
+   "thrust_kN": 21.342,
+   "flat_steady": 39.353,
+   "flat_cyclic": 17.331,
+   "edge_steady": 11.32,
+   "edge_cyclic": 98.055,
+   "stalled": 0.07324
+  },
+  {
+   "U": 8,
+   "rotor_kW": 94.044,
+   "power_kW": 82.217,
+   "thrust_kN": 23.768,
+   "flat_steady": 54.574,
+   "flat_cyclic": 16.941,
+   "edge_steady": 13.757,
+   "edge_cyclic": 98.039,
+   "stalled": 0.14206
+  }
+ ],
+ "weight only, 31 rpm": [
+  {
+   "U": 0.5,
+   "rotor_kW": -1.0963e-8,
+   "power_kW": -7.125,
+   "thrust_kN": 2.7443e-9,
+   "flat_steady": -82.209,
+   "flat_cyclic": 7.7204,
+   "edge_steady": 0.00022364,
+   "edge_cyclic": 98.047,
+   "stalled": 0,
+   "f1": [ 1.7348, 1.7348, 6.5511, 6.5511
+   ],
+   "mass": 1583.7
+  }
+ ],
+ "spin only": [
+  {
+   "U": 0.5,
+   "rotor_kW": -1.1e-8,
+   "power_kW": -7.125,
+   "thrust_kN": 2.7041e-9,
+   "flat_steady": -82.209,
+   "flat_cyclic": 6.2153e-10,
+   "edge_steady": -1.5319e-9,
+   "edge_cyclic": 1.1999e-11,
+   "stalled": 0
+  }
+ ]
+}

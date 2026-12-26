@@ -1,0 +1,150 @@
+{"p": "cooler_header_cap", "in": "cooling", "does": "{what}. It closes the box into which all tubes of the core open."}
+{"p": "cooler_tie_rod", "in": "cooling", "does": "{what}. It keeps the two headers from being pushed apart by the pressure inside."}
+{"p": "cooler_guard_mesh", "in": "cooling", "does": "{what}. It stops hail and dropped tools before they reach the thin fins."}
+{"p": "cooler_bleed_valve", "in": "cooling", "does": "{what}. It lets out the air that gathers there and would stop the flow."}
+{"p": "cooler_boot_band|cool_roof_boot_band", "in": "cooling", "does": "{what}. It presses the rubber tightly round the pipe."}
+{"p": "cooler_stay_fork", "in": "cooling", "does": "{what}. It joins the stay to its plate and lets it turn a little."}
+{"p": "cooler_step_grating", "in": "cooling", "does": "{what}. One stands on it to wash the fins or to change a hose."}
+{"p": "cooler_step_stanchion", "in": "cooling", "does": "{what}. It carries the rails of the step."}
+{"p": "cooler_step_rail", "in": "cooling", "does": "{what}. It stops a person who steps back."}
+{"p": "cooler_step_toe", "in": "cooling", "does": "{what}. It stops a tool that lies on the grating from going over the edge."}
+{"p": "cooler_step_rail_end", "in": "cooling", "does": "{what}. It leaves no open tube end on which a harness could catch."}
+{"p": "cool_clip", "in": "cooling", "does": "{what}. It holds the pipe down."}
+{"p": "leg_box", "in": "cooling", "does": "{what}. Here the cables of the sensors on the roof are joined."}
+{"p": "cool_clamp|cool_clamp_*", "in": "cooling", "does": "{what}. It holds the pipe on its beam and takes up the shaking of the pump."}
+{"p": "cool_flange|cool_flange_*", "in": "cooling", "does": "{what}. It lets a pipe be unbolted where it is welded everywhere else."}
+{"p": "cool_flange_bolt_*", "in": "cooling", "does": "{what}. It pulls two flanges together on their gasket."}
+{"p": "cool_flange_nut_*", "in": "cooling", "does": "{what}. It holds the pull of the bolt."}
+{"p": "cool_gasket|cool_gasket_*", "in": "cooling", "does": "{what}. It fills the scratches of both faces, so that the joint is tight."}
+{"p": "cool_arrow|cool_arrow_*", "in": "cooling", "does": "{what}. It tells which way the water runs, for valves and filters fit only one way round."}
+{"p": "cool_roof_boot_ring", "in": "cooling", "does": "{what}. It presses the boot onto the roof all round."}
+{"p": "cool_blind_flange", "in": "cooling", "does": "{what}. It can be taken off to flush the pipe or to join another."}
+{"p": "cooler_nozzle", "in": "cooling", "does": "{what}. Here the pipe is joined to the header."}
+{"p": "cool_hose_end", "in": "cooling", "does": "{what}. It grips the hose and seals it on the pipe."}
+{"p": "cool_sensor_head", "in": "cooling", "does": "{what}. Here the thin wires of the sensor meet the cable."}
+{"p": "cool_butterfly_body|cool_butterfly_body_*", "in": "cooling", "does": "{what}. It shuts off one part of the circuit, so that the rest can stay full."}
+{"p": "cool_butterfly_disc|cool_butterfly_disc_*", "in": "cooling", "does": "{what}. A quarter turn sets it across the flow or along it."}
+{"p": "cool_butterfly_notch|cool_butterfly_notch_*", "in": "cooling", "does": "{what}. It keeps the flow from turning the disc by itself."}
+{"p": "cool_butterfly_lever|cool_butterfly_lever_*", "in": "cooling", "does": "{what}. It turns the disc and shows by its direction whether the valve is open."}
+{"p": "valve_tag", "in": "cooling", "does": "{what}. It gives the number by which the valve is named in the plan."}
+{"p": "valve_tag_chain", "in": "cooling", "does": "{what}. It ties the plate to the valve, whoever turns the lever."}
+{"p": "rack_insulation_band", "in": "cooling", "does": "{what}. It holds the jacket closed."}
+{"p": "rack_insulation_seam", "in": "cooling", "does": "{what}. One edge lies over the other, so that dripping water runs off."}
+{"p": "rack_insulation_end", "in": "cooling", "does": "{what}. It closes the insulation where the pipe goes on bare."}
+{"p": "rack_cradle_strap", "in": "cooling", "does": "{what}. It holds the pipe in its cradle without crushing the insulation."}
+{"p": "rack_rod", "in": "cooling", "does": "{what}. It hangs the pipes from the deck above, and its length sets their height."}
+{"p": "rack_rod_nut", "in": "cooling", "does": "{what}. It sets the height of the hanger and holds it there."}
+{"p": "rack_rod_washer", "in": "cooling", "does": "{what}. It keeps the nut from pulling through the slot."}
+{"p": "rack_fire_pipe", "in": "cooling", "does": "{what}. It takes the gas from the bottles to the cabinets."}
+{"p": "cool_ubolt", "in": "cooling", "does": "{what}. It holds the pipe down on the strut."}
+{"p": "cool_sleeve_*", "in": "cooling", "does": "{what}. It was slid over the joint and squeezed on, so nobody had to weld here."}
+{"p": "cool_cap_*", "in": "cooling", "does": "{what}. It keeps the pipe tight until somebody needs the end."}
+{"p": "fill_drop", "in": "cooling", "does": "{what}. Fresh water and glycol come down through it."}
+{"p": "fill_valve", "in": "cooling", "does": "{what}. It is opened only while the circuit is filled."}
+{"p": "fill_check", "in": "cooling", "does": "{what}. It keeps the glycol from running back into the filling line."}
+{"p": "rack_air_pipe", "in": "cooling", "does": "{what}. It brings dry compressed air to valves and tools."}
+{"p": "rack_conduit", "in": "cooling", "does": "{what}. It protects thin cables from boots and edges."}
+{"p": "rack_drain_pipe", "in": "cooling", "does": "{what}. It leads what valves let out into one canister."}
+{"p": "rack_air_duct_coupling", "in": "cooling", "does": "{what}. It joins two lengths of duct and keeps the air in."}
+{"p": "duct_fan_body", "in": "cooling", "does": "{what}. It pushes cooling air towards the slip rings."}
+{"p": "duct_fan_box|axial_terminal", "in": "cooling", "does": "{what}. Here the cable of the fan is joined."}
+{"p": "rack_air_duct_forward", "in": "cooling", "does": "{what}. It bends round what is in the way and takes no shaking along."}
+{"p": "rack_air_nozzle", "in": "cooling", "does": "{what}. It points the air at the place that grows warm."}
+{"p": "rack_smoke_pipe", "in": "cooling", "does": "{what}. It draws a little air from many places to one detector."}
+{"p": "fire_bottle", "in": "cooling", "does": "{what}. It holds the gas that puts out a fire in a cabinet without wetting it."}
+{"p": "fire_bottle_valve", "in": "cooling", "does": "{what}. It keeps the gas in for years and lets it out in seconds."}
+{"p": "fire_bottle_solenoid", "in": "cooling", "does": "{what}. It opens the valve when the panel gives the order."}
+{"p": "fire_hose_front", "in": "cooling", "does": "{what}. It joins each bottle to the collecting pipe and gives way a little."}
+{"p": "fire_manifold", "in": "cooling", "does": "{what}. It gathers the gas of all bottles into one pipe."}
+{"p": "fire_check_valve", "in": "cooling", "does": "{what}. It keeps the gas in the pipe when one bottle has been taken away."}
+{"p": "fire_rack_floor", "in": "cooling", "does": "{what}. The bottles stand on it."}
+{"p": "fire_strap|fire_strap_front", "in": "cooling", "does": "{what}. It keeps the heavy bottle upright when the nacelle sways or the gas shoots out."}
+{"p": "fire_branch", "in": "cooling", "does": "{what}. It leads the gas on to the cabinets."}
+{"p": "fire_hang_rod", "in": "cooling", "does": "{what}. It carries the extinguishing pipe."}
+{"p": "fire_hang_strut", "in": "cooling", "does": "{what}. The pipe lies on it, between two rods."}
+{"p": "fire_tee", "in": "cooling", "does": "{what}. It parts the gas into two ways."}
+{"p": "fire_nozzle", "in": "cooling", "does": "{what}. It spreads the gas through the whole room of a cabinet."}
+{"p": "fire_selector_drive", "in": "cooling", "does": "{what}. It opens the way to the room that burns."}
+{"p": "fire_nozzle_pipe", "in": "cooling", "does": "{what}. It brings the gas right over the cabinets."}
+{"p": "fire_control_box", "in": "cooling", "does": "{what}. It listens to the detectors, sounds the alarm and lets the gas go."}
+{"p": "fire_release", "in": "cooling", "does": "{what}. A person can let the gas go without waiting for the detectors."}
+{"p": "fire_control_lamp", "in": "cooling", "does": "{what}. It shows that a detector has spoken."}
+{"p": "fire_beacon", "in": "cooling", "does": "{what}. It tells people to leave before the gas comes."}
+{"p": "extinguisher_gauge", "in": "cooling", "does": "{what}. A look shows whether the bottle still has its pressure."}
+{"p": "smoke_unit_face", "in": "cooling", "does": "{what}. It shows how much smoke is in the air drawn in."}
+{"p": "glycol_pallet", "in": "cooling", "does": "{what}. It takes the contents if the drum leaks."}
+{"p": "glycol_hand_pump", "in": "cooling", "does": "{what}. It lifts the mixture from the drum into the circuit."}
+{"p": "dry_wheel_belt", "in": "cooling", "does": "{what}. It turns the drying wheel slowly, some rounds an hour."}
+{"p": "salt_filter_clamp", "in": "cooling", "does": "{what}. It presses the cassette on its seal, so that no air goes round it."}
+{"p": "air_isolator", "in": "cooling", "does": "{what}. It cuts the fan off, and can be locked, before a hand goes near the blades."}
+{"p": "air_conduit", "in": "cooling", "does": "{what}. It carries the cables of the unit."}
+{"p": "air_conduit_rib", "in": "cooling", "does": "{what}. The ribs let the conduit bend without folding."}
+{"p": "dry_wet_air_collar", "in": "cooling", "does": "{what}. It closes the gap where the pipe goes through the wall."}
+{"p": "intake_louvre", "in": "cooling", "does": "{what}. Its slanted blades let air in and throw most of the rain out."}
+{"p": "intake_frame", "in": "cooling", "does": "{what}. It holds the louvre and seals it on the wall."}
+{"p": "axial_wheel", "in": "cooling", "does": "{what}. It presses the air through the filters."}
+{"p": "canvas_band", "in": "cooling", "does": "{what}. It presses the canvas tightly on the duct."}
+{"p": "cabin_fan_blade", "in": "cooling", "does": "{what}. It moves the air about where cabinets give off heat."}
+{"p": "cabin_fan_guard", "in": "cooling", "does": "{what}. It keeps fingers and cables out of the blades."}
+{"p": "supply_canvas", "in": "cooling", "does": "{what}. It keeps the shaking of the fan out of the ducts."}
+{"p": "damper_blade", "in": "cooling", "does": "{what}. It turns to let more or less air through."}
+{"p": "silencer_baffle", "in": "cooling", "does": "{what}. The noise of the fan runs dead in its soft filling."}
+{"p": "duct_stand_cap", "in": "cooling", "does": "{what}. It covers a sharp end at shin height."}
+{"p": "skid_drip_tray", "in": "cooling", "does": "{what}. It keeps leaking glycol off the deck."}
+{"p": "skid_tray_drain", "in": "cooling", "does": "{what}. It empties the tray into the canister."}
+{"p": "drip_canister_cap", "in": "cooling", "does": "{what}. It keeps the canister from spilling when it is carried down."}
+{"p": "pump_coupling", "in": "cooling", "does": "{what}. They pass the turning from motor to pump and forgive a small error in line."}
+{"p": "pump_coupling_guard", "in": "cooling", "does": "{what}. It keeps hands and sleeves off the turning coupling."}
+{"p": "cool_strainer|cool_strainer_*", "in": "cooling", "does": "{what}. It catches weld beads and rust before they reach the pump."}
+{"p": "cool_strainer_cover", "in": "cooling", "does": "{what}. It is taken off to clean the basket."}
+{"p": "cool_strainer_bolt", "in": "cooling", "does": "{what}. It presses the cover on its seal."}
+{"p": "cool_check_flap|cool_check_flap_*", "in": "cooling", "does": "{what}. It swings shut when the water tries to run back through the resting pump."}
+{"p": "skid_flow_meter", "in": "cooling", "does": "{what}. It measures how much water passes, without a wheel in the way."}
+{"p": "three_way_body", "in": "cooling", "does": "{what}. It sends cold water round the coolers until it is warm enough."}
+{"p": "three_way_actuator", "in": "cooling", "does": "{what}. It turns the valve as the control orders."}
+{"p": "exchanger_gasket", "in": "cooling", "does": "{what}. It keeps the water in its channel, and the two circuits apart."}
+{"p": "exchanger_tie_bolt", "in": "cooling", "does": "{what}. It squeezes all plates between the two thick end plates."}
+{"p": "water_pump_rod", "in": "cooling", "does": "{what}. It pulls the ends of the pump onto the shell between them."}
+{"p": "water_pump_plate", "in": "cooling", "does": "{what}. It gives flow, height and power of the pump."}
+{"p": "expansion_tank", "in": "cooling", "does": "{what}. The gas behind the bladder gives way when the water grows warm and swells."}
+{"p": "expansion_tank_valve", "in": "cooling", "does": "{what}. The gas is filled and checked through it."}
+{"p": "relief_valve", "in": "cooling", "does": "{what}. It opens before the pressure bursts a pipe."}
+{"p": "cool_gauge", "in": "cooling", "does": "{what}. It shows the pressure where one works."}
+{"p": "skid_control_lamp_green", "in": "cooling", "does": "{what}. It is lit while the pump is on."}
+{"p": "skid_control_plate", "in": "cooling", "does": "{what}. It says which skid this switch belongs to."}
+{"p": "skid_sensor_box", "in": "cooling", "does": "{what}. It gathers the thin cables of the skid into one."}
+{"p": "skid_sensor_cable", "in": "cooling", "does": "{what}. It carries pressure or temperature to the control."}
+{"p": "skid_sticker_hot", "in": "cooling", "does": "{what}. It warns of a pipe that burns the hand."}
+{"p": "cooler_back_stay_port|cooler_back_stay_starboard", "in": "cooling", "way": "galv", "does": "{what}.", "without": "The two legs stand free and must take the storm in bending.", "size": "Computed: the gust of 70 m/s pushes with 92 kN on the head of each leg, which is 370 kN along the stay. Buckling decides: a tube of 168 x 8 mm bears 413 kN, two of 114 x 8 only 258 kN.", "from": "computed", "load": "computed", "calc": "analysis/strength/cooler_stay.py", "note": "buckling, pins and tongue; the welds were not computed"}
+{"p": "cooler_back_stay_foot_*|cooler_back_stay_head_*", "in": "cooling", "way": "weldment", "does": "{what}.", "without": "The stay cannot pull; the coolers' portal bends in a storm, and its pipes tear.", "size": "Assumed: two cheeks of 20 mm, more than the tongue of 25 mm between them needs; 10 mm weld all round."}
+{"p": "cooler_back_stay_pin", "in": "cooling", "way": "bolt", "does": "{what}.", "without": "The stay comes loose from its lug, and the coolers' portal bends in a storm.", "size": "Computed: M48 of class 8.8 is used to 27 % in double shear; its size follows from the width of the lugs.", "from": "computed", "load": "computed", "calc": "analysis/strength/cooler_stay.py", "note": "shear of the bolt"}
+{"p": "cooler_back_stay_nut", "in": "cooling", "way": "nut", "without": "The bolt works its way out, the stay falls, and the coolers' portal bends in a storm."}
+{"p": "cooler_leg", "in": "cooling", "size": "Assumed: box 220 x 220 x 12.5 mm, 679 cm3. In the 50-year gust the coolers above the back stays bend it at its head with 196 kN m; that is 0.81 of what the steel bears."}
+{"p": "cool_floor_bolt_66|cool_floor_bolt_101", "in": "cooling", "without": "The rack of the fire bottles and the air dryer slide in an emergency stop, and hit people or tear their pipes.", "way": "bolt", "does": "{what}.", "size": "Computed: four M16 of class 8.8 for each machine. In an emergency stop the heaviest one is pushed with 2.8 kN, and friction alone does not hold it.", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "sliding and tipping in an emergency stop", "from": "computed"}
+{"p": "cool_floor_washer", "in": "cooling", "way": "washer", "does": "{what}.", "without": "The nut digs into the floor plate and loosens, and the heavy unit slides in an emergency stop.", "size": "Assumed: 60 x 60 x 8 mm, so that the pull spreads over the floor plate."}
+{"p": "cool_floor_nut", "in": "cooling", "way": "nut", "without": "The bolt lifts out of the floor, and the heavy unit slides in an emergency stop."}
+{"p": "dry_plinth|fire_rack_foot", "in": "cooling", "size": "Computed: four M16 to the floor hold the machine in an emergency stop; the section is assumed.", "from": "computed"}
+{"p": "canvas_collar", "in": "cooling", "without": "The canvas slips off the end of the duct, and the dry air is lost."}
+{"p": "fire_nozzle_pipe_port|fire_nozzle_pipe_port_bent|fire_nozzle_pipe_switch", "in": "cooling", "does": "{what}.", "without": "The gas stays outside the cabinet while the fire burns inside.", "way": "tube_small", "size": "Assumed: 27 mm outside, loss of pressure not computed. The nozzle has a bore of 8 mm."}
+{"p": "fire_nozzle_pipe_control|fire_nozzle_pipe_battery|fire_nozzle_pipe_board", "in": "cooling", "without": "The gas stays outside the cabinet while the fire burns inside.", "way": "tube_small", "size": "Assumed: 27 mm outside, loss of pressure not computed. The nozzle has a bore of 8 mm."}
+{"p": "fire_upper_port|fire_upper_starboard", "in": "cooling", "does": "{what}. It brings the gas that puts out a fire.", "without": "On the upper deck there is no gas to put out a fire.", "way": "pipe_steel", "size": "Assumed: 60 mm outside, as the branches below; the flow of the gas is not computed."}
+{"p": "fire_stand", "in": "cooling", "does": "{what}.", "without": "The gas pipe breaks off when the gas rushes in, and the fire goes on.", "way": "galv", "size": "Assumed: slotted post of 41 mm, 2.15 m high."}
+{"p": "intake_flap_frame|intake_flap_blade", "in": "cooling", "does": "{what}.", "without": "Salt air blows in when the dryer stands still, and in a fire fresh air feeds the flames.", "way": "alu_sheet", "size": "Assumed: as wide as the duct of 460 x 500 mm, four blades."}
+{"p": "intake_flap_drive", "in": "cooling", "does": "{what}.", "without": "The flap stays open in a fire and lets fresh air in to feed it.", "way": "bought_machine", "size": "Assumed: catalogue size of a spring-return drive."}
+{"p": "duct_stand_plate", "in": "cooling", "without": "The bolt pulls through the grating, and the duct with its stand falls.", "way": "galv_small", "size": "Assumed: 50 x 50 x 5 mm, so that it reaches over two bars, which stand 41 mm apart."}
+{"p": "cooler_back_stay_nut", "in": "cooling", "does": "{what}. It keeps the pin bolt of the stay in its lug."}
+{"p": "cool_floor_nut", "in": "cooling", "does": "{what}. It holds the pull of the floor bolt from below."}
+{"p": "fire_upper*", "in": "cooling", "does": "{what}. It brings the gas to the cabinets above the main deck."}
+{"p": "duct_stand_plate", "in": "cooling", "does": "{what}. It spreads the pull of the bolt over several bars of the grating."}
+{"p": "fire_nozzle_pipe_control|fire_nozzle_pipe_battery|fire_nozzle_pipe_board", "in": "cooling", "does": "{what}. It brings the gas right to where a fire would begin."}
+{"p": "canvas_collar", "in": "cooling", "does": "{what}. The canvas is clamped on it, and it is screwed to the duct."}
+{"p": "fire_bottle", "in": "cooling", "size": "Computed: 80 litres at 300 bar hold 21.5 m3 of nitrogen, all eleven 237 m3. The assumed design concentration is 45.2 % by volume (EN 15004, higher hazard, read as quoted, not in the standard itself). One bottle fills all cabinets of one area in less than a minute; the others, opened one after another, hold it for ten minutes if no cabinet lets in more than about 80 litres of air a second. That leak is not measured. For the whole room they do not suffice: that would take 32 bottles.", "from": "computed", "calc": "analysis/fire_gas.py"}
+{"p": "fire_nozzle", "in": "cooling", "size": "Computed: bore of 8 mm. With 10 bar in front of it, it fills a converter cabinet in 12 seconds. The nozzles over the batteries and the transformer blow into the open room and only help there; no concentration can be promised.", "from": "computed", "calc": "analysis/fire_gas.py"}
+{"p": "cool_butterfly_spindle_*", "in": "cooling", "does": "{what}. It turns the disc when somebody moves the lever."}
+{"p": "cool_riser_roof_*|cool_riser_top_*", "in": "cooling", "does": "{what}.", "without": "The riser cannot be brought in through the roof, or the coolers stay dry and the machine overheats.", "way": "pipe_ss", "size": "Assumed: 114 mm outside like the riser below it."}
+{"p": "cooler_leg_sleeve", "in": "cooling", "does": "{what}. The bolt presses foot, sleeve and girder together, so the thin floor plate carries nothing.", "without": "The leg stands on the floor plate, which bends, and the bolt loses its tension."}
+{"p": "cooler_beam_ear|cooler_beam_ear_splice|cooler_beam_ear_side", "in": "cooling", "does": "{what}. The post foot is wider than the beam, so its bolts need steel beside the beam to go into.", "without": "The bolts of the post foot hang in the air beside the beam, and a storm tips post and coolers over."}
+{"p": "cooler_post_nut|cooler_step_stanchion_nut|duct_flange_nut|front_arm_nut", "in": "cooling", "way": "nut"}
+{"p": "cool_weld_ring_*", "in": "cooling", "does": "{what}. It ties the stud to the plate, so the nut above can pull the foot down.", "without": "The stud lifts off the plate as soon as the nut is tightened."}
+{"p": "front_cross_starboard|front_arm_prop|front_arm_seat", "in": "cooling", "does": "{what}. It holds the stator water pipes where the floor below has already ended.", "without": "The full pipes hang on their flanges and shake until a joint leaks."}
+{"p": "cool_strut_washer_60|rack_strut_washer_port|rack_strut_washer_starboard", "in": "cooling", "does": "{what}. The slot is wider than a nut, so the plate carries the pull to both lips.", "without": "The nuts slip up into the slot and the pipe hangs loose on its strut."}

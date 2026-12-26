@@ -1,0 +1,125 @@
+{"p": "nose_nut_cap", "in": "yaw", "does": "{what}. It keeps salt water off thread and nut."}
+{"p": "casting_number", "in": "yaw", "does": "{what}. It says which alloy this is and which pattern it was cast from."}
+{"p": "heat_number", "in": "yaw", "does": "{what}. It leads back to the melt and its test bars."}
+{"p": "flank_conduit", "in": "yaw", "does": "{what}. It keeps boots and edges off the thin cables."}
+{"p": "flank_end_box", "in": "yaw", "does": "{what}. Here the cables leave the conduit."}
+{"p": "pad_plug", "in": "yaw", "does": "{what}. They keep the threads clean until something is bolted there."}
+{"p": "pad_bracket", "in": "yaw", "does": "{what}. Pipes and cables are fixed to it, so that nobody drills the casting."}
+{"p": "socket_box", "in": "yaw", "does": "{what}. It keeps the sockets dry and in reach."}
+{"p": "socket_lid", "in": "yaw", "does": "{what}. They fall shut and keep dust out."}
+{"p": "smoke_head", "in": "yaw", "does": "{what}. It gives the alarm when it grows hot near the drives."}
+{"p": "lifeline_post", "in": "yaw", "does": "{what}. It holds the line above the top of the casting."}
+{"p": "yaw_brake_disc", "in": "yaw", "does": "{what}. The brakes grip it and hold the nacelle in the wind."}
+{"p": "gear_grease", "in": "yaw", "does": "{what}. It shows that the teeth are fed."}
+{"p": "yaw_ball_spacer", "in": "yaw", "does": "{what}. It keeps the balls from rubbing on each other, where they turn against one another."}
+{"p": "yaw_seal_top|yaw_seal_bottom", "in": "yaw", "does": "{what}. One lip keeps the grease in, the other the dust out."}
+{"p": "drive_ring_gusset", "in": "yaw", "does": "{what}. It keeps the plate from bending when the pinion pushes."}
+{"p": "carrier_gusset", "in": "yaw", "does": "{what}. It keeps the carrier from bending when the brake grips."}
+{"p": "caliper_lower", "in": "yaw", "does": "{what}. It presses its lining up against the disc."}
+{"p": "caliper_bridge", "in": "yaw", "does": "{what}. It holds the halves together against the push of the pistons."}
+{"p": "drive_pinion_nut", "in": "yaw", "does": "{what}. It keeps the pinion on its shaft."}
+{"p": "drive_nose", "in": "yaw", "does": "{what}. It holds the pinion shaft in two bearings and is bolted into the bedplate."}
+{"p": "drive_seal", "in": "yaw", "does": "{what}. It keeps the oil in where the shaft comes out."}
+{"p": "drive_bearing_low_roller|drive_bearing_high_roller", "in": "yaw", "does": "{what}. They carry the sideways push of the pinion while it turns."}
+{"p": "drive_ring_gear", "in": "yaw", "does": "{what}. It stands still, and the planets roll round in it."}
+{"p": "drive_planet", "in": "yaw", "does": "{what}. They share the load between the sun and the ring and take the carrier along."}
+{"p": "drive_sun", "in": "yaw", "does": "{what}. It brings the turning of the motor into the stage and drives the planets."}
+{"p": "drive_carrier", "in": "yaw", "does": "{what}. It gathers the push of the planets and hands it on, slower and stronger."}
+{"p": "drive_planet_bearing", "in": "yaw", "does": "{what}. The planets turn on them on their pins."}
+{"p": "drive_housing", "in": "yaw", "does": "{what}. It holds oil and ring gear and passes the twist down to the foot."}
+{"p": "drive_housing_bolt", "in": "yaw", "does": "{what}. They press the housings together, so that no oil gets out."}
+{"p": "drive_lantern", "in": "yaw", "does": "{what}. It holds the motor in line over the gears."}
+{"p": "drive_fill_plug", "in": "yaw", "does": "{what}. Oil goes in above and comes out below."}
+{"p": "drive_oil_glass", "in": "yaw", "does": "{what}. A look tells how high the oil stands."}
+{"p": "drive_breather", "in": "yaw", "does": "{what}. It lets warm air out and keeps damp from coming back."}
+{"p": "drive_plate", "in": "yaw", "does": "{what}. It gives ratio, oil and number of the gearbox."}
+{"p": "motor_stator", "in": "yaw", "does": "{what}. It leads the magnetic field through thin sheets of iron."}
+{"p": "motor_winding", "in": "yaw", "does": "{what}. They carry the current from slot to slot and make the turning field."}
+{"p": "motor_rotor", "in": "yaw", "does": "{what}. The turning field drags it round, and it turns the gears."}
+{"p": "motor_fan", "in": "yaw", "does": "{what}. It blows air over the ribs of the motor."}
+{"p": "motor_guard", "in": "yaw", "does": "{what}. It keeps fingers out of the fan."}
+{"p": "girder_hole_ring", "in": "yaw", "does": "{what}. It gives back the stiffness that the hole took away."}
+{"p": "penetration_frame", "in": "yaw", "does": "{what}. It holds the blocks round the cables and closes the hole."}
+{"p": "penetration_block", "in": "yaw", "does": "{what}. They close round each cable, so that fire and air do not pass."}
+{"p": "motor_tray_bracket", "in": "yaw", "does": "{what}. It carries the tray with the cables of the yaw motors."}
+{"p": "inner_deck_strip|inner_deck_plate", "in": "yaw", "does": "{what}. One steps on it, and nothing falls through beside the cables."}
+{"p": "inner_handrail", "in": "yaw", "does": "{what}. It keeps people out of the hole and away from the moving cables."}
+{"p": "nose_ladder", "in": "yaw", "does": "{what}. One climbs on it to the way to the hub."}
+{"p": "nose_walkway", "in": "yaw", "does": "{what}. One walks on it instead of on the round casting."}
+{"p": "nose_walkway_rail", "in": "yaw", "does": "{what}. They stop a person at the edge."}
+{"p": "export_hanger", "in": "yaw", "does": "{what}. It takes their weight, which their terminals could not bear.", "size": "Computed by hand: 840 kg, doubled for motion and with a factor of 1.35, bends plate and ribs with about 125 MPa; the steel yields at 235."}
+{"p": "hpu_tray_foot", "in": "yaw", "does": "{what}. They hold the tray level."}
+{"p": "hpu_tank", "in": "yaw", "does": "{what}. It holds the oil for the brakes and lets it cool and settle."}
+{"p": "hpu_tank_leg", "in": "yaw", "does": "{what}. They lift the tank, so that it can be drained."}
+{"p": "hpu_clean_out_cover", "in": "yaw", "does": "{what}. It is taken off to wipe mud from the floor of the tank."}
+{"p": "hpu_level_glass", "in": "yaw", "does": "{what}. It shows how high the oil stands."}
+{"p": "hpu_level_glass_frame", "in": "yaw", "does": "{what}. It protects the glass and shows how warm the oil is."}
+{"p": "hpu_oil_seen", "in": "yaw", "does": "{what}. Its height and colour tell how much there is and how old it is."}
+{"p": "hpu_motor", "in": "yaw", "does": "{what}. It drives the pump."}
+{"p": "hpu_coupling", "in": "yaw", "does": "{what}. It joins motor and pump and forgives a small error in line."}
+{"p": "hpu_pump", "in": "yaw", "does": "{what}. It presses the oil into the brakes; under oil it never draws air."}
+{"p": "hpu_suction_strainer", "in": "yaw", "does": "{what}. It keeps coarse dirt out of the pump."}
+{"p": "hpu_manifold", "in": "yaw", "does": "{what}. Its bores join the valves without pipes that could leak."}
+{"p": "hpu_solenoid", "in": "yaw", "does": "{what}. They push the valves over when current flows."}
+{"p": "hpu_solenoid_plug", "in": "yaw", "does": "{what}. They bring the current, and the lamp shows when it is on."}
+{"p": "hpu_relief_valve", "in": "yaw", "does": "{what}. It opens before the pressure bursts a hose; the cap shows if somebody turned it."}
+{"p": "hpu_gauge_rail", "in": "yaw", "does": "{what}. It holds the gauges in a row where one can read them."}
+{"p": "hpu_pressure_filter", "in": "yaw", "does": "{what}. It cleans the oil before it reaches the fine valves."}
+{"p": "hpu_filter_bracket", "in": "yaw", "does": "{what}. It carries the filter, so that the pipes do not."}
+{"p": "hpu_return_filter", "in": "yaw", "does": "{what}. It cleans the oil on its way back to the tank."}
+{"p": "hpu_accumulator_plate", "in": "yaw", "does": "{what}. It gives volume, pressure and the date of the test."}
+{"p": "hpu_accumulator_strap", "in": "yaw", "does": "{what}. They hold the bottle on its rack."}
+{"p": "hpu_accumulator_rack", "in": "yaw", "does": "{what}. It carries the straps."}
+{"p": "hpu_accumulator_base", "in": "yaw", "does": "{what}. It carries the weight of the bottles."}
+{"p": "hpu_box_post", "in": "yaw", "does": "{what}. They hold the box beside the tank."}
+{"p": "ylube_frame", "in": "yaw", "does": "{what}. It carries pump and hopper."}
+{"p": "ylube_waste_drum", "in": "yaw", "does": "{what}. It takes what is wiped off the teeth until it goes ashore."}
+{"p": "ylube_waste_drum_lid", "in": "yaw", "does": "{what}. It keeps the drum closed on the way down."}
+{"p": "stair_rail", "in": "yaw", "does": "{what}. One holds on to them, and they stop a fall to the side."}
+{"p": "top_platform_rail", "in": "yaw", "does": "{what}. They stop people and tools at the edge."}
+{"p": "back_tray_transit", "in": "yaw", "does": "{what}. It closes round the cables, so that they do not rub on the iron."}
+{"p": "under_floor_cable_grey", "in": "yaw", "does": "{what}. They run where nobody steps on them."}
+{"p": "casting_box", "in": "yaw", "does": "{what}. It gathers the thin cables of the bedplate into one trunk."}
+{"p": "casting_box_gland", "in": "yaw", "does": "{what}. They grip each cable and keep damp out of the box."}
+{"p": "casting_box_cable", "in": "yaw", "does": "{what}. They lead to the sensors, brakes and lamps."}
+{"p": "vibration_sensor", "in": "yaw", "does": "{what}. It tells the control when the machine shakes more than usual."}
+{"p": "door_step", "in": "yaw", "does": "{what}. It splits a height that is too much for one step."}
+{"p": "door_grab", "in": "yaw", "does": "{what}. One holds on to it when stepping through."}
+{"p": "earth_strap", "in": "yaw", "does": "{what}. It leads currents round bearings and painted joints."}
+{"p": "anti_slip_pad", "in": "yaw", "does": "{what}. It gives the boot a hold on oily steel."}
+{"p": "casting_plate", "in": "yaw", "does": "{what}. It gives maker's number, mass and year for the papers."}
+{"p": "grease_block", "in": "yaw", "does": "{what}. It shares each shot of grease out to its places, one after the other."}
+{"p": "yaw_encoder_pinion", "in": "yaw", "does": "{what}. It turns with the ring gear and turns the encoder."}
+{"p": "yaw_encoder_bracket", "in": "yaw", "does": "{what}. It holds the small pinion in mesh."}
+{"p": "yaw_encoder_cable", "in": "yaw", "does": "{what}. It carries the direction of the nacelle to the control."}
+{"p": "lightning_brush_box", "in": "yaw", "does": "{what}. They guide the brushes on their track while the nacelle turns."}
+{"p": "caliper_upper|caliper_lower|caliper_bridge", "in": "yaw", "size": "Computed: in strong gusts at a mean wind of 24 m/s the running rotor pushes the nacelle round with up to 84 MN m, safety factor included. 18 calipers of three pistons a side held 19 of it. Now 32 calipers of six pistons a side hold about 67, the drives about 19.", "from": "computed", "load": "computed", "calc": "analysis/strength/turning_line.py", "note": "160 bar and friction 0.4 are assumed; no published count for a 15 MW machine was found"}
+{"p": "caliper_piston", "in": "yaw", "size": "Computed: six of 116 mm above and six below the disc; at 160 bar they press with 1,010 kN.", "from": "computed", "load": "computed", "calc": "analysis/strength/turning_line.py", "note": "pressure assumed"}
+{"p": "caliper_carrier", "in": "yaw", "size": "Computed for the pull of all 32 brakes, 26 MN along its rim: 96 screws M36 instead of 54 M30.", "from": "computed", "load": "computed", "calc": "analysis/strength/turning_line.py", "note": "shear of the screws; the ring itself was not calculated"}
+{"p": "carrier_bolt", "in": "yaw", "size": "Computed: 96 screws M36 10.9 share 24 MN along the rim, 250 kN each; one bears 326 kN.", "from": "computed", "load": "computed", "calc": "analysis/strength/turning_line.py", "note": "friction in the joint not counted"}
+{"p": "drive_flange_bolt", "in": "yaw", "size": "Computed: 28 screws M24 10.9 on a circle of 510 mm; the 16 of grade 8.8 drawn before were 1.7 times too weak.", "from": "computed", "load": "computed", "calc": "analysis/strength/turning_line.py", "note": "force of the pinion at the strength of its teeth"}
+{"p": "bedplate_lug", "in": "yaw", "does": "{what}. It takes the load of a bracket straight into the casting, not into the ring plate of the drives.", "without": "The ring plate of the drives carries two hundred tonnes on its edge and bends.", "size": "Computed for 1,740 kN of floor and machines on each bracket: a face of 300 x 590 mm for ten screws M42.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "screws and bracket by hand; the casting round the lug was not calculated"}
+{"p": "frame_bracket", "in": "yaw", "size": "Computed: 60 mm plate between two flanges of 200 x 25 mm. The flanges stand for the tie plate that was asked for: a yaw drive stands between the two brackets of a pair, so no plate passes.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "1,740 kN down, 100 kN fore and aft"}
+{"p": "frame_bracket_bolt", "in": "yaw", "does": "{what}. It holds the frame behind the tower to the casting.", "without": "The bracket tears off its lug, and floor and machines drop on the yaw ring.", "size": "Computed: 1,740 kN on an arm of 0.37 m pull with 1,070 kN on the upper four; each bears 800 kN.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "by hand, with the forces of this file; lever 0.6 m assumed"}
+{"p": "girder_splice_plate_low|girder_splice_bolt_low|girder_splice_nut_low", "in": "yaw", "size": "Computed: 32 screws M24 10.9 a side hold the lower flange by friction; the 12 a side drawn before were 2.1 times too few.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py", "note": "121 MPa in the flange at the bracket"}
+{"p": "lifeline_post", "in": "yaw", "size": "Computed: a rod of 44 mm. A falling person pulls the wire with 12 kN; the 32 mm rod drawn before would bend.", "from": "computed", "load": "computed", "calc": "analysis/strength/people_line.py"}
+{"p": "inner_deck_beam", "in": "yaw", "size": "Computed for 3 kN on a square metre: I 90 x 90 with 12 mm flanges, 2.7 times as stiff against bending as the channel drawn before.", "from": "computed", "load": "computed", "calc": "analysis/strength/people_line.py", "note": "section by hand; higher beams would touch the hoses of the brakes"}
+{"p": "hpu_anchor_bolt", "in": "yaw", "does": "{what}. It keeps the hydraulic unit in its place when the nacelle shakes.", "without": "The unit creeps over the floor and pulls at its hoses.", "size": "Computed: in an emergency stop the unit pushes sideways with 2 kN; four M16 hold many times that.", "from": "computed", "load": "computed", "calc": "analysis/strength/nacelle_line.py"}
+{"p": "brake_line_post|brake_ring_clamp", "in": "yaw", "without": "The oil pipe of the brakes shakes until it cracks, and the nacelle swings on its gear teeth."}
+{"p": "yaw_ring_plug_0|yaw_ring_plug_1", "in": "yaw", "does": "{what}.", "without": "The balls cannot be put into the closed ring, or they roll out again through the hole.", "size": "Computed: 0.5 mm wider all round than a ball of 90 mm.", "from": "computed", "load": "by eye", "made": "Turned with 0.2 mm play, set in its hole and ground there together with the track, so that no step is left; then marked, taken out for the balls and put back the same way."}
+{"p": "yaw_ring_plug_pin", "in": "yaw", "way": "bearing_part", "does": "{what}.", "without": "The plug creeps inwards, and the balls strike the edge of its hole.", "size": "Assumed: as thick as the bolt hole it sits in.", "from": "assumed", "load": "by eye"}
+{"p": "brake_ring_clamp_half", "in": "yaw", "way": "plastic", "does": "{what}.", "without": "The pipes lie loose in half a clamp and shake until they crack.", "size": "Assumed.", "from": "assumed", "load": "by eye"}
+{"p": "brake_ring_clamp_screw", "in": "yaw", "way": "bolt", "does": "{what}.", "without": "The clamp opens and the pipes shake.", "size": "Assumed: M6 fits between the two pipes.", "from": "assumed", "load": "by eye"}
+{"p": "brake_ring_tee_return", "in": "yaw", "way": "fitting"}
+{"p": "foot_bolt_plug", "in": "yaw", "way": "bolt_hv", "does": "{what}.", "without": "The plug of the upper row creeps out and the balls strike the edge of its hole.", "size": "Computed by hand: about 50 mm of thread strip only above 2,000 kN, the bolt breaks at about 1,470 (ring steel of 900 MPa assumed). It stands at the side, where the wind pulls least.", "from": "computed", "load": "by eye"}
+{"p": "twist_switch", "in": "yaw", "does": "{what}. At 2 turns the control unwinds by itself when the wind is low, at 2.5 turns it stops the turbine and unwinds.", "size": "Assumed: 2.75 turns each way; the hanging cables are laid out for the same."}
+{"p": "twist_switch_pinion", "in": "yaw", "does": "{what}.", "without": "The switch no longer counts the turns of the nacelle, and nothing stops it before the hanging cables are wound up.", "size": "Computed: 239 teeth on the ring, 8 on the pinion."}
+{"p": "yaw_brake_feed_nut", "in": "yaw", "way": "fitting"}
+{"p": "yaw_brake_feed_strap", "in": "yaw", "way": "galv_small", "does": "{what}.", "without": "The hoses lie loose on the floor, and somebody trips over them."}
+{"p": "yaw_brake_feed_strap_screw", "in": "yaw", "way": "bolt", "does": "{what}.", "without": "The strap comes off and the hoses move."}
+{"p": "drive_pinion_washer", "in": "yaw", "does": "{what}.", "without": "The nut bears on the narrow edge of the pinion's bore and works loose.", "size": "Assumed.", "from": "assumed", "load": "by eye", "made": "Turned from steel plate, both faces ground flat. Thickness is measured all round."}
+{"p": "floor_rim_splice|motor_tray_splice", "in": "yaw", "way": "galv_small", "does": "{what}.", "without": "The pieces of the ring stand open against each other at the joint and the ring sags there.", "size": "Assumed.", "from": "assumed", "load": "by eye"}
+{"p": "floor_rim_splice_bolt", "in": "yaw", "way": "bolt", "does": "{what}.", "without": "The splice plate comes loose and the joint opens.", "size": "Assumed.", "from": "assumed", "load": "by eye"}
+{"p": "motor_tray_splice_screw", "in": "yaw", "does": "{what}.", "without": "The splice plate comes loose and the joint opens.", "size": "Assumed.", "from": "assumed", "load": "by eye", "made": "Stainless wire, head pressed cold, thread rolled, pickled so that the skin is clean. Samples are pulled, a ring gauge tries the thread."}
+{"p": "aux_collar", "in": "yaw", "does": "{what}.", "without": "The grip slides down the thin cable, and the cable hangs from its plugs until they pull out."}
+{"p": "export_hanger_rib", "in": "yaw", "does": "{what}.", "without": "The plate that carries the hanging cables bends and cracks at its weld."}

@@ -1,0 +1,135 @@
+{
+ "claims": [
+  {
+   "id": "analysis.generator.pf_hand",
+   "label": "Power factor by hand, current on the torque axis",
+   "value": 0.536842,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/generator/power_factor.py",
+   "note": "slot leakage 2.40 mH per turn squared of 2.85; field code without saturation 2.48. Hand ignores saturation"
+  },
+  {
+   "id": "analysis.generator.pf_code2",
+   "label": "Power factor, second field code, current on the torque axis",
+   "value": 0.602822,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/generator/power_factor.py",
+   "note": "NGSolve 0.598; torque 19.72 against 19.79 MN m; no-load linkage 17.68 against 17.72 Wb"
+  },
+  {
+   "id": "analysis.generator.pf_best",
+   "label": "Best power factor at rated torque with the current advanced",
+   "value": 0.672441,
+   "unit": "-",
+   "kind": "computed",
+   "source": "analysis/generator/power_factor.py",
+   "note": "15 degrees of advance, -2.8 % current, copper loss x 0.94; the reference design tool assumes 0.85"
+  },
+  {
+   "id": "analysis.generator.converter_mva",
+   "label": "Apparent power the converter must carry at rated torque, best angle",
+   "value": 23.1129,
+   "unit": "MVA",
+   "kind": "computed",
+   "source": "analysis/generator/power_factor.py",
+   "note": "25.3 with the current on the torque axis; 17.6 MVA would do at power factor 0.85 for 15 MW"
+  }
+ ],
+ "data": {
+  "hand": {
+   "slot": 0.00240094,
+   "gap": 0.000225757,
+   "harmonic": 0.000218985,
+   "P": 3.14524,
+   "total": 0.00284568
+  },
+  "L_unsat": 0.00247881,
+  "sweep": [
+   {
+    "beta": 0,
+    "NI": 9869.23,
+    "torque": 19791700.0,
+    "pf": 0.598399,
+    "linkage": 21.5494,
+    "ld": 12.8952,
+    "lq": 17.2654,
+    "copper": 1.01723,
+    "mva": 25.2558,
+    "T_dq": 19089800.0
+   },
+   {
+    "beta": 15,
+    "NI": 9593.04,
+    "torque": 19819500.0,
+    "pf": 0.672441,
+    "linkage": 20.2888,
+    "ld": 9.29154,
+    "lq": 18.0362,
+    "copper": 0.961095,
+    "mva": 23.1129,
+    "T_dq": 19631700.0
+   },
+   {
+    "beta": 30,
+    "NI": 10719.8,
+    "torque": 19667600.0,
+    "pf": 0.649963,
+    "linkage": 18.8036,
+    "ld": 3.43921,
+    "lq": 18.4864,
+    "copper": 1.20013,
+    "mva": 23.9371,
+    "T_dq": 19652100.0
+   },
+   {
+    "beta": 40,
+    "NI": 13437.0,
+    "torque": 19353900.0,
+    "pf": 0.517054,
+    "linkage": 18.5108,
+    "ld": -2.85269,
+    "lq": 18.2897,
+    "copper": 1.88563,
+    "mva": 29.5371,
+    "T_dq": 19290900.0
+   },
+   {
+    "beta": 50,
+    "NI": 19091.2,
+    "torque": 18988200.0,
+    "pf": 0.312186,
+    "linkage": 19.7516,
+    "ld": -10.4108,
+    "lq": 16.7851,
+    "copper": 3.80646,
+    "mva": 44.7792,
+    "T_dq": 17657900.0
+   }
+  ],
+  "second": {
+   "0.7": {
+    "ne": 22844,
+    "linkage": 17.6779,
+    "torque": 19743500.0,
+    "pf": 0.603813,
+    "ld": 12.9681,
+    "lq": 17.1199,
+    "it": 8,
+    "res": 4.54527e-10
+   },
+   "0.45": {
+    "ne": 54686,
+    "linkage": 17.6828,
+    "torque": 19716100.0,
+    "pf": 0.602822,
+    "ld": 12.9565,
+    "lq": 17.1489,
+    "it": 8,
+    "res": 7.65421e-10
+   }
+  },
+  "other_position": 0.612542
+ }
+}

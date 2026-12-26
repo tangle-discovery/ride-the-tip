@@ -1,0 +1,9 @@
+// Which reasons of a part's own text (crew/say_*.jsonl) stand, and its note without the phrases that speak of one that does not. One rule for the page (page/build.mjs) and for the sources behind the numbers (page/marks.mjs)
+import { readFileSync } from 'node:fs'
+const CUT = JSON.parse(readFileSync(new URL('./reasons.json', import.meta.url), 'utf8')).untested === 'cut'
+export const sureOf = ({ tested, source }) => { const for_ = (k, ok) => Array.isArray(source) && source.some(q => String(q.for).split(/[,\s]+/).includes(k) && ok(q)); return [...(tested || for_('why', q => q.read === 'opened' && q.checked) ? ['why'] : []), ...(for_('fails', q => q.read === 'opened' && q.confirmed !== false || q.read === 'our own' && q.where) ? ['fails'] : [])] }
+export const NOTED = [], noteOf = (t, sure, part) => { if (!t || !CUT) return t; const why = /\breason(s|ing)?\b|^Assumed, by common practice\.$/i, fails = /\bfails?\b|\bfailure\b|go wrong|weld would crack|the line cannot see/i, gone = q => fails.test(q) ? !sure.includes('fails') : why.test(q) && !/^The limits given/.test(q) && !sure.includes('why')
+  const out = t.split(/(?<=[.!?]) +/).map(q => { if (!gone(q)) return q; const k = q.split(/; /); return !gone(k[0]) ? k[0].replace(/[.;]*$/, '.') : '' }).filter(Boolean).join(' '); if (out === t) return t; if (part) NOTED.push([part, t, out]); return part ? '' : out // on the page the whole note goes; behind a number what is left of it stays
+  }
+// a sentence that stands only in a reason which is cut is not in the page, nor is its source
+export const isCut = (d, s) => { const sure = sureOf(d), at = ['hook', 'does', 'why', 'made', 'fails', 'learned', 'ours'].filter(k => (d[k] || '').includes(s)); return CUT && at.length > 0 && at.every(k => /^(why|fails)$/.test(k) ? !sure.includes(k) : k === 'ours' && !noteOf(d.ours, sure).includes(s)) }

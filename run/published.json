@@ -1,0 +1,1331 @@
+{
+ "what": "Written by run/published.mjs. ours: the machine as weighed, computed. published: the reference design, itself computed. measured: NASA/DOE MOD-0, a real turbine, against the core with that machine put in.",
+ "mark": "ff512dea9957",
+ "rating": "published",
+ "rating_says": "which generator the output of our machine follows (page/rating.json when this was run): published = 95.756 % of the shaft power, drawn = less the losses in run/generator_losses.json",
+ "sources": {
+  "ours, running": "this core, even wind without shear or waves, 240 to 300 s; the machine as weighed, run/machine_drawn.json",
+  "published, running": "data/rotor_performance.json: rotor performance table of IEA-15-240-RWT_tabular.xlsx, IEA-15-240-RWT repository, commit 28ae083",
+  "ours, weight": "run/mass.py, from the solids",
+  "published, weight": "IEA-15-240-RWT_tabular.xlsx, sheets Nacelle Mass Properties and Blade/Tower Properties, and the OpenFAST deck of the same commit",
+  "beat": "run/campbell.json, both machines in this core; no published frequency is used",
+  "measured turbine": "NASA/DOE MOD-0, see validation/measured/README.md for the reports and how their figures were read"
+ },
+ "worst_first": [
+  {
+   "kind": "weight",
+   "what": "cooling",
+   "unit": "t",
+   "ours": 35.096,
+   "published": 9.3818,
+   "miss_pct": 274.08,
+   "why": "Two different kinds of figure: the published one is a rule of thumb, so many kg for each kW. Of ours, 6 t are a fault of the weighing: bottles and drums weighed as full steel",
+   "how": "source opened: WISDEM drive_components.py, line 571; the fault: run/mass.md"
+  },
+  {
+   "kind": "weight",
+   "what": "hub about the shaft",
+   "unit": "million kg m2",
+   "ours": 3.4799,
+   "published": 0.96995,
+   "miss_pct": 258.77,
+   "why": "The heavier hub",
+   "how": "sum: the published hub, made as heavy as ours without changing its shape, has 3.36 of our 3.48"
+  },
+  {
+   "kind": "weight",
+   "what": "hub",
+   "unit": "t",
+   "ours": 238.69,
+   "published": 69.006,
+   "miss_pct": 245.9,
+   "why": "Not the same kind of figure: the published one comes from a program that makes the shell just thick enough for torque and never looks at the bending of the blades. Ours has a 70 mm cast wall, 110 t with its ribs. The gear that turns the blades, 89 t, the nose, 21 t, and other large parts, 5 t, have no known reason; the last 14 t are small parts that our list of weights does not name one by one",
+   "how": "source opened: WISDEM hub.py, lines 128 to 165; that the published 69 t came from this program is not shown. Ours: sum over the parts"
+  },
+  {
+   "kind": "weight",
+   "what": "generator rotor and shaft about the shaft",
+   "unit": "million kg m2",
+   "ours": 4.6999,
+   "published": 1.8368,
+   "miss_pct": 155.87,
+   "why": "Not the weight alone: the published rotor at our weight would have 2.27. In ours the weight sits further out; why the published one sits further in is not known",
+   "how": "sum"
+  },
+  {
+   "kind": "weight",
+   "what": "cover",
+   "unit": "t",
+   "ours": 43.292,
+   "published": 20.556,
+   "miss_pct": 110.61,
+   "why": "Two different kinds of figure: the published one is a plain box of glass laminate. In ours the hoist weighs 5 t and ribs and flanges 3 t; the rest of the 23 t is not traced",
+   "how": "source opened: WISDEM drive_components.py, line 619; ours: sum over the parts"
+  },
+  {
+   "kind": "measured turbine",
+   "what": "edgewise moment, steady",
+   "unit": "kN m",
+   "ours": 5.5662,
+   "published": 29.722,
+   "miss_pct": 81.273,
+   "why": "Not known. In words: our program gives about a fifth of what was measured. Suspected: the zero of that one gauge was off. The gap stays near 23 kN m whether the turbine makes power or not, and the NASA program falls short by as much",
+   "how": "not proven; validation/measured/README.md"
+  },
+  {
+   "kind": "running",
+   "what": "blade root moment at 25 m/s",
+   "unit": "MNm",
+   "ours": 13.666,
+   "published": 8.1033,
+   "miss_pct": 68.65,
+   "why": "Not known. The published value is small here: the difference is 5.6 MNm, 8 % of the greatest root moment in the table (65 MNm). It is neither our machine nor our program alone: OpenFAST, a second program, gives 13.5 for the published machine. Suspected, not proven: the table counts the moment about axes that turn with the blade. Counted so, OpenFAST comes to 9.9; the last 1.8 MNm are not explained",
+   "how": "compared with OpenFAST on the published machine; and the same run with blades that cannot twist gives 14.9 MNm"
+  },
+  {
+   "kind": "measured turbine",
+   "what": "flatwise moment, steady",
+   "unit": "kN m",
+   "ours": 2.8375,
+   "published": -2.3625,
+   "miss_pct": 67.016,
+   "why": "Not known. With the wake of the tower put in it gets worse, 3 of 8 points inside the bar, so the hits without it are probably two errors that cancel",
+   "how": "tested; suspected: air holds on longer to a turning blade than in the wind tunnel"
+  },
+  {
+   "kind": "measured turbine",
+   "what": "flatwise moment, swing each turn",
+   "unit": "kN m",
+   "ours": 15.367,
+   "published": 34.056,
+   "miss_pct": 54.878,
+   "why": "The core has no wake behind the tower, which these blades pass through each turn",
+   "how": "tested: with the wake put in, the miss falls from 55 to 6 %"
+  },
+  {
+   "kind": "weight",
+   "what": "rotor and nacelle together",
+   "unit": "t",
+   "ours": 1372.6,
+   "published": 947.78,
+   "miss_pct": 44.822,
+   "why": "Hub 170 t, stator 92, bedplate and floors 49, generator rotor 36, cooling 26, cover 23, blades 16, shaft 10, electrics 3; the rows for each part say what is known",
+   "how": "sum"
+  },
+  {
+   "kind": "weight",
+   "what": "bedplate, floors, crane, yaw system",
+   "unit": "t",
+   "ours": 168.6,
+   "published": 119.13,
+   "miss_pct": 41.521,
+   "why": "With floors, crane and stairs left out of both, ours is 144 t and the published 70. So the frame and the yaw system are twice as heavy; why is not known",
+   "how": "sum; the published 49 t of floors are a rule of thumb, a plate 40 mm thick (WISDEM drive_components.py, line 652)"
+  },
+  {
+   "kind": "weight",
+   "what": "stator",
+   "unit": "t",
+   "ours": 330.31,
+   "published": 238.49,
+   "miss_pct": 38.502,
+   "why": "Of the 92 t more, 17 t are a fault of our weighing: tape and resin weighed as copper. The slots are full of copper, 59 t. For the rest no reason is known",
+   "how": "sum over the parts; copper: analysis/generator/thermal.py, in which the winding would pass 500 degrees with the copper of the published optimiser"
+  },
+  {
+   "kind": "measured turbine",
+   "what": "power",
+   "unit": "kW",
+   "ours": 26.418,
+   "published": 37.25,
+   "miss_pct": 29.078,
+   "why": "Not known. The drag curve we read from the NASA figure is why our program never reaches 100 kW in stronger wind, but it hardly acts in the winds counted here. A code by NASA falls nearly as low",
+   "how": "tested in validation/measured/mod0_peak.mjs: with less drag the top rises, these winds hardly move"
+  },
+  {
+   "kind": "running",
+   "what": "blade root moment at 20 m/s",
+   "unit": "MNm",
+   "ours": 20.204,
+   "published": 15.74,
+   "miss_pct": 28.366,
+   "why": "Not known. The published value is small here: the difference is 4.5 MNm, 7 % of the greatest root moment in the table (65 MNm). It is neither our machine nor our program alone: OpenFAST, a second program, gives 20.4 for the published machine. Suspected, not proven: the table counts the moment about axes that turn with the blade. Counted so, OpenFAST comes to 17.4; the last 1.6 MNm are not explained",
+   "how": "compared with OpenFAST on the published machine; and the same run with blades that cannot twist gives 21.5 MNm"
+  },
+  {
+   "kind": "weight",
+   "what": "transition piece and pile, sea bed to 15 m",
+   "unit": "t",
+   "ours": 694.89,
+   "published": 560.61,
+   "miss_pct": 23.952,
+   "why": "Not the walls: they weigh 527 t in both. It is what is fixed to them: flanges, platforms, boat landing, cable tubes. 14 t of it are a fault of our weighing: cabinets weighed as full steel",
+   "how": "sum over the parts, made again by the truth checker"
+  },
+  {
+   "kind": "weight",
+   "what": "nacelle without rotor, about the yaw axis",
+   "unit": "million kg m2",
+   "ours": 40.777,
+   "published": 32.929,
+   "miss_pct": 23.834,
+   "why": "Not known: the parts are heavier, but how much each adds was not summed",
+   "how": "not tested"
+  },
+  {
+   "kind": "weight",
+   "what": "generator rotor with brake disc",
+   "unit": "t",
+   "ours": 190.72,
+   "published": 154.64,
+   "miss_pct": 23.333,
+   "why": "The boxed drum adds about 14 t: the drum as published is too soft for the pull of its magnets. For the other 22 t no reason is known",
+   "how": "computed in two programs, analysis/generator/README.md"
+  },
+  {
+   "kind": "weight",
+   "what": "tower with everything in it, from 15 m up",
+   "unit": "t",
+   "ours": 1023,
+   "published": 853.46,
+   "miss_pct": 19.862,
+   "why": "Not the wall: the bare shell weighs 802 t drawn, 803 published. It is what is fixed to it: flanges, floors, ladders, a swinging weight of 34 t",
+   "how": "sum over the parts, made again by the truth checker"
+  },
+  {
+   "kind": "weight",
+   "what": "beat, tower side to side, against the published design in this same program",
+   "unit": "Hz",
+   "ours": 0.14301,
+   "published": 0.17391,
+   "miss_pct": -17.768,
+   "why": "The heavier head on the tower: with the published head 82 % of the difference goes, with the published blades too 86 %. The rest is what is fixed to tower and pile; the walls are the published ones",
+   "how": "tested: published head 0.168 Hz, and published blades 0.170; published tower and pile alone 0.146 (run/campbell.py)"
+  },
+  {
+   "kind": "weight",
+   "what": "beat, tower fore-aft, against the published design in this same program",
+   "unit": "Hz",
+   "ours": 0.14085,
+   "published": 0.17063,
+   "miss_pct": -17.452,
+   "why": "The heavier head on the tower: with the published head 81 % of the difference goes, with the published blades too 87 %. The rest is what is fixed to tower and pile; the walls are the published ones",
+   "how": "tested: published head 0.165 Hz, and published blades 0.167; published tower and pile alone 0.143 (run/campbell.py)"
+  },
+  {
+   "kind": "running",
+   "what": "blade root moment at 10.66 m/s",
+   "unit": "MNm",
+   "ours": 56.56,
+   "published": 65.364,
+   "miss_pct": -13.47,
+   "why": "Not known. The test does not decide it: without the twist ours already has full power at this wind and has turned its blades out by 2.29 degrees, the machine of the table has not",
+   "how": "tested: the same run with blades that cannot twist gives 58.1 MNm"
+  },
+  {
+   "kind": "running",
+   "what": "blade root moment at 16 m/s",
+   "unit": "MNm",
+   "ours": 28.154,
+   "published": 24.977,
+   "miss_pct": 12.721,
+   "why": "Not known. The published value is small here: the difference is 3.2 MNm, 5 % of the greatest root moment in the table (65 MNm). It is neither our machine nor our program alone: OpenFAST, a second program, gives 28.5 for the published machine. Suspected, not proven: the table counts the moment about axes that turn with the blade. Counted so, OpenFAST comes to 26.3; the last 1.3 MNm are not explained",
+   "how": "compared with OpenFAST on the published machine; and the same run with blades that cannot twist gives 29.5 MNm"
+  },
+  {
+   "kind": "weight",
+   "what": "shaft and main bearings with nose",
+   "unit": "t",
+   "ours": 98.454,
+   "published": 88.181,
+   "miss_pct": 11.65,
+   "why": "The shaft was made thicker after our fatigue sum: 51 t against 15.7. That the published wall is too thin depends on the fatigue curve: 104 years on one, 0.2 to 0.4 on the others. The bearings are lighter in turn, because the published figure counts their housing",
+   "how": "computed, analysis/shaft/results_fatigue.json, read when this file is written; curves from memory"
+  },
+  {
+   "kind": "running",
+   "what": "thrust at 10.66 m/s",
+   "unit": "MN",
+   "ours": 2.1732,
+   "published": 2.4538,
+   "miss_pct": -11.437,
+   "why": "Not known. The test does not decide it: without the twist ours already has full power at this wind and has turned its blades out by 2.29 degrees, the machine of the table has not",
+   "how": "tested: the same run with blades that cannot twist gives 2.17 MN"
+  },
+  {
+   "kind": "running",
+   "what": "blade root moment at 10 m/s",
+   "unit": "MNm",
+   "ours": 51.749,
+   "published": 58.172,
+   "miss_pct": -11.042,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 4.6 % off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 60.8 MNm"
+  },
+  {
+   "kind": "weight",
+   "what": "everything that turns, about the shaft",
+   "unit": "million kg m2",
+   "ours": 389.69,
+   "published": 352.25,
+   "miss_pct": 10.628,
+   "why": "Blades 22, generator 2.9, hub 2.5 of the 37 more. The last 10 are not traced",
+   "how": "sum"
+  },
+  {
+   "kind": "running",
+   "what": "thrust at 10 m/s",
+   "unit": "MN",
+   "ours": 1.9594,
+   "published": 2.182,
+   "miss_pct": -10.198,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 3.9 % off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 2.27 MN"
+  },
+  {
+   "kind": "running",
+   "what": "blade root moment at 6 m/s",
+   "unit": "MNm",
+   "ours": 23.109,
+   "published": 21.311,
+   "miss_pct": 8.439,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 25.0 MNm"
+  },
+  {
+   "kind": "weight",
+   "what": "one blade",
+   "unit": "t",
+   "ours": 73.856,
+   "published": 68.516,
+   "miss_pct": 7.7935,
+   "why": "Bolts, sleeves, glue, cables and copper, 5.7 t a blade, are not in the published figure. Without them there is no excess. 88 % of the excess lies in the first 3 m, at the bolts",
+   "how": "sum over the parts"
+  },
+  {
+   "kind": "weight",
+   "what": "transformer, converters, cables",
+   "unit": "t",
+   "ours": 45.869,
+   "published": 42.619,
+   "miss_pct": 7.6248,
+   "why": "Half of it is a fault of our weighing: an oil vessel weighed as full steel. The other half is not known",
+   "how": "run/mass.md"
+  },
+  {
+   "kind": "measured turbine",
+   "what": "flatwise moment, swing each turn, with the wake of the tower put in (NASA's figure for it)",
+   "unit": "kN m",
+   "ours": 32.567,
+   "published": 34.056,
+   "miss_pct": 6.2643,
+   "why": "Not known what is left once the wake is in",
+   "how": "not tested"
+  },
+  {
+   "kind": "weight",
+   "what": "one blade about the shaft",
+   "unit": "million kg m2",
+   "ours": 124.3,
+   "published": 117.05,
+   "miss_pct": 6.1961,
+   "why": "More weight from 60 m outward makes 78 % of it; which parts of the blade carry it is not known",
+   "how": "sum along the blade"
+  },
+  {
+   "kind": "running",
+   "what": "thrust at 25 m/s",
+   "unit": "MN",
+   "ours": 0.82146,
+   "published": 0.77372,
+   "miss_pct": 6.1709,
+   "why": "In part because our blades twist under load: without the twist 62 % of the miss goes. The rest is not known",
+   "how": "tested: the same run with blades that cannot twist gives 0.79 MN"
+  },
+  {
+   "kind": "weight",
+   "what": "pile in the sea bed",
+   "unit": "t",
+   "ours": 610.37,
+   "published": 649.35,
+   "miss_pct": -6.0031,
+   "why": "The published figure adds 7 % to the steel for things not drawn. Without them it is 607 t against our 610",
+   "how": "sum"
+  },
+  {
+   "kind": "weight",
+   "what": "one blade, weight x arm from the shaft",
+   "unit": "million kg m",
+   "ours": 2.2622,
+   "published": 2.1585,
+   "miss_pct": 4.804,
+   "why": "More weight from 30 m outward makes most of it; which parts of the blade carry it is not known",
+   "how": "sum along the blade"
+  },
+  {
+   "kind": "running",
+   "what": "power at 6 m/s",
+   "unit": "MW",
+   "ours": 2.7279,
+   "published": 2.6094,
+   "miss_pct": 4.5423,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 2.77 MW"
+  },
+  {
+   "kind": "running",
+   "what": "thrust at 8 m/s",
+   "unit": "MN",
+   "ours": 1.3336,
+   "published": 1.3959,
+   "miss_pct": -4.4615,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 3.6 % off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 1.45 MN"
+  },
+  {
+   "kind": "running",
+   "what": "thrust at 20 m/s",
+   "unit": "MN",
+   "ours": 0.97094,
+   "published": 0.93092,
+   "miss_pct": 4.2985,
+   "why": "In part because our blades twist under load: without the twist 67 % of the miss goes. The rest is not known",
+   "how": "tested: the same run with blades that cannot twist gives 0.94 MN"
+  },
+  {
+   "kind": "running",
+   "what": "power at 8 m/s",
+   "unit": "MW",
+   "ours": 6.5492,
+   "published": 6.3392,
+   "miss_pct": 3.3126,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 6.67 MW"
+  },
+  {
+   "kind": "running",
+   "what": "thrust at 6 m/s",
+   "unit": "MN",
+   "ours": 0.77262,
+   "published": 0.7937,
+   "miss_pct": -2.6553,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 4.9 % off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 0.83 MN"
+  },
+  {
+   "kind": "running",
+   "what": "thrust at 16 m/s",
+   "unit": "MN",
+   "ours": 1.1897,
+   "published": 1.1615,
+   "miss_pct": 2.4244,
+   "why": "Our blades twist under load and the table's cannot: without the twist 84 % of the miss goes",
+   "how": "tested: the same run with blades that cannot twist gives 1.17 MN"
+  },
+  {
+   "kind": "running",
+   "what": "blade root moment at 12 m/s",
+   "unit": "MNm",
+   "ours": 43.413,
+   "published": 42.964,
+   "miss_pct": 1.0467,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 44.6 MNm"
+  },
+  {
+   "kind": "running",
+   "what": "power at 10.66 m/s",
+   "unit": "MW",
+   "ours": 14.85,
+   "published": 15,
+   "miss_pct": -1.0028,
+   "why": "Not known. The test does not decide it: without the twist ours already has full power at this wind and has turned its blades out by 2.29 degrees, the machine of the table has not",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "kind": "running",
+   "what": "blade root moment at 8 m/s",
+   "unit": "MNm",
+   "ours": 36.883,
+   "published": 37.216,
+   "miss_pct": -0.89613,
+   "why": "Agrees, but because two differences cancel: without the twist under load ours would be 8.4 % off, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 40.3 MNm"
+  },
+  {
+   "kind": "running",
+   "what": "rotor speed at 10 m/s",
+   "unit": "rpm",
+   "ours": 7.0648,
+   "published": 7.1219,
+   "miss_pct": -0.80174,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.18 rpm"
+  },
+  {
+   "kind": "measured turbine",
+   "what": "edgewise moment, swing each turn",
+   "unit": "kN m",
+   "ours": 98.067,
+   "published": 97.578,
+   "miss_pct": 0.72876,
+   "why": "The weight of the blade makes nearly all of it, and that is known well",
+   "how": "sum by hand: 98.1 kN m from weight alone, 97 to 99 measured"
+  },
+  {
+   "kind": "running",
+   "what": "rotor speed at 25 m/s",
+   "unit": "rpm",
+   "ours": 7.56,
+   "published": 7.5176,
+   "miss_pct": 0.56465,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "kind": "running",
+   "what": "rotor speed at 16 m/s",
+   "unit": "rpm",
+   "ours": 7.5599,
+   "published": 7.5176,
+   "miss_pct": 0.56395,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "kind": "running",
+   "what": "rotor speed at 20 m/s",
+   "unit": "rpm",
+   "ours": 7.5599,
+   "published": 7.5176,
+   "miss_pct": 0.56392,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "kind": "running",
+   "what": "rotor speed at 12 m/s",
+   "unit": "rpm",
+   "ours": 7.5596,
+   "published": 7.5176,
+   "miss_pct": 0.55886,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "kind": "running",
+   "what": "thrust at 12 m/s",
+   "unit": "MN",
+   "ours": 1.6891,
+   "published": 1.6959,
+   "miss_pct": -0.40224,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 1.67 MN"
+  },
+  {
+   "kind": "running",
+   "what": "power at 10 m/s",
+   "unit": "MW",
+   "ours": 12.434,
+   "published": 12.395,
+   "miss_pct": 0.31568,
+   "why": "Agrees, but because two differences cancel: without the twist under load ours would be 5.3 % off, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 13.0 MW"
+  },
+  {
+   "kind": "running",
+   "what": "rotor speed at 8 m/s",
+   "unit": "rpm",
+   "ours": 5.7041,
+   "published": 5.6975,
+   "miss_pct": 0.11492,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 5.74 rpm"
+  },
+  {
+   "kind": "running",
+   "what": "rotor speed at 10.66 m/s",
+   "unit": "rpm",
+   "ours": 7.5229,
+   "published": 7.5176,
+   "miss_pct": 0.071598,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "kind": "running",
+   "what": "power at 12 m/s",
+   "unit": "MW",
+   "ours": 14.999,
+   "published": 15,
+   "miss_pct": -0.0056088,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "kind": "running",
+   "what": "power at 16 m/s",
+   "unit": "MW",
+   "ours": 15,
+   "published": 15,
+   "miss_pct": -0.00063222,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "kind": "running",
+   "what": "power at 20 m/s",
+   "unit": "MW",
+   "ours": 15,
+   "published": 15,
+   "miss_pct": -0.00055787,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "kind": "running",
+   "what": "power at 25 m/s",
+   "unit": "MW",
+   "ours": 15,
+   "published": 15,
+   "miss_pct": 0.00016288,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "kind": "running",
+   "what": "rotor speed at 6 m/s",
+   "unit": "rpm",
+   "ours": 5,
+   "published": 5,
+   "miss_pct": 0.00011068,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 5.00 rpm"
+  }
+ ],
+ "running": [
+  {
+   "what": "blade root moment at 25 m/s",
+   "unit": "MNm",
+   "ours": 13.666,
+   "published": 8.1033,
+   "miss_pct": 68.65,
+   "off": 5.5629,
+   "greatest": 65.462,
+   "off_of_greatest_pct": 8.4979,
+   "without_twist": 14.937,
+   "why": "Not known. The published value is small here: the difference is 5.6 MNm, 8 % of the greatest root moment in the table (65 MNm). It is neither our machine nor our program alone: OpenFAST, a second program, gives 13.5 for the published machine. Suspected, not proven: the table counts the moment about axes that turn with the blade. Counted so, OpenFAST comes to 9.9; the last 1.8 MNm are not explained",
+   "how": "compared with OpenFAST on the published machine; and the same run with blades that cannot twist gives 14.9 MNm"
+  },
+  {
+   "what": "blade root moment at 20 m/s",
+   "unit": "MNm",
+   "ours": 20.204,
+   "published": 15.74,
+   "miss_pct": 28.366,
+   "off": 4.4648,
+   "greatest": 65.462,
+   "off_of_greatest_pct": 6.8204,
+   "without_twist": 21.547,
+   "why": "Not known. The published value is small here: the difference is 4.5 MNm, 7 % of the greatest root moment in the table (65 MNm). It is neither our machine nor our program alone: OpenFAST, a second program, gives 20.4 for the published machine. Suspected, not proven: the table counts the moment about axes that turn with the blade. Counted so, OpenFAST comes to 17.4; the last 1.6 MNm are not explained",
+   "how": "compared with OpenFAST on the published machine; and the same run with blades that cannot twist gives 21.5 MNm"
+  },
+  {
+   "what": "blade root moment at 10.66 m/s",
+   "unit": "MNm",
+   "ours": 56.56,
+   "published": 65.364,
+   "miss_pct": -13.47,
+   "off": -8.8045,
+   "greatest": 65.462,
+   "off_of_greatest_pct": -13.45,
+   "without_twist": 58.114,
+   "why": "Not known. The test does not decide it: without the twist ours already has full power at this wind and has turned its blades out by 2.29 degrees, the machine of the table has not",
+   "how": "tested: the same run with blades that cannot twist gives 58.1 MNm"
+  },
+  {
+   "what": "blade root moment at 16 m/s",
+   "unit": "MNm",
+   "ours": 28.154,
+   "published": 24.977,
+   "miss_pct": 12.721,
+   "off": 3.1772,
+   "greatest": 65.462,
+   "off_of_greatest_pct": 4.8535,
+   "without_twist": 29.504,
+   "why": "Not known. The published value is small here: the difference is 3.2 MNm, 5 % of the greatest root moment in the table (65 MNm). It is neither our machine nor our program alone: OpenFAST, a second program, gives 28.5 for the published machine. Suspected, not proven: the table counts the moment about axes that turn with the blade. Counted so, OpenFAST comes to 26.3; the last 1.3 MNm are not explained",
+   "how": "compared with OpenFAST on the published machine; and the same run with blades that cannot twist gives 29.5 MNm"
+  },
+  {
+   "what": "thrust at 10.66 m/s",
+   "unit": "MN",
+   "ours": 2.1732,
+   "published": 2.4538,
+   "miss_pct": -11.437,
+   "off": -0.28064,
+   "without_twist": 2.169,
+   "why": "Not known. The test does not decide it: without the twist ours already has full power at this wind and has turned its blades out by 2.29 degrees, the machine of the table has not",
+   "how": "tested: the same run with blades that cannot twist gives 2.17 MN"
+  },
+  {
+   "what": "blade root moment at 10 m/s",
+   "unit": "MNm",
+   "ours": 51.749,
+   "published": 58.172,
+   "miss_pct": -11.042,
+   "off": -6.4232,
+   "greatest": 65.462,
+   "off_of_greatest_pct": -9.8122,
+   "without_twist": 60.835,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 4.6 % off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 60.8 MNm"
+  },
+  {
+   "what": "thrust at 10 m/s",
+   "unit": "MN",
+   "ours": 1.9594,
+   "published": 2.182,
+   "miss_pct": -10.198,
+   "off": -0.22252,
+   "without_twist": 2.267,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 3.9 % off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 2.27 MN"
+  },
+  {
+   "what": "blade root moment at 6 m/s",
+   "unit": "MNm",
+   "ours": 23.109,
+   "published": 21.311,
+   "miss_pct": 8.439,
+   "off": 1.7984,
+   "greatest": 65.462,
+   "off_of_greatest_pct": 2.7472,
+   "without_twist": 24.961,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 25.0 MNm"
+  },
+  {
+   "what": "thrust at 25 m/s",
+   "unit": "MN",
+   "ours": 0.82146,
+   "published": 0.77372,
+   "miss_pct": 6.1709,
+   "off": 0.047745,
+   "without_twist": 0.792,
+   "why": "In part because our blades twist under load: without the twist 62 % of the miss goes. The rest is not known",
+   "how": "tested: the same run with blades that cannot twist gives 0.79 MN"
+  },
+  {
+   "what": "power at 6 m/s",
+   "unit": "MW",
+   "ours": 2.7279,
+   "published": 2.6094,
+   "miss_pct": 4.5423,
+   "off": 0.11852,
+   "without_twist": 2.7717,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 2.77 MW"
+  },
+  {
+   "what": "thrust at 8 m/s",
+   "unit": "MN",
+   "ours": 1.3336,
+   "published": 1.3959,
+   "miss_pct": -4.4615,
+   "off": -0.062279,
+   "without_twist": 1.4463,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 3.6 % off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 1.45 MN"
+  },
+  {
+   "what": "thrust at 20 m/s",
+   "unit": "MN",
+   "ours": 0.97094,
+   "published": 0.93092,
+   "miss_pct": 4.2985,
+   "off": 0.040016,
+   "without_twist": 0.944,
+   "why": "In part because our blades twist under load: without the twist 67 % of the miss goes. The rest is not known",
+   "how": "tested: the same run with blades that cannot twist gives 0.94 MN"
+  },
+  {
+   "what": "power at 8 m/s",
+   "unit": "MW",
+   "ours": 6.5492,
+   "published": 6.3392,
+   "miss_pct": 3.3126,
+   "off": 0.20999,
+   "without_twist": 6.6717,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 6.67 MW"
+  },
+  {
+   "what": "thrust at 6 m/s",
+   "unit": "MN",
+   "ours": 0.77262,
+   "published": 0.7937,
+   "miss_pct": -2.6553,
+   "off": -0.021075,
+   "without_twist": 0.83256,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 4.9 % off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 0.83 MN"
+  },
+  {
+   "what": "thrust at 16 m/s",
+   "unit": "MN",
+   "ours": 1.1897,
+   "published": 1.1615,
+   "miss_pct": 2.4244,
+   "off": 0.02816,
+   "without_twist": 1.166,
+   "why": "Our blades twist under load and the table's cannot: without the twist 84 % of the miss goes",
+   "how": "tested: the same run with blades that cannot twist gives 1.17 MN"
+  },
+  {
+   "what": "blade root moment at 12 m/s",
+   "unit": "MNm",
+   "ours": 43.413,
+   "published": 42.964,
+   "miss_pct": 1.0467,
+   "off": 0.4497,
+   "greatest": 65.462,
+   "off_of_greatest_pct": 0.68696,
+   "without_twist": 44.572,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 44.6 MNm"
+  },
+  {
+   "what": "power at 10.66 m/s",
+   "unit": "MW",
+   "ours": 14.85,
+   "published": 15,
+   "miss_pct": -1.0028,
+   "off": -0.15042,
+   "without_twist": 15,
+   "why": "Not known. The test does not decide it: without the twist ours already has full power at this wind and has turned its blades out by 2.29 degrees, the machine of the table has not",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "what": "blade root moment at 8 m/s",
+   "unit": "MNm",
+   "ours": 36.883,
+   "published": 37.216,
+   "miss_pct": -0.89613,
+   "off": -0.33351,
+   "greatest": 65.462,
+   "off_of_greatest_pct": -0.50947,
+   "without_twist": 40.332,
+   "why": "Agrees, but because two differences cancel: without the twist under load ours would be 8.4 % off, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 40.3 MNm"
+  },
+  {
+   "what": "rotor speed at 10 m/s",
+   "unit": "rpm",
+   "ours": 7.0648,
+   "published": 7.1219,
+   "miss_pct": -0.80174,
+   "off": -0.057099,
+   "without_twist": 7.177,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.18 rpm"
+  },
+  {
+   "what": "rotor speed at 25 m/s",
+   "unit": "rpm",
+   "ours": 7.56,
+   "published": 7.5176,
+   "miss_pct": 0.56465,
+   "off": 0.042448,
+   "without_twist": 7.56,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "what": "rotor speed at 16 m/s",
+   "unit": "rpm",
+   "ours": 7.5599,
+   "published": 7.5176,
+   "miss_pct": 0.56395,
+   "off": 0.042395,
+   "without_twist": 7.56,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "what": "rotor speed at 20 m/s",
+   "unit": "rpm",
+   "ours": 7.5599,
+   "published": 7.5176,
+   "miss_pct": 0.56392,
+   "off": 0.042393,
+   "without_twist": 7.56,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "what": "rotor speed at 12 m/s",
+   "unit": "rpm",
+   "ours": 7.5596,
+   "published": 7.5176,
+   "miss_pct": 0.55886,
+   "off": 0.042013,
+   "without_twist": 7.56,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "what": "thrust at 12 m/s",
+   "unit": "MN",
+   "ours": 1.6891,
+   "published": 1.6959,
+   "miss_pct": -0.40224,
+   "off": -0.0068217,
+   "without_twist": 1.665,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 1.67 MN"
+  },
+  {
+   "what": "power at 10 m/s",
+   "unit": "MW",
+   "ours": 12.434,
+   "published": 12.395,
+   "miss_pct": 0.31568,
+   "off": 0.039129,
+   "without_twist": 13.049,
+   "why": "Agrees, but because two differences cancel: without the twist under load ours would be 5.3 % off, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 13.0 MW"
+  },
+  {
+   "what": "rotor speed at 8 m/s",
+   "unit": "rpm",
+   "ours": 5.7041,
+   "published": 5.6975,
+   "miss_pct": 0.11492,
+   "off": 0.0065476,
+   "without_twist": 5.7393,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 5.74 rpm"
+  },
+  {
+   "what": "rotor speed at 10.66 m/s",
+   "unit": "rpm",
+   "ours": 7.5229,
+   "published": 7.5176,
+   "miss_pct": 0.071598,
+   "off": 0.0053825,
+   "without_twist": 7.56,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 7.56 rpm"
+  },
+  {
+   "what": "power at 12 m/s",
+   "unit": "MW",
+   "ours": 14.999,
+   "published": 15,
+   "miss_pct": -0.0056088,
+   "off": -0.00084132,
+   "without_twist": 15,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "what": "power at 16 m/s",
+   "unit": "MW",
+   "ours": 15,
+   "published": 15,
+   "miss_pct": -0.00063222,
+   "off": -0.000094834,
+   "without_twist": 15,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "what": "power at 20 m/s",
+   "unit": "MW",
+   "ours": 15,
+   "published": 15,
+   "miss_pct": -0.00055787,
+   "off": -0.000083681,
+   "without_twist": 15,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "what": "power at 25 m/s",
+   "unit": "MW",
+   "ours": 15,
+   "published": 15,
+   "miss_pct": 0.00016288,
+   "off": 0.000024432,
+   "without_twist": 15,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 15.0 MW"
+  },
+  {
+   "what": "rotor speed at 6 m/s",
+   "unit": "rpm",
+   "ours": 5,
+   "published": 5,
+   "miss_pct": 0.00011068,
+   "off": 0.000005534,
+   "without_twist": 5,
+   "why": "Agrees within 1 %",
+   "how": "tested: the same run with blades that cannot twist gives 5.00 rpm"
+  }
+ ],
+ "blade_angle": [
+  {
+   "what": "blade angle at 25 m/s",
+   "unit": "degrees",
+   "ours": 20.739,
+   "published": 22.829,
+   "miss_pct": null,
+   "off": -2.0895,
+   "without_twist": 22.88,
+   "why": "Our blades twist under load and the table's cannot: without the twist 98 % of the miss goes",
+   "how": "tested: the same run with blades that cannot twist gives 22.9 degrees"
+  },
+  {
+   "what": "blade angle at 20 m/s",
+   "unit": "degrees",
+   "ours": 15.65,
+   "published": 17.734,
+   "miss_pct": null,
+   "off": -2.0836,
+   "without_twist": 17.823,
+   "why": "Our blades twist under load and the table's cannot: without the twist 96 % of the miss goes",
+   "how": "tested: the same run with blades that cannot twist gives 17.8 degrees"
+  },
+  {
+   "what": "blade angle at 16 m/s",
+   "unit": "degrees",
+   "ours": 10.959,
+   "published": 12.906,
+   "miss_pct": null,
+   "off": -1.9469,
+   "without_twist": 13.067,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 0.16 degrees off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 13.1 degrees"
+  },
+  {
+   "what": "blade angle at 12 m/s",
+   "unit": "degrees",
+   "ours": 4.5015,
+   "published": 6.1345,
+   "miss_pct": null,
+   "off": -1.633,
+   "without_twist": 6.581,
+   "why": "Our blades twist under load and the table's cannot. That is only part of it: without the twist ours would be 0.45 degrees off to the other side, and why is not known",
+   "how": "tested: the same run with blades that cannot twist gives 6.58 degrees"
+  },
+  {
+   "what": "blade angle at 6 m/s",
+   "unit": "degrees",
+   "ours": 1.4534,
+   "published": 1.6262,
+   "miss_pct": null,
+   "off": -0.17286,
+   "without_twist": 1.4095,
+   "why": "Not known. The twist under load is not the cause: without it the miss would be larger",
+   "how": "tested: the same run with blades that cannot twist gives 1.41 degrees"
+  },
+  {
+   "what": "blade angle at 10.66 m/s",
+   "unit": "degrees",
+   "ours": 0.015192,
+   "published": 0.023925,
+   "miss_pct": null,
+   "off": -0.0087328,
+   "without_twist": 2.294,
+   "why": "Agrees within a sixth of a degree",
+   "how": "tested: the same run with blades that cannot twist gives 2.29 degrees"
+  },
+  {
+   "what": "blade angle at 8 m/s",
+   "unit": "degrees",
+   "ours": 0,
+   "published": 0,
+   "miss_pct": null,
+   "off": 0,
+   "without_twist": 0,
+   "why": "Agrees within a sixth of a degree",
+   "how": "tested: the same run with blades that cannot twist gives 0.00 degrees"
+  },
+  {
+   "what": "blade angle at 10 m/s",
+   "unit": "degrees",
+   "ours": 0,
+   "published": 0,
+   "miss_pct": null,
+   "off": 0,
+   "without_twist": 0,
+   "why": "Agrees within a sixth of a degree",
+   "how": "tested: the same run with blades that cannot twist gives 0.00 degrees"
+  }
+ ],
+ "built": [
+  {
+   "what": "cooling",
+   "unit": "t",
+   "ours": 35.096,
+   "published": 9.3818,
+   "miss_pct": 274.08,
+   "why": "Two different kinds of figure: the published one is a rule of thumb, so many kg for each kW. Of ours, 6 t are a fault of the weighing: bottles and drums weighed as full steel",
+   "how": "source opened: WISDEM drive_components.py, line 571; the fault: run/mass.md"
+  },
+  {
+   "what": "hub about the shaft",
+   "unit": "million kg m2",
+   "ours": 3.4799,
+   "published": 0.96995,
+   "miss_pct": 258.77,
+   "why": "The heavier hub",
+   "how": "sum: the published hub, made as heavy as ours without changing its shape, has 3.36 of our 3.48"
+  },
+  {
+   "what": "hub",
+   "unit": "t",
+   "ours": 238.69,
+   "published": 69.006,
+   "miss_pct": 245.9,
+   "why": "Not the same kind of figure: the published one comes from a program that makes the shell just thick enough for torque and never looks at the bending of the blades. Ours has a 70 mm cast wall, 110 t with its ribs. The gear that turns the blades, 89 t, the nose, 21 t, and other large parts, 5 t, have no known reason; the last 14 t are small parts that our list of weights does not name one by one",
+   "how": "source opened: WISDEM hub.py, lines 128 to 165; that the published 69 t came from this program is not shown. Ours: sum over the parts"
+  },
+  {
+   "what": "generator rotor and shaft about the shaft",
+   "unit": "million kg m2",
+   "ours": 4.6999,
+   "published": 1.8368,
+   "miss_pct": 155.87,
+   "why": "Not the weight alone: the published rotor at our weight would have 2.27. In ours the weight sits further out; why the published one sits further in is not known",
+   "how": "sum"
+  },
+  {
+   "what": "cover",
+   "unit": "t",
+   "ours": 43.292,
+   "published": 20.556,
+   "miss_pct": 110.61,
+   "why": "Two different kinds of figure: the published one is a plain box of glass laminate. In ours the hoist weighs 5 t and ribs and flanges 3 t; the rest of the 23 t is not traced",
+   "how": "source opened: WISDEM drive_components.py, line 619; ours: sum over the parts"
+  },
+  {
+   "what": "rotor and nacelle together",
+   "unit": "t",
+   "ours": 1372.6,
+   "published": 947.78,
+   "miss_pct": 44.822,
+   "why": "Hub 170 t, stator 92, bedplate and floors 49, generator rotor 36, cooling 26, cover 23, blades 16, shaft 10, electrics 3; the rows for each part say what is known",
+   "how": "sum"
+  },
+  {
+   "what": "bedplate, floors, crane, yaw system",
+   "unit": "t",
+   "ours": 168.6,
+   "published": 119.13,
+   "miss_pct": 41.521,
+   "why": "With floors, crane and stairs left out of both, ours is 144 t and the published 70. So the frame and the yaw system are twice as heavy; why is not known",
+   "how": "sum; the published 49 t of floors are a rule of thumb, a plate 40 mm thick (WISDEM drive_components.py, line 652)"
+  },
+  {
+   "what": "stator",
+   "unit": "t",
+   "ours": 330.31,
+   "published": 238.49,
+   "miss_pct": 38.502,
+   "why": "Of the 92 t more, 17 t are a fault of our weighing: tape and resin weighed as copper. The slots are full of copper, 59 t. For the rest no reason is known",
+   "how": "sum over the parts; copper: analysis/generator/thermal.py, in which the winding would pass 500 degrees with the copper of the published optimiser"
+  },
+  {
+   "what": "transition piece and pile, sea bed to 15 m",
+   "unit": "t",
+   "ours": 694.89,
+   "published": 560.61,
+   "miss_pct": 23.952,
+   "why": "Not the walls: they weigh 527 t in both. It is what is fixed to them: flanges, platforms, boat landing, cable tubes. 14 t of it are a fault of our weighing: cabinets weighed as full steel",
+   "how": "sum over the parts, made again by the truth checker"
+  },
+  {
+   "what": "nacelle without rotor, about the yaw axis",
+   "unit": "million kg m2",
+   "ours": 40.777,
+   "published": 32.929,
+   "miss_pct": 23.834,
+   "why": "Not known: the parts are heavier, but how much each adds was not summed",
+   "how": "not tested"
+  },
+  {
+   "what": "generator rotor with brake disc",
+   "unit": "t",
+   "ours": 190.72,
+   "published": 154.64,
+   "miss_pct": 23.333,
+   "why": "The boxed drum adds about 14 t: the drum as published is too soft for the pull of its magnets. For the other 22 t no reason is known",
+   "how": "computed in two programs, analysis/generator/README.md"
+  },
+  {
+   "what": "tower with everything in it, from 15 m up",
+   "unit": "t",
+   "ours": 1023,
+   "published": 853.46,
+   "miss_pct": 19.862,
+   "why": "Not the wall: the bare shell weighs 802 t drawn, 803 published. It is what is fixed to it: flanges, floors, ladders, a swinging weight of 34 t",
+   "how": "sum over the parts, made again by the truth checker"
+  },
+  {
+   "what": "beat, tower side to side, against the published design in this same program",
+   "unit": "Hz",
+   "ours": 0.14301,
+   "published": 0.17391,
+   "miss_pct": -17.768,
+   "why": "The heavier head on the tower: with the published head 82 % of the difference goes, with the published blades too 86 %. The rest is what is fixed to tower and pile; the walls are the published ones",
+   "how": "tested: published head 0.168 Hz, and published blades 0.170; published tower and pile alone 0.146 (run/campbell.py)"
+  },
+  {
+   "what": "beat, tower fore-aft, against the published design in this same program",
+   "unit": "Hz",
+   "ours": 0.14085,
+   "published": 0.17063,
+   "miss_pct": -17.452,
+   "why": "The heavier head on the tower: with the published head 81 % of the difference goes, with the published blades too 87 %. The rest is what is fixed to tower and pile; the walls are the published ones",
+   "how": "tested: published head 0.165 Hz, and published blades 0.167; published tower and pile alone 0.143 (run/campbell.py)"
+  },
+  {
+   "what": "shaft and main bearings with nose",
+   "unit": "t",
+   "ours": 98.454,
+   "published": 88.181,
+   "miss_pct": 11.65,
+   "why": "The shaft was made thicker after our fatigue sum: 51 t against 15.7. That the published wall is too thin depends on the fatigue curve: 104 years on one, 0.2 to 0.4 on the others. The bearings are lighter in turn, because the published figure counts their housing",
+   "how": "computed, analysis/shaft/results_fatigue.json, read when this file is written; curves from memory"
+  },
+  {
+   "what": "everything that turns, about the shaft",
+   "unit": "million kg m2",
+   "ours": 389.69,
+   "published": 352.25,
+   "miss_pct": 10.628,
+   "why": "Blades 22, generator 2.9, hub 2.5 of the 37 more. The last 10 are not traced",
+   "how": "sum"
+  },
+  {
+   "what": "one blade",
+   "unit": "t",
+   "ours": 73.856,
+   "published": 68.516,
+   "miss_pct": 7.7935,
+   "why": "Bolts, sleeves, glue, cables and copper, 5.7 t a blade, are not in the published figure. Without them there is no excess. 88 % of the excess lies in the first 3 m, at the bolts",
+   "how": "sum over the parts"
+  },
+  {
+   "what": "transformer, converters, cables",
+   "unit": "t",
+   "ours": 45.869,
+   "published": 42.619,
+   "miss_pct": 7.6248,
+   "why": "Half of it is a fault of our weighing: an oil vessel weighed as full steel. The other half is not known",
+   "how": "run/mass.md"
+  },
+  {
+   "what": "one blade about the shaft",
+   "unit": "million kg m2",
+   "ours": 124.3,
+   "published": 117.05,
+   "miss_pct": 6.1961,
+   "why": "More weight from 60 m outward makes 78 % of it; which parts of the blade carry it is not known",
+   "how": "sum along the blade"
+  },
+  {
+   "what": "pile in the sea bed",
+   "unit": "t",
+   "ours": 610.37,
+   "published": 649.35,
+   "miss_pct": -6.0031,
+   "why": "The published figure adds 7 % to the steel for things not drawn. Without them it is 607 t against our 610",
+   "how": "sum"
+  },
+  {
+   "what": "one blade, weight x arm from the shaft",
+   "unit": "million kg m",
+   "ours": 2.2622,
+   "published": 2.1585,
+   "miss_pct": 4.804,
+   "why": "More weight from 30 m outward makes most of it; which parts of the blade carry it is not known",
+   "how": "sum along the blade"
+  }
+ ],
+ "measured": [
+  {
+   "what": "edgewise moment, steady",
+   "unit": "kN m",
+   "points": 9,
+   "ours": 5.5662,
+   "measured": 29.722,
+   "miss_pct": 81.273,
+   "gap": -24.156,
+   "inside_bar": "0 of 9",
+   "why": "Not known. In words: our program gives about a fifth of what was measured. Suspected: the zero of that one gauge was off. The gap stays near 23 kN m whether the turbine makes power or not, and the NASA program falls short by as much",
+   "how": "not proven; validation/measured/README.md"
+  },
+  {
+   "what": "flatwise moment, steady",
+   "unit": "kN m",
+   "points": 8,
+   "ours": 2.8375,
+   "measured": -2.3625,
+   "miss_pct": 67.016,
+   "gap": 5.2,
+   "inside_bar": "6 of 8",
+   "why": "Not known. With the wake of the tower put in it gets worse, 3 of 8 points inside the bar, so the hits without it are probably two errors that cancel",
+   "how": "tested; suspected: air holds on longer to a turning blade than in the wind tunnel"
+  },
+  {
+   "what": "flatwise moment, swing each turn",
+   "unit": "kN m",
+   "points": 9,
+   "ours": 15.367,
+   "measured": 34.056,
+   "miss_pct": 54.878,
+   "gap": -18.689,
+   "inside_bar": "0 of 9",
+   "why": "The core has no wake behind the tower, which these blades pass through each turn",
+   "how": "tested: with the wake put in, the miss falls from 55 to 6 %"
+  },
+  {
+   "what": "power",
+   "unit": "kW",
+   "points": 8,
+   "ours": 26.418,
+   "measured": 37.25,
+   "miss_pct": 29.078,
+   "gap": -10.832,
+   "inside_bar": "3 of 3",
+   "why": "Not known. The drag curve we read from the NASA figure is why our program never reaches 100 kW in stronger wind, but it hardly acts in the winds counted here. A code by NASA falls nearly as low",
+   "how": "tested in validation/measured/mod0_peak.mjs: with less drag the top rises, these winds hardly move"
+  },
+  {
+   "what": "flatwise moment, swing each turn, with the wake of the tower put in (NASA's figure for it)",
+   "unit": "kN m",
+   "points": 9,
+   "ours": 32.567,
+   "measured": 34.056,
+   "miss_pct": 6.2643,
+   "gap": -1.4889,
+   "inside_bar": "9 of 9",
+   "why": "Not known what is left once the wake is in",
+   "how": "not tested"
+  },
+  {
+   "what": "edgewise moment, swing each turn",
+   "unit": "kN m",
+   "points": 9,
+   "ours": 98.067,
+   "measured": 97.578,
+   "miss_pct": 0.72876,
+   "gap": 0.48889,
+   "inside_bar": "9 of 9",
+   "why": "The weight of the blade makes nearly all of it, and that is known well",
+   "how": "sum by hand: 98.1 kN m from weight alone, 97 to 99 measured"
+  }
+ ]
+}

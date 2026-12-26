@@ -1,0 +1,29 @@
+- OpenFAST 5.0 refused the published deck; 4.2.1 runs it unedited. Matching the solver to the deck beat editing the deck.
+- Two codes written apart, fed the same blade, agree within 2% on bending, deflection and tower load with nothing tuned. The 0.28 MN thrust gap was the rotor's own weight on a tilted shaft.
+- The quoted 2.8 MN rated thrust turned out to be the project's own published error: the plot had the rotor's weight in it.
+- The prediction written before the run was wrong. The sea did not stop the machine from growing; the blade's own weight did, near 22 MW, as everybody says.
+- Feathered and stopped in a steady 15 m/s wind, our blades fell still at 0, 15 and 90 degrees of yaw. At 28 degrees either way they kept swinging edgewise, half a metre to two metres at the tip, and nothing in the model can say whether a real one would.
+- Cutting the published generator model open showed the end disc touching the coils' end face: the reference has no room for its own end windings, so we made some.
+- The archive asked who first knew that a turning blade meets each gust again and again. Not 1980: 1955. And the machine that forgot it had been checked against a smaller one, and had passed.
+- Measured test: at 15 m/s the wind tunnel measured 1164 N m of torque and our core said 6. The prediction had expected a miss of 10 to 40 %.
+- We guessed that gusts as wide as those of stable air would load our tower 5 to 20 % more. Twelve pairs of runs said 58, give or take 26. At the weaker turbulence really measured in neutral air, the same tower load fell by half.
+- Our first blade joint broke its studs in a year and a half. On the bolt makers' rule the same studs would have lasted twenty. Both rules are in daily use.
+- We asked how much room the magnet drum needs and the sum would not close: the magnets were stronger than the steel. We spent a day trying to prove ourselves wrong and could not.
+- The ring of the main bearing walks round its shaft by about a millimetre a turn. Our first model had it walking backwards, because a slice of shaft is floppier than a shaft.
+- We wrote down that our core would show 0.45 of the real flatwise swing on NASA's 38 m machine of 1978, because it has no wake behind a tower. It showed 0.45. The steady edgewise load we were sure of missed by more than half.
+- When we let that old blade bend, its computed root load climbed to some 600 times the right one. The fault was ours: a rotor told to hold its speed was still being solved as if it could speed up.
+- Two codes agreed within 3 % and both were wrong in the same place. Neither let the blade twist. A real one turns nearly 4 degrees out of the wind at its tip when the wind leans on it, and saves its root an eighth of the load.
+- The box of wind was as wide as the rotor, so gusts that swallow the whole rotor were a third too weak. Nothing looked wrong. We found it by asking the wind model for a number and then measuring our own wind.
+- The sea pushed the pile rightly, and the pile hardly felt it: 8.6 instead of 28.9 MNm. The force was right, the motion was right, only the bending was read off the wrong thing. It came out when somebody was asked to make a check that could not be fooled.
+- Somebody else opened every source behind our 66 notes. Ten held as they stood. In the others a "may" had become an "is", and once we had put the wrong man first.
+- We thought we had tried the third gust in three different winds. The bends agreed to every decimal, which three winds cannot do: the seed never reached the wind, and it was one wind three times. Done again with real ones, 11 m/s spared the controller once in four, so the gust became 12.
+- For over an hour the committed page held none of what is known, disputed or open. A new build script copied everything but one file, and the page was built without it and said nothing. We found it while looking for something else. Now the build stops when that file is missing.
+- The turbine had 7,000 pieces. Thirteen builders each took one part of it at eight past five in the morning. By a quarter to seven it had 200,000, and the parts of different builders met because they had written each other where a pipe would end.
+- A builder found that the drawing kernel fills a gently twisted blade skin with a quarter of a million slivers and still misses the true surface. Straight strips from edge to edge took a thirtieth of the triangles and came closer.
+- The one who writes down what each part does also did the sums, and found that our nacelle crane had 31 m of rope for a drop of 150. The boat below would have waited a long time. It has a service winch now.
+- The critic told a builder to cover the open ribs on the generator drum, because photographs show it smooth. Then the critic went back to the photograph. It shows the ribs, and the critic's own notes had said so all along.
+- The first big picture was killed one sample before its end, because its painter was building three more scenes beside it. Pictures are now painted in strips that survive a stop.
+- The one who writes the words counted the teeth on the drawn yaw gear. It would have swung the whole nacelle round once a minute, like a fairground ride. The builder checked, agreed, and drew a fourth stage; there was no time left to build it, so the page tells you that the gear you are looking at is wrong.
+- The last big picture came back with a blue sky, a perfect machine and a sea as black as oil. The triangles of the water had been wound upside down from the first day. It had never mattered until somebody gave the waves a finer ripple.
+- The nacelle was cut open on the page and it was empty. Not one of 18,000 pieces inside was missing: the picture had been taken a fifth of a second too early.
+- The check for parts that run through each other waited an hour for its turn, read 141,669 pieces and was stopped before it had tested a single pair. So we do not know, and the first page says so.

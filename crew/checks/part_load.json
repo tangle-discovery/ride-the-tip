@@ -1,0 +1,128 @@
+{
+ "5 m/s": {
+  "rpm": 5.0,
+  "torque_MNm": 2.8,
+  "shaft_kW": 1466,
+  "losses_kW": 312,
+  "output_kW": 1154,
+  "efficiency": 0.7872,
+  "parts": {
+   "copper_plain": 4,
+   "copper_crowding": 1,
+   "iron": 222,
+   "stray": 44,
+   "magnets": 7,
+   "bearing_and_seal": 20,
+   "fans": 14
+  },
+  "hottest_copper_slices_C": 60
+ },
+ "7 m/s": {
+  "rpm": 5.02,
+  "torque_MNm": 8.4,
+  "shaft_kW": 4416,
+  "losses_kW": 359,
+  "output_kW": 4057,
+  "efficiency": 0.9187,
+  "parts": {
+   "copper_plain": 39,
+   "copper_crowding": 11,
+   "iron": 223,
+   "stray": 45,
+   "magnets": 7,
+   "bearing_and_seal": 20,
+   "fans": 14
+  },
+  "hottest_copper_slices_C": 67
+ },
+ "8 m/s": {
+  "rpm": 5.7,
+  "torque_MNm": 11.1,
+  "shaft_kW": 6626,
+  "losses_kW": 446,
+  "output_kW": 6180,
+  "efficiency": 0.9327,
+  "parts": {
+   "copper_plain": 70,
+   "copper_crowding": 24,
+   "iron": 255,
+   "stray": 51,
+   "magnets": 9,
+   "bearing_and_seal": 23,
+   "fans": 14
+  },
+  "hottest_copper_slices_C": 77
+ },
+ "9 m/s": {
+  "rpm": 6.41,
+  "torque_MNm": 14.1,
+  "shaft_kW": 9465,
+  "losses_kW": 565,
+  "output_kW": 8900,
+  "efficiency": 0.9403,
+  "parts": {
+   "copper_plain": 120,
+   "copper_crowding": 48,
+   "iron": 288,
+   "stray": 58,
+   "magnets": 12,
+   "bearing_and_seal": 25,
+   "fans": 14
+  },
+  "hottest_copper_slices_C": 91
+ },
+ "10 m/s": {
+  "rpm": 7.12,
+  "torque_MNm": 17.4,
+  "shaft_kW": 12974,
+  "losses_kW": 724,
+  "output_kW": 12250,
+  "efficiency": 0.9442,
+  "parts": {
+   "copper_plain": 196,
+   "copper_crowding": 86,
+   "iron": 321,
+   "stray": 64,
+   "magnets": 15,
+   "bearing_and_seal": 28,
+   "fans": 14
+  },
+  "hottest_copper_slices_C": 111
+ },
+ "full torque at 7.0 rpm": {
+  "rpm": 7.0,
+  "torque_MNm": 19.787,
+  "shaft_kW": 14505,
+  "losses_kW": 802,
+  "output_kW": 13703,
+  "efficiency": 0.9447,
+  "parts": {
+   "copper_plain": 263,
+   "copper_crowding": 105,
+   "iron": 315,
+   "stray": 63,
+   "magnets": 14,
+   "bearing_and_seal": 28,
+   "fans": 14
+  },
+  "hottest_copper_slices_C": 122
+ },
+ "rated": {
+  "rpm": 7.56,
+  "torque_MNm": 19.787,
+  "shaft_kW": 15665,
+  "losses_kW": 861,
+  "output_kW": 14804,
+  "efficiency": 0.945,
+  "parts": {
+   "copper_plain": 269,
+   "copper_crowding": 121,
+   "iron": 342,
+   "stray": 68,
+   "magnets": 17,
+   "bearing_and_seal": 30,
+   "fans": 14
+  },
+  "hottest_copper_slices_C": 128
+ }
+}

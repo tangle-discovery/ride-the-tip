@@ -1,0 +1,2 @@
+slowest: tower_wall 60.3, hub_casting 54.6, deck_columns 50.1, main_girders 17.2, pitch_hub_bolts 7.2, tower_flange_41 5.2, tower_flange_15 4.5, tower_floors 4.3, tp_wall 4.1, blade_root_studs 3.8, pile_wall 3.1, tower_flange_106 2.9, front_bearing 2.0, tower_flange_67 2.0
+{'holds': 65, 'fails': 47, 'by eye': 13, 'not computed': 4} part names 5746 idle 2381 unnamed 0 without parts [] 300 s

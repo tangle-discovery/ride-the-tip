@@ -1,0 +1,108 @@
+{
+ "damping": 0.08,
+ "gust_s": 10.5,
+ "rows": [
+  {
+   "sway_s": 1,
+   "with_drop": 0.759,
+   "without": 0.792,
+   "owed_to_the_drop_percent": -4
+  },
+  {
+   "sway_s": 1.5,
+   "with_drop": 0.785,
+   "without": 0.782,
+   "owed_to_the_drop_percent": 0
+  },
+  {
+   "sway_s": 2,
+   "with_drop": 0.829,
+   "without": 0.938,
+   "owed_to_the_drop_percent": -13
+  },
+  {
+   "sway_s": 2.5,
+   "with_drop": 0.889,
+   "without": 1.046,
+   "owed_to_the_drop_percent": -18
+  },
+  {
+   "sway_s": 3,
+   "with_drop": 1.046,
+   "without": 1.112,
+   "owed_to_the_drop_percent": -6
+  },
+  {
+   "sway_s": 3.5,
+   "with_drop": 1.206,
+   "without": 1.146,
+   "owed_to_the_drop_percent": 5
+  },
+  {
+   "sway_s": 4,
+   "with_drop": 1.318,
+   "without": 1.156,
+   "owed_to_the_drop_percent": 12
+  },
+  {
+   "sway_s": 4.5,
+   "with_drop": 1.377,
+   "without": 1.149,
+   "owed_to_the_drop_percent": 17
+  },
+  {
+   "sway_s": 5,
+   "with_drop": 1.393,
+   "without": 1.13,
+   "owed_to_the_drop_percent": 19
+  },
+  {
+   "sway_s": 5.5,
+   "with_drop": 1.375,
+   "without": 1.102,
+   "owed_to_the_drop_percent": 20
+  },
+  {
+   "sway_s": 5.8,
+   "with_drop": 1.353,
+   "without": 1.083,
+   "owed_to_the_drop_percent": 20
+  },
+  {
+   "sway_s": 6.5,
+   "with_drop": 1.279,
+   "without": 1.033,
+   "owed_to_the_drop_percent": 19
+  },
+  {
+   "sway_s": 7,
+   "with_drop": 1.215,
+   "without": 0.996,
+   "owed_to_the_drop_percent": 18
+  },
+  {
+   "sway_s": 8,
+   "with_drop": 1.079,
+   "without": 0.919,
+   "owed_to_the_drop_percent": 15
+  },
+  {
+   "sway_s": 9,
+   "with_drop": 0.948,
+   "without": 0.845,
+   "owed_to_the_drop_percent": 11
+  },
+  {
+   "sway_s": 10,
+   "with_drop": 0.83,
+   "without": 0.777,
+   "owed_to_the_drop_percent": 6
+  },
+  {
+   "sway_s": 12,
+   "with_drop": 0.639,
+   "without": 0.657,
+   "owed_to_the_drop_percent": -3
+  }
+ ]
+}

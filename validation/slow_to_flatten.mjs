@@ -1,0 +1,19 @@
+// Blades that turn away as fast as ever but lie flat again only slowly. Prediction first: frontier/lull-prediction.md, sixth question.
+// The core is not touched: the rule raises the controller's own lowest pitch (its peak-shaving floor) from outside, step by step.
+// usage: slow_to_flatten.mjs OUT.json KIND RATE,RATE..   KIND: gust (standard's, 11 m/s), big (12 m/s gust at 11, four winds), or a mean wind speed in m/s;  RATE deg/s, 0 = the published controller
+import fs from 'node:fs'; import { createTurbine, prepare, windClass } from '../sim/turbine.js'; import { turbulenceBox } from '../sim/wind.js'
+const [, , out, kind, rates, seedsArg = '1,2,3,4', secs = '300'] = process.argv, ref = JSON.parse(fs.readFileSync(new URL('../data/reference.json', import.meta.url))), D = Math.PI / 180, SLACK = .3 * D // the lowest allowed angle hangs 0.3 degrees under the highest recent one and sinks at RATE
+const interp = (xs, ys, x) => { if (x <= xs[0]) return ys[0]; let i = 1; while (i < xs.length - 1 && xs[i] < x) i++; const f = Math.min(1, (x - xs[i - 1]) / (xs[i] - xs[i - 1])); return ys[i - 1] + f * (ys[i] - ys[i - 1]) }
+export function make(rate, opt) { const P = prepare(ref); P.ctl = { ...P.ctl, psPitch: [...P.ctl.psPitch] }; const U = P.ctl.psU, table = [...P.ctl.psPitch], t = createTurbine(ref, { prepared: P, towerWallLimit: null, protect: false, ...opt }); let floor = 0
+  const step = dt => { t.step(dt); if (!rate) return; const S = t.state, p = S.pitch[0]; floor = Math.max(floor - rate * D * dt, p - SLACK); for (let i = 0; i < U.length; i++) P.ctl.psPitch[i] = Math.max(table[i], floor, 0) }
+  return { t, step } }
+const res = []
+for (const rate of rates.split(',').map(Number)) {
+  if (kind === 'gust') { let best = [0, 0, 0], low = 9; for (const az of [0]) { const { t, step } = make(rate, { U: 11, TI: 0, Hs: 0, azimuth0: az * D, gust: null }); const T0 = 90, dt = .05; while (t.state.time < T0) step(dt); t.set({ gust: { A: 4.06, delay: 5 } }); let m = [0, 0, 0]
+      while (t.state.time < T0 + 30) { step(dt); const S = t.state; m = [Math.max(m[0], S.towerBaseFA / 1e6), Math.max(m[1], ...S.rootFlap.map(x => x / 1e6)), Math.max(m[2], ...S.tip.map(x => x.flap))]; if (S.time > T0 + 5) low = Math.min(low, S.pitch[0] / D) } best = best.map((x, i) => Math.max(x, m[i])) } res.push({ kind, rate, tower: best[0], root: best[1], tip: best[2], flattest: low }) }
+  else for (const seed of seedsArg.split(',').map(Number)) { const U = +kind, box = turbulenceBox({ nx: 1024, seed: 500 + 31 * seed + U }), { t, step } = make(rate, { U, TI: windClass(U), Hs: 0, seed, box }); let hi = 0, root = 0, tip = 0, E = 0, n = 0, om = 0, s1 = 0, s2 = 0, trip = 0; const x = []
+      while (t.state.time < 60 + +secs) { step(.05); const S = t.state; if (S.time < 60) continue; hi = Math.max(hi, S.towerBaseFA / 1e6); root = Math.max(root, S.rootFlap[0] / 1e6); tip = Math.max(tip, S.tip[0].flap); E += S.power; om = Math.max(om, S.omega * 30 / Math.PI); n++; x.push(S.towerBaseFA / 1e6) }
+      const m = x.reduce((a, b) => a + b, 0) / n, del = (rain(x).reduce((a, r) => a + r ** 4, 0) / +secs) ** .25; res.push({ kind: U, rate, seed, tower: hi, towerMean: m, towerDEL4: del, root, tip, MW: E / n / 1e6, rpmMax: om, ended: t.state.broken?.why || (t.state.stopped ? 'stopped' : '') }) }
+  console.log(JSON.stringify(res.at(-1))) }
+function rain(x) { const p = []; for (const v of x) { const n = p.length; if (n > 1 && (p[n - 1] - p[n - 2]) * (v - p[n - 1]) >= 0) p[n - 1] = v; else if (!n || v !== p[n - 1]) p.push(v) } const out = [], go = q => { const st = []; for (const v of q) { st.push(v); while (st.length >= 4) { const [a, b, c, d] = st.slice(-4), r = Math.abs(b - c); if (r <= Math.abs(a - b) && r <= Math.abs(c - d)) { out.push(r); st.splice(-3, 2) } else break } } return st }; const r = go(p); return [...out, ...(k => { const l = out.length; go([...r, ...r]); return [] })()].concat() }
+fs.writeFileSync(out, JSON.stringify(res, null, 1))

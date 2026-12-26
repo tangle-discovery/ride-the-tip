@@ -1,0 +1,3 @@
+-a hero 960 1448 128
+-b hero 960 1448 128 sky=bank2
+-c hero 960 1448 128 sky=bank3

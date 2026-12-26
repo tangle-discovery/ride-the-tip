@@ -1,0 +1,3 @@
+. ~/scratch/strength/lib.sh
+B="analysis/reference_bedplate/bedplate.py run shape=ours n=64 keep=peaks from=.5"
+CP=16 fe strength-ours-2 "$B r0=1900 t=120 tn=160" "$B r0=1900 t=130 tn=170" "$B r0=1900 t=100 tn=160 webs=.33,.66 wt=80 hole=1100" "$B r0=1900 t=110 tn=170 webs=.33,.66 wt=80 hole=1100" "$B r0=1900 t=110 tn=170 webs=.2,.5,.8 wt=60 hole=1100" "$B r0=1900 t=115 tn=160 lweb=900,50" "$B r0=2200 t=100 tn=140" "$B r0=2200 t=120 tn=160" "$B r0=2200 t=100 tn=140 webs=.33,.66 wt=80 hole=1100" "$B r0=2200 t=110 tn=150 webs=.33,.66 wt=80 hole=1100" "$B r0=2200 t=100 tn=140 lweb=900,50"

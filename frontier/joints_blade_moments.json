@@ -1,0 +1,117 @@
+{
+ "r_m": [
+  9.551,
+  14.3265,
+  19.102
+ ],
+ "twist_rad": [
+  0.2489,
+  0.2168,
+  0.181
+ ],
+ "winds": [
+  {
+   "U": 8,
+   "outOfPlane": [
+    {
+     "share": 0.8593,
+     "leftOver": 0.0075
+    },
+    {
+     "share": 0.7915,
+     "leftOver": 0.0114
+    },
+    {
+     "share": 0.7261,
+     "leftOver": 0.0152
+    }
+   ],
+   "inPlane": [
+    {
+     "share": 0.7273,
+     "leftOver": 0.042
+    },
+    {
+     "share": 0.6276,
+     "leftOver": 0.0689
+    },
+    {
+     "share": 0.5429,
+     "leftOver": 0.0903
+    }
+   ]
+  },
+  {
+   "U": 12,
+   "outOfPlane": [
+    {
+     "share": 0.8437,
+     "leftOver": 0.011
+    },
+    {
+     "share": 0.7674,
+     "leftOver": 0.0178
+    },
+    {
+     "share": 0.6948,
+     "leftOver": 0.0247
+    }
+   ],
+   "inPlane": [
+    {
+     "share": 0.7429,
+     "leftOver": 0.0538
+    },
+    {
+     "share": 0.65,
+     "leftOver": 0.0885
+    },
+    {
+     "share": 0.5675,
+     "leftOver": 0.1131
+    }
+   ]
+  },
+  {
+   "U": 18,
+   "outOfPlane": [
+    {
+     "share": 0.808,
+     "leftOver": 0.0425
+    },
+    {
+     "share": 0.7136,
+     "leftOver": 0.0712
+    },
+    {
+     "share": 0.6259,
+     "leftOver": 0.1021
+    }
+   ],
+   "inPlane": [
+    {
+     "share": 0.7462,
+     "leftOver": 0.0507
+    },
+    {
+     "share": 0.6506,
+     "leftOver": 0.0734
+    },
+    {
+     "share": 0.5653,
+     "leftOver": 0.0941
+    }
+   ]
+  }
+ ],
+ "outOfPlane": [
+  0.837,
+  0.7575,
+  0.6823
+ ],
+ "inPlane": [
+  0.7388,
+  0.6427,
+  0.5586
+ ]
+}

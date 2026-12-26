@@ -1,0 +1,26 @@
+{"p": "drum_joint_strip", "in": "genrotor", "does": "{what}. It closes the gap, so that the cooling air stays on its way."}
+{"p": "hand_hole_handle", "in": "genrotor", "does": "{what}. One lifts the cover by it with gloves on."}
+{"p": "balance_clamp", "in": "genrotor", "does": "{what}. It holds the balance weights where they were set."}
+{"p": "rim_segment_plate", "in": "genrotor", "does": "{what}. It tells which piece belongs where and what the crane must lift."}
+{"p": "panel_eye", "in": "genrotor", "does": "{what}. A person on a rope or a small load is tied to it."}
+{"p": "spinner_seal_strip", "in": "genrotor", "does": "{what}. It presses the lip on its seat all round."}
+{"p": "pole_number_plate", "in": "genrotor", "does": "{what}. It lets a fault found by the search coil be traced to its pole."}
+{"p": "box_ring_inner|box_ring_outer", "in": "genrotor", "does": "{what}. It closes the box between the two skins, and only a closed box is stiff in twisting."}
+{"p": "box_ring_weld", "in": "genrotor", "does": "{what}. They pass the push from ring to skin."}
+{"p": "filter_frame", "in": "genrotor", "does": "{what}. It holds the pleats and presses them on their seal."}
+{"p": "filter_pleats", "in": "genrotor", "does": "{what}. They hold salt and dust back from magnets and coils."}
+{"p": "filter_guard", "in": "genrotor", "does": "{what}. It keeps hands and tools off the pleats."}
+{"p": "disc_rim_screw", "in": "genrotor", "does": "{what}. They press disc and rim together."}
+{"p": "box_cable_saddle", "in": "genrotor", "does": "{what}. It holds the cables against the pull of the turning."}
+{"p": "skin_seam_weld", "in": "genrotor", "does": "{what}. It makes one skin of pieces that fit on a truck and a mill."}
+{"p": "jack_plug", "in": "genrotor", "does": "{what}. It keeps the thread clean for the day the joint is pushed apart."}
+{"p": "lifting_eye", "in": "genrotor", "does": "{what}. A hook can be hung here for work on the disc."}
+{"p": "rotor_data_plate", "in": "genrotor", "does": "{what}. It gives mass, poles and speed."}
+{"p": "magnet_warning_sign", "in": "genrotor", "does": "{what}. It is understood without words."}
+{"p": "manhole_number", "in": "genrotor", "does": "{what}. It tells people outside through which hole somebody went in."}
+{"p": "manhole_grip", "in": "genrotor", "does": "{what}. One pulls oneself through by it."}
+{"p": "sensor_aerial", "in": "genrotor", "does": "{what}. It sends the readings from the turning to the standing side."}
+{"p": "bore_cable", "in": "genrotor", "does": "{what}. It carries the voltage of the search coil to its box."}
+{"p": "signal_box_lid", "in": "genrotor", "does": "{what}. It keeps dust and oil off the electronics."}
+{"p": "manhole_edge", "in": "genrotor", "does": "{what}. It shows the edge on which one knocks the head."}
+{"p": "speed_ring", "in": "genrotor", "does": "{what}. Each tooth that passes gives one pulse, and the pulses give the speed."}

@@ -1,0 +1,107 @@
+{
+ "limit": 1700,
+ "least": 1674.0,
+ "middle": 1688.3,
+ "most": 1711.2,
+ "open_by_kind": {
+  "drawn": 0.2,
+  "calculated": 4.6,
+  "guessed": 1.5
+ },
+ "items": {
+  "weighed from the solids, 24 December 22:55 (hub 231 t and first round of the bedplate, 184 t, in it)": {
+   "least": 1672,
+   "middle": 1682,
+   "most": 1697,
+   "known": "drawn",
+   "source": "CHANGES.md, table 2"
+  },
+  "stator: tube and foot of 110 in one forging": {
+   "least": 5,
+   "middle": 6,
+   "most": 7,
+   "known": "calculated",
+   "source": "frame_solid.py, notes of 24 December 23:12"
+  },
+  "stator: flat ring of 500 at the open end and bridges over the rim joints": {
+   "least": 4,
+   "middle": 4.5,
+   "most": 5,
+   "known": "calculated",
+   "source": "generator owner, final sheet"
+  },
+  "cooling of the end turns and copper bars": {
+   "least": 2.3,
+   "middle": 2.45,
+   "most": 2.6,
+   "known": "calculated",
+   "source": "generator owner, final sheet; not drawn yet"
+  },
+  "generator: ceiling for the warm air, thicker packs of fins, brackets": {
+   "least": 0.4,
+   "middle": 0.6,
+   "most": 0.8,
+   "known": "calculated",
+   "source": "generator owner, final sheet 25 December: 0.3 t in aluminium or 0.6 in steel, fins 0.13; whether part of it is in the line above is not known"
+  },
+  "more copper": {
+   "least": 0,
+   "middle": 0.5,
+   "most": 1,
+   "known": "guessed",
+   "source": "generator owner: up to 1 t"
+  },
+  "bedplate as drawn with its radii, 184.8 t": {
+   "least": 0.8,
+   "middle": 0.8,
+   "most": 0.9,
+   "known": "drawn",
+   "source": "head owner, 26.03 m3 at 7,100 kg/m3"
+  },
+  "hub: ring square to the hollow, corners rounded, 229.6 t": {
+   "least": -1.5,
+   "middle": -1.4,
+   "most": -1.0,
+   "known": "drawn",
+   "source": "crew/hub.py CREW_HUBR=1, 31.89 m3 at 7,200 kg/m3 against 231 t; the first figure of 231.1 came from a faulty face in the solid"
+  },
+  "hub: six larger lifting lugs": {
+   "least": 0.7,
+   "middle": 0.8,
+   "most": 0.9,
+   "known": "drawn",
+   "source": "about 150 kg each against 27"
+  },
+  "hub: carriers, seats and lugs for the pitch drives, floor of 15, instead of the old plate": {
+   "least": -9.7,
+   "middle": -8.9,
+   "most": -5.0,
+   "known": "calculated",
+   "source": "head owner: 6.9 against 7.7 t a boss with a floor of 30; 15 thick saves 7.0, two ribs more about 0.3; not weighed again; most: if the carrier must be stronger, guessed"
+  },
+  "supports of the coolers on the roof": {
+   "least": 0,
+   "middle": 1,
+   "most": 2,
+   "known": "guessed",
+   "source": "to be made stronger, no sum yet"
+  }
+ },
+ "choices": [
+  {
+   "what": "floor of the hub 15 instead of 30 thick",
+   "tonnes": -7.0,
+   "price": "decided 25 December, in the table; two ribs under the jib"
+  },
+  {
+   "what": "hub casting thinner away from its edges",
+   "tonnes": null,
+   "price": "one more hub run at least; the hub has no valid life now"
+  },
+  {
+   "what": "show walls and yaw joint at the weight it then has",
+   "tonnes": 0,
+   "price": "no iron; at 1,700 t the walls use 0.94 and the balls of the yaw joint 0.95, so there is little room; the first beat moves nearer to one turn"
+  }
+ ]
+}

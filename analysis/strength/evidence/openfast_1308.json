@@ -1,0 +1,27 @@
+{
+ "what": "highest buckling share at the foot of each can, OpenFAST, all winds and cases, farm job stop1308 (run/stop_check.mjs), head 1,308 t, walls of results_studs_list.json put in by calculation",
+ "heights": [
+  15,
+  28,
+  41,
+  54,
+  67,
+  80,
+  93,
+  106,
+  119,
+  132
+ ],
+ "share": [
+  0.79,
+  0.8,
+  0.83,
+  0.9,
+  1.0,
+  1.04,
+  1.04,
+  0.98,
+  0.87,
+  0.86
+ ]
+}

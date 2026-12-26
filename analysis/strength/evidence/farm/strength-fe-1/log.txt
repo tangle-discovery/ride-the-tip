@@ -1,0 +1,49 @@
+== analysis/work/fe/bedplate_size_190.log
+  joined bedplate_rib_2 1 of 1
+  joined bedplate_door_rim 1 of 1
+  joined window_rim 1 of 1
+  joined nose_flange_gusset 28 of 28
+  joined foot_gusset 38 of 38
+  joined flank_rib 1 of 1
+  joined belly_rib 1 of 1
+bedplate_190 solid 57.9 t, 467 s
+bedplate_190 533336 nodes 253158 tets 57.6 t with what is added, 2047 straightened, 649 s
+1591623 unknowns, 106 million entries, 32 s
+factored, 109 s
+bedplate_190 done, 779 s
+== analysis/work/fe/bedplate_size_190_ribs_0.log
+holes: back_tray_pad in 2 kinds: [(14, 2), (14, 2)]
+bedplate_r0_190 solid 55.8 t, 88 s
+bedplate_r0_190 787871 nodes 364184 tets 55.9 t with what is added, 1107 straightened, 406 s
+2355216 unknowns, 155 million entries, 47 s
+factored, 191 s
+bedplate_r0_190 done, 636 s
+== analysis/work/fe/hub_size_200.log
+hub_200 solid 108.1 t, 7 s
+hub_200 108246 nodes 53406 tets 135.7 t with what is added, 211 straightened, 20 s
+322140 unknowns, 22 million entries, 81 s
+factored, 104 s
+hub_200 done, 152 s
+== analysis/work/fe/towertop_size_250.log
+factored, 35 s
+Traceback (most recent call last):
+  File "/work/wind-turbine/analysis/strength/fe_castings.py", line 117, in <module>
+    else: go(sys.argv[1], q)
+          ^^^^^^^^^^^^^^^^^^
+  File "/work/wind-turbine/analysis/strength/fe_castings.py", line 109, in go
+    E, nu = EN[which]; U, Q = solve(f'fe_{tag}', X, T, fix, cases, E, nu) if 'ccx' in q else tet10.solve(X, T, fix, cases, E, nu, n_thr); k = np.unique(S); new = np.full(len(X), -1); new[k] = np.arange(len(k))
+                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/wind-turbine/analysis/strength/tet10.py", line 42, in solve
+    f = S.CreateColVector(); u = S.CreateRowVector(); b = np.asarray(F).ravel()[ix]; f.FV().NumPy()[:] = b; u.data = inv * f; x = u.FV().NumPy().copy(); r = np.linalg.norm(A @ x - b) / np.linalg.norm(b); assert r < 1e-6, f'the solution leaves {r:.1e} of the load'; v = np.zeros(n); v[ix] = x; U.append(v.reshape(-1, 3))
+                                                                                                                                                                                                                   ^^^^^^^^
+AssertionError: the solution leaves 5.2e-03 of the load
+total 170520
+drwxr-xr-x 2 root root     4096 Dec 24 12:12 .
+drwxr-xr-x 3 root root       16 Dec 24 11:59 ..
+-rw-r--r-- 1 root root 57119995 Dec 24 12:12 bedplate_190.npz
+-rw-r--r-- 1 root root 86655419 Dec 24 12:10 bedplate_r0_190.npz
+-rw-r--r-- 1 root root      533 Dec 24 12:12 bedplate_size_190.log
+-rw-r--r-- 1 root root      268 Dec 24 12:10 bedplate_size_190_ribs_0.log
+-rw-r--r-- 1 root root 30808056 Dec 24 12:02 hub_200.npz
+-rw-r--r-- 1 root root      188 Dec 24 12:02 hub_size_200.log
+-rw-r--r-- 1 root root     1450 Dec 24 12:02 towertop_size_250.log

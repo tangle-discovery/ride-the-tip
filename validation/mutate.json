@@ -1,0 +1,258 @@
+{
+ "when": "2026-12-24T04:14Z",
+ "core": "46988c5",
+ "untouched": {
+  "validation/check_core.mjs stiff8": "passes",
+  "validation/check_core.mjs steady8": "passes",
+  "validation/check_core.mjs sea": "passes",
+  "validation/section_check.mjs": "passes",
+  "validation/check_core.mjs parts": "passes",
+  "validation/check_core.mjs ring": "passes",
+  "validation/check_core.mjs gust": "passes",
+  "validation/check_core.mjs twist10": "passes",
+  "validation/wind_check.mjs": "passes",
+  "validation/check_core.mjs spin": "passes",
+  "validation/check_core.mjs lean": "passes",
+  "validation/check_core.mjs steady12": "passes",
+  "validation/check_core.mjs gusty": "passes"
+ },
+ "faults": [
+  {
+   "fault": "wave force x 5",
+   "from": "reviewer",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs sea",
+   "lines": [
+    "WRONG wave8s_mud_MNm 166.77 recorded 33.152 | independent 32.925 (406.5 %, allowed 3 %) hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+    "WRONG wave8s_towerbase_MNm 16.215 recorded 3.0936 | independent 3.1738 (410.9 %, allowed 10 %) the same, at the tower foot",
+    "WRONG wave12s_mud_MNm 107.82 recorded 21.536 | independent 21.334 (405.4 %, allowed 3 %) hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+    "WRONG wave12s_towerbase_MNm 3.3053 recorded 0.63982 | independent 0.64815 (410.0 %, allowed 10 %) the same, at the tower foot"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "tower shadow off",
+   "from": "reviewer",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs stiff8",
+   "lines": [
+    "WRONG stiff8_towerdent_MNm 0.0000 recorded 0.77623 | independent 1.0213 (-100.0 %, allowed 30 %) OpenFAST 4.2.1, published deck"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "edgewise root moment doubled",
+   "from": "reviewer",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs parts",
+   "lines": [
+    "WRONG weight_edgeswing_MNm 73.538 recorded 36.769 | independent 36.870 (99.4 %, allowed 0.5 %) hand: weight x arm, both ways"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "side-to-side tower moment always zero",
+   "from": "reviewer",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs stiff8",
+   "lines": [
+    "WRONG stiff8_side_MNm 0.0000 recorded 13.112 | independent 12.324 (-100.0 %, allowed 8 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_sidering_pct NaN recorded 0.26053 | independent 0.18489 (NaN %, allowed 60 %) OpenFAST 4.2.1, published deck"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "sea bed moment x 3",
+   "from": "reviewer",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs sea",
+   "lines": [
+    "WRONG wave8s_mud_MNm 99.455 recorded 33.152 | independent 32.925 (202.1 %, allowed 3 %) hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+    "WRONG wave12s_mud_MNm 64.607 recorded 21.536 | independent 21.334 (202.8 %, allowed 3 %) hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "all five of the reviewer at once",
+   "from": "reviewer",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs sea",
+   "lines": [
+    "WRONG wave8s_mud_MNm 500.31 recorded 33.152 | independent 32.925 (1419.5 %, allowed 3 %) hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+    "WRONG wave8s_towerbase_MNm 16.215 recorded 3.0936 | independent 3.1738 (410.9 %, allowed 10 %) the same, at the tower foot",
+    "WRONG wave12s_mud_MNm 323.46 recorded 21.536 | independent 21.334 (1416.2 %, allowed 3 %) hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+    "WRONG wave12s_towerbase_MNm 3.3053 recorded 0.63982 | independent 0.64815 (410.0 %, allowed 10 %) the same, at the tower foot"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "tower damping x 10",
+   "from": "reviewer",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs ring",
+   "lines": [
+    "WRONG ring_foreaft_pct 1.3269 recorded 0.12804 | independent 0.13459 (885.9 %, allowed 30 %) hand: share of the bending work above the tower foot, where the deck damps; the blades' own damping left out",
+    "WRONG ring_side_pct 1.3678 recorded 0.16296 | independent 0.13486 (914.2 %, allowed 30 %) hand: share of the bending work above the tower foot, where the deck damps; the blades' own damping left out"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "left-out tower shapes left out again",
+   "from": "lead",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs sea",
+   "lines": [
+    "WRONG wave8s_mud_MNm 12.579 recorded 33.152 | independent 32.925 (-61.8 %, allowed 3 %) hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+    "WRONG wave8s_towerbase_MNm 7.0341 recorded 3.0936 | independent 3.1738 (121.6 %, allowed 10 %) the same, at the tower foot",
+    "WRONG wave12s_mud_MNm 6.4972 recorded 21.536 | independent 21.334 (-69.5 %, allowed 3 %) hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+    "WRONG wave12s_towerbase_MNm 3.2799 recorded 0.63982 | independent 0.64815 (406.0 %, allowed 10 %) the same, at the tower foot"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "gravity 5 % too strong",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs parts",
+   "lines": [
+    "WRONG weight_edgeswing_MNm 38.606 recorded 36.769 | independent 36.870 (4.7 %, allowed 0.5 %) hand: weight x arm, both ways"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "twist under load with the wrong sign",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs twist10",
+   "lines": [
+    "WRONG U10_tip_twist_deg -4.0095 recorded -3.6757 | independent -3.4000 (17.9 %, allowed 15 %) hand: section moments summed over the blade, no core twist in it (twist_by_hand.py)",
+    "DRIFT U10_power_MW 12.967 recorded 12.464 | its own number only",
+    "DRIFT U10_thrust_MN 2.5417 recorded 1.9707 | its own number only",
+    "DRIFT U10_rootflap_MNm 69.410 recorded 52.269 | its own number only"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "wake off",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs stiff8",
+   "lines": [
+    "WRONG stiff8_power_MW 14.946 recorded 6.6667 | independent 6.6699 (124.1 %, allowed 1 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_thrust_MN 2.1434 recorded 1.4433 | independent 1.4499 (47.8 %, allowed 2 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_rootflap_MNm 58.031 recorded 40.307 | independent 39.950 (45.3 %, allowed 3 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_tip_oop_m 13.878 recorded 9.8566 | independent 9.8003 (41.6 %, allowed 2 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_towerbase_MNm 231.22 recorded 131.4 | independent 130.18 (77.6 %, allowed 2 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_side_MNm 21.690 recorded 13.112 | independent 12.324 (76.0 %, allowed 8 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_mud_MNm 331.34 recorded 196.07 | independent 196.69 (68.5 %, allowed 2 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_towerdent_MNm 1.7368 recorded 0.77623 | independent 1.0213 (70.1 %, allowed 30 %) OpenFAST 4.2.1, published deck",
+    "DRIFT stiff8_sidering_Hz 0.17579 recorded 0.17393 | independent 0.17533 (0.3 %, allowed 1.5 %) OpenFAST 4.2.1, published deck",
+    "WRONG stiff8_sidering_pct -0.94618 recorded 0.26053 | independent 0.18489 (-611.8 %, allowed 60 %) OpenFAST 4.2.1, published deck"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "pitch controller twice as eager",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs gust",
+   "lines": [
+    "WRONG gust_pitch_peak_deg 13.666 recorded 8.4857 | independent 7.4979 (82.3 %, allowed 15 %) OpenFAST 4.2.1, published deck",
+    "WRONG gust_rpm_peak 8.5272 recorded 8.1704 | independent 8.1291 (4.9 %, allowed 1 %) OpenFAST 4.2.1, published deck",
+    "WRONG gust_rpm_low 5.8709 recorded 6.8147 | independent 6.9474 (-15.5 %, allowed 2.5 %) OpenFAST 4.2.1, published deck",
+    "WRONG gust_tip_peak_m 20.294 recorded 18.381 | independent 17.130 (18.5 %, allowed 10 %) OpenFAST 4.2.1, published deck",
+    "WRONG gust_rootflap_peak_MNm 82.541 recorded 70.364 | independent 70.730 (16.7 %, allowed 5 %) OpenFAST 4.2.1, published deck",
+    "DRIFT gust_towerbase_peak_MNm 397.91 recorded 415.09 | independent 438.24 (-9.2 %, allowed 10 %) OpenFAST 4.2.1, published deck"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "wind box no wider than the rotor, so it repeats sideways",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/wind_check.mjs",
+   "lines": [
+    "FAIL left edge like right edge 0.775 allowed -0.4 to 0.4 ",
+    "FAIL bottom like top 0.843 allowed -0.4 to 0.4 "
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "wind box half as long, copied once",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/wind_check.mjs",
+   "lines": [
+    "FAIL most alike with itself, moved 384 to 1536 m along 1.000 allowed -0.5 to 0.5 "
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "pull of the spin on the bent blade left out",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs spin",
+   "lines": [
+    "WRONG spin_tip_m 0.60086 recorded 0.95231 | independent 0.94553 (-36.5 %, allowed 3 %) hand: beam walked from root to tip, pulled by its own spin",
+    "WRONG spin_straightens_m 0.0000 recorded 0.35145 | independent 0.33383 (-100.0 %, allowed 8 %) the same: the part that comes from the built-in curve. Four bending shapes give 4 % too much here, ten would not"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "moment at the ring that buckles read 10 % low",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs lean",
+   "lines": [
+    "WRONG lean_wall106_MNm 66.572 recorded 73.968 | independent 73.851 (-9.9 %, allowed 1.5 %) the same, at the ring that buckles, 106 m up"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "blade 3 reads its root moment 5 % low",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs stiff8",
+   "lines": [
+    "WRONG stiff8_blades_alike 1.0337 recorded 1.0002 | independent 1.0000 (3.4 %, allowed 1 %) three equal blades in an even wind must carry the same on average"
+   ],
+   "said_nothing": []
+  },
+  {
+   "fault": "sideways gusts not felt",
+   "from": "ours",
+   "caught": true,
+   "by_something_independent_of_the_core": true,
+   "check": "validation/check_core.mjs gusty",
+   "lines": [
+    "DRIFT gusty_flap1_spread_M 8.7792 recorded 9.0938 | its own number only",
+    "DRIFT gusty_flap2_spread_M 8.7065 recorded 9.0636 | its own number only",
+    "DRIFT gusty_flap3_spread_M 10.109 recorded 10.477 | its own number only",
+    "DRIFT gusty_towerbase_spread_M 42.515 recorded 43.396 | its own number only",
+    "DRIFT gusty_mud_spread_M 59.772 recorded 60.756 | its own number only",
+    "DRIFT gusty_mud_highest_M 425.38 recorded 421.07 | its own number only",
+    "DRIFT gusty_wall106_highest_M 58.307 recorded 56.105 | its own number only",
+    "DRIFT gusty_power_spread_M 0.38768 recorded 0.40942 | its own number only",
+    "WRONG gusty_wind_as_the_box_says 1.0363 recorded 1 | independent 1.0000 (3.6 %, allowed 0.1 %) hand: mean wind by the power law + the box at the place it has travelled to, turned by 8 degrees; worst instant"
+   ],
+   "said_nothing": []
+  }
+ ]
+}

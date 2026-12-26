@@ -1,0 +1,206 @@
+[
+ {
+  "name": "first controller",
+  "about": "sim/turbine.js before the published controller was ported; series in git at 049b10d analysis/loads",
+  "values": {
+   "analysis.root_joint.extreme_moment": {
+    "value": 97032600.0,
+    "unit": "N m"
+   },
+   "analysis.root_joint.stud_life_v1": {
+    "value": 1.53085,
+    "unit": "years"
+   },
+   "analysis.root_joint.stud_life_v1_vdi": {
+    "value": 19.8549,
+    "unit": "years"
+   },
+   "analysis.root_joint.stud_life": {
+    "value": 84.8163,
+    "unit": "years"
+   },
+   "analysis.root_joint.stud_margin": {
+    "value": 1.27764,
+    "unit": "x"
+   },
+   "analysis.root_joint.stud_clamp": {
+    "value": 192814.0,
+    "unit": "N"
+   },
+   "analysis.root_joint.del_flap_m10": {
+    "value": 49696500.0,
+    "unit": "N m"
+   },
+   "analysis.root_joint.del_edge_m10": {
+    "value": 58393100.0,
+    "unit": "N m"
+   },
+   "analysis.support.base_moment": {
+    "value": 324708000.0,
+    "unit": "N m"
+   },
+   "analysis.support.buckling_util": {
+    "value": 0.777562,
+    "unit": "-"
+   },
+   "analysis.support.weld_base": {
+    "value": 30.3528,
+    "unit": "years"
+   },
+   "analysis.support.weld_mud": {
+    "value": 6.75626,
+    "unit": "years"
+   },
+   "analysis.support.bolt_base": {
+    "value": 1067.1,
+    "unit": "years"
+   },
+   "analysis.support.pile_rot": {
+    "value": 0.108325,
+    "unit": "deg"
+   },
+   "analysis.bearings.front_max": {
+    "value": 53383700.0,
+    "unit": "N"
+   },
+   "analysis.bearings.rear_max": {
+    "value": 50466300.0,
+    "unit": "N"
+   },
+   "analysis.bearings.needed_front": {
+    "value": 61803200.0,
+    "unit": "N"
+   },
+   "analysis.bearings.needed_rear": {
+    "value": 69471100.0,
+    "unit": "N"
+   },
+   "analysis.bearings.L10_front": {
+    "value": 5.4427,
+    "unit": "years"
+   },
+   "analysis.bearings.L10_rear": {
+    "value": 2.37101,
+    "unit": "years"
+   },
+   "analysis.bearings.L10_pair": {
+    "value": 1.76633,
+    "unit": "years"
+   },
+   "analysis.bearings.span_each": {
+    "value": 5.22082,
+    "unit": "m"
+   },
+   "analysis.bearings.span_pair": {
+    "value": 6.07184,
+    "unit": "m"
+   }
+  }
+ },
+ {
+  "name": "published controller, narrow repeating wind, no blade twist",
+  "about": "sim/turbine.js with sim/rosco.js; wind box only as wide as the rotor and repeating every 3 km, so gusts over the whole rotor a third too weak; blades without twist under load; analysis/loads in git before the final series",
+  "values": {
+   "analysis.root_joint.extreme_moment": {
+    "value": 93423100.0,
+    "unit": "N m"
+   },
+   "analysis.root_joint.stud_life_v1": {
+    "value": 1.52334,
+    "unit": "years"
+   },
+   "analysis.root_joint.stud_life_v1_vdi": {
+    "value": 19.7089,
+    "unit": "years"
+   },
+   "analysis.root_joint.stud_life": {
+    "value": 84.2427,
+    "unit": "years"
+   },
+   "analysis.root_joint.stud_margin": {
+    "value": 1.27577,
+    "unit": "x"
+   },
+   "analysis.root_joint.stud_clamp": {
+    "value": 210556.0,
+    "unit": "N"
+   },
+   "analysis.root_joint.del_flap_m10": {
+    "value": 49618900.0,
+    "unit": "N m"
+   },
+   "analysis.root_joint.del_edge_m10": {
+    "value": 58351000.0,
+    "unit": "N m"
+   },
+   "analysis.support.base_moment": {
+    "value": 336130000.0,
+    "unit": "N m"
+   },
+   "analysis.support.buckling_util": {
+    "value": 0.975408,
+    "unit": "-"
+   },
+   "analysis.support.weld_base": {
+    "value": 24.8972,
+    "unit": "years"
+   },
+   "analysis.support.weld_mud": {
+    "value": 5.91054,
+    "unit": "years"
+   },
+   "analysis.support.bolt_base": {
+    "value": 872.313,
+    "unit": "years"
+   },
+   "analysis.support.pile_rot": {
+    "value": 0.10909,
+    "unit": "deg"
+   },
+   "analysis.bearings.front_max": {
+    "value": 52895300.0,
+    "unit": "N"
+   },
+   "analysis.bearings.rear_max": {
+    "value": 49933200.0,
+    "unit": "N"
+   },
+   "analysis.bearings.needed_front": {
+    "value": 61899500.0,
+    "unit": "N"
+   },
+   "analysis.bearings.needed_rear": {
+    "value": 69658700.0,
+    "unit": "N"
+   },
+   "analysis.bearings.L10_front": {
+    "value": 5.41453,
+    "unit": "years"
+   },
+   "analysis.bearings.L10_rear": {
+    "value": 2.34979,
+    "unit": "years"
+   },
+   "analysis.bearings.L10_pair": {
+    "value": 1.7524,
+    "unit": "years"
+   },
+   "analysis.bearings.span_each": {
+    "value": 5.40291,
+    "unit": "m"
+   },
+   "analysis.bearings.span_pair": {
+    "value": 6.29941,
+    "unit": "m"
+   },
+   "analysis.bearings.pitch_ball": {
+    "value": 551077.0,
+    "unit": "N"
+   },
+   "analysis.bearings.pitch_pressure": {
+    "value": 3872070000.0,
+    "unit": "Pa"
+   }
+  }
+ }
+]

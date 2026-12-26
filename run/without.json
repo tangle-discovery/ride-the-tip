@@ -1,0 +1,222 @@
+{
+ "what": "Written by run/without.mjs. Computed, nothing built. Three parts taken out, the same case with and without.",
+ "mark": "ff512dea9957",
+ "stop": "2, from 2 s on 0.5 degrees a second when the blades stand below 10 degrees at the loss, else 0.5 degrees a second",
+ "compared": "In 11 stops in even wind this program and OpenFAST give top speeds 0.08 rpm apart or less, up to 9.2 rpm (1,550 t head, 24 December, kept outside this repository); in gusts up to 0.8 apart. Everything above is this program alone; that the rotor runs away can be trusted, how fast it gets cannot. A real rotor may break first.",
+ "trip_rpm": 9.07,
+ "words_hold_for": "ff512dea9957",
+ "words_are": "The words were set by the truth checker, 25 December, for these numbers, and checked by them. Do not show top speeds of runs without battery or chain: they leave the range of the model (outside_model_after_s) or of the comparison.",
+ "beside_all": "computed, even wind, no gusts",
+ "pitch_battery": {
+  "words": "The grid fails in a middling wind, 11 or 13 m/s, and the blades stay nearly flat to it. By our sum the rotor passes 9.2 turns a minute within four seconds and does not slow down; how fast it would get we do not know. With the batteries it is down to about 2 turns a minute after a minute. In a strong wind of 24 m/s it would not run away, but it would not stop either.",
+  "case": "the grid goes in an even wind of 11, 13 and 24 m/s",
+  "assumed": "without any battery all blades stay where they stand; in one blade: that one stays, the other two turn out",
+  "wind": {
+   "11": {
+    "with": {
+     "pitch_at_start_deg": 1.22,
+     "top_rpm": 9.17,
+     "top_after_s": 6.45,
+     "over_trip_after_s": 4.55,
+     "over_compared_after_s": null,
+     "outside_model_after_s": null,
+     "end_rpm": 2.39,
+     "end_pitch_deg": 34.22,
+     "torque_at_end_MNm": 0
+    },
+    "without": {
+     "pitch_at_start_deg": 1.22,
+     "top_rpm": 12.84,
+     "top_after_s": 56.97,
+     "over_trip_after_s": 3.03,
+     "over_compared_after_s": 3.58,
+     "outside_model_after_s": 14.03,
+     "end_rpm": 12.79,
+     "end_pitch_deg": 1.22,
+     "torque_at_end_MNm": 0
+    },
+    "without_in_one_blade": {
+     "pitch_at_start_deg": 1.22,
+     "top_rpm": 9.71,
+     "top_after_s": 10.72,
+     "over_trip_after_s": 3.62,
+     "over_compared_after_s": 3.7,
+     "outside_model_after_s": 45.42,
+     "end_rpm": 3.57,
+     "end_pitch_deg": 1.22,
+     "torque_at_end_MNm": 0
+    }
+   },
+   "13": {
+    "with": {
+     "pitch_at_start_deg": 6.36,
+     "top_rpm": 8.61,
+     "top_after_s": 3.72,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": null,
+     "end_rpm": 2.29,
+     "end_pitch_deg": 39.36,
+     "torque_at_end_MNm": 0
+    },
+    "without": {
+     "pitch_at_start_deg": 6.36,
+     "top_rpm": 10.93,
+     "top_after_s": 56.97,
+     "over_trip_after_s": 3.58,
+     "over_compared_after_s": 3.63,
+     "outside_model_after_s": null,
+     "end_rpm": 10.88,
+     "end_pitch_deg": 6.36,
+     "torque_at_end_MNm": 0
+    },
+    "without_in_one_blade": {
+     "pitch_at_start_deg": 6.36,
+     "top_rpm": 8.84,
+     "top_after_s": 3.72,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": 41.02,
+     "end_rpm": 3.35,
+     "end_pitch_deg": 6.36,
+     "torque_at_end_MNm": 0
+    }
+   },
+   "24": {
+    "with": {
+     "pitch_at_start_deg": 19.62,
+     "top_rpm": 8.42,
+     "top_after_s": 2.88,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": 43.05,
+     "end_rpm": 2.86,
+     "end_pitch_deg": 49.62,
+     "torque_at_end_MNm": 0
+    },
+    "without": {
+     "pitch_at_start_deg": 19.62,
+     "top_rpm": 8.75,
+     "top_after_s": 10.7,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": null,
+     "end_rpm": 8.66,
+     "end_pitch_deg": 19.62,
+     "torque_at_end_MNm": 0
+    },
+    "without_in_one_blade": {
+     "pitch_at_start_deg": 19.62,
+     "top_rpm": 8.49,
+     "top_after_s": 3.78,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": 33.38,
+     "end_rpm": 3.9,
+     "end_pitch_deg": 19.62,
+     "torque_at_end_MNm": 0
+    }
+   }
+  }
+ },
+ "brake_resistor": {
+  "words": "In our sum the rotor reaches 8.6 turns a minute without it and 7.9 with it, when the grid fails at 13 m/s. The blades slow the rotor to about 2 turns a minute either way. What it does for the converter was not checked.",
+  "case": "the grid goes in an even wind of 13 and 24 m/s; blades turn out in both",
+  "assumed": "the resistor takes the whole output for 3 s, then the torque is gone",
+  "wind": {
+   "13": {
+    "with": {
+     "pitch_at_start_deg": 6.36,
+     "top_rpm": 7.86,
+     "top_after_s": 5.2,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": 59.42,
+     "end_rpm": 2.31,
+     "end_pitch_deg": 39.36,
+     "torque_at_end_MNm": 0
+    },
+    "without": {
+     "pitch_at_start_deg": 6.36,
+     "top_rpm": 8.61,
+     "top_after_s": 3.72,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": null,
+     "end_rpm": 2.29,
+     "end_pitch_deg": 39.36,
+     "torque_at_end_MNm": 0
+    }
+   },
+   "24": {
+    "with": {
+     "pitch_at_start_deg": 19.62,
+     "top_rpm": 7.99,
+     "top_after_s": 3.98,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": 43.62,
+     "end_rpm": 2.89,
+     "end_pitch_deg": 49.62,
+     "torque_at_end_MNm": 0
+    },
+    "without": {
+     "pitch_at_start_deg": 19.62,
+     "top_rpm": 8.42,
+     "top_after_s": 2.88,
+     "over_trip_after_s": null,
+     "over_compared_after_s": null,
+     "outside_model_after_s": 43.05,
+     "end_rpm": 2.86,
+     "end_pitch_deg": 49.62,
+     "torque_at_end_MNm": 0
+    }
+   }
+  }
+ },
+ "safety_chain": {
+  "words": "If the control hangs while the wind rises from 12 to 20 m/s, the rotor goes on speeding up. With a trip that does not depend on the control it comes down to about 2 turns a minute. That ours is really independent was not tested.",
+  "case": "the control hangs at 12 m/s, blades and torque stand still, and the wind rises to 20 m/s within a minute",
+  "assumed": "the chain opens at the published trip speed, lets go of the generator and turns the blades out by the stop program; it does not hang on the control. That its wire is separate is a wish of the drawing, not tested here",
+  "wind": {
+   "12": {
+    "with": {
+     "pitch_at_start_deg": 4.59,
+     "top_rpm": 10.44,
+     "top_after_s": 22.28,
+     "over_trip_after_s": 18.57,
+     "over_compared_after_s": 18.6,
+     "outside_model_after_s": 83.08,
+     "burnt_MJ": 311.4097826317988,
+     "end_rpm": 1.76,
+     "end_pitch_deg": 58.3,
+     "torque_at_end_MNm": 0
+    },
+    "with_and_generator_goes_on_braking": {
+     "pitch_at_start_deg": 4.59,
+     "top_rpm": 9.64,
+     "top_after_s": 23.88,
+     "over_trip_after_s": 18.57,
+     "over_compared_after_s": 19.27,
+     "outside_model_after_s": 84.25,
+     "burnt_MJ": 353.648683814141,
+     "end_rpm": 1.77,
+     "end_pitch_deg": 58.3,
+     "torque_at_end_MNm": 0
+    },
+    "without": {
+     "pitch_at_start_deg": 4.59,
+     "top_rpm": 12.75,
+     "top_after_s": 62.5,
+     "over_trip_after_s": 18.57,
+     "over_compared_after_s": 19.47,
+     "outside_model_after_s": 47.87,
+     "burnt_MJ": 2861.732040757422,
+     "end_rpm": 12.72,
+     "end_pitch_deg": 4.59,
+     "torque_at_end_MNm": 19.79
+    }
+   }
+  }
+ }
+}

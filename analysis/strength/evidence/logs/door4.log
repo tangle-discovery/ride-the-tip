@@ -1,0 +1,7 @@
+64302 nodes 35252 tets 30 s
+191221 unknowns, 14 million entries, 11 s
+factored, 42 s
+reactions against loads: 8.7e-12 of the forces, 6.8e-12 of the moments missing at worst
+solved 75 s
+{"bare": false, "size": 26.0, "r": 5000.0, "t": 39.4, "h": 2560.0, "w": 1260.0, "f": 128.0, "i": 130.0, "o": 70.0, "nodes": 64302, "plain_wall": 0.9887348396070776, "hot": 1.7043664999426464, "outside": {"hot_spot": 1.7043664999426464, "at_y_z": [0.521, 1.022], "at_04t": 1.6601765699468432, "at_10t": 1.5942214505501218}, "inside": {"hot_spot": 1.581232604141545, "at_y_z": [0.53, 1.008], "at_04t": 1.4965240063068546, "at_10t": 1.3700932632700031}, "inner_edge": 2.038717673841113, "inner_edge_at": [4.87, 0.5, 0.697]}
+done 76 s

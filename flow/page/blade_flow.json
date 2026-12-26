@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "stations": 72,
+ "around": 96,
+ "lines": 150,
+ "line_points": 28,
+ "blocks": [
+  {
+   "name": "position",
+   "type": "int16",
+   "shape": [
+    72,
+    96,
+    3
+   ],
+   "offset": 0,
+   "scale": 0.004,
+   "note": "metres = value*scale; x suction side, y trailing edge, z from the root face"
+  },
+  {
+   "name": "cp_10",
+   "type": "int16",
+   "shape": [
+    72,
+    96
+   ],
+   "offset": 41472,
+   "scale": 0.0005,
+   "note": "pressure over half rho (wind squared + spin speed squared) of the place"
+  },
+  {
+   "name": "cf_10",
+   "type": "int16",
+   "shape": [
+    72,
+    96,
+    2
+   ],
+   "offset": 55296,
+   "scale": 2e-06,
+   "note": "skin friction over the same: [towards the tip, along the section line]"
+  },
+  {
+   "name": "lines_10",
+   "type": "int16",
+   "shape": [
+    150,
+    28,
+    2
+   ],
+   "offset": 82944,
+   "scale": 0.005,
+   "note": "skin-friction lines, places in [station, point] of the grid; a line that meets another or a standstill repeats its last place"
+  }
+ ],
+ "speeds": [
+  {
+   "tag": "10",
+   "wind": 10.0,
+   "rpm": 7.1218926139252865,
+   "pitch_deg": 0.0,
+   "bent": false,
+   "mesh_cells": 1105560,
+   "torque_Nm": 17566000.0,
+   "thrust_N": 2047700.0,
+   "power_W": 13101000.0
+  }
+ ],
+ "standing": {
+  "method_tested_on": {
+   "rotor": "NREL Phase VI, 10 m across, measured in a wind tunnel, 7 m/s",
+   "meshes": {
+    "cells": [
+     333884,
+     841926,
+     2183976
+    ],
+    "torque_Nm": [
+     735.97,
+     760.43,
+     773.6
+    ],
+    "thrust_N": [
+     1151.3,
+     1173.3,
+     1184.6
+    ],
+    "finest_off_its_limit_percent": {
+     "torque": 2.5,
+     "thrust": 1.3
+    }
+   },
+   "misses": [
+    {
+     "what": "bending at the blade root",
+     "solved": 1731.8,
+     "measured": 1447.0,
+     "unit": "N m",
+     "miss_percent": 19.7
+    },
+    {
+     "what": "force across the blade at 95 % of the radius",
+     "solved": 0.5512,
+     "measured": 0.5051,
+     "unit": "",
+     "miss_percent": 9.1
+    },
+    {
+     "what": "torque",
+     "solved": 773.6,
+     "measured": 798.0,
+     "unit": "N m",
+     "miss_percent": -3.1
+    },
+    {
+     "what": "force across the blade at 30 %",
+     "solved": 0.8067,
+     "measured": 0.8009,
+     "unit": "",
+     "miss_percent": 0.7
+    },
+    {
+     "what": "force across the blade at 63 %",
+     "solved": 0.8676,
+     "measured": 0.8636,
+     "unit": "",
+     "miss_percent": 0.5
+    },
+    {
+     "what": "thrust, summed as the experiment did",
+     "solved": 1153.6,
+     "measured": 1149.131041,
+     "unit": "N",
+     "miss_percent": 0.4
+    }
+   ],
+   "note": "The bending measured at the root (1447 N m) does not agree with the forces measured along the same blade, which summed give 1719. Why is not known. The reasons for the other misses are not tested."
+  },
+  "ours": {
+   "10": {
+    "cells": [
+     430850,
+     1105560
+    ],
+    "torque_Nm": [
+     17385000.0,
+     17566000.0
+    ],
+    "thrust_N": [
+     2044100.0,
+     2047700.0
+    ],
+    "against_other_calculations_percent": {
+     "power, published table": 1.1,
+     "thrust, published table": -6.2,
+     "power, our own core": -3.4,
+     "thrust, our own core": -8.3
+    }
+   }
+  },
+  "limits": [
+   "Solved at 10 m/s only.",
+   "Nobody has built or measured this rotor.",
+   "Steady wind, a stiff blade, no tower.",
+   "The method fails where the flow breaks away from the blade: on the measured rotor at 10 and 15 m/s it never settled."
+  ]
+ }
+}

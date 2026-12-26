@@ -1,0 +1,104 @@
+{"p": "pile_flange", "in": "transition", "does": "{what}. The transition piece is bolted to it."}
+{"p": "girth_weld|girth_weld_inner", "in": "transition", "does": "{what}. It makes one pile of many rings."}
+{"p": "seal_band", "in": "transition", "does": "{what}. It presses the seal against the steel all round."}
+{"p": "platform_beam", "in": "transition", "does": "{what}. It carries the platform out from the wall."}
+{"p": "grating_tubes", "in": "transition", "does": "{what}. It closes the floor round the tubes."}
+{"p": "grating_inner|grating_outer", "in": "transition", "does": "{what}. One walks on it; waves and wind go through."}
+{"p": "grating_hatch", "in": "transition", "does": "{what}. It leaves room for the ladder and closes the floor round it."}
+{"p": "grating_davit", "in": "transition", "does": "{what}. It closes the floor round the crane."}
+{"p": "gate_chain_link", "in": "transition", "does": "{what}. It bars the way when the gate stands open."}
+{"p": "fender_girth_weld", "in": "transition", "does": "{what}. It joins two lengths of the tube against which the boat pushes."}
+{"p": "stub_weld|sleeve_weld", "in": "transition", "does": "{what}. It passes the push of the boat from tube to stub."}
+{"p": "landing_ladder_rung", "in": "transition", "does": "{what}. One steps on it from the boat; the ribs hold a wet boot."}
+{"p": "fall_wire_anchor", "in": "transition", "does": "{what}. It carries the wire and softens the jerk of a fall."}
+{"p": "fall_wire_tensioner", "in": "transition", "does": "{what}. It keeps the wire straight and lets it give a little."}
+{"p": "srl_eye", "in": "transition", "does": "{what}. The fall-arrest block hangs on it."}
+{"p": "srl_block", "in": "transition", "does": "{what}. Its line follows a person and locks when he falls, like a belt in a car."}
+{"p": "rest_grating", "in": "transition", "does": "{what}. One stands on it to rest and to change from one ladder to the next."}
+{"p": "rest_toe_plate", "in": "transition", "does": "{what}. They stop tools from falling on the ladder below."}
+{"p": "upper_ladder_rung", "in": "transition", "does": "{what}. One climbs on it from the rest platform to the work platform."}
+{"p": "cage_rivet", "in": "transition", "does": "{what}. It holds the two bars together."}
+{"p": "upper_fall_wire|inner_ladder_wire", "in": "transition", "does": "{what}. The runner of the harness slides on it and locks in a fall."}
+{"p": "fender_reflector|life_ring_band|reflector", "in": "transition", "does": "{what}. It shines back when a boat's lamp falls on it."}
+{"p": "scour_stone", "in": "transition", "does": "{what}. It lies heavy on the sand and keeps the current from washing it away."}
+{"p": "davit_column", "in": "transition", "does": "{what}. It carries the crane and leads its tipping force into two decks."}
+{"p": "slew_ring_fixed", "in": "transition", "does": "{what}. The turning half of the crane runs on it."}
+{"p": "davit_boom", "in": "transition", "does": "{what}. It holds the hook far enough out to reach the boat."}
+{"p": "davit_drip_tray", "in": "transition", "does": "{what}. It keeps oil out of the sea."}
+{"p": "davit_hook", "in": "transition", "does": "{what}. The load hangs on it, and the latch keeps the sling in when the boat rises."}
+{"p": "lantern_spike", "in": "transition", "does": "{what}. It keeps birds from covering the light with their dirt."}
+{"p": "fog_horn", "in": "transition", "does": "{what}. It warns ships that cannot see the light."}
+{"p": "fog_driver", "in": "transition", "does": "{what}. It makes the tone and times it."}
+{"p": "name_board_rib", "in": "transition", "does": "{what}. It keeps the board flat in the wind."}
+{"p": "laydown_tread", "in": "transition", "does": "{what}. They give boots and loads a grip when it is wet."}
+{"p": "laydown_edge", "in": "transition", "does": "{what}. It shows where the floor bears a heavy load and where not."}
+{"p": "laydown_timber", "in": "transition", "does": "{what}. It spreads the load and leaves room for the slings under it."}
+{"p": "load_crate_lid", "in": "transition", "does": "{what}. It keeps spray off the contents."}
+{"p": "life_ring_rope", "in": "transition", "does": "{what}. A person in the water can hold on to it anywhere."}
+{"p": "rope_coil", "in": "transition", "does": "{what}. It is thrown after the ring or used to guide a load."}
+{"p": "trunnion", "in": "transition", "does": "{what}. The slings of the crane ship lay round it."}
+{"p": "trunnion_rib", "in": "transition", "does": "{what}. It keeps the wall round the trunnion from being pressed in."}
+{"p": "trunnion_keeper", "in": "transition", "does": "{what}. It kept the sling from slipping off."}
+{"p": "d_ring", "in": "transition", "does": "{what}. A rope is tied here for work on the outside or for a boat."}
+{"p": "air_vent", "in": "transition", "does": "{what}. It lets the room breathe when it grows warm or cold."}
+{"p": "drain_nozzle", "in": "transition", "does": "{what}. It lets water off the deck to the outside."}
+{"p": "manhole_seal", "in": "transition", "does": "{what}. It keeps the air below tight, for without fresh air the pile rusts little."}
+{"p": "well_toe", "in": "transition", "does": "{what}. It stops tools before they fall to the deck below."}
+{"p": "deck*_grating_hatch", "in": "transition", "does": "{what}. It closes the floor round the ladder."}
+{"p": "inside_lamp_lens", "in": "transition", "does": "{what}. It lets the light out and keeps damp off the lamp."}
+{"p": "inner_tube", "in": "transition", "does": "{what}. It guides the cable up to the hang-off and keeps it from beating the wall."}
+{"p": "deck_collar_boot", "in": "transition", "does": "{what}. It closes the gap between cable and deck, so that the pile stays airtight."}
+{"p": "hangoff_body", "in": "transition", "does": "{what}. The steel wires of the cable are cast into it, and so the cable hangs by them."}
+{"p": "hangoff_rib", "in": "transition", "does": "{what}. It passes the weight of the cable into the foot plate."}
+{"p": "cable_inner_sheath", "in": "transition", "does": "{what}. It keeps the three cores together and dry where the armour has been cut back."}
+{"p": "trefoil_boot", "in": "transition", "does": "{what}. It seals the place where water could creep into the cable."}
+{"p": "phase_mark", "in": "transition", "does": "{what}. It tells which of the three phases this is, so that they are not swapped."}
+{"p": "fibre_cable_right|fibre_cable_left", "in": "transition", "does": "{what}. It carries the data of the turbine along the farm and to the shore."}
+{"p": "coupling_panel", "in": "transition", "does": "{what}. It keeps people away from the voltage and carries levers and lamps."}
+{"p": "coupling_diagram", "in": "transition", "does": "{what}. It shows by lines which lever switches which cable."}
+{"p": "coupling_lever", "in": "transition", "does": "{what}. It opens or earths the sea cable by hand."}
+{"p": "coupling_lamp", "in": "transition", "does": "{what}. It shows whether there is voltage on the cable."}
+{"p": "coupling_gauge", "in": "transition", "does": "{what}. It shows whether enough gas is in to switch safely."}
+{"p": "coupling_plate|wall_cabinet_plate", "in": "transition", "does": "{what}. It gives type, voltage and number."}
+{"p": "cable_plug", "in": "transition", "does": "{what}. It joins the sea cable to the switch, with its insulation closed all round."}
+{"p": "riser_clamp", "in": "transition", "does": "{what}. It holds the cable to the wall and carries its weight length by length."}
+{"p": "wall_cabinet_lamp", "in": "transition", "does": "{what}. It shows from outside whether the cabinet is on."}
+{"p": "wall_cabinet_switch", "in": "transition", "does": "{what}. It cuts the cabinet off, and can be locked."}
+{"p": "wall_cable", "in": "transition", "does": "{what}. It leads from the cabinet to the other consumers at the foot."}
+{"p": "tray_cable", "in": "transition", "does": "{what}. It brings current to lamps, pumps or crane."}
+{"p": "tensioner_hose", "in": "transition", "does": "{what}. It takes the oil from the pump to the tool on the stud."}
+{"p": "hoist_chain", "in": "transition", "does": "{what}. The load hangs on it, link in link."}
+{"p": "hoist_hook", "in": "transition", "does": "{what}. The load is hung in here."}
+{"p": "wall_sign", "in": "transition", "does": "{what}. It gives rules where they are needed."}
+{"p": "wall_socket", "in": "transition", "does": "{what}. Hand lamps and tools are plugged in here."}
+{"p": "wall_socket_cover", "in": "transition", "does": "{what}. It falls shut and keeps damp out."}
+{"p": "tool_chest", "in": "transition", "does": "{what}. It keeps the tools for the studs in one dry place."}
+{"p": "tool_chest_grip", "in": "transition", "does": "{what}. The drawer is pulled out by it."}
+{"p": "spare_stud_crate", "in": "transition", "does": "{what}. It keeps the studs dry and their threads whole."}
+{"p": "spare_stud", "in": "transition", "does": "{what}. It replaces one that broke or was taken out for a test."}
+{"p": "inner_anode_eye", "in": "transition", "does": "{what}. A string of anodes inside the pile can be hung from it."}
+{"p": "camera_post", "in": "transition", "does": "{what}. It holds the camera above the rail with a view of the landing."}
+{"p": "loudspeaker", "in": "transition", "does": "{what}. Boats and people on the platform are called through it."}
+{"p": "boat_hook", "in": "transition", "does": "{what}. Lines and things in the water are fetched with it."}
+{"p": "landing_sign_bar", "in": "transition", "does": "{what}. It says what the skipper must do before he pushes on."}
+{"p": "deck*_grating_vent", "in": "transition", "does": "{what}. It closes the floor round the pipe."}
+{"p": "gas_sample_valve", "in": "transition", "does": "{what}. It is opened only while the air below is tested."}
+{"p": "gas_detector_post", "in": "transition", "does": "{what}. It holds the detector where one can read it before opening the lid."}
+{"p": "electrode_inner", "in": "transition", "does": "{what}. It shows whether the anodes still protect the inside of the pile."}
+{"p": "monitor_tie", "in": "transition", "does": "{what}. It holds the cable on the post."}
+{"p": "relay_plinth", "in": "transition", "does": "{what}. It lifts the cabinet off a floor that can be wet."}
+{"p": "relay_door", "in": "transition", "does": "{what}. It keeps salt air off the relay and strangers off the keys."}
+{"p": "relay_hinge", "in": "transition", "does": "{what}. The door turns on it."}
+{"p": "relay_latch", "in": "transition", "does": "{what}. It presses the door on its seal."}
+{"p": "drive_lead", "in": "transition", "does": "{what}. It brings the current that opens or closes the switch from afar."}
+{"p": "trip_lead", "in": "transition", "does": "{what}. It tells the relay how much current flows in the cable."}
+{"p": "manhole_frame|manhole_lid|manhole_dog", "in": "transition", "without": "The way down into the pile stands open: people can fall in, gas comes up, and fresh air lets the wall rust."}
+{"p": "rung_weld", "in": "transition", "without": "The rung comes off under the foot of a climber."}
+{"p": "slew_ring_turning", "in": "transition", "does": "{what}. It carries the jib round on its balls."}
+{"p": "name_board_ubolt", "in": "transition", "does": "{what}. It holds the board without a hole in the post."}
+{"p": "deck2_hatch_strap", "in": "transition", "does": "{what}. It keeps the rail from falling over while it is not used."}
+{"p": "inner_tube_joint", "in": "transition", "does": "{what}. It holds the two lengths in line."}
+{"p": "inner_tube_spacer_liner", "in": "transition", "does": "{what}. It keeps the clamp from rubbing the paint off."}
+{"p": "inner_tube_spacer_cap", "in": "transition", "does": "{what}. It closes round the tube with four bolts."}
+{"p": "inner_tube_spacer_pin", "in": "transition", "does": "{what}. On the way down the arm lies close, then it falls open."}
+{"p": "vent_pipe_sleeve", "in": "transition", "does": "{what}. It joins two lengths and gives way a little when the tower bends."}

@@ -1,0 +1,775 @@
+{
+ "about": "recorded: the core's own number, to notice change. independent: hand sum or another code, copied here for reading; the check works it out or reads it again each time.",
+ "U12_power_MW": {
+  "recorded": 15.041,
+  "band": 0.01
+ },
+ "U12_thrust_MN": {
+  "recorded": 1.6903,
+  "band": 0.01
+ },
+ "U12_rootflap_MNm": {
+  "recorded": 43.479,
+  "band": 0.01
+ },
+ "U12_tip_oop_m": {
+  "recorded": 9.1491,
+  "band": 0.01
+ },
+ "U12_towerbase_MNm": {
+  "recorded": 165.45,
+  "band": 0.01
+ },
+ "U12_side_MNm": {
+  "recorded": 21.967,
+  "band": 0.01,
+  "independent": {
+   "value": 21.365,
+   "band": 0.08,
+   "by": "hand: shaft torque carried down the tower, weight leaning; the small sideways push of the air left out",
+   "core_is": "2.8 %"
+  }
+ },
+ "U12_mud_MNm": {
+  "recorded": 244.61,
+  "band": 0.01,
+  "independent": {
+   "value": 241.1,
+   "band": 0.02,
+   "by": "hand: moment at the tower foot + thrust x 45 m; wind on the tower itself left out",
+   "core_is": "1.5 %"
+  }
+ },
+ "U12_edgeswing_MNm": {
+  "recorded": 37.272,
+  "band": 0.01,
+  "independent": {
+   "value": 36.87,
+   "band": 0.05,
+   "by": "hand: the blade's weight alone, without air or bending",
+   "core_is": "1.1 %"
+  }
+ },
+ "U12_towerdent_MNm": {
+  "recorded": 0.71656,
+  "band": 0.05
+ },
+ "U8_power_MW": {
+  "recorded": 6.5452,
+  "band": 0.01
+ },
+ "U8_thrust_MN": {
+  "recorded": 1.3363,
+  "band": 0.01
+ },
+ "U8_rootflap_MNm": {
+  "recorded": 36.97,
+  "band": 0.01
+ },
+ "U8_tip_oop_m": {
+  "recorded": 8.9427,
+  "band": 0.01
+ },
+ "U8_towerbase_MNm": {
+  "recorded": 114.3,
+  "band": 0.01
+ },
+ "U8_side_MNm": {
+  "recorded": 12.898,
+  "band": 0.01,
+  "independent": {
+   "value": 12.38,
+   "band": 0.08,
+   "by": "hand: shaft torque carried down the tower, weight leaning; the small sideways push of the air left out",
+   "core_is": "4.2 %"
+  }
+ },
+ "U8_mud_MNm": {
+  "recorded": 175.92,
+  "band": 0.01,
+  "independent": {
+   "value": 174.1,
+   "band": 0.02,
+   "by": "hand: moment at the tower foot + thrust x 45 m; wind on the tower itself left out",
+   "core_is": "1.0 %"
+  }
+ },
+ "U8_edgeswing_MNm": {
+  "recorded": 37.171,
+  "band": 0.01,
+  "independent": {
+   "value": 36.87,
+   "band": 0.05,
+   "by": "hand: the blade's weight alone, without air or bending",
+   "core_is": "0.8 %"
+  }
+ },
+ "U8_towerdent_MNm": {
+  "recorded": 0.8205,
+  "band": 0.05
+ },
+ "U8_tip_twist_deg": {
+  "recorded": -2.2622,
+  "band": 0.01
+ },
+ "blade_flap_Hz": {
+  "recorded": 0.53839,
+  "band": 0.01,
+  "independent": {
+   "value": 0.53877,
+   "band": 0.003,
+   "by": "hand: two-plane beam walked from root to tip",
+   "core_is": "-0.1 %"
+  }
+ },
+ "blade_edge_Hz": {
+  "recorded": 0.72749,
+  "band": 0.01,
+  "independent": {
+   "value": 0.72797,
+   "band": 0.003,
+   "by": "the same",
+   "core_is": "-0.1 %"
+  }
+ },
+ "tower_Hz": {
+  "recorded": 0.17241,
+  "band": 0.01,
+  "independent": {
+   "value": 0.17161,
+   "band": 0.01,
+   "by": "hand: tower and pile walked from sea bed to top, blades stiff",
+   "core_is": "0.5 %"
+  }
+ },
+ "blade_mass_kg": {
+  "recorded": 68516,
+  "band": 0.01,
+  "independent": {
+   "value": 68516,
+   "band": 0.001,
+   "by": "hand: slices of the mass table",
+   "core_is": "0.0 %"
+  }
+ },
+ "wave_coefficient_ka1": {
+  "recorded": 1.3716,
+  "band": 0.01,
+  "independent": {
+   "value": 1.3716,
+   "band": 0.0005,
+   "by": "hand: MacCamy and Fuchs with Bessel functions from their integrals",
+   "core_is": "0.0 %"
+  }
+ },
+ "weight_edgeswing_MNm": {
+  "recorded": 36.769,
+  "band": 0.01,
+  "independent": {
+   "value": 36.87,
+   "band": 0.005,
+   "by": "hand: weight x arm, both ways",
+   "core_is": "-0.3 %"
+  }
+ },
+ "turbulence_v_over_u": {
+  "recorded": 0.68308,
+  "band": 0.01
+ },
+ "stiff12_power_MW": {
+  "recorded": 14.997,
+  "band": 0.01,
+  "independent": {
+   "value": 15,
+   "band": 0.01,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.0 %"
+  }
+ },
+ "stiff12_thrust_MN": {
+  "recorded": 1.6631,
+  "band": 0.01,
+  "independent": {
+   "value": 1.672,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.5 %"
+  }
+ },
+ "stiff12_rootflap_MNm": {
+  "recorded": 44.712,
+  "band": 0.01,
+  "independent": {
+   "value": 43.998,
+   "band": 0.03,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "1.6 %"
+  }
+ },
+ "stiff12_tip_oop_m": {
+  "recorded": 9.9122,
+  "band": 0.01,
+  "independent": {
+   "value": 9.7963,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "1.2 %"
+  }
+ },
+ "stiff12_towerbase_MNm": {
+  "recorded": 161.7,
+  "band": 0.01,
+  "independent": {
+   "value": 162.84,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.7 %"
+  }
+ },
+ "stiff12_side_MNm": {
+  "recorded": 21.923,
+  "band": 0.01,
+  "independent": {
+   "value": 21.744,
+   "band": 0.08,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "0.8 %"
+  }
+ },
+ "stiff12_mud_MNm": {
+  "recorded": 240.14,
+  "band": 0.01,
+  "independent": {
+   "value": 240.43,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.1 %"
+  }
+ },
+ "stiff12_edgeswing_MNm": {
+  "recorded": 37.306,
+  "band": 0.01,
+  "independent": {
+   "value": 37.068,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "0.6 %"
+  }
+ },
+ "stiff12_towerdent_MNm": {
+  "recorded": 1.3294,
+  "band": 0.05,
+  "independent": {
+   "value": 1.5085,
+   "band": 0.3,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-11.9 %"
+  }
+ },
+ "stiff12_blades_alike": {
+  "recorded": 1.0005,
+  "band": 0.01,
+  "independent": {
+   "value": 1,
+   "band": 0.01,
+   "by": "three equal blades in an even wind must carry the same on average",
+   "core_is": "0.1 %"
+  }
+ },
+ "stiff8_power_MW": {
+  "recorded": 6.6667,
+  "band": 0.01,
+  "independent": {
+   "value": 6.6699,
+   "band": 0.01,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.0 %"
+  }
+ },
+ "stiff8_thrust_MN": {
+  "recorded": 1.4433,
+  "band": 0.01,
+  "independent": {
+   "value": 1.4499,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.5 %"
+  }
+ },
+ "stiff8_rootflap_MNm": {
+  "recorded": 40.307,
+  "band": 0.01,
+  "independent": {
+   "value": 39.95,
+   "band": 0.03,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "0.9 %"
+  }
+ },
+ "stiff8_tip_oop_m": {
+  "recorded": 9.8566,
+  "band": 0.01,
+  "independent": {
+   "value": 9.8003,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "0.6 %"
+  }
+ },
+ "stiff8_towerbase_MNm": {
+  "recorded": 129.53,
+  "band": 0.01,
+  "independent": {
+   "value": 130.18,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.5 %"
+  }
+ },
+ "stiff8_side_MNm": {
+  "recorded": 13.105,
+  "band": 0.01,
+  "independent": {
+   "value": 12.324,
+   "band": 0.08,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "6.3 %"
+  }
+ },
+ "stiff8_mud_MNm": {
+  "recorded": 196.07,
+  "band": 0.01,
+  "independent": {
+   "value": 196.69,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.3 %"
+  }
+ },
+ "stiff8_edgeswing_MNm": {
+  "recorded": 37.314,
+  "band": 0.01,
+  "independent": {
+   "value": 37.211,
+   "band": 0.02,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "0.3 %"
+  }
+ },
+ "stiff8_towerdent_MNm": {
+  "recorded": 0.84062,
+  "band": 0.05,
+  "independent": {
+   "value": 1.0213,
+   "band": 0.3,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-17.7 %"
+  }
+ },
+ "stiff8_blades_alike": {
+  "recorded": 1.0002,
+  "band": 0.01,
+  "independent": {
+   "value": 1,
+   "band": 0.01,
+   "by": "three equal blades in an even wind must carry the same on average",
+   "core_is": "0.0 %"
+  }
+ },
+ "stiff8_sidering_Hz": {
+  "recorded": 0.17393,
+  "band": 0.01,
+  "independent": {
+   "value": 0.17533,
+   "band": 0.015,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-0.8 %"
+  }
+ },
+ "stiff8_sidering_pct": {
+  "recorded": 0.26054,
+  "band": 0.05,
+  "independent": {
+   "value": 0.18489,
+   "band": 0.6,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "40.9 %"
+  }
+ },
+ "U10_tip_twist_deg": {
+  "recorded": -3.6757,
+  "band": 0.01,
+  "independent": {
+   "value": -3.4,
+   "band": 0.15,
+   "by": "hand: section moments summed over the blade, no core twist in it (twist_by_hand.py)",
+   "core_is": "8.1 %"
+  }
+ },
+ "U10_power_MW": {
+  "recorded": 12.464,
+  "band": 0.01
+ },
+ "U10_thrust_MN": {
+  "recorded": 1.9707,
+  "band": 0.01
+ },
+ "U10_rootflap_MNm": {
+  "recorded": 52.269,
+  "band": 0.01
+ },
+ "gust_pitch_peak_deg": {
+  "recorded": 8.4857,
+  "band": 0.01,
+  "independent": {
+   "value": 7.4979,
+   "band": 0.15,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "13.2 %"
+  }
+ },
+ "gust_rpm_peak": {
+  "recorded": 8.1704,
+  "band": 0.01,
+  "independent": {
+   "value": 8.1291,
+   "band": 0.01,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "0.5 %"
+  }
+ },
+ "gust_rpm_low": {
+  "recorded": 6.8147,
+  "band": 0.01,
+  "independent": {
+   "value": 6.9474,
+   "band": 0.025,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-1.9 %"
+  }
+ },
+ "gust_tip_peak_m": {
+  "recorded": 18.381,
+  "band": 0.01,
+  "independent": {
+   "value": 17.13,
+   "band": 0.1,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "7.3 %"
+  }
+ },
+ "gust_rootflap_peak_MNm": {
+  "recorded": 71.115,
+  "band": 0.01,
+  "independent": {
+   "value": 70.73,
+   "band": 0.05,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "0.5 %"
+  }
+ },
+ "gust_towerbase_peak_MNm": {
+  "recorded": 410.78,
+  "band": 0.01,
+  "independent": {
+   "value": 438.24,
+   "band": 0.1,
+   "by": "OpenFAST 4.2.1, published deck",
+   "core_is": "-6.3 %"
+  }
+ },
+ "lean_towerbase_MNm": {
+  "recorded": 76.759,
+  "band": 0.01,
+  "independent": {
+   "value": 76.869,
+   "band": 0.015,
+   "by": "hand: weight ahead of the tower x its arm, walked beam, weight leaning",
+   "core_is": "-0.1 %"
+  }
+ },
+ "lean_mud_MNm": {
+  "recorded": 77.14,
+  "band": 0.01,
+  "independent": {
+   "value": 77.258,
+   "band": 0.015,
+   "by": "the same, at the sea bed",
+   "core_is": "-0.2 %"
+  }
+ },
+ "lean_wall106_MNm": {
+  "recorded": 73.785,
+  "band": 0.01,
+  "independent": {
+   "value": 73.851,
+   "band": 0.015,
+   "by": "the same, at the ring that buckles, 106 m up",
+   "core_is": "-0.1 %"
+  }
+ },
+ "ring_foreaft_Hz": {
+  "recorded": 0.17099,
+  "band": 0.01,
+  "independent": {
+   "value": 0.17161,
+   "band": 0.02,
+   "by": "hand: beam walked from sea bed to top, blades stiff",
+   "core_is": "-0.4 %"
+  }
+ },
+ "ring_foreaft_pct": {
+  "recorded": 0.12804,
+  "band": 0.05,
+  "independent": {
+   "value": 0.13459,
+   "band": 0.3,
+   "by": "hand: share of the bending work above the tower foot, where the deck damps; the blades' own damping left out",
+   "core_is": "-4.9 %"
+  }
+ },
+ "ring_side_Hz": {
+  "recorded": 0.17035,
+  "band": 0.01,
+  "independent": {
+   "value": 0.17051,
+   "band": 0.02,
+   "by": "hand: beam walked from sea bed to top, blades stiff",
+   "core_is": "-0.1 %"
+  }
+ },
+ "ring_side_pct": {
+  "recorded": 0.16295,
+  "band": 0.05,
+  "independent": {
+   "value": 0.13486,
+   "band": 0.3,
+   "by": "hand: share of the bending work above the tower foot, where the deck damps; the blades' own damping left out",
+   "core_is": "20.8 %"
+  }
+ },
+ "spin_tip_m": {
+  "recorded": 0.95231,
+  "band": 0.01,
+  "independent": {
+   "value": 0.94553,
+   "band": 0.03,
+   "by": "hand: beam walked from root to tip, pulled by its own spin",
+   "core_is": "0.7 %"
+  }
+ },
+ "spin_straightens_m": {
+  "recorded": 0.35145,
+  "band": 0.01,
+  "independent": {
+   "value": 0.33383,
+   "band": 0.08,
+   "by": "the same: the part that comes from the built-in curve. Four bending shapes give 4 % too much here, ten would not",
+   "core_is": "5.3 %"
+  }
+ },
+ "lost_grid_three_roots_swing_MNm": {
+  "recorded": 4.4678,
+  "band": 0.01,
+  "independent": {
+   "value": 4.5266,
+   "band": 0.05,
+   "by": "hand: with no torque the three blade roots together can only turn hub and generator, inertia x change of speed",
+   "core_is": "-1.3 %"
+  }
+ },
+ "shear_250_over_150": {
+  "recorded": 1.0741,
+  "band": 0.01,
+  "independent": {
+   "value": 1.0741,
+   "band": 0.001,
+   "by": "hand: power law",
+   "core_is": "0.0 %"
+  }
+ },
+ "lever_break_s": {
+  "recorded": 9.64,
+  "band": 0.01
+ },
+ "lever_break_load": {
+  "recorded": 183510000,
+  "band": 0.01
+ },
+ "wave8s_height_m": {
+  "recorded": 2,
+  "band": 0.01,
+  "independent": {
+   "value": 2,
+   "band": 0.005,
+   "by": "asked for",
+   "core_is": "0.0 %"
+  }
+ },
+ "wave8s_mud_MNm": {
+  "recorded": 33.152,
+  "band": 0.01,
+  "independent": {
+   "value": 32.925,
+   "band": 0.03,
+   "by": "hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+   "core_is": "0.7 %"
+  }
+ },
+ "wave8s_mud_again_MNm": {
+  "recorded": 33.152,
+  "band": 0.01,
+  "independent": {
+   "value": 32.577,
+   "band": 0.04,
+   "by": "OpenFAST 4.2.1, published deck, the same wave, rotor standing still",
+   "core_is": "1.8 %"
+  }
+ },
+ "wave8s_towerbase_MNm": {
+  "recorded": 3.0621,
+  "band": 0.01,
+  "independent": {
+   "value": 3.1738,
+   "band": 0.1,
+   "by": "the same, at the tower foot",
+   "core_is": "-3.5 %"
+  }
+ },
+ "wave12s_height_m": {
+  "recorded": 2,
+  "band": 0.01,
+  "independent": {
+   "value": 2,
+   "band": 0.005,
+   "by": "asked for",
+   "core_is": "0.0 %"
+  }
+ },
+ "wave12s_mud_MNm": {
+  "recorded": 21.536,
+  "band": 0.01,
+  "independent": {
+   "value": 21.334,
+   "band": 0.03,
+   "by": "hand: Airy wave, MacCamy and Fuchs, beam walked from sea bed to top; swinging included",
+   "core_is": "0.9 %"
+  }
+ },
+ "wave12s_towerbase_MNm": {
+  "recorded": 0.633,
+  "band": 0.01,
+  "independent": {
+   "value": 0.64815,
+   "band": 0.1,
+   "by": "the same, at the tower foot",
+   "core_is": "-2.3 %"
+  }
+ },
+ "total_moment_is_its_two_parts": {
+  "recorded": 1,
+  "band": 0.01,
+  "independent": {
+   "value": 1,
+   "band": 1e-9,
+   "by": "fore-aft and sideways taken together, at the sea bed and the tower foot, worst instant",
+   "core_is": "0.0 %"
+  }
+ },
+ "sea_height_m": {
+  "recorded": 3,
+  "band": 0.01,
+  "independent": {
+   "value": 3,
+   "band": 0.001,
+   "by": "asked for",
+   "core_is": "-0.0 %"
+  }
+ },
+ "gusty_flap1_spread_M": {
+  "recorded": 8.9603,
+  "band": 0.01
+ },
+ "gusty_flap1_highest_M": {
+  "recorded": 69.644,
+  "band": 0.01
+ },
+ "gusty_flap2_spread_M": {
+  "recorded": 8.9792,
+  "band": 0.01
+ },
+ "gusty_flap2_highest_M": {
+  "recorded": 67.614,
+  "band": 0.01
+ },
+ "gusty_flap3_spread_M": {
+  "recorded": 10.38,
+  "band": 0.01
+ },
+ "gusty_flap3_highest_M": {
+  "recorded": 70.258,
+  "band": 0.01
+ },
+ "gusty_edge1_spread_M": {
+  "recorded": 13.581,
+  "band": 0.01
+ },
+ "gusty_edge2_spread_M": {
+  "recorded": 13.972,
+  "band": 0.01
+ },
+ "gusty_edge3_spread_M": {
+  "recorded": 13.829,
+  "band": 0.01
+ },
+ "gusty_towerbase_spread_M": {
+  "recorded": 42.96,
+  "band": 0.01
+ },
+ "gusty_side_spread_M": {
+  "recorded": 20.052,
+  "band": 0.01
+ },
+ "gusty_mud_spread_M": {
+  "recorded": 60.756,
+  "band": 0.01
+ },
+ "gusty_mud_highest_M": {
+  "recorded": 421.07,
+  "band": 0.01
+ },
+ "gusty_wall106_spread_M": {
+  "recorded": 8.8733,
+  "band": 0.01
+ },
+ "gusty_wall106_highest_M": {
+  "recorded": 50.82,
+  "band": 0.01
+ },
+ "gusty_power_spread_M": {
+  "recorded": 0.40942,
+  "band": 0.01
+ },
+ "gusty_power_highest_M": {
+  "recorded": 15.622,
+  "band": 0.01
+ },
+ "gusty_strain_highest": {
+  "recorded": 0.0023047,
+  "band": 0.01
+ },
+ "gusty_clearance_m": {
+  "recorded": 16.902,
+  "band": 0.01
+ },
+ "gusty_wind_as_the_box_says": {
+  "recorded": 1,
+  "band": 0.01,
+  "independent": {
+   "value": 1,
+   "band": 0.001,
+   "by": "hand: mean wind by the power law + the box at the place it has travelled to, turned by 8 degrees; worst instant",
+   "core_is": "0.0 %"
+  }
+ }
+}

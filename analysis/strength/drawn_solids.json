@@ -1,0 +1,32 @@
+{
+ "bedplate": {
+  "volume_m3": 26.033,
+  "middle_mm": [
+   -924.2,
+   -5.4,
+   3106.0
+  ],
+  "bodies": 1,
+  "source": "solid exported by the head owner, bedplate_24dec_rounded.brep"
+ },
+ "hub": {
+  "volume_m3": 31.891,
+  "middle_mm": [
+   -46.6,
+   -0.0,
+   -0.0
+  ],
+  "bodies": 1,
+  "source": "solid exported by the head owner, hub_25dec_c4.brep"
+ },
+ "pitch_carrier": {
+  "volume_m3": 0.202,
+  "middle_mm": [
+   -2054.4,
+   0.0,
+   -968.9
+  ],
+  "bodies": 6,
+  "source": "solid exported by the head owner, pitch_carrier_25dec.brep"
+ }
+}

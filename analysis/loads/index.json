@@ -1,0 +1,299 @@
+{
+ "from": "sim/turbine.js with the published controller (sim/rosco.js)",
+ "sources": {
+  "turbine.js": "4977dcec2ad3",
+  "rosco.js": "b2954ec10e17",
+  "beam.js": "18a01a7dbc8f",
+  "wind.js": "dd58a26513f6"
+ },
+ "columns": [
+  "t_s",
+  "azimuth_rad",
+  "omega_rad_s",
+  "pitch1_rad",
+  "thrust_N",
+  "torque_Nm",
+  "flap1_Nm",
+  "edge1_Nm",
+  "flap2_Nm",
+  "flap3_Nm",
+  "tower_fa_Nm",
+  "tower_ss_Nm",
+  "mudline_Nm"
+ ],
+ "runs": [
+  {
+   "file": "dlc12_U4_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 4,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U4_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 4,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U4_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 4,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U6_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 6,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U6_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 6,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U6_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 6,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U8_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 8,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U8_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 8,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U8_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 8,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U10_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 10,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U10_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 10,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U10_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 10,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U12_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 12,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U12_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 12,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U12_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 12,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U14_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 14,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U14_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 14,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U14_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 14,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U16_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 16,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U16_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 16,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U16_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 16,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U18_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 18,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U18_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 18,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U18_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 18,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U20_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 20,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U20_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 20,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U20_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 20,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U22_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 22,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U22_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 22,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U22_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 22,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U24_s1.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 24,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U24_s2.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 24,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc12_U24_s3.csv.gz",
+   "dlc": "DLC1.2",
+   "U": 24,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc13_U10.csv.gz",
+   "dlc": "DLC1.3",
+   "U": 10,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc13_U12.csv.gz",
+   "dlc": "DLC1.3",
+   "U": 12,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc13_U14.csv.gz",
+   "dlc": "DLC1.3",
+   "U": 14,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc13_U18.csv.gz",
+   "dlc": "DLC1.3",
+   "U": 18,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc13_U24.csv.gz",
+   "dlc": "DLC1.3",
+   "U": 24,
+   "seconds": 600,
+   "broken": null
+  },
+  {
+   "file": "dlc61_U50.csv.gz",
+   "dlc": "DLC6.1",
+   "U": 50,
+   "seconds": 600,
+   "broken": null
+  }
+ ]
+}

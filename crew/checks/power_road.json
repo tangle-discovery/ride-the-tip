@@ -1,0 +1,84 @@
+{
+ "volt": {
+  "no_load": 3436,
+  "rated_current_on_torque_axis": 4179,
+  "rated_15_degrees_ahead": 3934,
+  "rated_30_degrees_ahead": 3646,
+  "no_load_at_9_3_rpm": 4227
+ },
+ "MVA": {
+  "torque_axis": 25.3,
+  "ahead_15": 23.1
+ },
+ "links": {
+  "strap from pair to pair and to the rings, 7 x 28": {
+   "ampere": 349,
+   "copper_mm2": 196.0,
+   "A_per_mm2": 1.78,
+   "W_per_m": 13,
+   "copper_C": 72
+  },
+  "ring bar 40 x 10, at the box": {
+   "ampere": 872,
+   "copper_mm2": 400.0,
+   "A_per_mm2": 2.18,
+   "W_per_m": 39,
+   "copper_C": 68
+  },
+  "bar in the box 40 x 8, as drawn": {
+   "ampere": 1745,
+   "copper_mm2": 320.0,
+   "A_per_mm2": 5.45,
+   "W_per_m": 366,
+   "copper_C": 333
+  },
+  "bar in the box 40 x 15": {
+   "ampere": 1745,
+   "copper_mm2": 600.0,
+   "A_per_mm2": 2.91,
+   "W_per_m": 122,
+   "copper_C": 121
+  },
+  "bar in the box 40 x 20": {
+   "ampere": 1745,
+   "copper_mm2": 800.0,
+   "A_per_mm2": 2.18,
+   "W_per_m": 84,
+   "copper_C": 92
+  },
+  "cable to the converter, one of 90 mm a phase and system": {
+   "ampere": 1745,
+   "copper_mm2": 1200,
+   "A_per_mm2": 1.45,
+   "W_per_m": 54,
+   "copper_C": 71
+  },
+  "cable to the transformer, three of 70 mm a phase": {
+   "ampere": 921,
+   "copper_mm2": 800,
+   "A_per_mm2": 1.15,
+   "W_per_m": 23,
+   "copper_C": 62
+  }
+ },
+ "coil": {
+  "ampere": 349,
+  "copper_drawn_mm2_a_side": 6242,
+  "copper_in_the_loss_sum_mm2": 7988,
+  "copper_loss_in_the_sum_kW": 169,
+  "with_the_drawn_copper_kW": 216,
+  "volt_a_turn": 15.3,
+  "volt_a_coil_at_9_3_rpm": 305
+ },
+ "grid_ampere": 2762,
+ "insulation": {
+  "highest_volt_between_phases": 4227,
+  "to_earth": 2440,
+  "wall_of_coil_mm": 2.6,
+  "volt_per_mm_there": 939,
+  "tape_of_ring_mm": 3.0,
+  "volt_per_mm_there_": 813,
+  "air_bare_mm": 60,
+  "creepage_mm": 85
+ }
+}

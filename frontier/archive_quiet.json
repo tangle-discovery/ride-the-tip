@@ -1,0 +1,549 @@
+{
+ "units": "MN m, MW, rpm",
+ "core": "sim/turbine.js with sim/rosco.js; root flap spread reads about 9 % high against OpenFAST in the same wind",
+ "hand": {
+  "tower_Hz": 0.1724,
+  "slowest_rpm": 5,
+  "fastest_rpm": 7.56,
+  "oneP_Hz": [
+   0.083,
+   0.126
+  ],
+  "threeP_Hz": [
+   0.25,
+   0.378
+  ],
+  "rpm_1P_meets_tower": 10.34,
+  "rpm_2P_meets_tower": 5.17,
+  "rpm_3P_meets_tower": 3.45,
+  "threeP_over_tower_at_slowest": 1.45,
+  "tower_over_oneP_at_fastest": 1.37,
+  "shaft_Hz_generator_free": 31.1,
+  "shaft_Hz_generator_held": 2.38,
+  "mod1": {
+   "oneP_over_shaft": 0.93,
+   "source": "NASA TM-82721 p. 18-20"
+  }
+ },
+ "held": [
+  {
+   "U": 5,
+   "held_rpm": 3,
+   "threeP_Hz": 0.15,
+   "towerDEL4": 0.45,
+   "towerSd": 0.23,
+   "towerSideDEL4": 1.26,
+   "changeSinceStretchBefore_pct": [
+    -16,
+    -26
+   ],
+   "broken": null,
+   "flapDEL10": 0.98,
+   "edgeDEL10": 26.95,
+   "power_MW": 0,
+   "powerSd_pct": null,
+   "rpm": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "U": 5,
+   "held_rpm": 3.25,
+   "threeP_Hz": 0.163,
+   "towerDEL4": 0.71,
+   "towerSd": 0.4,
+   "towerSideDEL4": 2.36,
+   "changeSinceStretchBefore_pct": [
+    39,
+    46
+   ],
+   "broken": null,
+   "flapDEL10": 1.07,
+   "edgeDEL10": 27.47,
+   "power_MW": 0,
+   "powerSd_pct": null,
+   "rpm": [
+    3.25,
+    3.25,
+    3.25
+   ]
+  },
+  {
+   "U": 5,
+   "held_rpm": 3.45,
+   "threeP_Hz": 0.172,
+   "towerDEL4": 0.49,
+   "towerSd": 0.27,
+   "towerSideDEL4": 4.5,
+   "changeSinceStretchBefore_pct": [
+    -1,
+    34
+   ],
+   "broken": null,
+   "flapDEL10": 1.18,
+   "edgeDEL10": 27.51,
+   "power_MW": 0,
+   "powerSd_pct": null,
+   "rpm": [
+    3.45,
+    3.45,
+    3.45
+   ]
+  },
+  {
+   "U": 5,
+   "held_rpm": 3.7,
+   "threeP_Hz": 0.185,
+   "towerDEL4": 0.55,
+   "towerSd": 0.3,
+   "towerSideDEL4": 1.36,
+   "changeSinceStretchBefore_pct": [
+    -5,
+    -22
+   ],
+   "broken": null,
+   "flapDEL10": 1.34,
+   "edgeDEL10": 27.85,
+   "power_MW": 0,
+   "powerSd_pct": null,
+   "rpm": [
+    3.7,
+    3.7,
+    3.7
+   ]
+  },
+  {
+   "U": 5,
+   "held_rpm": 4.2,
+   "threeP_Hz": 0.21,
+   "towerDEL4": 0.45,
+   "towerSd": 0.22,
+   "towerSideDEL4": 1.26,
+   "changeSinceStretchBefore_pct": [
+    -6,
+    -25
+   ],
+   "broken": null,
+   "flapDEL10": 1.63,
+   "edgeDEL10": 28.28,
+   "power_MW": 0,
+   "powerSd_pct": null,
+   "rpm": [
+    4.2,
+    4.2,
+    4.2
+   ]
+  },
+  {
+   "U": 5,
+   "held_rpm": 5,
+   "threeP_Hz": 0.25,
+   "towerDEL4": 0.45,
+   "towerSd": 0.2,
+   "towerSideDEL4": 1.22,
+   "changeSinceStretchBefore_pct": [
+    -1,
+    -22
+   ],
+   "broken": null,
+   "flapDEL10": 2.04,
+   "edgeDEL10": 28.76,
+   "power_MW": 1.38,
+   "powerSd_pct": 0,
+   "rpm": [
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "U": 9,
+   "held_rpm": 5,
+   "threeP_Hz": 0.25,
+   "towerDEL4": 0.85,
+   "towerSd": 0.39,
+   "towerSideDEL4": 0.23,
+   "changeSinceStretchBefore_pct": [
+    0,
+    -1
+   ],
+   "broken": null,
+   "flapDEL10": 3.99,
+   "edgeDEL10": 29.03,
+   "power_MW": 4.32,
+   "powerSd_pct": 0,
+   "rpm": [
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "U": 9,
+   "held_rpm": 6,
+   "threeP_Hz": 0.3,
+   "towerDEL4": 0.95,
+   "towerSd": 0.38,
+   "towerSideDEL4": 0.2,
+   "changeSinceStretchBefore_pct": [
+    0,
+    -17
+   ],
+   "broken": null,
+   "flapDEL10": 4.76,
+   "edgeDEL10": 29.83,
+   "power_MW": 7.62,
+   "powerSd_pct": 0,
+   "rpm": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "U": 9,
+   "held_rpm": 7.56,
+   "threeP_Hz": 0.378,
+   "towerDEL4": 1.19,
+   "towerSd": 0.43,
+   "towerSideDEL4": 0.32,
+   "changeSinceStretchBefore_pct": [
+    -1,
+    -26
+   ],
+   "broken": null,
+   "flapDEL10": 5.34,
+   "edgeDEL10": 30.84,
+   "power_MW": 15,
+   "powerSd_pct": 0,
+   "rpm": [
+    7.56,
+    7.56,
+    7.56
+   ]
+  }
+ ],
+ "capped": [
+  {
+   "U": 9,
+   "cap_rpm": "none",
+   "towerDEL4": 24.91,
+   "towerSd": 28.09,
+   "towerSideDEL4": 19.96,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 14.65,
+   "edgeDEL10": 32.36,
+   "power_MW": 9.46,
+   "powerSd_pct": 18.9,
+   "rpm": [
+    5.63,
+    6.4,
+    7.15
+   ]
+  },
+  {
+   "U": 9,
+   "cap_rpm": 5.05,
+   "towerDEL4": 19.79,
+   "towerSd": 12.36,
+   "towerSideDEL4": 25.27,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 10.27,
+   "edgeDEL10": 30.8,
+   "power_MW": 8.16,
+   "powerSd_pct": 12.1,
+   "rpm": [
+    4.65,
+    4.98,
+    5.18
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": "none",
+   "towerDEL4": 40.84,
+   "towerSd": 31.23,
+   "towerSideDEL4": 27.01,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 23.13,
+   "edgeDEL10": 35.11,
+   "power_MW": 14.98,
+   "powerSd_pct": 1.6,
+   "rpm": [
+    7.25,
+    7.55,
+    7.87
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 6.5,
+   "towerDEL4": 28.22,
+   "towerSd": 20.91,
+   "towerSideDEL4": 29.24,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 20.43,
+   "edgeDEL10": 33.19,
+   "power_MW": 12.89,
+   "powerSd_pct": 1.6,
+   "rpm": [
+    6.26,
+    6.5,
+    6.8
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 6,
+   "towerDEL4": 27.92,
+   "towerSd": 18.67,
+   "towerSideDEL4": 33.73,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 17.29,
+   "edgeDEL10": 32.67,
+   "power_MW": 11.9,
+   "powerSd_pct": 1.9,
+   "rpm": [
+    5.74,
+    6,
+    6.32
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 5.5,
+   "towerDEL4": 27.77,
+   "towerSd": 17.31,
+   "towerSideDEL4": 24.39,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 16.18,
+   "edgeDEL10": 32.44,
+   "power_MW": 10.91,
+   "powerSd_pct": 2.4,
+   "rpm": [
+    5.19,
+    5.5,
+    5.86
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 5.05,
+   "towerDEL4": 28.99,
+   "towerSd": 15.73,
+   "towerSideDEL4": 41.45,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 14.96,
+   "edgeDEL10": 31.66,
+   "power_MW": 9.78,
+   "powerSd_pct": 4.4,
+   "rpm": [
+    4.78,
+    5.05,
+    5.41
+   ]
+  }
+ ],
+ "cappedThreeSamples": [
+  {
+   "U": 11,
+   "cap_rpm": "none",
+   "seed": 3,
+   "towerDEL4": 47.75,
+   "towerSd": 32.36,
+   "towerSideDEL4": 46.09,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 22.3,
+   "edgeDEL10": 35.41,
+   "power_MW": 14.45,
+   "powerSd_pct": 8.5,
+   "rpm": [
+    7.06,
+    7.51,
+    7.95
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": "none",
+   "seed": 4,
+   "towerDEL4": 40.56,
+   "towerSd": 23.92,
+   "towerSideDEL4": 30.31,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 24.21,
+   "edgeDEL10": 36.02,
+   "power_MW": 14.47,
+   "powerSd_pct": 6.4,
+   "rpm": [
+    7.1,
+    7.51,
+    7.91
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": "none",
+   "seed": 5,
+   "towerDEL4": 33.85,
+   "towerSd": 25.51,
+   "towerSideDEL4": 31.69,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 21.25,
+   "edgeDEL10": 34.65,
+   "power_MW": 14.8,
+   "powerSd_pct": 2.7,
+   "rpm": [
+    7.26,
+    7.53,
+    7.84
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 6,
+   "seed": 3,
+   "towerDEL4": 28.26,
+   "towerSd": 21.94,
+   "towerSideDEL4": 39.69,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 17.42,
+   "edgeDEL10": 33,
+   "power_MW": 11.77,
+   "powerSd_pct": 4.3,
+   "rpm": [
+    5.58,
+    5.98,
+    6.32
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 6,
+   "seed": 4,
+   "towerDEL4": 30.42,
+   "towerSd": 20.94,
+   "towerSideDEL4": 40.23,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 23.94,
+   "edgeDEL10": 34.21,
+   "power_MW": 11.88,
+   "powerSd_pct": 2.2,
+   "rpm": [
+    5.73,
+    5.99,
+    6.32
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 6,
+   "seed": 5,
+   "towerDEL4": 26.31,
+   "towerSd": 18.23,
+   "towerSideDEL4": 38.71,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 16.4,
+   "edgeDEL10": 32.38,
+   "power_MW": 11.89,
+   "powerSd_pct": 1.6,
+   "rpm": [
+    5.69,
+    5.99,
+    6.28
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 5.05,
+   "seed": 3,
+   "towerDEL4": 27.71,
+   "towerSd": 16.59,
+   "towerSideDEL4": 33.14,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 14.19,
+   "edgeDEL10": 31.76,
+   "power_MW": 9.7,
+   "powerSd_pct": 5.2,
+   "rpm": [
+    4.81,
+    5.04,
+    5.3
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 5.05,
+   "seed": 4,
+   "towerDEL4": 31.25,
+   "towerSd": 16.58,
+   "towerSideDEL4": 48.82,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 18.76,
+   "edgeDEL10": 32.35,
+   "power_MW": 9.75,
+   "powerSd_pct": 4.7,
+   "rpm": [
+    4.75,
+    5.05,
+    5.4
+   ]
+  },
+  {
+   "U": 11,
+   "cap_rpm": 5.05,
+   "seed": 5,
+   "towerDEL4": 29.73,
+   "towerSd": 16.98,
+   "towerSideDEL4": 61.88,
+   "changeSinceStretchBefore_pct": null,
+   "broken": null,
+   "flapDEL10": 13.46,
+   "edgeDEL10": 30.94,
+   "power_MW": 9.78,
+   "powerSd_pct": 4.5,
+   "rpm": [
+    4.76,
+    5.04,
+    5.32
+   ]
+  }
+ ],
+ "cappedMeans": [
+  {
+   "cap_rpm": "none",
+   "towerDEL4": 40.7,
+   "towerSideDEL4": 36,
+   "power_MW": 14.6
+  },
+  {
+   "cap_rpm": 6,
+   "towerDEL4": 28.3,
+   "towerSideDEL4": 39.5,
+   "power_MW": 11.8
+  },
+  {
+   "cap_rpm": 5.05,
+   "towerDEL4": 29.6,
+   "towerSideDEL4": 47.9,
+   "power_MW": 9.7
+  }
+ ]
+}

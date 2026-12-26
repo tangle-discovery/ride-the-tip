@@ -1,0 +1,125 @@
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_144.log
+t50_n144 246240 nodes 146880 tets 52.6 t
+727488 unknowns, 55 million entries, 18 s
+factored, 192 s
+reactions against loads: 1.8e-12 of the forces, 1.8e-12 of the moments missing at worst
+done 237 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_144_rings_none_foot_soft.log
+t50_ringnone_softfoot_n144 223200 nodes 133056 tets 40.9 t
+668140 unknowns, 50 million entries, 18 s
+factored, 128 s
+reactions against loads: 1.9e-11 of the forces, 1.1e-11 of the moments missing at worst
+done 154 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_48.log
+t50_n48 18144 nodes 8928 tets 52.4 t
+52416 unknowns, 4 million entries, 1 s
+factored, 4 s
+reactions against loads: 7.4e-11 of the forces, 3.7e-11 of the moments missing at worst
+done 5 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_48_ccx_1.log
+t50_n48_ccx 18144 nodes 8928 tets 52.4 t
+done 19 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_64.log
+t50_n64 29568 nodes 14592 tets 52.5 t
+86016 unknowns, 6 million entries, 2 s
+factored, 8 s
+reactions against loads: 6.5e-11 of the forces, 4.0e-11 of the moments missing at worst
+done 10 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96.log
+t50_n96 66240 nodes 32832 tets 52.5 t
+193536 unknowns, 13 million entries, 4 s
+factored, 17 s
+reactions against loads: 1.2e-10 of the forces, 6.7e-11 of the moments missing at worst
+done 22 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_ccx_1.log
+t50_n96_ccx 66240 nodes 32832 tets 52.5 t
+done 90 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_rings_foot.log
+t50_ringfoot_n96 62784 nodes 31104 tets 49.9 t
+183168 unknowns, 12 million entries, 4 s
+factored, 18 s
+reactions against loads: 2.0e-10 of the forces, 1.5e-10 of the moments missing at worst
+done 22 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_rings_foot_foot_soft.log
+t50_ringfoot_softfoot_n96 62784 nodes 31104 tets 49.9 t
+186588 unknowns, 13 million entries, 4 s
+factored, 18 s
+reactions against loads: 2.3e-10 of the forces, 2.0e-10 of the moments missing at worst
+done 23 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_rings_none.log
+t50_ringnone_n96 59328 nodes 29376 tets 40.9 t
+176256 unknowns, 12 million entries, 4 s
+factored, 15 s
+reactions against loads: 1.5e-10 of the forces, 7.6e-11 of the moments missing at worst
+done 19 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_rings_none_foot_soft.log
+t50_ringnone_softfoot_n96 59328 nodes 29376 tets 40.9 t
+177396 unknowns, 12 million entries, 4 s
+factored, 17 s
+reactions against loads: 4.9e-10 of the forces, 2.1e-10 of the moments missing at worst
+done 21 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_t_100.log
+t100_n96 66240 nodes 32832 tets 92.2 t
+193536 unknowns, 13 million entries, 4 s
+factored, 17 s
+reactions against loads: 3.5e-11 of the forces, 2.2e-11 of the moments missing at worst
+done 21 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_t_150.log
+t150_n96 66240 nodes 32832 tets 131.0 t
+193536 unknowns, 13 million entries, 5 s
+factored, 19 s
+reactions against loads: 2.1e-11 of the forces, 1.3e-11 of the moments missing at worst
+done 23 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_t_200.log
+t200_n96 66240 nodes 32832 tets 168.9 t
+193536 unknowns, 13 million entries, 5 s
+factored, 18 s
+reactions against loads: 1.4e-11 of the forces, 9.6e-12 of the moments missing at worst
+done 22 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_t_75.log
+t75_n96 66240 nodes 32832 tets 72.5 t
+193536 unknowns, 13 million entries, 5 s
+factored, 19 s
+reactions against loads: 5.1e-11 of the forces, 3.2e-11 of the moments missing at worst
+done 23 s
+== analysis/work/fe/analysis_reference_bedplate_bedplate.py_run_n_96_webs_.25,.5,.75.log
+t50_webs3x100h900_n96 76608 nodes 38016 tets 89.7 t
+224640 unknowns, 15 million entries, 6 s
+factored, 22 s
+reactions against loads: 9.2e-11 of the forces, 7.1e-11 of the moments missing at worst
+done 26 s
+total 132864
+drwxr-xr-x 2 root   root       4096 Dec 24 15:02 .
+drwxr-xr-x 6 ubuntu ubuntu     4096 Dec 24 14:59 ..
+-rw-r--r-- 1 root   root        198 Dec 24 15:02 analysis_reference_bedplate_bedplate.py_run_n_144.log
+-rw-r--r-- 1 root   root        216 Dec 24 15:01 analysis_reference_bedplate_bedplate.py_run_n_144_rings_none_foot_soft.log
+-rw-r--r-- 1 root   root        187 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_48.log
+-rw-r--r-- 1 root   root         51 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_48_ccx_1.log
+-rw-r--r-- 1 root   root        189 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_64.log
+-rw-r--r-- 1 root   root        192 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96.log
+-rw-r--r-- 1 root   root         52 Dec 24 15:00 analysis_reference_bedplate_bedplate.py_run_n_96_ccx_1.log
+-rw-r--r-- 1 root   root        201 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_rings_foot.log
+-rw-r--r-- 1 root   root        210 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_rings_foot_foot_soft.log
+-rw-r--r-- 1 root   root        201 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_rings_none.log
+-rw-r--r-- 1 root   root        210 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_rings_none_foot_soft.log
+-rw-r--r-- 1 root   root        193 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_t_100.log
+-rw-r--r-- 1 root   root        194 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_t_150.log
+-rw-r--r-- 1 root   root        194 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_t_200.log
+-rw-r--r-- 1 root   root        192 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_t_75.log
+-rw-r--r-- 1 root   root        206 Dec 24 14:59 analysis_reference_bedplate_bedplate.py_run_n_96_webs_.25,.5,.75.log
+-rw-r--r-- 1 root   root    8232082 Dec 24 14:59 bed_t100_n96.npz
+-rw-r--r-- 1 root   root    8227886 Dec 24 14:59 bed_t150_n96.npz
+-rw-r--r-- 1 root   root    8225769 Dec 24 14:59 bed_t200_n96.npz
+-rw-r--r-- 1 root   root   18591664 Dec 24 15:02 bed_t50_n144.npz
+-rw-r--r-- 1 root   root    2194429 Dec 24 14:59 bed_t50_n48.npz
+-rw-r--r-- 1 root   root    2195428 Dec 24 14:59 bed_t50_n48_ccx.npz
+-rw-r--r-- 1 root   root    3671908 Dec 24 14:59 bed_t50_n64.npz
+-rw-r--r-- 1 root   root    8230512 Dec 24 14:59 bed_t50_n96.npz
+-rw-r--r-- 1 root   root    8224189 Dec 24 15:00 bed_t50_n96_ccx.npz
+-rw-r--r-- 1 root   root    8236547 Dec 24 14:59 bed_t50_ringfoot_n96.npz
+-rw-r--r-- 1 root   root    8266233 Dec 24 14:59 bed_t50_ringfoot_softfoot_n96.npz
+-rw-r--r-- 1 root   root    8236927 Dec 24 14:59 bed_t50_ringnone_n96.npz
+-rw-r--r-- 1 root   root   18692683 Dec 24 15:01 bed_t50_ringnone_softfoot_n144.npz
+-rw-r--r-- 1 root   root    8279173 Dec 24 14:59 bed_t50_ringnone_softfoot_n96.npz
+-rw-r--r-- 1 root   root    8219298 Dec 24 14:59 bed_t50_webs3x100h900_n96.npz
+-rw-r--r-- 1 root   root    8231393 Dec 24 14:59 bed_t75_n96.npz

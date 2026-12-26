@@ -1,0 +1,120 @@
+{
+ "21 m/s": {
+  "same_instant": {
+   "blade": 2,
+   "t_s": 198.75,
+   "moment_Nm": 510759.9572621702,
+   "bending_Nm": 42297869.79980216,
+   "side_N": 1244462.9324915234,
+   "with_friction_Nm": 800080.7154699953
+  },
+  "root_bending_MNm_slow_and_raw": [
+   48.9,
+   54.2
+  ],
+  "greatest_kNm": 30.3,
+  "lasting_bending_kNm": 19.3,
+  "lasting_flank_kNm": 17.4,
+  "mean_kNm": 15.4,
+  "holding_mean_kNm": 9.7,
+  "pitch_travel_deg_per_hour": 308,
+  "pinion_turns_per_hour": 12.5
+ },
+ "23 m/s": {
+  "same_instant": {
+   "blade": 2,
+   "t_s": 119.5,
+   "moment_Nm": 625014.9756693172,
+   "bending_Nm": 36339408.08869609,
+   "side_N": 1196454.8739769452,
+   "with_friction_Nm": 874618.1408263633
+  },
+  "root_bending_MNm_slow_and_raw": [
+   47.5,
+   99.6
+  ],
+  "greatest_kNm": 33.1,
+  "lasting_bending_kNm": 19.4,
+  "lasting_flank_kNm": 17.3,
+  "mean_kNm": 15.1,
+  "holding_mean_kNm": 9.7,
+  "pitch_travel_deg_per_hour": 307,
+  "pinion_turns_per_hour": 12.5
+ },
+ "24 m/s": {
+  "same_instant": {
+   "blade": 1,
+   "t_s": 124.55,
+   "moment_Nm": 757191.6613054133,
+   "bending_Nm": 30473988.927810926,
+   "side_N": 753470.254455108,
+   "with_friction_Nm": 964468.3055053191
+  },
+  "root_bending_MNm_slow_and_raw": [
+   45.9,
+   106.2
+  ],
+  "greatest_kNm": 36.5,
+  "lasting_bending_kNm": 19.9,
+  "lasting_flank_kNm": 17.5,
+  "mean_kNm": 14.9,
+  "holding_mean_kNm": 9.7,
+  "pitch_travel_deg_per_hour": 307,
+  "pinion_turns_per_hour": 12.5
+ },
+ "25 m/s": {
+  "same_instant": {
+   "blade": 1,
+   "t_s": 120.55,
+   "moment_Nm": 868267.0461848755,
+   "bending_Nm": 21083834.396708146,
+   "side_N": 1004109.5951246163,
+   "with_friction_Nm": 1015613.8874993662
+  },
+  "root_bending_MNm_slow_and_raw": [
+   45.8,
+   109.1
+  ],
+  "greatest_kNm": 38.5,
+  "lasting_bending_kNm": 20.2,
+  "lasting_flank_kNm": 17.6,
+  "mean_kNm": 14.8,
+  "holding_mean_kNm": 9.7,
+  "pitch_travel_deg_per_hour": 303,
+  "pinion_turns_per_hour": 12.3
+ },
+ "24 m/s, blade as drawn": {
+  "same_instant": {
+   "blade": 1,
+   "t_s": 120.1,
+   "moment_Nm": 1028545.9345727122,
+   "bending_Nm": 36747196.643953644,
+   "side_N": 1106714.280003089,
+   "with_friction_Nm": 1280108.2209476314
+  },
+  "root_bending_MNm_slow_and_raw": [
+   51.2,
+   96.8
+  ],
+  "greatest_kNm": 48.5,
+  "lasting_bending_kNm": 22.4,
+  "lasting_flank_kNm": 18.6,
+  "mean_kNm": 15.3,
+  "holding_mean_kNm": 9.8,
+  "pitch_travel_deg_per_hour": 312,
+  "pinion_turns_per_hour": 12.6
+ },
+ "with the vibration": {
+  "same_instant": {
+   "run": "s_base",
+   "blade": 3,
+   "t_s": 121.05,
+   "moment_Nm": 4579230.0,
+   "bending_Nm": 83383624.0,
+   "side_N": 2067448.125,
+   "with_friction_Nm": 5146432.5
+  }
+ },
+ "filter": "this filter lets a little of the vibration through: with a sharp one the running owner finds 850 kN m on the blade instead of 1,029 (24 m/s, blade as drawn). The sums keep 1,029, which lies above that; 850 is a LOWER bound of the design value (one seed, 195 s, ordinary turbulence)",
+ "open": "only winds from 21 m/s, 200 s each, one seed; ordinary winds between 11 and 20 m/s, where the drives work most hours, are missing: no cycles for a life yet. Exponents 6.2 for bending and 3.3 for flanks assumed"
+}

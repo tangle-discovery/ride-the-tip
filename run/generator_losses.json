@@ -1,0 +1,50 @@
+{
+ "what": "losses of the drawn generator, fans included; pumps, converter and transformer not. A hand sum of the generator owner's (crew/checks/part_load.json, 24 December): gap 12, 80 turns, 25 C outside, cooling not proven; at small torque probably too high. Between the points: a T^2 + b n + c n^2, kW, least squares, within 14 kW of every point",
+ "columns": [
+  "rpm",
+  "MNm",
+  "kW"
+ ],
+ "points": [
+  [
+   5.0,
+   2.8,
+   312
+  ],
+  [
+   5.02,
+   8.4,
+   359
+  ],
+  [
+   5.7,
+   11.1,
+   446
+  ],
+  [
+   6.41,
+   14.1,
+   565
+  ],
+  [
+   7.12,
+   17.4,
+   724
+  ],
+  [
+   7.0,
+   19.787,
+   802
+  ],
+  [
+   7.56,
+   19.787,
+   861
+  ]
+ ],
+ "abc": [
+  0.887436,
+  42.8809,
+  3.10186
+ ]
+}

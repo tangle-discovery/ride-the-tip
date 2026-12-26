@@ -1,0 +1,263 @@
+{
+ "U": 11,
+ "A": 4.059966160074931,
+ "peak": 3.004374958455449,
+ "sigma": 1.939,
+ "sdDisc": 0.8133359322396058,
+ "crossingSeconds": 41.968643203783664,
+ "peak50": 4.517748583604266,
+ "runs": {
+  "as the standard has it": {
+   "T": 10.5,
+   "tip": 15.64,
+   "flap": 69.7,
+   "base": 400,
+   "rpm": 8.1,
+   "baseLow": -87,
+   "tripped": false,
+   "vsStandard": [
+    0,
+    0,
+    0
+   ]
+  },
+  "first drop filled in": {
+   "T": 10.5,
+   "tip": 15.08,
+   "flap": 65.7,
+   "base": 331,
+   "rpm": 8.18,
+   "baseLow": -111,
+   "tripped": false,
+   "vsStandard": [
+    -3.5,
+    -5.8,
+    -17.2
+   ]
+  },
+  "second drop filled in": {
+   "T": 10.5,
+   "tip": 15.64,
+   "flap": 69.7,
+   "base": 401,
+   "rpm": 8.17,
+   "baseLow": -64,
+   "tripped": false,
+   "vsStandard": [
+    0,
+    0,
+    0.3
+   ]
+  },
+  "both filled in": {
+   "T": 10.5,
+   "tip": 14.94,
+   "flap": 65.7,
+   "base": 332,
+   "rpm": 8.19,
+   "baseLow": -82,
+   "tripped": false,
+   "vsStandard": [
+    -4.4,
+    -5.8,
+    -16.9
+   ]
+  },
+  "4 s long": {
+   "T": 4,
+   "tip": 15.32,
+   "flap": 63.4,
+   "base": 292,
+   "rpm": 7.73,
+   "baseLow": 132,
+   "tripped": false,
+   "vsStandard": [
+    -2,
+    -9,
+    -26.9
+   ]
+  },
+  "6 s long": {
+   "T": 6,
+   "tip": 15.31,
+   "flap": 66.4,
+   "base": 329,
+   "rpm": 7.86,
+   "baseLow": 52,
+   "tripped": false,
+   "vsStandard": [
+    -2.1,
+    -4.8,
+    -17.8
+   ]
+  },
+  "8 s long": {
+   "T": 8,
+   "tip": 15.4,
+   "flap": 68,
+   "base": 366,
+   "rpm": 7.95,
+   "baseLow": -7,
+   "tripped": false,
+   "vsStandard": [
+    -1.5,
+    -2.5,
+    -8.6
+   ]
+  },
+  "9 s long": {
+   "T": 9,
+   "tip": 15.42,
+   "flap": 68.5,
+   "base": 375,
+   "rpm": 8,
+   "baseLow": -33,
+   "tripped": false,
+   "vsStandard": [
+    -1.4,
+    -1.7,
+    -6.3
+   ]
+  },
+  "10 s long": {
+   "T": 10,
+   "tip": 15.54,
+   "flap": 69.1,
+   "base": 392,
+   "rpm": 8.08,
+   "baseLow": -70,
+   "tripped": false,
+   "vsStandard": [
+    -0.6,
+    -0.9,
+    -1.9
+   ]
+  },
+  "12 s long": {
+   "T": 12,
+   "tip": 15.83,
+   "flap": 71.5,
+   "base": 410,
+   "rpm": 8.26,
+   "baseLow": -126,
+   "tripped": false,
+   "vsStandard": [
+    1.2,
+    2.6,
+    2.5
+   ]
+  },
+  "14 s long": {
+   "T": 14,
+   "tip": 16.19,
+   "flap": 73,
+   "base": 411,
+   "rpm": 8.43,
+   "baseLow": -168,
+   "tripped": false,
+   "vsStandard": [
+    3.5,
+    4.8,
+    2.9
+   ]
+  },
+  "17 s long": {
+   "T": 17,
+   "tip": 16.56,
+   "flap": 74.6,
+   "base": 397,
+   "rpm": 8.63,
+   "baseLow": -202,
+   "tripped": false,
+   "vsStandard": [
+    5.9,
+    6.9,
+    -0.7
+   ]
+  },
+  "20 s long": {
+   "T": 20,
+   "tip": 16.48,
+   "flap": 74.4,
+   "base": 373,
+   "rpm": 8.76,
+   "baseLow": -237,
+   "tripped": false,
+   "vsStandard": [
+    5.4,
+    6.7,
+    -6.7
+   ]
+  },
+  "25 s long": {
+   "T": 25,
+   "tip": 16.32,
+   "flap": 74.3,
+   "base": 369,
+   "rpm": 8.91,
+   "baseLow": -254,
+   "tripped": false,
+   "vsStandard": [
+    4.4,
+    6.6,
+    -7.8
+   ]
+  },
+  "32 s long": {
+   "T": 32,
+   "tip": 16.05,
+   "flap": 72.6,
+   "base": 377,
+   "rpm": 8.97,
+   "baseLow": -220,
+   "tripped": false,
+   "vsStandard": [
+    2.6,
+    4.1,
+    -5.8
+   ]
+  },
+  "40 s long": {
+   "T": 40,
+   "tip": 15.79,
+   "flap": 70.9,
+   "base": 340,
+   "rpm": 8.89,
+   "baseLow": -170,
+   "tripped": false,
+   "vsStandard": [
+    1,
+    1.7,
+    -15
+   ]
+  },
+  "wind model's shape, standard's peak": {
+   "T": 60,
+   "tip": 14.19,
+   "flap": 60.8,
+   "base": 268,
+   "rpm": 8.2,
+   "baseLow": 33,
+   "tripped": false,
+   "vsStandard": [
+    -9.2,
+    -12.8,
+    -33.1
+   ]
+  },
+  "wind model's 50-year gust": {
+   "T": 60,
+   "tip": 14.08,
+   "flap": 60.6,
+   "base": 290,
+   "rpm": 8.56,
+   "baseLow": -30,
+   "tripped": false,
+   "vsStandard": [
+    -10,
+    -13.2,
+    -27.5
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{"p": "closing_*", "in": "blade", "way": "weldment", "does": "{what}. Part of the wall that shuts the root of the blade.", "without": "People, tools and water can fall into a tube 117 metres long."}
+{"p": "hatch_*", "in": "blade", "does": "{what}. Part of the small door in that wall.", "without": "The blade cannot be entered, or it cannot be shut."}
+{"p": "sensor_*|strain_*", "in": "blade", "does": "{what}. Part of the feeling of the blade: glass fibres that tell how hard it is bent.", "without": "Nothing measures how hard the wind bends the blade, and the machine cannot turn it out of a gust that is too strong."}
+{"p": "walkway_*", "in": "blade", "way": "alu_profile", "does": "{what}. Part of the floor in the root of the blade.", "without": "The floor panel slips on the round, wet wall, and whoever stands on it falls."}
+{"p": "lamp_*", "in": "blade", "does": "{what}. It belongs to the lamp in the root.", "without": "People in the blade have only the lamp on the helmet, and a crack in the shadow is not seen."}
+{"p": "balance_*", "in": "blade", "does": "{what}. Part of the two small chambers that hold balance weights.", "without": "The rotor is heavier on one side and shakes the tower once in every turn."}

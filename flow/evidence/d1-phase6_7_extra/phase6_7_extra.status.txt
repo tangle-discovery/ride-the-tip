@@ -1,0 +1,5 @@
+18:11:34 testing the solver
+{"flat": -0.2256, "standing": -0.2256, "sound": true, "mending_library": "foam-transpose.so"}
+18:11:35 phase6_7_extra: meshing
+18:16:41 phase6_7_extra: carrying phase6_7_fine.state.npz over
+18:18:41 phase6_7_extra: solving, run settings, to iteration 800
